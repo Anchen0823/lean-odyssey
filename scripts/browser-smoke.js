@@ -12,6 +12,7 @@ async (page) => {
   async function open(world, level) {
     await student.goto(root + "/" + world + "/" + level);
     await input.waitFor({ timeout: 120000 });
+    await student.getByRole("button", { name: /Active Goal|当前目标/ }).last().waitFor({ timeout: 120000 });
   }
 
   async function submit(tactic) {
@@ -87,6 +88,14 @@ async (page) => {
     await submit("induction n with | zero => exact ⟨hp, hq⟩ | succ k ih => exact ⟨sp k ih.2, sq k ih.1⟩");
     await completed.waitFor({ timeout: 120000 });
     results.push("Coupled induction maintained both hypotheses");
+    await open("divisibility", 1);
+    await submit("exact ⟨k, rfl⟩");
+    await completed.waitFor({ timeout: 120000 });
+    results.push("An integer quotient witnessed divisibility");
+    await open("relations", 8);
+    await submit("intro claim; have bad := claim 0 2 rfl; omega");
+    await completed.waitFor({ timeout: 120000 });
+    results.push("A counterexample separated congruence from equality");
     return results;
   } catch (error) {
     throw new Error([student.url(), ...results, await student.locator("main").innerText(), error.message].join("\n"));

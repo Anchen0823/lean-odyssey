@@ -29,6 +29,10 @@ def main():
     check(all(p in ids for deps in graph.values() for p in deps), "unknown prerequisite")
     tuple(TopologicalSorter(graph).static_order())
     check(Counter(row["world"] for row in rows) == data["worldSize"], "world sizes differ")
+    # An appended world must not become a prerequisite for an earlier, published world.
+    world_order = {world: i for i, world in enumerate(dict.fromkeys(row["world"] for row in rows))}
+    for parent, child in data["worlds"]["edges"]:
+        check(world_order[parent] < world_order[child], f"backward world dependency: {parent} → {child}")
     modules = set()
     coordinates = set()
     proof_names = set()

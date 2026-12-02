@@ -11,3 +11,7 @@ Statement (n : Nat) : ∃ k : Nat, n + n + 2 = k + k := by
   exact ⟨n + 1, by omega⟩
 
 Conclusion "存在性与算术整理可以分别解决。"
+
+/-- 整数 Int 也写作 ℤ。在整数中探索倍数时，商也可以取负值。 -/
+DefinitionDoc Int as "Int（整数）" in "数系"
+NewDefinition Int

@@ -14,11 +14,23 @@ msgstr "Project-Id-Version: Game v4.36.0\n"
 msgid "0 是加入第一项之前的初值。"
 msgstr ""
 
+#: Game/Levels/Relations/L01_Reflexive.lean:20
+msgid "Equivalence R 由自反、对称、传递三个字段组成。"
+msgstr ""
+
+#: Game/Levels/Relations/L01_Reflexive.lean:11
+msgid "Equivalence.refl hR x 直接给出 R x x。"
+msgstr ""
+
 #: Game/Levels/BigOps/L03_InsertTerm.lean:11
 msgid "Finset.sum_insert 的条件说明这个元素之前没有被计入。"
 msgstr ""
 
-#: Game.lean:14
+#: Game/Levels/Divisibility/L04_Subtract.lean:12
+msgid "Int.dvd_sub hs ha 给出 d ∣ (a+b)-a。"
+msgstr ""
+
+#: Game.lean:16
 msgid "Lean Odyssey · 本科数学证明之旅"
 msgstr ""
 
@@ -28,6 +40,10 @@ msgstr ""
 
 #: Game/Levels/Natural/L06_AddCancel.lean:10
 msgid "Nat.add_right_cancel 会从等式 h 中推断公共右项。"
+msgstr ""
+
+#: Game/Levels/Divisibility/L06_Mutual.lean:12
+msgid "Nat.dvd_antisymm 按前后两个方向接受参数。"
 msgstr ""
 
 #: Game/Levels/Invariants/L06_Nondecreasing.lean:10
@@ -64,6 +80,14 @@ msgstr ""
 
 #: Game/Levels/Invariants/L02_UnitStep.lean:10
 msgid "congrArg Nat.succ ih 会把两边都增加一。"
+msgstr ""
+
+#: Game/Levels/Divisibility/L05_Linear.lean:12
+msgid "dvd_mul_of_dvd_right 会在给定倍数左侧再乘一个整数。"
+msgstr ""
+
+#: Game/Levels/Relations/L05_Pullback.lean:11
+msgid "hR.refl (f x) 已经是新关系在 x 处的自反证据。"
 msgstr ""
 
 #: Game/Levels/Finset/L02_Insert.lean:10
@@ -139,12 +163,20 @@ msgstr ""
 msgid "三点距离的三角不等式，第二个参数是中间点。"
 msgstr ""
 
+#: Game/Levels/Relations/L03_SameValue.lean:10
+msgid "三项任务变成等式的自反、对称和传递。"
+msgstr ""
+
 #: Game/Levels/Quantifiers/L06_Diagonal.lean:10
 msgid "与 n 紧邻的数不等于 n。把它代入全称假设。"
 msgstr ""
 
 #: Game/Levels/Quantifiers/L06_Diagonal.lean:6
 msgid "与所有自然数相等的数"
+msgstr ""
+
+#: Game/Levels/Divisibility/L03_Chain.lean:11
+msgid "两个商相乘，能得到 c 相对于 a 的商。"
 msgstr ""
 
 #: Game/Levels/Distance/L08_Magnitude.lean:18
@@ -159,12 +191,24 @@ msgstr ""
 msgid "两个方向分别使用了存在量词的构造和消去。"
 msgstr ""
 
+#: Game/Levels/Divisibility/L07_Sign.lean:11
+msgid "两个方向都可使用商 -1；分别处理两个整除和不等式。"
+msgstr ""
+
 #: Game/Levels/Invariants/L08_Conservation.lean:17
 msgid "两个相反的变化抵消，守恒的是总和。"
 msgstr ""
 
 #: Game/Levels/Natural/L07_DoubleStep.lean:5
 msgid "两个相同的后继"
+msgstr ""
+
+#: Game/Levels/Divisibility/L06_Mutual.lean:17
+msgid "两个自然数相互整除时相等。"
+msgstr ""
+
+#: Game/Levels/Divisibility/L02_Add.lean:12
+msgid "两个见证 u、v 合并为 u+v，用乘法分配律验证。"
 msgstr ""
 
 #: Game/Levels/Invariants/L08_Conservation.lean:5
@@ -177,6 +221,10 @@ msgstr ""
 
 #: Game/Levels/Distance/L05_SwapEnds.lean:20
 msgid "两数之差取反等于交换相减顺序。"
+msgstr ""
+
+#: Game/Levels/Relations/L02_CommonEnd.lean:6
+msgid "两条关系指向同一端"
 msgstr ""
 
 #: Game/Levels/Logic/L03_SwapOr.lean:6
@@ -197,6 +245,10 @@ msgstr ""
 
 #: Game/Levels/Functions/L05_SurjComp.lean:17
 msgid "中间值把两个存在证明连接起来。"
+msgstr ""
+
+#: Game/Levels/Divisibility/L03_Chain.lean:7
+msgid "串起两个商"
 msgstr ""
 
 #: Game/Levels/Functions/L05_SurjComp.lean:6
@@ -272,6 +324,10 @@ msgstr ""
 msgid "从 a + k = b + k 推得 a = b。"
 msgstr ""
 
+#: Game/Levels/Divisibility/L03_Chain.lean:12
+msgid "从 b=a*u、c=b*v 得到 c=a*(u*v)。"
+msgstr ""
+
 #: Game/Levels/Logic/L05_Forall.lean:11
 msgid "从 step x : P x → Q x 出发寻找 P x。"
 msgstr ""
@@ -304,6 +360,10 @@ msgstr ""
 msgid "从一步增长到全程下界"
 msgstr ""
 
+#: Game/Levels/Divisibility/L03_Chain.lean:8
+msgid "从两个相继的整除关系得到首尾的整除关系。"
+msgstr ""
+
 #: Game/Levels/Invariants/L05_TwoSteps.lean:6
 msgid "从两步周期推导偶数下标上的共同值。"
 msgstr ""
@@ -330,6 +390,10 @@ msgstr ""
 
 #: Game/Levels/Finset/L04_EraseSelf.lean:11
 msgid "从合取的第一项得到 a ≠ a，它不能接受 rfl。"
+msgstr ""
+
+#: Game/Levels/Divisibility/L04_Subtract.lean:7
+msgid "从和中减去已知倍数"
 msgstr ""
 
 #: Game/Levels/Natural/L06_AddCancel.lean:5
@@ -364,8 +428,16 @@ msgstr ""
 msgid "从数轴上某点到中心的误差开始，建立区间估计，再用三角不等式比较绕行和直达的距离。"
 msgstr ""
 
+#: Game/Levels/Divisibility/L01_Multiple.lean:8
+msgid "从整除符号还原出一个整数商和一个乘法等式。"
+msgstr ""
+
 #: Game/Levels/Invariants/L01_Constant.lean:6
 msgid "从相邻两项相等，证明任意一项等于初项。"
+msgstr ""
+
+#: Game/Levels/Relations.lean:12
+msgid "从自反、对称与传递开始，比较按函数值、多个条件或余数划分的类别，最后判断一个运算能否作用在类上。"
 msgstr ""
 
 #: Game/Levels/SetMaps.lean:12
@@ -376,7 +448,7 @@ msgstr ""
 msgid "从输出端读原像"
 msgstr ""
 
-#: Game.lean:15
+#: Game.lean:17
 msgid "从逻辑之森开始。在每关输入一行证明，执行后读出新的目标。完成逻辑基础后，选择自然数、实数不等式或有限集合，再沿着地图进入谓词集合、函数与有限求和。用[课程复习](/odyssey-review/index.html)查找正在练习或看过提示的关卡；打开[技能树](/odyssey-review/index.html#skills)查看每道题的先修和后续应用。"
 msgstr ""
 
@@ -412,6 +484,10 @@ msgstr ""
 msgid "任意实数的平方非负。将底数作为参数。"
 msgstr ""
 
+#: Game/Levels/Relations/L04_Both.lean:11
+msgid "传递性中，两份合取的第一项走 R 路线，第二项走 S 路线。"
+msgstr ""
+
 #: Game/Levels/Invariants/L07_Envelope.lean:5
 msgid "估计线性增长的上界"
 msgstr ""
@@ -432,7 +508,7 @@ msgstr ""
 msgid "你已经把集合等式化为逐元素的归属问题。"
 msgstr ""
 
-#: Game.lean:16
+#: Game.lean:18
 msgid "你已经用 Lean 构造了逻辑证明、建立了平方不等式，也用成员关系证明了集合等式。回到一道变化题，试试另一条证明路线。"
 msgstr ""
 
@@ -478,6 +554,10 @@ msgstr ""
 
 #: Game/Levels/SetMaps/L04_Image.lean:10
 msgid "像集成员需要一个属于 s 的输入和一个输出等式。"
+msgstr ""
+
+#: Game/Levels/Divisibility/L05_Linear.lean:8
+msgid "允许对两个倍数分别加权，再把结果相加。"
 msgstr ""
 
 #: Game/Levels/Functions/L01_Compose.lean:10
@@ -544,6 +624,10 @@ msgstr ""
 msgid "先界住 |x + y|，再把 |x| 与 |y| 各自换成上界。"
 msgstr ""
 
+#: Game/Levels/Relations/L02_CommonEnd.lean:7
+msgid "先确定每条关系的方向，再从共同端点连接两个元素。"
+msgstr ""
+
 #: Game/Levels/Logic/L02_SwapAnd.lean:10
 msgid "先给前提起名，然后用 constructor 将结论分成两项。"
 msgstr ""
@@ -572,6 +656,10 @@ msgstr ""
 msgid "全称量词与合取"
 msgstr ""
 
+#: Game/Levels/Divisibility/L02_Add.lean:7
+msgid "公因数整除和"
+msgstr ""
+
 #: Game/Levels/BigOps/L07_RangeProd.lean:7
 msgid "再乘上一个因子"
 msgstr ""
@@ -589,8 +677,16 @@ msgstr ""
 msgid "函数之城"
 msgstr ""
 
+#: Game/Levels/Relations/L03_SameValue.lean:20
+msgid "函数可以合并不同输入，输出值相同的输入构成一个类。"
+msgstr ""
+
 #: Game/Levels/Natural/L04_AddSucc.lean:10
 msgid "分别展开两次右侧的后继，就能看到相同表达式。"
+msgstr ""
+
+#: Game/Levels/Divisibility/L02_Add.lean:17
+msgid "分配律解释了公因数为什么能从和中提出。"
 msgstr ""
 
 #: Game/Levels/Sets/L06_Difference.lean:14
@@ -719,6 +815,10 @@ msgstr ""
 msgid "可以依次输入 §0 和 §1，观察箭头何时从目标消失。"
 msgstr ""
 
+#: Game/Levels/Relations/L07_ResidueMap.lean:10
+msgid "可以先对每个加数取余，再对和取余。"
+msgstr ""
+
 #: Game/Levels/BigOps/L02_Single.lean:12
 msgid "可以让 simp 按单点集合的求和规则计算。"
 msgstr ""
@@ -771,6 +871,14 @@ msgstr ""
 msgid "同时属于两个集合"
 msgstr ""
 
+#: Game/Levels/Relations/L04_Both.lean:20
+msgid "同时满足两种标准会把等价类细分。"
+msgstr ""
+
+#: Game/Levels/Relations/L04_Both.lean:6
+msgid "同时满足两种等价关系"
+msgstr ""
+
 #: Game/Levels/Invariants/L03_SameOrbit.lean:5
 msgid "同样的初值与更新"
 msgstr ""
@@ -791,6 +899,10 @@ msgstr ""
 msgid "后继步骤中，用 step 后还需将归纳假设同时加一。"
 msgstr ""
 
+#: Game/Levels/Relations/L07_ResidueMap.lean:6
+msgid "后继运算能否作用在余数类上"
+msgstr ""
+
 #: Game/Levels/BigOps/L04_Range.lean:12
 msgid "向 Finset.sum_range_succ 依次提供 f 和 n。"
 msgstr ""
@@ -805,6 +917,10 @@ msgstr ""
 
 #: Game/Levels/Distance/L06_SumError.lean:18
 msgid "和的绝对值至多是各项绝对值之和。"
+msgstr ""
+
+#: Game/Levels/Divisibility/L01_Multiple.lean:7
+msgid "商就是见证"
 msgstr ""
 
 #: Game/Levels/Algebra/L04_FixedSum.lean:8
@@ -847,12 +963,20 @@ msgstr ""
 msgid "在指定点使用全称命题"
 msgstr ""
 
+#: Game/Levels/Divisibility/L04_Subtract.lean:17
+msgid "在整数中可以用减法剥离一个已知倍数。"
+msgstr ""
+
 #: Game/Levels/SetMaps/L05_Transfer.lean:7
 msgid "在直接像和逆像之间转移子集问题。"
 msgstr ""
 
 #: Game/Doc/Tactics.lean:30
 msgid "在给定线性约束下以线性组合证明目标。"
+msgstr ""
+
+#: Game/Levels/Divisibility/L06_Mutual.lean:8
+msgid "在自然数中，用两个方向的整除关系判定相等。"
 msgstr ""
 
 #: Game/Levels/Sets/L01_Membership.lean:11
@@ -935,8 +1059,16 @@ msgstr ""
 msgid "对同一个成员依次应用两条包含关系。"
 msgstr ""
 
+#: Game/Levels/Divisibility/L01_Multiple.lean:17
+msgid "对整数，d ∣ a 表示存在整数 k 使 a = d * k。"
+msgstr ""
+
 #: Game/Levels/Natural/L05_Assoc.lean:6
 msgid "对最右侧的 c 归纳，证明加法结合律。"
+msgstr ""
+
+#: Game/Levels/Relations/L02_CommonEnd.lean:14
+msgid "对称性允许反转其中一段，随后才能用传递性连接。"
 msgstr ""
 
 #: Game/Levels/Natural/L03_ZeroAdd.lean:18
@@ -951,12 +1083,20 @@ msgstr ""
 msgid "寻找形如 |e| ≤ r ↔ … 的等价引理。"
 msgstr ""
 
+#: Game/Levels/Divisibility/L06_Mutual.lean:11
+msgid "寻找整除关系的反对称性。"
+msgstr ""
+
 #: Game/Levels/BigOps/L07_RangeProd.lean:8
 msgid "寻找求和递推式的乘法版本。"
 msgstr ""
 
 #: Game/Levels/BigOps/L08_Odds.lean:12
 msgid "将 Finset.sum_range_succ 与归纳假设一起改写，再整理 (k+1)²。"
+msgstr ""
+
+#: Game/Levels/Relations/L02_CommonEnd.lean:16
+msgid "将 R x y 的证据转成 R y x。"
 msgstr ""
 
 #: Game/Levels/Quantifiers/L06_Diagonal.lean:11
@@ -981,6 +1121,10 @@ msgstr ""
 
 #: Game/Levels/BigOps/L05_TwoSums.lean:8
 msgid "将两列在同一集合上的和拆开。"
+msgstr ""
+
+#: Game/Levels/Relations/L04_Both.lean:7
+msgid "将两套分类标准取交集，检验得到的关系是否仍是等价关系。"
 msgstr ""
 
 #: Game/Levels/Invariants/L06_Nondecreasing.lean:19
@@ -1019,8 +1163,16 @@ msgstr ""
 msgid "将目标和 «{h}» 的多项式项移到同一边比较。"
 msgstr ""
 
+#: Game/Levels/Divisibility/L05_Linear.lean:11
+msgid "将目标拆成左乘 m 与左乘 n 的两个整除关系。"
+msgstr ""
+
 #: Game/Levels/BigOps/L06_EmptyProd.lean:8
 msgid "将空和的思想迁移到乘法。"
+msgstr ""
+
+#: Game/Levels/Relations/L01_Reflexive.lean:7
+msgid "将等价关系的三个字段与相应的数学性质对应起来。"
 msgstr ""
 
 #: Game/Levels/Functions/L06_LeftInv.lean:17
@@ -1033,6 +1185,10 @@ msgstr ""
 
 #: Game/Levels/Distance/L04_Interval.lean:9
 msgid "将误差界翻译为以 c 为中心的闭区间条件。"
+msgstr ""
+
+#: Game/Levels/Relations/L05_Pullback.lean:7
+msgid "将输出空间的等价关系拉回输入空间。"
 msgstr ""
 
 #: Game/Levels/Natural/L03_ZeroAdd.lean:9
@@ -1100,8 +1256,16 @@ msgstr ""
 msgid "差集成员是原集合成员和排除条件的合取。"
 msgstr ""
 
+#: Game/Levels/Divisibility/L05_Linear.lean:19
+msgid "已知 d ∣ a，可推出 d ∣ m * a。"
+msgstr ""
+
 #: Game/Levels/Logic/L03_SwapOr.lean:7
 msgid "已知两种可能之一成立，证明顺序调换后的析取。"
+msgstr ""
+
+#: Game/Levels/Divisibility/L04_Subtract.lean:8
+msgid "已知和与一个加数都是 d 的倍数，恢复另一个加数。"
 msgstr ""
 
 #: Game/Levels/Logic/L06_Witness.lean:7
@@ -1204,8 +1368,16 @@ msgstr ""
 msgid "当下一步的两个性质彼此依赖，选择能同时保存两项信息的归纳命题。"
 msgstr ""
 
+#: Game/Levels/Relations/L06_SameClass.lean:6
+msgid "怎样判定同一个类"
+msgstr ""
+
 #: Game/Levels/Finset/L01_Member.lean:14
 msgid "成员关系本身是可以传递的证明。"
+msgstr ""
+
+#: Game/Levels/Divisibility/L05_Linear.lean:7
+msgid "所有整数线性组合"
 msgstr ""
 
 #: Game/Levels/Modes/L01_Manual.lean:20
@@ -1220,8 +1392,20 @@ msgstr ""
 msgid "找到一个非负平方，控制乘积和平方和的大小。"
 msgstr ""
 
+#: Game/Levels/Relations/L02_CommonEnd.lean:18
+msgid "把 R x y 与 R y z 连接成 R x z。"
+msgstr ""
+
+#: Game/Levels/Divisibility/L04_Subtract.lean:11
+msgid "把 b 写成 (a + b) - a，使两个已知整除关系同时出现。"
+msgstr ""
+
 #: Game/Levels/Quantifiers/L04_AllAnd.lean:11
 msgid "把 h x 的 .1 和 .2 分别用于两个全称结论。"
+msgstr ""
+
+#: Game/Levels/Divisibility/L02_Add.lean:11
+msgid "把 ha 和 hb 分别拆成一个商和对应等式。"
 msgstr ""
 
 #: Game/Levels/Functions/L02_Inject.lean:10
@@ -1250,6 +1434,10 @@ msgstr ""
 
 #: Game/Levels/Sets/L02_Intersection.lean:7
 msgid "把两个成员证明装入一个交集成员证明。"
+msgstr ""
+
+#: Game/Levels/Divisibility/L02_Add.lean:8
+msgid "把两个整数商相加，构造总和的商。"
 msgstr ""
 
 #: Game/Levels/Distance/L06_SumError.lean:9
@@ -1296,6 +1484,10 @@ msgstr ""
 msgid "把同一个函数值所满足的两个条件拆开。"
 msgstr ""
 
+#: Game/Levels/Relations/L07_ResidueMap.lean:16
+msgid "把和的余数改写为两个余数相加后再取余。"
+msgstr ""
+
 #: Game/Levels/Invariants/L01_Constant.lean:15
 msgid "把局部保持的关系沿自然数索引传到所有项。"
 msgstr ""
@@ -1336,6 +1528,10 @@ msgstr ""
 msgid "把目标拆成零与后继两种情况，使用归纳假设。"
 msgstr ""
 
+#: Game/Levels/Divisibility/L07_Sign.lean:8
+msgid "把相互整除的判等方法放到整数上，构造一族反例。"
+msgstr ""
+
 #: Game/Levels/Quantifiers/L03_Counterexample.lean:10
 msgid "把给定反例的 x 放进全称命题。"
 msgstr ""
@@ -1363,6 +1559,10 @@ msgstr ""
 
 #: Game/Levels/Distance/L04_Interval.lean:8
 msgid "把误差区间移到中心"
+msgstr ""
+
+#: Game/Levels/Relations/L03_SameValue.lean:7
+msgid "把输出相等看作输入之间的关系，逐项验证等价性。"
 msgstr ""
 
 #: Game/Levels/BigOps/L05_TwoSums.lean:7
@@ -1429,8 +1629,20 @@ msgstr ""
 msgid "按谓词定义的集合允许直接使用该谓词的证明。"
 msgstr ""
 
+#: Game/Levels/Relations/L07_ResidueMap.lean:11
+msgid "按顺序用 Nat.add_mod 改写两侧，再用 h 替换余数。"
+msgstr ""
+
 #: Game/Levels/Functions/L01_Compose.lean:7
 msgid "按顺序计算复合函数的值。"
+msgstr ""
+
+#: Game/Levels/Divisibility/L08_Consecutive.lean:7
+msgid "挑战：相邻整数的公因数"
+msgstr ""
+
+#: Game/Levels/Relations/L08_NotIdentity.lean:6
+msgid "挑战：类相同就相等吗"
 msgstr ""
 
 #: Game/Levels/Natural/L03_ZeroAdd.lean:5
@@ -1443,6 +1655,10 @@ msgstr ""
 
 #: Game/Levels/Quantifiers/L02_NoWitness.lean:6
 msgid "排除所有见证"
+msgstr ""
+
+#: Game/Levels/Divisibility/L01_Multiple.lean:12
+msgid "提供 k 后剩下 d*k = d*k。"
 msgstr ""
 
 #: Game/Levels/SetMaps/L04_Image.lean:14
@@ -1473,6 +1689,26 @@ msgstr ""
 msgid "整体取反不会改变绝对值。"
 msgstr ""
 
+#: Game/Levels/Natural/L08_EvenWitness.lean:15
+msgid "整数 Int 也写作 ℤ。在整数中探索倍数时，商也可以取负值。"
+msgstr ""
+
+#: Game/Levels/Divisibility.lean:11
+msgid "整除与线性组合"
+msgstr ""
+
+#: Game/Levels/Divisibility/L05_Linear.lean:17
+msgid "整除两个加数即可整除它们的和。"
+msgstr ""
+
+#: Game/Levels/Divisibility.lean:13
+msgid "整除可以由商验证，也可以沿线性组合传递。使用相互整除判断相等时，必须先明确数所在的范围。"
+msgstr ""
+
+#: Game/Levels/Divisibility/L03_Chain.lean:17
+msgid "整除的传递性来自乘法结合律。"
+msgstr ""
+
 #: Game/Levels/Algebra/L02_Expand.lean:13
 msgid "无需为 a 或 b 指定数值，等式对所有系数成立。"
 msgstr ""
@@ -1493,6 +1729,10 @@ msgstr ""
 msgid "有限集合。例：s : Finset ℕ 表示 s 是自然数的有限集合。"
 msgstr ""
 
+#: Game/Levels/Divisibility/L05_Linear.lean:15
+msgid "权重可以为负，从而同时覆盖加法和减法。"
+msgstr ""
+
 #: Game/Levels/SetMaps/L04_Image.lean:7
 msgid "构造一个输入作见证，并说明函数会把它送到目标元素。"
 msgstr ""
@@ -1509,8 +1749,16 @@ msgstr ""
 msgid "检查 sq_nonneg 的参数。平方底数可以包含减法。"
 msgstr ""
 
+#: Game/Levels/Relations/L07_ResidueMap.lean:7
+msgid "检查同类输入经过同一运算后，输出是否仍属同类。"
+msgstr ""
+
 #: Game/Levels/Sets/L07_InterComm.lean:11
 msgid "正、反向都可交换假设中的两个投影。"
+msgstr ""
+
+#: Game/Levels/Relations/L06_SameClass.lean:10
+msgid "正向使用对称和传递；反向把全称条件具体化到 y。"
 msgstr ""
 
 #: Game/Levels/Quantifiers/L04_AllAnd.lean:10
@@ -1541,8 +1789,16 @@ msgstr ""
 msgid "正向负责包装输入，反向负责拆开输出的来源。"
 msgstr ""
 
+#: Game/Levels/Divisibility/L07_Sign.lean:19
+msgid "正整数和它的相反数只相差一个可逆因子。"
+msgstr ""
+
 #: Game/Levels/Distance/L02_LeftError.lean:12
 msgid "此处 x - c 非正；绝对值会取其相反数。"
+msgstr ""
+
+#: Game/Levels/Relations/L01_Reflexive.lean:10
+msgid "此处两个输入相同，应取自反性字段。"
 msgstr ""
 
 #: Game/Levels/Invariants/L01_Constant.lean:5
@@ -1551,6 +1807,14 @@ msgstr ""
 
 #: Game/Levels/Invariants/L05_TwoSteps.lean:5
 msgid "每两步回到原值"
+msgstr ""
+
+#: Game/Levels/Relations/L01_Reflexive.lean:6
+msgid "每个元素与自身相关"
+msgstr ""
+
+#: Game/Levels/Relations/L04_Both.lean:10
+msgid "每个字段的目标是两项事实，用相应的原关系分别证明。"
 msgstr ""
 
 #: Game/Levels/Quantifiers/L07_Order.lean:22
@@ -1605,6 +1869,10 @@ msgstr ""
 msgid "没有项时的和"
 msgstr ""
 
+#: Game/Levels/Relations/L05_Pullback.lean:6
+msgid "沿函数拉回关系"
+msgstr ""
+
 #: Game/Levels/Functions/L05_SurjComp.lean:7
 msgid "沿着目标值逆向寻找两次原像。"
 msgstr ""
@@ -1641,8 +1909,16 @@ msgstr ""
 msgid "点移到中心左侧，写出距离的非负表达式。"
 msgstr ""
 
+#: Game/Levels/Divisibility/L08_Consecutive.lean:8
+msgid "独立刻画任意两个相邻整数的公因数必须整除什么。"
+msgstr ""
+
 #: Game/Levels/Modes/L03_Challenge.lean:7
 msgid "独立挑战 · 和的平方"
+msgstr ""
+
+#: Game/Levels/Relations/L08_NotIdentity.lean:7
+msgid "独立构造反例，检验按奇偶分类能否恢复原来的自然数。"
 msgstr ""
 
 #: Game/Levels/Logic/L01_Identity.lean:13
@@ -1653,7 +1929,11 @@ msgstr ""
 msgid "理解求和指标与函数参数的关系。"
 msgstr ""
 
-#: Game.lean:20
+#: Game/Levels/Relations/L02_CommonEnd.lean:11
+msgid "用 Equivalence.symm 将 hzy 转向，再将 hxy 与它连接。"
+msgstr ""
+
+#: Game.lean:22
 msgid "用 Lean 学会拆解本科数学证明"
 msgstr ""
 
@@ -1663,6 +1943,10 @@ msgstr ""
 
 #: Game/Levels/Functions/L05_SurjComp.lean:11
 msgid "用 congrArg g hx 运输中间值的等式，再与 hy 连接。"
+msgstr ""
+
+#: Game/Levels/Relations/L03_SameValue.lean:11
+msgid "用 constructor 后，以 rfl、Eq.symm、Eq.trans 处理三个目标。"
 msgstr ""
 
 #: Game/Levels/Finset/L06_Restore.lean:10
@@ -1720,6 +2004,10 @@ msgstr ""
 msgid "用归纳假设界住第 k 项，再接上新的一步。"
 msgstr ""
 
+#: Game/Levels/Divisibility.lean:12
+msgid "用整数商作见证，从加减法、传递性和线性组合走向公因数。再检验自然而然的猜想切换数系后是否依然成立。"
+msgstr ""
+
 #: Game/Levels/Invariants/L06_Nondecreasing.lean:6
 msgid "用相邻项的次序证明初项是整条轨道的下界。"
 msgstr ""
@@ -1742,12 +2030,24 @@ msgstr ""
 msgid "用自反性证明两侧按定义相同的等式，也可以把 rfl 当作证明项。"
 msgstr ""
 
+#: Game/Levels/Relations/L03_SameValue.lean:6
+msgid "由函数值划分类别"
+msgstr ""
+
 #: Game/Levels/Distance/L01_PositiveError.lean:12
 msgid "目标的竖线包住 x - c。需要证明这个差非负。"
 msgstr ""
 
 #: Game/Levels/SetMaps/L01_Preimage.lean:11
 msgid "直接按定义比较 n ∈ f ⁻¹' t 与 f n ∈ t。"
+msgstr ""
+
+#: Game/Levels/Divisibility/L07_Sign.lean:7
+msgid "相反数带来的反例"
+msgstr ""
+
+#: Game/Levels/Divisibility/L08_Consecutive.lean:15
+msgid "相邻整数相差一，所以它们的每个公因数都整除一。"
 msgstr ""
 
 #: Game/Levels/Invariants/L03_SameOrbit.lean:15
@@ -1764,6 +2064,22 @@ msgstr ""
 
 #: Game/Levels/Quantifiers/L07_Order.lean:10
 msgid "第一项允许见证依赖 x。第二项的见证要同时满足在 0 和 1 处的要求。"
+msgstr ""
+
+#: Game/Levels/Relations/L02_CommonEnd.lean:10
+msgid "第二条关系的方向与要拼接的路径相反。"
+msgstr ""
+
+#: Game/Levels/Relations.lean:11
+msgid "等价关系与分类"
+msgstr ""
+
+#: Game/Levels/Relations.lean:13
+msgid "等价关系规定分类标准。检查运算是否尊重这种标准，是进一步学习商结构的准备。"
+msgstr ""
+
+#: Game/Levels/Relations/L06_SameClass.lean:22
+msgid "等价类相等可以逐点判断。反向只需把自反性代入一个合适的点。"
 msgstr ""
 
 #: Game/Levels/Algebra/L05_Equality.lean:21
@@ -1844,8 +2160,16 @@ msgstr ""
 msgid "自动化需要知道哪一个平方非负。"
 msgstr ""
 
+#: Game/Levels/Relations/L01_Reflexive.lean:14
+msgid "自反性说明每个元素都是自己所在类的一个成员。"
+msgstr ""
+
 #: Game/Levels/Invariants/L06_Nondecreasing.lean:17
 msgid "自然数不大于自身。"
+msgstr ""
+
+#: Game/Levels/Divisibility/L06_Mutual.lean:7
+msgid "自然数中的相互整除"
 msgstr ""
 
 #: Game/Levels/Natural/L01_Succ.lean:9
@@ -1856,8 +2180,28 @@ msgstr ""
 msgid "自然数王国"
 msgstr ""
 
+#: Game/Levels/Divisibility/L06_Mutual.lean:15
+msgid "自然数的相互整除把两个数确定为相等，包括零的情形。"
+msgstr ""
+
+#: Game/Levels/Divisibility/L07_Sign.lean:12
+msgid "若 a = -a，线性算术将推出 a=0，与 h 矛盾。"
+msgstr ""
+
+#: Game/Levels/Relations/L06_SameClass.lean:11
+msgid "若 all y : R x y ↔ R y y，则从 hR.refl y 沿 .mpr 返回。"
+msgstr ""
+
+#: Game/Levels/Divisibility/L04_Subtract.lean:19
+msgid "若 d 同时整除两个整数，则 d 也整除它们的差。"
+msgstr ""
+
 #: Game/Levels/Logic/L02_SwapAnd.lean:11
 msgid "若 h : P ∧ Q，第一个新目标 Q 对应 h.2。"
+msgstr ""
+
+#: Game/Levels/Relations/L01_Reflexive.lean:16
+msgid "若 h 证明 R 为等价关系，h.refl x 给出 R x x。"
 msgstr ""
 
 #: Game/Levels/SetMaps/L08_InjRestore.lean:11
@@ -1908,6 +2252,14 @@ msgstr ""
 msgid "被删除的元素"
 msgstr ""
 
+#: Game/Levels/Relations/L05_Pullback.lean:10
+msgid "要在 α 上比较 x 和 y，实际检验的是 β 上的 f x 与 f y。"
+msgstr ""
+
+#: Game/Levels/Divisibility/L01_Multiple.lean:11
+msgid "要证明 d ∣ n，可以给出满足 n = d * k 的见证 k。"
+msgstr ""
+
 #: Game/Levels/SetMaps/L08_InjRestore.lean:10
 msgid "见证来自 s，目标却是当前输入属于 s。两者的像相等。"
 msgstr ""
@@ -1918,6 +2270,10 @@ msgstr ""
 
 #: Game/Levels/Quantifiers/L01_Contra.lean:10
 msgid "证明 ¬ P 时先假设 P，看看 f 能产生什么。"
+msgstr ""
+
+#: Game/Levels/Relations/L06_SameClass.lean:7
+msgid "证明两个元素等价，当且仅当它们拥有相同的相关元素。"
 msgstr ""
 
 #: Game/Levels/Functions/L03_InjComp.lean:7
@@ -1993,8 +2349,20 @@ msgstr ""
 msgid "输入是自然数，输出是整数。判断原像与目标集合各自包含哪种元素。"
 msgstr ""
 
+#: Game/Levels/Relations/L05_Pullback.lean:20
+msgid "输出相等的例子只是取 R 为等号的特例。"
+msgstr ""
+
+#: Game/Levels/Relations/L07_ResidueMap.lean:14
+msgid "运算保持代表元之间的等价关系，才可在余数类上良好定义。"
+msgstr ""
+
 #: Game/Levels/Distance/L03_TwoBounds.lean:16
 msgid "这一步同时给出了上误差和下误差的控制。"
+msgstr ""
+
+#: Game/Levels/Divisibility/L01_Multiple.lean:15
+msgid "这个定义也适用于零与负整数。"
 msgstr ""
 
 #: Game/Levels/Algebra/L02_Expand.lean:16
@@ -2069,7 +2437,7 @@ msgstr ""
 msgid "逐元素证明连接了谓词集合与有限集合，吸收律也可以按逻辑结构逐步构造。"
 msgstr ""
 
-#: Game.lean:21
+#: Game.lean:23
 msgid "逐步练习逻辑、实数不等式和有限集合。每一步都会得到 Lean 的真实反馈。"
 msgstr ""
 
@@ -2109,6 +2477,10 @@ msgstr ""
 msgid "集合里的一个数"
 msgstr ""
 
+#: Game/Levels/Relations/L08_NotIdentity.lean:14
+msgid "零和二拥有相同余数。分类可以保留运算结构，同时丢失输入信息。"
+msgstr ""
+
 #: Game/Levels/Natural/L02_AddZero.lean:5
 msgid "零次迭代"
 msgstr ""
@@ -2121,6 +2493,6 @@ msgstr ""
 msgid "面对新问题，可以先拆出数学事实，再决定将哪些机械步骤交给自动化。"
 msgstr ""
 
-#: Game.lean:17
+#: Game.lean:19
 msgid "题目与提示为本项目原创。项目基于 GameSkeleton 与 lean4game。源码与开发记录见 [GitHub](https://github.com/Anchen0823/lean-odyssey)。"
 msgstr ""
