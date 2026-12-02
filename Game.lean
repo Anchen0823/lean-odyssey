@@ -1,9 +1,10 @@
 import Game.Levels.Logic
 import Game.Levels.Algebra
 import Game.Levels.Finset
+import Game.Levels.Natural
 
 Title "Lean Odyssey · 本科数学证明之旅"
-Introduction "从逻辑之森开始。在每关输入一行证明，执行后读出新的目标。完成逻辑基础后，可以选择练习实数不等式或有限集合。"
+Introduction "从逻辑之森开始。在每关输入一行证明，执行后读出新的目标。完成逻辑基础后，可以选择练习自然数归纳、实数不等式或有限集合。"
 Conclusion "你已经用 Lean 构造了逻辑证明、建立了平方不等式，也用成员关系证明了集合等式。回到一道变化题，试试另一条证明路线。"
 Info "题目与提示为本项目原创。项目基于 GameSkeleton 与 lean4game。源码与开发记录见 [GitHub](https://github.com/Anchen0823/lean-odyssey)。"
 Languages "zh"
@@ -13,5 +14,6 @@ CaptionLong "逐步练习逻辑、实数不等式和有限集合。每一步都�
 CoverImage "images/cover.png"
 Dependency Logic → Algebra
 Dependency Logic → Finset
+Dependency Logic → Natural
 
 MakeGame

@@ -17,3 +17,11 @@ finset.erase.membership	Finset	3	L03_EraseMember	eraseMember	finset.insert.membe
 finset.erase.self	Finset	4	L04_EraseSelf	eraseSelf	finset.erase.membership	证明从 s 删除 a 后，a 已经不在其中。
 finset.erase.other	Finset	5	L05_EraseOther	eraseOther	finset.erase.self	在已知 b 与 a 不同的条件下比较删除前后的成员关系。
 finset.restore	Finset	6	L06_Restore	restore	finset.erase.other	对任意 b 比较两侧的成员资格，证明恢复原集合。
+nat.succ	Natural	1	L01_Succ	succ	logic.identity	比较后继和加一的定义。
+nat.add.zero	Natural	2	L02_AddZero	addZero	nat.succ	从加法的递归基例读出与零相加的结果。
+nat.zero.add	Natural	3	L03_ZeroAdd	zeroAdd	nat.add.zero	把目标拆成零与后继两种情况，使用归纳假设。
+nat.add.two	Natural	4	L04_AddSucc	addSucc	nat.zero.add	比较同一个加法递归的两次展开。
+nat.add.assoc	Natural	5	L05_Assoc	assoc	nat.add.two	对最右侧的 c 归纳，证明加法结合律。
+nat.cancel	Natural	6	L06_AddCancel	addCancel	nat.add.assoc	从两边同时加 k 的等式恢复 a = b。
+nat.double.step	Natural	7	L07_DoubleStep	doubleStep	nat.cancel	用线性自然数算术整理后继。
+nat.even.witness	Natural	8	L08_EvenWitness	evenWitness	nat.double.step	从一个偶数走两步，明确写出所得偶数的一半。
