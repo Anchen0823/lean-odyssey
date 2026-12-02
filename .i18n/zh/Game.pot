@@ -18,7 +18,7 @@ msgstr ""
 msgid "Finset.sum_insert 的条件说明这个元素之前没有被计入。"
 msgstr ""
 
-#: Game.lean:11
+#: Game.lean:12
 msgid "Lean Odyssey · 本科数学证明之旅"
 msgstr ""
 
@@ -148,6 +148,10 @@ msgstr ""
 msgid "为给定的值找原像"
 msgstr ""
 
+#: Game/Levels/SetMaps/L07_SurjRestore.lean:7
+msgid "为缺少的反向包含找出输入来源，从而恢复集合等式。"
+msgstr ""
+
 #: Game/Levels/Sets/L08_Absorb.lean:6
 msgid "交并吸收"
 msgstr ""
@@ -158,6 +162,10 @@ msgstr ""
 
 #: Game/Levels/Sets/L07_InterComm.lean:6
 msgid "交换交集两边"
+msgstr ""
+
+#: Game/Levels/SetMaps/L08_InjRestore.lean:7
+msgid "交换往返顺序：要恢复输入集合，找出需要单射的那一行。"
 msgstr ""
 
 #: Game/Levels/Quantifiers/L07_Order.lean:6
@@ -198,6 +206,10 @@ msgstr ""
 
 #: Game/Levels/Functions/L06_LeftInv.lean:11
 msgid "从 x = g (f x) 出发，经由 g (f y) 到 y。"
+msgstr ""
+
+#: Game/Levels/SetMaps/L02_PreInter.lean:10
+msgid "从一个任意输入 n 出发，两侧都要求 f n 同时属于 s 和 t。"
 msgstr ""
 
 #: Game/Levels/Natural/L08_EvenWitness.lean:6
@@ -264,7 +276,15 @@ msgstr ""
 msgid "从库定理的命名可以迁移到乘法版本，但初始值与运算都发生了变化。"
 msgstr ""
 
-#: Game.lean:12
+#: Game/Levels/SetMaps.lean:12
+msgid "从自然数到整数的函数出发，把集合条件从输出端拉回输入端，或给一个输出找到见证。最后比较单射与满射对往返操作的不同作用。"
+msgstr ""
+
+#: Game/Levels/SetMaps/L01_Preimage.lean:6
+msgid "从输出端读原像"
+msgstr ""
+
+#: Game.lean:13
 msgid "从逻辑之森开始。在每关输入一行证明，执行后读出新的目标。完成逻辑基础后，选择自然数、实数不等式或有限集合，再沿着地图进入谓词集合、函数与有限求和。用[课程复习](/odyssey-review/index.html)查找正在练习或看过提示的关卡。"
 msgstr ""
 
@@ -308,7 +328,7 @@ msgstr ""
 msgid "你已经把集合等式化为逐元素的归属问题。"
 msgstr ""
 
-#: Game.lean:13
+#: Game.lean:14
 msgid "你已经用 Lean 构造了逻辑证明、建立了平方不等式，也用成员关系证明了集合等式。回到一道变化题，试试另一条证明路线。"
 msgstr ""
 
@@ -328,6 +348,10 @@ msgstr ""
 msgid "使用见证 g y，剩下的等式由 h y 提供。"
 msgstr ""
 
+#: Game/Levels/SetMaps/L04_Image.lean:11
+msgid "依次给出 x、hx 和等式 f x = f x。"
+msgstr ""
+
 #: Game/Levels/Natural/L08_EvenWitness.lean:5
 msgid "倍数带来了见证"
 msgstr ""
@@ -338,6 +362,14 @@ msgstr ""
 
 #: Game/Levels/Quantifiers/L07_Order.lean:11
 msgid "假设统一的见证为 y。除了比较两个固定输入，也可以令输入正好是 y。"
+msgstr ""
+
+#: Game/Levels/SetMaps.lean:11
+msgid "像与原像"
+msgstr ""
+
+#: Game/Levels/SetMaps/L04_Image.lean:10
+msgid "像集成员需要一个属于 s 的输入和一个输出等式。"
 msgstr ""
 
 #: Game/Levels/Functions/L01_Compose.lean:10
@@ -372,8 +404,16 @@ msgstr ""
 msgid "先拆 iff。正向要用任意 x 构出一个被禁止的见证。"
 msgstr ""
 
+#: Game/Levels/SetMaps/L06_BackToTarget.lean:6
+msgid "先拉回再送出"
+msgstr ""
+
 #: Game/Levels/Natural/L07_DoubleStep.lean:9
 msgid "先数一数两侧的 n 与常数分别有几个。"
+msgstr ""
+
+#: Game/Levels/SetMaps/L02_PreInter.lean:11
+msgid "先用 ext n 把集合等式化为逐点等价；成员假设 h 的 h.1 和 h.2 分别给出两个条件。"
 msgstr ""
 
 #: Game/Levels/Algebra/L04_FixedSum.lean:13
@@ -394,6 +434,10 @@ msgstr ""
 
 #: Game/Levels/Logic.lean:10
 msgid "先读懂目标的最外层符号。六道题从一条蕴含出发，逐步学会拆解条件与传递见证。"
+msgstr ""
+
+#: Game/Levels/SetMaps/L03_PreComp.lean:10
+msgid "先通过 g 拉回 s，再通过 f 拉回所得集合。"
 msgstr ""
 
 #: Game/Levels/Quantifiers/L03_Counterexample.lean:16
@@ -453,6 +497,10 @@ msgstr ""
 msgid "加法如何分组"
 msgstr ""
 
+#: Game/Levels/SetMaps/L08_InjRestore.lean:6
+msgid "单射恢复输入集合"
+msgstr ""
+
 #: Game/Levels/Functions/L03_InjComp.lean:6
 msgid "单射的复合"
 msgstr ""
@@ -469,12 +517,32 @@ msgstr ""
 msgid "即使不等式写法不同，也可以用两边之差寻找平方。"
 msgstr ""
 
+#: Game/Levels/SetMaps/L02_PreInter.lean:6
+msgid "原像保交"
+msgstr ""
+
+#: Game/Levels/SetMaps.lean:13
+msgid "原像按函数值检验条件，像集则需要提供来源。往返能否恢复集合取决于哪一端的信息会丢失。"
+msgstr ""
+
+#: Game/Levels/SetMaps/L01_Preimage.lean:14
+msgid "原像是在输入类型上拉回一个条件。"
+msgstr ""
+
+#: Game/Levels/SetMaps/L01_Preimage.lean:10
+msgid "原像的成员条件由函数值在目标集合中的归属决定。"
+msgstr ""
+
 #: Game/Levels/Functions/L08_Biject.lean:16
 msgid "双射同时具有单射性与满射性。"
 msgstr ""
 
 #: Game/Levels/Quantifiers/L06_Diagonal.lean:17
 msgid "反例可以依赖假设给出的候选见证。"
+msgstr ""
+
+#: Game/Levels/SetMaps/L05_Transfer.lean:11
+msgid "反向使用 rcases 将像集成员拆成输入、成员条件与等式。"
 msgstr ""
 
 #: Game/Levels/Sets/L08_Absorb.lean:11
@@ -515,6 +583,10 @@ msgstr ""
 msgid "可以让 simp 按单点集合的求和规则计算。"
 msgstr ""
 
+#: Game/Levels/SetMaps/L03_PreComp.lean:11
+msgid "右侧最里面的集合应为 g ⁻¹' s，它包含整数。"
+msgstr ""
+
 #: Game/Levels/Functions/L07_RightInv.lean:6
 msgid "右逆推出满射"
 msgstr ""
@@ -545,6 +617,10 @@ msgstr ""
 
 #: Game/Levels/Logic/L01_Identity.lean:16
 msgid "同一个证明项可以直接用来关闭相同的目标。"
+msgstr ""
+
+#: Game/Levels/SetMaps/L02_PreInter.lean:19
+msgid "同一点的两个条件可以逐项拉回。"
 msgstr ""
 
 #: Game/Levels/Sets/L02_Intersection.lean:6
@@ -599,6 +675,10 @@ msgstr ""
 msgid "在指定点使用全称命题"
 msgstr ""
 
+#: Game/Levels/SetMaps/L05_Transfer.lean:7
+msgid "在直接像和逆像之间转移子集问题。"
+msgstr ""
+
 #: Game/Doc/Tactics.lean:30
 msgid "在给定线性约束下以线性组合证明目标。"
 msgstr ""
@@ -613,6 +693,14 @@ msgstr ""
 
 #: Game/Levels/Functions/L01_Compose.lean:14
 msgid "复合只是规定运算次序，因此这一步可以按定义完成。"
+msgstr ""
+
+#: Game/Levels/SetMaps/L03_PreComp.lean:14
+msgid "复合按先 f 后 g 求值，原像从输出端反向拉回。"
+msgstr ""
+
+#: Game/Levels/SetMaps/L03_PreComp.lean:6
+msgid "复合的原像"
 msgstr ""
 
 #: Game/Levels/Finset/L06_Restore.lean:18
@@ -737,6 +825,10 @@ msgstr ""
 
 #: Game/Levels/Functions/L06_LeftInv.lean:17
 msgid "将等式方向翻转。"
+msgstr ""
+
+#: Game/Levels/SetMaps/L06_BackToTarget.lean:11
+msgid "将等式的模式写为 rfl，会把输出变量替换为 f x。"
 msgstr ""
 
 #: Game/Levels/Natural/L03_ZeroAdd.lean:9
@@ -864,6 +956,10 @@ msgstr ""
 msgid "手动路线的两个数学选择是减去较小的一侧，以及识别平方。"
 msgstr ""
 
+#: Game/Levels/SetMaps/L06_BackToTarget.lean:10
+msgid "打开像集见证后，它在原像中的成员资格正好提供目标。"
+msgstr ""
+
 #: Game/Levels/Algebra/L03_TwoAB.lean:9
 msgid "找到一个非负平方，控制乘积和平方和的大小。"
 msgstr ""
@@ -916,12 +1012,20 @@ msgstr ""
 msgid "把包含 m 的两项移到右侧，看看可以组成哪一个平方。"
 msgstr ""
 
+#: Game/Levels/SetMaps/L05_Transfer.lean:6
+msgid "把包含关系移到另一侧"
+msgstr ""
+
 #: Game/Levels/BigOps/L04_Range.lean:17
 msgid "把半开范围末尾的新项拆出来。"
 msgstr ""
 
 #: Game/Doc/Tactics.lean:9
 msgid "把合取或双向蕴含拆成两个目标，按顺序分别完成。"
+msgstr ""
+
+#: Game/Levels/SetMaps/L02_PreInter.lean:7
+msgid "把同一个函数值所满足的两个条件拆开。"
 msgstr ""
 
 #: Game/Levels/Sets/L05_Trans.lean:7
@@ -1049,6 +1153,10 @@ msgstr ""
 msgid "排除所有见证"
 msgstr ""
 
+#: Game/Levels/SetMaps/L04_Image.lean:14
+msgid "提供这样一个来源就能证明某值属于像集。"
+msgstr ""
+
 #: Game/Levels/Finset/L02_Insert.lean:6
 msgid "插入后怎样成为成员"
 msgstr ""
@@ -1085,6 +1193,10 @@ msgstr ""
 msgid "有限集合。例：s : Finset ℕ 表示 s 是自然数的有限集合。"
 msgstr ""
 
+#: Game/Levels/SetMaps/L04_Image.lean:7
+msgid "构造一个输入作见证，并说明函数会把它送到目标元素。"
+msgstr ""
+
 #: Game/Levels/Finset/L02_Insert.lean:14
 msgid "构造成员关系时使用等价式的 .mpr 方向。"
 msgstr ""
@@ -1105,6 +1217,10 @@ msgstr ""
 msgid "正向先拆结论的合取。反向让两项条件作用在同一个 x。"
 msgstr ""
 
+#: Game/Levels/SetMaps/L07_SurjRestore.lean:10
+msgid "正向同上一关；反向把当前输出 y 交给满射条件。"
+msgstr ""
+
 #: Game/Levels/Finset/L05_EraseOther.lean:10
 msgid "正向提取合取的第二项，反向补上已知的不等条件。"
 msgstr ""
@@ -1113,8 +1229,16 @@ msgstr ""
 msgid "正向结合 sq_eq_zero_iff.mp 与 sub_eq_zero.mp。"
 msgstr ""
 
+#: Game/Levels/SetMaps/L05_Transfer.lean:10
+msgid "正向给包含假设提供一个像集见证；反向打开已有的见证。"
+msgstr ""
+
 #: Game/Levels/Sets/L08_Absorb.lean:10
 msgid "正向读取第一项，反向额外构造并集的左分支。"
+msgstr ""
+
+#: Game/Levels/SetMaps/L05_Transfer.lean:19
+msgid "正向负责包装输入，反向负责拆开输出的来源。"
 msgstr ""
 
 #: Game/Levels/Quantifiers/L07_Order.lean:22
@@ -1145,6 +1269,14 @@ msgstr ""
 msgid "求和指标是局部变量；集合决定哪些值会出现。"
 msgstr ""
 
+#: Game/Levels/SetMaps/L06_BackToTarget.lean:7
+msgid "没有关于 f 的额外条件时，推导一个总是成立的包含方向。"
+msgstr ""
+
+#: Game/Levels/SetMaps/L06_BackToTarget.lean:16
+msgid "没有原像的输出值会在往返过程中消失，所以一般只能得到包含。"
+msgstr ""
+
 #: Game/Levels/BigOps/L06_EmptyProd.lean:7
 msgid "没有因子时的积"
 msgstr ""
@@ -1161,12 +1293,20 @@ msgstr ""
 msgid "消去等式与寻找见证分别刻画了单射和满射。"
 msgstr ""
 
+#: Game/Levels/SetMaps/L07_SurjRestore.lean:21
+msgid "满射使每个所需的输出都有一个可用见证。"
+msgstr ""
+
 #: Game/Levels/Functions/L04_Surj.lean:14
 msgid "满射假设会交出原像和它符合要求的证明。"
 msgstr ""
 
 #: Game/Levels/Functions/L04_Surj.lean:10
 msgid "满射性的最外层是针对输出值的全称量词。"
+msgstr ""
+
+#: Game/Levels/SetMaps/L07_SurjRestore.lean:6
+msgid "满射恢复输出集合"
 msgstr ""
 
 #: Game/Levels/Functions/L04_Surj.lean:16
@@ -1185,7 +1325,7 @@ msgstr ""
 msgid "理解求和指标与函数参数的关系。"
 msgstr ""
 
-#: Game.lean:17
+#: Game.lean:18
 msgid "用 Lean 学会拆解本科数学证明"
 msgstr ""
 
@@ -1258,6 +1398,10 @@ msgstr ""
 msgid "用自反性证明两侧按定义相同的等式，也可以把 rfl 当作证明项。"
 msgstr ""
 
+#: Game/Levels/SetMaps/L01_Preimage.lean:11
+msgid "直接按定义比较 n ∈ f ⁻¹' t 与 f n ∈ t。"
+msgstr ""
+
 #: Game/Levels/BigOps/L01_EmptySum.lean:11
 msgid "空和等于加法单位元。"
 msgstr ""
@@ -1304,6 +1448,10 @@ msgstr ""
 msgid "给中间结论命名，例如 §0，随后可以引用 h。"
 msgstr ""
 
+#: Game/Levels/SetMaps/L04_Image.lean:6
+msgid "给像集成员一个来源"
+msgstr ""
+
 #: Game/Levels/Modes/L03_Challenge.lean:8
 msgid "给定两个任意实数，用前面的方法为和的平方建立上界。自行选择证明路线。"
 msgstr ""
@@ -1334,6 +1482,14 @@ msgstr ""
 
 #: Game/Levels/Logic/L02_SwapAnd.lean:11
 msgid "若 h : P ∧ Q，第一个新目标 Q 对应 h.2。"
+msgstr ""
+
+#: Game/Levels/SetMaps/L08_InjRestore.lean:11
+msgid "若 he : f z = f x，则 hf he : z = x；用这个等式把 hz : z ∈ s 转为 x ∈ s。"
+msgstr ""
+
+#: Game/Levels/SetMaps/L07_SurjRestore.lean:11
+msgid "若 hf y 给出 x 和 f x = y，就可以把这个 x 作为见证。"
 msgstr ""
 
 #: Game/Levels/Quantifiers/L03_Counterexample.lean:11
@@ -1374,6 +1530,10 @@ msgstr ""
 
 #: Game/Levels/Finset/L04_EraseSelf.lean:6
 msgid "被删除的元素"
+msgstr ""
+
+#: Game/Levels/SetMaps/L08_InjRestore.lean:10
+msgid "见证来自 s，目标却是当前输入属于 s。两者的像相等。"
 msgstr ""
 
 #: Game/Levels/Quantifiers/L01_Contra.lean:10
@@ -1441,6 +1601,10 @@ msgstr ""
 msgid "谓词集合和有限集合都支持外延证明。"
 msgstr ""
 
+#: Game/Levels/SetMaps/L01_Preimage.lean:7
+msgid "输入是自然数，输出是整数。判断原像与目标集合各自包含哪种元素。"
+msgstr ""
+
 #: Game/Levels/Algebra/L02_Expand.lean:16
 msgid "这个恒等式把代数整理与下一关的序关系连接起来。"
 msgstr ""
@@ -1451,6 +1615,14 @@ msgstr ""
 
 #: Game/Levels/Finset/L03_EraseMember.lean:10
 msgid "这次从成员关系出发，选择 mem_erase 的 .mp 方向。"
+msgstr ""
+
+#: Game/Levels/SetMaps/L08_InjRestore.lean:20
+msgid "这里使用的是从输出相等返回输入相等的能力，正好由单射提供。"
+msgstr ""
+
+#: Game/Levels/SetMaps/L03_PreComp.lean:7
+msgid "追踪从输出集合返回输入类型的顺序。"
 msgstr ""
 
 #: Game/Levels/Quantifiers/L05_ExistsOr.lean:7
@@ -1497,7 +1669,7 @@ msgstr ""
 msgid "逐元素证明连接了谓词集合与有限集合，吸收律也可以按逻辑结构逐步构造。"
 msgstr ""
 
-#: Game.lean:18
+#: Game.lean:19
 msgid "逐步练习逻辑、实数不等式和有限集合。每一步都会得到 Lean 的真实反馈。"
 msgstr ""
 
@@ -1549,6 +1721,6 @@ msgstr ""
 msgid "面对新问题，可以先拆出数学事实，再决定将哪些机械步骤交给自动化。"
 msgstr ""
 
-#: Game.lean:14
+#: Game.lean:15
 msgid "题目与提示为本项目原创。项目基于 GameSkeleton 与 lean4game。源码与开发记录见 [GitHub](https://github.com/Anchen0823/lean-odyssey)。"
 msgstr ""

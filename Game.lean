@@ -7,6 +7,7 @@ import Game.Levels.Functions
 import Game.Levels.BigOps
 import Game.Levels.Modes
 import Game.Levels.Quantifiers
+import Game.Levels.SetMaps
 
 Title "Lean Odyssey · 本科数学证明之旅"
 Introduction "从逻辑之森开始。在每关输入一行证明，执行后读出新的目标。完成逻辑基础后，选择自然数、实数不等式或有限集合，再沿着地图进入谓词集合、函数与有限求和。用[课程复习](/odyssey-review/index.html)查找正在练习或看过提示的关卡。"
@@ -21,6 +22,7 @@ Dependency Logic → Algebra
 Dependency Logic → Finset
 Dependency Logic → Natural
 Dependency Finset → Sets → Functions
+Dependency Functions → SetMaps
 Dependency Logic → Quantifiers
 Dependency Algebra → Modes
 Dependency Natural → BigOps

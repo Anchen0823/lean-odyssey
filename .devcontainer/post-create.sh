@@ -11,6 +11,7 @@ modules=(
   Mathlib.Tactic.Ring
   Mathlib.Tactic.Positivity
   Mathlib.Data.Set.Basic
+  Mathlib.Data.Set.Image
   Mathlib.Logic.Function.Basic
   Mathlib.Algebra.BigOperators.Group.Finset.Basic
 )

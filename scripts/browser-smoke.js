@@ -75,6 +75,10 @@ async (page) => {
     await submit("intro he hall; rcases he with ⟨x, hn⟩; exact hn (hall x)");
     await completed.waitFor({ timeout: 120000 });
     results.push("A concrete counterexample refuted a universal claim");
+    await open("setmaps", 4);
+    await submit("exact ⟨x, hx, rfl⟩");
+    await completed.waitFor({ timeout: 120000 });
+    results.push("Image membership accepted an explicit input witness");
     return results;
   } catch (error) {
     throw new Error([student.url(), ...results, await student.locator("main").innerText(), error.message].join("\n"));

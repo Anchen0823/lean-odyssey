@@ -59,3 +59,11 @@ quant.all.and	Quantifiers	4	L04_AllAnd	allAnd	quant.counterexample	教学		把�
 quant.exists.or	Quantifiers	5	L05_ExistsOr	existsOr	quant.all.and	教学		追踪析取分支中的见证，建立两个存在命题的析取。
 quant.diagonal	Quantifiers	6	L06_Diagonal	diagonal	quant.exists.or nat.double.step	教学		假设存在一个与所有自然数都相等的 n。选择一个由 n 决定的反例。
 quant.order	Quantifiers	7	L07_Order	order	quant.diagonal	教学		证明逐点选择后继是可行的，但找不到适用于所有输入的同一个输出。
+image.pre.member	SetMaps	1	L01_Preimage	preimage	fn.bijective	教学		输入是自然数，输出是整数。判断原像与目标集合各自包含哪种元素。
+image.pre.inter	SetMaps	2	L02_PreInter	preInter	image.pre.member	教学		把同一个函数值所满足的两个条件拆开。
+image.pre.comp	SetMaps	3	L03_PreComp	preComp	image.pre.inter	教学		追踪从输出集合返回输入类型的顺序。
+image.member	SetMaps	4	L04_Image	image	image.pre.comp	教学		构造一个输入作见证，并说明函数会把它送到目标元素。
+image.subset.transfer	SetMaps	5	L05_Transfer	transfer	image.member	教学		在直接像和逆像之间转移子集问题。
+image.back.subset	SetMaps	6	L06_BackToTarget	backToTarget	image.subset.transfer	教学		没有关于 f 的额外条件时，推导一个总是成立的包含方向。
+image.surj.restore	SetMaps	7	L07_SurjRestore	surjRestore	image.back.subset	教学		为缺少的反向包含找出输入来源，从而恢复集合等式。
+image.inj.restore	SetMaps	8	L08_InjRestore	injRestore	image.surj.restore	教学		交换往返顺序：要恢复输入集合，找出需要单射的那一行。
