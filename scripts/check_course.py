@@ -59,6 +59,13 @@ def main():
         check(1 <= level <= data["worldSize"][world], row)
         entry = data["worlds"]["nodes"][world]["levels"][level - 1]
         check(f'Title "{entry["title"]}"' in src.splitlines(), row)
+        inventory = json.loads((ROOT / f".lake/gamedata/level__{world}__{level}.json").read_text(encoding="utf-8"))
+        for command, field in [("NewTactic", "tactics"), ("NewDefinition", "definitions"), ("NewTheorem", "theorems")]:
+            declared = {name.strip("«»") for line in src.splitlines() if line.startswith(command + " ")
+                        for name in line.split()[1:]}
+            unlocked = {item["name"] for item in inventory[field] if item["new"]}
+            missing = declared - unlocked
+            check(not missing, f"{row['id']}: missing student inventory for {sorted(missing)}")
         variant = row["variant_of"]
         if variant:
             check(variant in rows_by_id and variant != row["id"], row)
