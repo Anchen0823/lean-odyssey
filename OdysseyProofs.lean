@@ -47,6 +47,10 @@ import OdysseyProofs.GroupActions
 import OdysseyProofs.CosetIndex
 import OdysseyProofs.FormulaSemantics
 import OdysseyProofs.Normalization
+import OdysseyProofs.BinaryCoding
+import OdysseyProofs.Interpolation
+import OdysseyProofs.Retractions
+import OdysseyProofs.FiberClosure
 import OdysseyProofs.Compare
 
 -- Reject direct and indirect imports of game solutions in the independent proof library.

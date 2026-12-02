@@ -509,6 +509,45 @@ async (page) => {
         ],
         result: "Transferred entailment in both directions through the verified normalizer",
       },
+      {
+        world: "binarycoding", level: 8,
+        tactics: [
+          "induction n using Nat.binaryRec' with | zero => rfl | bit b n h ih => simp only [Nat.bits_append_bit n b h,readBits,ih]",
+        ],
+        result: "Decoded the canonical low-bit-first representation for every natural number",
+      },
+      {
+        world: "interpolation", level: 8,
+        tactics: [
+          "refine ⟨interpolate s v r,?_,?_⟩",
+          "exact ⟨degree_interpolate_lt r distinct,fun i hi => eval_interpolate_at_node r distinct hi⟩",
+          "intro p hp",
+          "exact eq_interpolate_of_eval_eq r distinct hp.1 hp.2",
+        ],
+        result: "Constructed the unique polynomial fitting the specified degree and sample conditions",
+      },
+      {
+        world: "retractions", level: 8,
+        tactics: [
+          "refine ⟨fun x => ⟨p x,x,rfl⟩,?_,fun _ => rfl⟩",
+          "rintro ⟨y,⟨x,rfl⟩⟩",
+          "exact Subtype.ext (idem x)",
+        ],
+        result: "Split an arbitrary idempotent function through its image",
+      },
+      {
+        world: "fiberclosure", level: 9,
+        tactics: [
+          "constructor",
+          "intro closed a b obs",
+          "have member : a ∈ fiberHull f {b} := ⟨b,rfl,obs.symm⟩",
+          "rw [closed b] at member",
+          "exact member",
+          "intro injective x",
+          "exact Set.preimage_image_eq _ injective",
+        ],
+        result: "Detected global injectivity by checking every singleton fiber closure",
+      },
     ];
     for (const example of examples) {
       await open(example.world, example.level);

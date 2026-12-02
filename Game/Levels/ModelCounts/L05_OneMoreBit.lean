@@ -19,4 +19,11 @@ Conclusion "每个已有消息都产生两个后继。"
 
 /-- 交换自然数乘积的两个因子。 -/
 TheoremDoc Nat.mul_comm as "Nat.mul_comm" in "有限计数"
-NewTheorem Nat.mul_comm
+
+/-- 只有假和真两种可能取值的布尔类型。 -/
+DefinitionDoc Bool as "Bool" in "有限编码"
+
+/-- 两个布尔构造子的值不同。 -/
+TheoremDoc Bool.false_ne_true as "Bool.false_ne_true" in "有限编码"
+NewDefinition Bool
+NewTheorem Nat.mul_comm Bool.false_ne_true

@@ -26,6 +26,8 @@ modules=(
   Mathlib.GroupTheory.Index
   Mathlib.Data.Bool.Basic
   Mathlib.Data.Nat.Basic
+  Mathlib.LinearAlgebra.Lagrange
+  Mathlib.Data.Nat.Bits
   Mathlib.Basic.Real.Basic
   Mathlib.Data.Finset.Basic
   Mathlib.Data.Finset.Card

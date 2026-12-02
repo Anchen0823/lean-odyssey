@@ -411,3 +411,39 @@ norm.size	Normalization	6	L06_NoNodeGrowth	noNodeGrowth	norm.sound	教学		以�
 norm.witness	Normalization	7	L07_TransportWitness	transportWitness	norm.size	教学		给一个让 p 为真且 q 为假的赋值，证明它能满足 p 的正范式与 q 的负范式的合取。
 norm.account	Normalization	8	L08_ExactNodeAccount	exactNodeAccount	norm.witness	挑战		证明输出节点数加上原树中的否定节点数，恰好等于输入节点数，对两种标记均成立。
 norm.refute	Normalization	9	L09_EntailmentByRefutation	entailmentByRefutation	norm.account	挑战		把 p 蕴涵 q 转成一个范式公式在所有赋值下一律为假，证明该检验的两个方向。
+bits.double	BinaryCoding	1	L01_AttachZero	attachZero	nat.even.witness model.words	教学		给非空高位记录的值 n 添一个最低位零，说明数值怎样改变。
+bits.odd	BinaryCoding	2	L02_AttachOne	attachOne	bits.double	教学		在低位附加一后证明数值除以二余一，商恰好还原原数。
+bits.parity	BinaryCoding	3	L03_RecoverLowBit	recoverLowBit	bits.odd	教学		两个带最低位的自然数相等，证明二者的最低位布尔值相等。
+bits.quot	BinaryCoding	4	L04_RecoverHigh	recoverHigh	bits.parity	教学		即使最低位的记号不同，只要两个编码相等，就能恢复高位所表示的自然数相等。
+bits.example	BinaryCoding	5	L05_CodeThirteen	codeThirteen	bits.quot	教学		读入依次为真、假、真、真的四个二进制位，并验证按低位优先解码的结果是十三。
+bits.bound	BinaryCoding	6	L06_WidthBound	widthBound	bits.example	教学		证明任意布尔列表解码后的值都严格小于二的列表长度次幂。
+bits.append	BinaryCoding	7	L07_JoinFields	joinFields	bits.bound	教学		计算拼接低位串和高位串的值，说明高字段必须乘上哪个位权。
+bits.round	BinaryCoding	8	L08_RoundTrip	roundTrip	bits.append	挑战		用标准库把自然数转成低位优先的位串，证明解码总能还原原始自然数。
+bits.width	BinaryCoding	9	L09_FixedWidthUnique	fixedWidthUnique	bits.round	挑战		两个位串具有相同长度和相同解码值。证明它们逐位完全相同。
+inter.unit	Interpolation	1	L01_UnitAtNode	unitAtNode	poly.two	教学		在两个不同节点 x 和 y，证明同一因子分别取一和零。
+inter.delta	Interpolation	2	L02_DeltaBasis	deltaBasis	inter.unit	教学		在指定的有限个不同节点上，验证第 i 个插值基函数恰好挑出自己的样本。
+inter.single	Interpolation	3	L03_OneObservation	oneObservation	inter.delta	教学		只在一个节点采样，证明插值结果在任意位置 x 的值都等于该样本。
+inter.linearity	Interpolation	4	L04_CombineSamples	combineSamples	inter.single	教学		把一份读数乘以系数 a 再加上另一份读数，证明其插值等于两个重建多项式的对应线性组合。
+inter.recover	Interpolation	5	L05_ReadBack	readBack	inter.linearity	教学		采样表第 i 行的读数为 a。证明重建的多项式在对应节点的值为 a。
+inter.degree	Interpolation	6	L06_DegreeBudget	degreeBudget	inter.recover	教学		采样表包含 n 个互不重合的节点，为插值多项式的次数给出严格上界。
+inter.outside	Interpolation	7	L07_UnobservedRows	unobservedRows	inter.degree	教学		两份数据表在所采样的行上相同，证明即使别的行不同也会生成同一多项式。
+inter.unique	Interpolation	8	L08_UniqueReconstruction	uniqueReconstruction	inter.outside	挑战		构造符合所有样本且次数小于节点数的多项式，并证明任何符合这些条件的多项式都等于它。
+inter.ambiguous	Interpolation	9	L09_InsufficientSamples	insufficientSamples	inter.unique	挑战		只对零点采样。构造两个不同的整系数多项式，要求它们都在这个节点取值零。
+retr.encode	Retractions	1	L01_EncodingInjective	encodingInjective	bij.range	教学		给出了逐点恢复输入的等式。从编码值相等推出原输入相等。
+retr.onto	Retractions	2	L02_ProjectionOnto	projectionOnto	retr.encode	教学		给定希望恢复的 x，构造一个编码值 b 使 project b=x。
+retr.compose	Retractions	3	L03_StackRecoveries	stackRecoveries	retr.onto	教学		若两次编码各有左逆，构造能撤销整体流水线的函数，并验证其计算顺序。
+retr.project	Retractions	4	L04_IdempotentProjection	idempotentProjection	retr.compose	教学		在整个编码空间上先解码再编码，证明两次这样处理等于一次。
+retr.fixed	Retractions	5	L05_FixedIffImage	fixedIffImage	retr.project	教学		证明 b 被先解码再编码保持，当且仅当 b 是某个输入的实际编码。
+retr.fiber	Retractions	6	L06_FiberAgreement	fiberAgreement	retr.fixed	教学		若两个函数都能撤销同一编码，证明它们在任何合法编码上给出同一输入。
+retr.outside	Retractions	7	L07_OutsideMayDiffer	outsideMayDiffer	retr.fiber	教学		构造从自然数到带空值自然数的两个解码器；两者都撤销 some，却给 none 指定不同结果。
+retr.split	Retractions	8	L08_SplitIdempotent	splitIdempotent	retr.outside	挑战		已知 p 在每个输入上满足 p(p x)=p x。把其像作为中间类型，构造分解及一侧的逆律。
+retr.empty	Retractions	9	L09_NeedDefault	needDefault	retr.split	挑战		给出一个单射，其目标非空但源类型为空。证明它不可能有左逆。
+hull.witness	FiberClosure	1	L01_FiberWitness	fiberWitness	image.inj.restore retr.fixed	教学		刻画给定输入 x 何时属于 s 的纤维补全，用 s 中另一个输入及两者观测相等作为证据。
+hull.extend	FiberClosure	2	L02_IncludeOriginal	includeOriginal	hull.witness	教学		证明原集合中的每个输入都属于由它得到的纤维补全。
+hull.mono	FiberClosure	3	L03_GrowInput	growInput	hull.extend	教学		若原集合包含在另一集合中，证明在同一观测下补全后仍保持相同方向的包含。
+hull.repeat	FiberClosure	4	L04_SaturateOnce	saturateOnce	hull.mono	教学		证明对同一映射、同一集合连续补全两次得到的集合等于补全一次。
+hull.union	FiberClosure	5	L05_CombineObservations	combineObservations	hull.repeat	教学		证明先将两批输入合并再补全，所得集合等于两批分别补全再合并。
+hull.preimage	FiberClosure	6	L06_PreimagesAreClosed	preimagesAreClosed	hull.union	教学		若一项筛选只依赖观测 f x，它对应的原像在纤维补全后保持原样。
+hull.fixed	FiberClosure	7	L07_RecognizeClosed	recognizeClosed	hull.preimage	教学		证明集合经补全后保持当且仅当它正好是某个输出条件的原像。
+hull.meet	FiberClosure	8	L08_IntersectionGap	intersectionGap	hull.fixed	挑战		在两个不同的布尔输入上构造观测和两批输入，使先求交再补全与先补全再求交的结果不同。
+hull.collapse	FiberClosure	9	L09_SingletonDetection	singletonDetection	hull.meet	挑战		若每个单点集在观测下补全后仍是它自身，证明观测函数单射；再证明逆命题。
