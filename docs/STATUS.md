@@ -13,3 +13,11 @@
 - 原样模板镜像在 Windows 换行上报 invalid toolchain name。已固定 shell 和 lean-toolchain 的 LF 换行及启动脚本可执行位，Docker 镜像重建成功。
 - 确认上游客户端语言代码为 zh。已编写三世界各六关、中文词条和独立证明。依赖锁定为 Lean 4.36.0、Mathlib fc4f59e、GameServer 5a20d42。首发证明及浏览器回归的结果在后续条目登记。
 - 常规 push/PR 运行锁定依赖的构建和测试。为控制制品体积，服务导入包改为由 workflow_dispatch 的 package 参数显式生成。
+
+## 2026-12-02 · 首发 18 关验收
+
+Windows 本机和 Linux CI 构建了三个中文世界；本机最终 2047 个 Lake 任务成功。18 个独立证明均通过 lake test。课程审计逐关比较编译产物的命题类型，并递归检查 36 个证明的公理依赖，18/18 通过。修正词典语法、导入旧名、测试模块重名与析取引理的解锁位置。独立测试放在 OdysseyProofs/，避开上游 Test 命名冲突。[Linux CI](https://github.com/Anchen0823/lean-odyssey/actions/runs/46899661609)
+
+Chromium 首次跑到通关等待时超时；增加失败页面诊断，重新从全新浏览器上下文跑通全部断言。L01 拒绝未知标识符，单独 intro 后有剩余目标，exact 后通关，刷新保留并可导航 L02。A01 以 exact sq_nonneg _ 通关，S04 以 hx 替代作者使用的假设名完成删除证明。未向公共 Lean 游戏服务器导入，公开仓库提供源码和本地启动方式。复验步骤见 [测试说明](TESTING.md)。
+
+阶段 2 已交付稳定清单与整批审计入口。下一批增加自然数归纳练习，新增世界须沿用同一套测试，并为浏览器增加代表关。
