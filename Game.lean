@@ -29,6 +29,8 @@ import Game.Levels.Derivatives
 import Game.Levels.Integrals
 import Game.Levels.FiniteEvents
 import Game.Levels.Expectation
+import Game.Levels.Decisions
+import Game.Levels.LeastSquares
 
 Title "Lean Odyssey · 本科数学证明之旅"
 Introduction "从逻辑之森开始。在每关输入一行证明，执行后读出新的目标。完成逻辑基础后，选择自然数、实数不等式或有限集合，再沿着地图进入谓词集合、函数与有限求和。打开[个性化复习](/odyssey-review/index.html#practice)按本机记录选择下一次练习。用[课程复习](/odyssey-review/index.html)查找正在练习或看过提示的关卡；打开[技能树](/odyssey-review/index.html#skills)查看每道题的先修和后续应用。"
@@ -63,6 +65,9 @@ Dependency BigOps → Binomial
 Dependency Limits → Continuity
 Dependency Gcd → PrimeFactors
 Dependency Divisibility → PolynomialRoots
+Dependency Quantifiers → Decisions
+Dependency Expectation → LeastSquares
+Dependency Distance → LeastSquares
 Dependency Counting → FiniteEvents
 Dependency BigOps → FiniteEvents
 Dependency FiniteEvents → Expectation

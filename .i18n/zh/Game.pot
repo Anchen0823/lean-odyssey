@@ -106,7 +106,7 @@ msgstr ""
 msgid "Int.dvd_sub hs ha 给出 d ∣ (a+b)-a。"
 msgstr ""
 
-#: Game.lean:33
+#: Game.lean:35
 msgid "Lean Odyssey · 本科数学证明之旅"
 msgstr ""
 
@@ -220,6 +220,10 @@ msgstr ""
 
 #: Game/Levels/Invariants/L06_Nondecreasing.lean:10
 msgid "Nat.le_trans 的中间项取 u k。"
+msgstr ""
+
+#: Game/Levels/Decisions/L04_DisjunctionElimination.lean:11
+msgid "Or.elim 的后两个参数分别是两个分支的证明。"
 msgstr ""
 
 #: Game/Levels/Finset/L02_Insert.lean:11
@@ -515,6 +519,10 @@ msgstr ""
 msgid "一个元素属于插入后的集合，当且仅当它等于新元素或原本已属于集合。"
 msgstr ""
 
+#: Game/Levels/LeastSquares/L09_UniqueBestPredictor.lean:26
+msgid "一个全局最优值必须至少与均值一样好；平方偏差只能在两者相等时消失。"
+msgstr ""
+
 #: Game/Levels/Quantifiers/L03_Counterexample.lean:6
 msgid "一个反例足以推翻全称"
 msgstr ""
@@ -579,6 +587,14 @@ msgstr ""
 msgid "一阶变化分别来自第一个因子或第二个因子的变化。"
 msgstr ""
 
+#: Game/Levels/LeastSquares/L05_ThreeResiduals.lean:22
+msgid "三倍的中心位移平方正是新增损失。"
+msgstr ""
+
+#: Game/Levels/LeastSquares/L05_ThreeResiduals.lean:12
+msgid "三次观测的平方损失"
+msgstr ""
+
 #: Game/Levels/Distance/L07_Waypoint.lean:19
 msgid "三点距离的三角不等式，第二个参数是中间点。"
 msgstr ""
@@ -605,6 +621,10 @@ msgstr ""
 
 #: Game/Levels/PrimeFactors/L09_BeyondBound.lean:20
 msgid "不等于 1 的自然数具有素因数。"
+msgstr ""
+
+#: Game/Levels/Decisions/L07_DecidableDeMorgan.lean:7
+msgid "不能同时满足 P 与 Q，并且可以判定 P。给出一个确定的失败分支。"
 msgstr ""
 
 #: Game/Levels/Congruences/L05_NonunitFactor.lean:6
@@ -669,6 +689,10 @@ msgstr ""
 
 #: Game/Levels/Limits/L01_Threshold.lean:35
 msgid "两个实数的距离等于它们的差的绝对值。"
+msgstr ""
+
+#: Game/Levels/LeastSquares/L04_OrderedPairing.lean:17
+msgid "两个差均非负。"
 msgstr ""
 
 #: Game/Levels/Invariants/L04_Coupled.lean:5
@@ -775,6 +799,14 @@ msgstr ""
 msgid "两步之后"
 msgstr ""
 
+#: Game/Levels/LeastSquares/L06_WeightedLoss.lean:21
+msgid "两点之间的收益差与预测值偏离均值的代价在公式中分开出现。"
+msgstr ""
+
+#: Game/Levels/LeastSquares/L06_WeightedLoss.lean:12
+msgid "两点模型的平方损失"
+msgstr ""
+
 #: Game/Levels/Binomial/L06_MarkedMember.lean:11
 msgid "两种顺序数的是同一组选中成员和其中的一个标记。"
 msgstr ""
@@ -805,6 +837,10 @@ msgstr ""
 
 #: Game/Levels/Continuity/L08_SquareAtZero.lean:53
 msgid "严格上界也给出非严格上界。"
+msgstr ""
+
+#: Game/Levels/LeastSquares/L08_BiasVariance.lean:30
+msgid "中心化后，加权偏差的一阶交叉项总和为零。"
 msgstr ""
 
 #: Game/Levels/Functions/L05_SurjComp.lean:17
@@ -944,6 +980,10 @@ msgstr ""
 msgid "交并吸收"
 msgstr ""
 
+#: Game/Levels/LeastSquares/L04_OrderedPairing.lean:20
+msgid "交换一对逆序项能分析更长的排序配对。"
+msgstr ""
+
 #: Game/Levels/Logic/L02_SwapAnd.lean:6
 msgid "交换两个条件"
 msgstr ""
@@ -1054,6 +1094,10 @@ msgstr ""
 
 #: Game/Doc/Theorems.lean:3
 msgid "从一个矛盾可以得到任意命题。"
+msgstr ""
+
+#: Game/Levels/LeastSquares/L02_PlanarCauchy.lean:13
+msgid "从一个非负平方中读出两个向量点积的上界。"
 msgstr ""
 
 #: Game/Levels/Logic/L02_SwapAnd.lean:7
@@ -1180,6 +1224,10 @@ msgstr ""
 msgid "从平面到实数的线性映射出发，识别数乘与加法、计算像与核，再将零核推出单射的论证推广到实向量空间。"
 msgstr ""
 
+#: Game/Levels/LeastSquares.lean:13
+msgid "从平面向量点积的余量出发，把平方恒等式带入有限分布的均方误差，判断何时能取得等号。"
+msgstr ""
+
 #: Game/Levels/BigOps/L07_RangeProd.lean:15
 msgid "从库定理的命名可以迁移到乘法版本，但初始值与运算都发生了变化。"
 msgstr ""
@@ -1204,12 +1252,20 @@ msgstr ""
 msgid "从有向区间积分出发，判断两个端点相同时的结果。"
 msgstr ""
 
+#: Game/Levels/LeastSquares/L08_BiasVariance.lean:13
+msgid "从有限加权和证明，任意常数预测的平方损失等于方差加上其相对均值的平方偏差。"
+msgstr ""
+
 #: Game/Levels/Bases/L07_CountDimensions.lean:7
 msgid "从有限基读出维数"
 msgstr ""
 
 #: Game/Levels/PolynomialRoots/L05_FactorTheorem.lean:9
 msgid "从根提取一次因子"
+msgstr ""
+
+#: Game/Levels/LeastSquares/L07_LargestBernoulliVariance.lean:16
+msgid "从概率课程的伯努利方差公式开始。"
 msgstr ""
 
 #: Game/Levels/Derivatives/L01_ReadSlope.lean:22
@@ -1236,6 +1292,10 @@ msgstr ""
 msgid "从自然数到整数的函数出发，把集合条件从输出端拉回输入端，或给一个输出找到见证。最后比较单射与满射对往返操作的不同作用。"
 msgstr ""
 
+#: Game/Levels/Decisions/L01_DoubleNegation.lean:6
+msgid "从证据排除反证"
+msgstr ""
+
 #: Game/Levels/SetMaps/L01_Preimage.lean:6
 msgid "从输出端读原像"
 msgstr ""
@@ -1248,7 +1308,7 @@ msgstr ""
 msgid "从连续性读出输入半径"
 msgstr ""
 
-#: Game.lean:34
+#: Game.lean:36
 msgid "从逻辑之森开始。在每关输入一行证明，执行后读出新的目标。完成逻辑基础后，选择自然数、实数不等式或有限集合，再沿着地图进入谓词集合、函数与有限求和。打开[个性化复习](/odyssey-review/index.html#practice)按本机记录选择下一次练习。用[课程复习](/odyssey-review/index.html)查找正在练习或看过提示的关卡；打开[技能树](/odyssey-review/index.html#skills)查看每道题的先修和后续应用。"
 msgstr ""
 
@@ -1266,6 +1326,10 @@ msgstr ""
 
 #: Game/Levels/LinearMaps/L07_TrivialKernel.lean:8
 msgid "从零核推出单射"
+msgstr ""
+
+#: Game/Levels/LeastSquares/L03_CauchyEquality.lean:13
+msgid "从面积项判定平面柯西不等式的等号，并处理零坐标。"
 msgstr ""
 
 #: Game/Levels/Algebra/L04_FixedSum.lean:18
@@ -1320,6 +1384,10 @@ msgstr ""
 msgid "任意实数的平方非负。将底数作为参数。"
 msgstr ""
 
+#: Game/Levels/LeastSquares/L08_BiasVariance.lean:36
+msgid "任意常数预测的均方误差等于方差加平方偏差。"
+msgstr ""
+
 #: Game/Levels/Derivatives/L03_AffineSlope.lean:12
 msgid "仿射函数的斜率"
 msgstr ""
@@ -1336,12 +1404,20 @@ msgstr ""
 msgid "位置给出了符号，因此能选对绝对值的分支。"
 msgstr ""
 
+#: Game/Levels/LeastSquares/L03_CauchyEquality.lean:12
+msgid "何时达到点积上界"
+msgstr ""
+
 #: Game/Levels/Distance.lean:13
 msgid "你可以在几何距离、绝对值和两个线性界之间来回转换。估计复合误差时，先选好比较点。"
 msgstr ""
 
 #: Game/Levels/Continuity.lean:14
 msgid "你可以给出足够小的输入半径，也可以为每个候选半径给出破坏连续性的反例。"
+msgstr ""
+
+#: Game/Levels/Decisions.lean:14
+msgid "你已从一个关于所有蕴含的原则恢复了排中律，两条方向都用显式证据构造。"
 msgstr ""
 
 #: Game/Levels/Expectation.lean:14
@@ -1384,7 +1460,7 @@ msgstr ""
 msgid "你已经把集合等式化为逐元素的归属问题。"
 msgstr ""
 
-#: Game.lean:35
+#: Game.lean:37
 msgid "你已经用 Lean 构造了逻辑证明、建立了平方不等式，也用成员关系证明了集合等式。回到一道变化题，试试另一条证明路线。"
 msgstr ""
 
@@ -1404,8 +1480,16 @@ msgstr ""
 msgid "你已证明基上的值决定线性映射，并从两组基的指标数检验有限维数的刚性。"
 msgstr ""
 
+#: Game/Levels/LeastSquares.lean:14
+msgid "你已证明有限分布的均值是平方损失下唯一的最优常数预测。"
+msgstr ""
+
 #: Game/Levels/PrimeFactors.lean:14
 msgid "你已验证分解的素性、乘积和唯一性，并从因数存在性推出素数无穷多。"
+msgstr ""
+
+#: Game/Levels/LeastSquares/L07_LargestBernoulliVariance.lean:31
+msgid "使命中与未命中同样可能的分布达到唯一最大方差。"
 msgstr ""
 
 #: Game/Levels/Binomial/L05_CountSubsets.lean:12
@@ -1552,6 +1636,10 @@ msgstr ""
 msgid "先分配每一项的权重，再拆有限和。"
 msgstr ""
 
+#: Game/Levels/Decisions/L07_DecidableDeMorgan.lean:10
+msgid "先判定 P。若 P 成立，Q 会导致被禁止的合取。"
+msgstr ""
+
 #: Game/Levels/Bases/L02_CoordinateSum.lean:8
 msgid "先取和向量的表示，再读取其中一个坐标。"
 msgstr ""
@@ -1580,6 +1668,10 @@ msgstr ""
 msgid "先固定谁、再选择谁，决定了见证能依赖什么。"
 msgstr ""
 
+#: Game/Levels/LeastSquares/L06_WeightedLoss.lean:16
+msgid "先在两个结果上分别求值，最后整理平方项。"
+msgstr ""
+
 #: Game/Levels/LinearMaps/L03_LinearCombination.lean:12
 msgid "先处理表达式最外层的加法，保留每一项内部的数乘。"
 msgstr ""
@@ -1596,8 +1688,16 @@ msgstr ""
 msgid "先展开求值的加法，再计算常数项和 X 的值。"
 msgstr ""
 
+#: Game/Levels/Decisions/L01_DoubleNegation.lean:11
+msgid "先引入 P 的证据，再引入否定它的假设。"
+msgstr ""
+
 #: Game/Levels/Gcd/L07_NoCommon.lean:10
 msgid "先得出 d ∣ gcd a b，再把最大公约数换成一。"
+msgstr ""
+
+#: Game/Levels/LeastSquares/L03_CauchyEquality.lean:17
+msgid "先得到 (x*v-y*u)^2=0，再用 sq_eq_zero_iff.mp。"
 msgstr ""
 
 #: Game/Levels/Quantifiers/L05_ExistsOr.lean:10
@@ -1662,6 +1762,10 @@ msgstr ""
 
 #: Game/Levels/Integrals/L02_ReverseDirection.lean:14
 msgid "先用端点交换的公式改写第一项，再消去相反数。"
+msgstr ""
+
+#: Game/Levels/LeastSquares/L05_ThreeResiduals.lean:17
+msgid "先由 linarith 表达 z，再归一化多项式。"
 msgstr ""
 
 #: Game/Levels/Distance/L06_SumError.lean:12
@@ -1809,6 +1913,10 @@ msgstr ""
 msgid "函数在指定点有给定导数的命题。"
 msgstr ""
 
+#: Game/Levels/Decisions/L04_DisjunctionElimination.lean:20
+msgid "分别处理左右两个分支，从析取中得到同一结论。"
+msgstr ""
+
 #: Game/Levels/Congruences/L04_PolynomialSubstitution.lean:7
 msgid "分别处理平方、常数倍、加法三个组成部分，证明替换代表元后多项式值同余。"
 msgstr ""
@@ -1839,6 +1947,10 @@ msgstr ""
 
 #: Game/Levels/Limits/L06_SumLimit.lean:11
 msgid "分别选择两个阈值，证明从较大的阈值起和数列满足要求。"
+msgstr ""
+
+#: Game/Levels/Decisions/L03_DecidableNegation.lean:10
+msgid "分支 P 成立时已有目标，另一个分支与输入冲突。"
 msgstr ""
 
 #: Game/Levels/Limits/L07_ReciprocalTail.lean:47
@@ -2049,6 +2161,10 @@ msgstr ""
 msgid "双计数一个带标记的成员"
 msgstr ""
 
+#: Game/Levels/Decisions/L01_DoubleNegation.lean:15
+msgid "双重否定能由正面证据构造出来。"
+msgstr ""
+
 #: Game/Levels/Distance/L08_Magnitude.lean:12
 msgid "反三角不等式将两个绝对值之差与原来的距离相联系。"
 msgstr ""
@@ -2065,12 +2181,20 @@ msgstr ""
 msgid "反向先用 h 构造 Or.inl h，再与原条件 h 配对。"
 msgstr ""
 
+#: Game/Levels/Decisions/L02_TripleNegation.lean:11
+msgid "反向只要把 ¬P 的证据交给 ¬¬P。"
+msgstr ""
+
 #: Game/Levels/Logic/L04_NegateOr.lean:21
 msgid "反向只需选择右分支，正向用否定排除了左分支。"
 msgstr ""
 
 #: Game/Levels/PrimeFactors/L04_ReadFactorList.lean:12
 msgid "反向可先拆出 hp 和 hd，再用 Nat.mem_primeFactorsList_iff_dvd。"
+msgstr ""
+
+#: Game/Levels/Decisions/L05_CurriedPremises.lean:11
+msgid "反向把 p 和 q 配成 ⟨p,q⟩。"
 msgstr ""
 
 #: Game/Levels/Finset/L05_EraseOther.lean:11
@@ -2099,6 +2223,10 @@ msgstr ""
 
 #: Game/Levels/Continuity/L01_Radius.lean:15
 msgid "取出 ⟨δ, hd, h⟩ 后，两次使用 Real.dist_eq 改写相应距离。"
+msgstr ""
+
+#: Game/Levels/Decisions/L05_CurriedPremises.lean:10
+msgid "取出合取的左右两部分即可应用原规则。"
 msgstr ""
 
 #: Game/Levels/Limits/L05_PositiveTail.lean:14
@@ -2153,6 +2281,10 @@ msgstr ""
 msgid "只要核不含非零向量，两个输入就不能拥有同一输出。"
 msgstr ""
 
+#: Game/Levels/Decisions/L07_DecidableDeMorgan.lean:17
+msgid "只需能够判定其中一个条件。"
+msgstr ""
+
 #: Game/Levels/Functions/L02_Inject.lean:11
 msgid "只须把 h 交给 hf；x 与 y 可以由 Lean 推断。"
 msgstr ""
@@ -2189,6 +2321,10 @@ msgstr ""
 
 #: Game/Levels/Continuity/L02_IdentityMap.lean:15
 msgid "可写 exact ⟨ε, he, fun _ hx => hx⟩。"
+msgstr ""
+
+#: Game/Levels/Decisions.lean:12
+msgid "可判定性与逻辑谜题"
 msgstr ""
 
 #: Game/Levels/Derivatives/L07_PassLimit.lean:12
@@ -2387,8 +2523,16 @@ msgstr ""
 msgid "向 Finset.sum_range_succ 依次提供 f 和 n。"
 msgstr ""
 
+#: Game/Levels/LeastSquares/L02_PlanarCauchy.lean:17
+msgid "向 nlinarith 提供 sq_nonneg (x*v-y*u)。"
+msgstr ""
+
 #: Game/Levels/Quantifiers/L01_Contra.lean:15
 msgid "否定命题可以接受一个前提并返回矛盾。"
+msgstr ""
+
+#: Game/Levels/Decisions/L01_DoubleNegation.lean:10
+msgid "否定是以 False 为结论的函数。"
 msgstr ""
 
 #: Game/Levels/Finset/L04_EraseSelf.lean:10
@@ -2405,6 +2549,10 @@ msgstr ""
 
 #: Game/Levels/Distance/L06_SumError.lean:18
 msgid "和的绝对值至多是各项绝对值之和。"
+msgstr ""
+
+#: Game/Levels/LeastSquares/L07_LargestBernoulliVariance.lean:12
+msgid "哪一种偏币波动最大"
 msgstr ""
 
 #: Game/Levels/QuotientRings/L02_ZeroClass.lean:8
@@ -2483,6 +2631,10 @@ msgstr ""
 msgid "在不重复的条件下从和中拆出新增项。"
 msgstr ""
 
+#: Game/Levels/Decisions/L05_CurriedPremises.lean:6
+msgid "在两个前提与一个合取间转换"
+msgstr ""
+
 #: Game/Levels/LinearMaps/L06_SameFiber.lean:13
 msgid "在两个方向中都用到 sub_eq_zero 的等价关系。"
 msgstr ""
@@ -2507,6 +2659,10 @@ msgstr ""
 msgid "在任何点，线性部分的系数都是同一个 c。"
 msgstr ""
 
+#: Game/Levels/LeastSquares/L06_WeightedLoss.lean:13
+msgid "在偏币模型上比较任意预测与平均收益作为预测时的损失。"
+msgstr ""
+
 #: Game/Levels/Gcd/L05_Trace.lean:7
 msgid "在具体数字上逐步检查余数、下一对参数及停止状态。"
 msgstr ""
@@ -2517,6 +2673,10 @@ msgstr ""
 
 #: Game/Levels/LinearMaps/L08_Projection.lean:17
 msgid "在加法群中，x+y=0 当且仅当 x=-y。"
+msgstr ""
+
+#: Game/Levels/Decisions/L03_DecidableNegation.lean:17
+msgid "在可判定命题上能把双重否定还原为正面证据。"
 msgstr ""
 
 #: Game/Levels/Expectation.lean:13
@@ -2611,6 +2771,10 @@ msgstr ""
 msgid "在自然数中，用两个方向的整除关系判定相等。"
 msgstr ""
 
+#: Game/Levels/Decisions.lean:13
+msgid "在证明与反证之间切换，观察哪一步需要判定前提。最后用同一套推理处理真假谜题与排中律。"
+msgstr ""
+
 #: Game/Levels/Continuity/L03_Translation.lean:14
 msgid "在输出差中消去共同的平移量 c。"
 msgstr ""
@@ -2649,6 +2813,10 @@ msgstr ""
 
 #: Game/Levels/FiniteEvents/L04_EnlargeEvent.lean:20
 msgid "增加非负项的有限和不会减少。"
+msgstr ""
+
+#: Game/Levels/Decisions/L02_TripleNegation.lean:7
+msgid "处理三层否定时判断每个假设需要哪种输入。"
 msgstr ""
 
 #: Game/Levels/Functions/L03_InjComp.lean:15
@@ -2875,6 +3043,10 @@ msgstr ""
 msgid "对任意 g 的共轭都封闭，这是核具有的额外性质。"
 msgstr ""
 
+#: Game/Levels/LeastSquares/L09_UniqueBestPredictor.lean:13
+msgid "对任意有限分布与实值收益，证明常数 m 使平方损失达到全局最小，当且仅当它恰为均值。"
+msgstr ""
+
 #: Game/Levels/Sets/L07_InterComm.lean:10
 msgid "对元素使用 ext，然后交换合取的左右两项。"
 msgstr ""
@@ -2895,6 +3067,10 @@ msgstr ""
 msgid "对各个 k 的计数求和，得到每个元素选或不选的全部方案。"
 msgstr ""
 
+#: Game/Levels/LeastSquares/L08_BiasVariance.lean:39
+msgid "对同一下标集的逐项差求和，得到两个和的差。"
+msgstr ""
+
 #: Game/Levels/Sets/L05_Trans.lean:10
 msgid "对同一个成员依次应用两条包含关系。"
 msgstr ""
@@ -2903,8 +3079,16 @@ msgstr ""
 msgid "对同余式两边取相同的自然数次幂。"
 msgstr ""
 
+#: Game/Levels/Decisions/L06_RejectPair.lean:11
+msgid "对否定的析取进行分类讨论。"
+msgstr ""
+
 #: Game/Levels/Limits/L02_ConstantSeq.lean:20
 msgid "对常数列，起始下标可以与误差无关。"
+msgstr ""
+
+#: Game/Levels/Decisions/L09_ExcludedMiddlePrinciple.lean:20
+msgid "对恒等蕴含使用拆分原则，就能决定任意命题。"
 msgstr ""
 
 #: Game/Levels/Divisibility/L01_Multiple.lean:17
@@ -3091,6 +3275,10 @@ msgstr ""
 msgid "将商映射的零类和理想 I 的成员关系相互翻译。"
 msgstr ""
 
+#: Game/Levels/Decisions/L04_DisjunctionElimination.lean:7
+msgid "将处理 P 或 Q 的函数拆成两个处理单独输入的函数，并反向组合。"
+msgstr ""
+
 #: Game/Levels/LinearMaps/L04_ReadKernel.lean:9
 msgid "将子空间中的成员关系翻译为一个具体方程。"
 msgstr ""
@@ -3192,6 +3380,10 @@ msgstr ""
 msgid "尝试用 Or.inr 把右分支包装成析取。"
 msgstr ""
 
+#: Game/Levels/Decisions/L08_TruthPuzzle.lean:14
+msgid "局部假设乙为真立即自相矛盾，剩下两人的结论再由等价条件传播。"
+msgstr ""
+
 #: Game/Levels/Invariants/L06_Nondecreasing.lean:15
 msgid "局部单调条件沿路径串联起来。"
 msgstr ""
@@ -3216,6 +3408,10 @@ msgstr ""
 msgid "展开两次 map_mul，并用 map_inv 计算右端的逆元。"
 msgstr ""
 
+#: Game/Levels/LeastSquares/L07_LargestBernoulliVariance.lean:17
+msgid "展开两点均值后用 (p-1/2)^2 识别余量。"
+msgstr ""
+
 #: Game/Levels/Matrices/L04_OffDiagonal.lean:10
 msgid "展开二阶矩阵乘积右上角的有限和，核对每项的行列顺序。"
 msgstr ""
@@ -3230,6 +3426,10 @@ msgstr ""
 
 #: Game/Levels/Expectation/L04_MeanScale.lean:14
 msgid "展开右侧的常数乘和。"
+msgstr ""
+
+#: Game/Levels/LeastSquares/L01_LagrangeIdentity.lean:16
+msgid "展开后四次项会成对抵消。"
 msgstr ""
 
 #: Game/Levels/Sets/L01_Membership.lean:10
@@ -3306,6 +3506,10 @@ msgstr ""
 
 #: Game/Levels/QuotientRings/L01_AbsorbFactor.lean:9
 msgid "已知 x 落在理想中，使用一个任意环元素左乘它。"
+msgstr ""
+
+#: Game/Levels/LeastSquares/L05_ThreeResiduals.lean:13
+msgid "已知三个观测值的平均值。精确计算改用另一个位置以后增加的平方损失。"
 msgstr ""
 
 #: Game/Levels/Logic/L03_SwapOr.lean:7
@@ -3392,6 +3596,10 @@ msgstr ""
 msgid "平方规则的系数 2 有两个来自乘积法则的来源。"
 msgstr ""
 
+#: Game/Levels/LeastSquares.lean:12
+msgid "平方证书与最优预测"
+msgstr ""
+
 #: Game/Levels/Continuity/L03_Translation.lean:10
 msgid "平移保持距离"
 msgstr ""
@@ -3406,6 +3614,10 @@ msgstr ""
 
 #: Game/Levels/Derivatives/L08_ShiftedSquare.lean:20
 msgid "平移改变平方的取值点，内层导数依旧是一。"
+msgstr ""
+
+#: Game/Levels/LeastSquares/L02_PlanarCauchy.lean:12
+msgid "平面上的柯西不等式"
 msgstr ""
 
 #: Game/Levels/FiniteEvents/L08_InclusionExclusion.lean:19
@@ -3600,6 +3812,10 @@ msgstr ""
 msgid "找出一个坐标，区分先做 A 再做 B 与先做 B 再做 A 的结果。"
 msgstr ""
 
+#: Game/Levels/LeastSquares/L02_PlanarCauchy.lean:16
+msgid "找出上界减去点积平方的因式形式。"
+msgstr ""
+
 #: Game/Levels/FiniteEvents/L02_TotalMass.lean:11
 msgid "找出概率分布定义中记录归一化的位置。"
 msgstr ""
@@ -3736,8 +3952,16 @@ msgstr ""
 msgid "把两倍写成同一项的和。"
 msgstr ""
 
+#: Game/Levels/LeastSquares/L07_LargestBernoulliVariance.lean:13
+msgid "把两点命中收益的方差限制在四分之一，并给出取等时的概率参数。"
+msgstr ""
+
 #: Game/Levels/Functions/L08_Biject.lean:6
 msgid "把两种性质配对"
+msgstr ""
+
+#: Game/Levels/LeastSquares/L04_OrderedPairing.lean:16
+msgid "把两种配对的差写成两个相邻差的积。"
 msgstr ""
 
 #: Game/Levels/Continuity/L08_SquareAtZero.lean:41
@@ -4089,12 +4313,20 @@ msgstr ""
 msgid "拆成两个相邻区间"
 msgstr ""
 
+#: Game/Levels/Decisions/L01_DoubleNegation.lean:7
+msgid "持有 P 的一个证明时，说明为何任何否定 P 的假设都会产生矛盾。"
+msgstr ""
+
 #: Game/Levels/Expectation/L02_IndicatorMean.lean:10
 msgid "指示函数的期望"
 msgstr ""
 
 #: Game/Levels/Congruences/L02_DiscardMultiple.lean:10
 msgid "按 Nat.ModEq 看余数，或取用 Nat.ModEq.modulus_mul_add。"
+msgstr ""
+
+#: Game/Levels/Decisions/L04_DisjunctionElimination.lean:6
+msgid "按两种输入拆解规则"
 msgstr ""
 
 #: Game/Doc/Tactics.lean:24
@@ -4173,6 +4405,18 @@ msgstr ""
 msgid "挑战：一个数列的两个极限"
 msgstr ""
 
+#: Game/Levels/Decisions/L09_ExcludedMiddlePrinciple.lean:6
+msgid "挑战：一个等价于排中律的原则"
+msgstr ""
+
+#: Game/Levels/LeastSquares/L08_BiasVariance.lean:12
+msgid "挑战：一般有限分布的偏差–方差分解"
+msgstr ""
+
+#: Game/Levels/Decisions/L08_TruthPuzzle.lean:6
+msgid "挑战：三人的真假陈述"
+msgstr ""
+
 #: Game/Levels/Matrices/L09_Noncommuting.lean:9
 msgid "挑战：两次变换不能换序"
 msgstr ""
@@ -4227,6 +4471,10 @@ msgstr ""
 
 #: Game/Levels/PolynomialRoots/L08_DifferenceSquares.lean:9
 msgid "挑战：平方差的整数根"
+msgstr ""
+
+#: Game/Levels/LeastSquares/L09_UniqueBestPredictor.lean:12
+msgid "挑战：平方损失的唯一最优预测"
 msgstr ""
 
 #: Game/Levels/Derivatives/L08_ShiftedSquare.lean:12
@@ -4343,6 +4591,10 @@ msgstr ""
 
 #: Game/Levels/Logic/L06_Witness.lean:6
 msgid "搬运一个见证"
+msgstr ""
+
+#: Game/Levels/Decisions/L05_CurriedPremises.lean:18
+msgid "改变输入分组不影响最终能证明的命题。"
 msgstr ""
 
 #: Game/Levels/Limits.lean:12
@@ -4561,6 +4813,10 @@ msgstr ""
 msgid "构造整个二次函数的导数证书，再判断斜率何时为零。"
 msgstr ""
 
+#: Game/Levels/LeastSquares/L06_WeightedLoss.lean:17
+msgid "枚举 Fin 2 用 Fin.sum_univ_two。"
+msgstr ""
+
 #: Game/Levels/PrimeFactors/L01_PrimeDivisors.lean:7
 msgid "枚举一个素数的正因数"
 msgstr ""
@@ -4659,6 +4915,14 @@ msgstr ""
 
 #: Game/Levels/Finset/L05_EraseOther.lean:10
 msgid "正向提取合取的第二项，反向补上已知的不等条件。"
+msgstr ""
+
+#: Game/Levels/Decisions/L04_DisjunctionElimination.lean:10
+msgid "正向构造合取，反向分析析取。"
+msgstr ""
+
+#: Game/Levels/Decisions/L02_TripleNegation.lean:10
+msgid "正向目标需要用 P 的证据构造双重否定。"
 msgstr ""
 
 #: Game/Levels/Algebra/L05_Equality.lean:13
@@ -4785,8 +5049,16 @@ msgstr ""
 msgid "比较事件时无需列出所有结果。"
 msgstr ""
 
+#: Game/Levels/Decisions/L05_CurriedPremises.lean:7
+msgid "比较依次接收两个证据与一次接收一对证据的规则。"
+msgstr ""
+
 #: Game/Levels/Natural/L04_AddSucc.lean:6
 msgid "比较同一个加法递归的两次展开。"
+msgstr ""
+
+#: Game/Levels/LeastSquares/L04_OrderedPairing.lean:13
+msgid "比较同序配对与逆序配对的乘积和。"
 msgstr ""
 
 #: Game/Levels/Natural/L01_Succ.lean:6
@@ -4877,6 +5149,10 @@ msgstr ""
 msgid "注意库引理写的是从 n-k 项到 k 项，目标方向相反。"
 msgstr ""
 
+#: Game/Levels/Decisions/L02_TripleNegation.lean:6
+msgid "消去三重否定"
+msgstr ""
+
 #: Game/Levels/Functions.lean:13
 msgid "消去等式与寻找见证分别刻画了单射和满射。"
 msgstr ""
@@ -4907,6 +5183,10 @@ msgstr ""
 
 #: Game/Levels/Distance/L01_PositiveError.lean:9
 msgid "点在中心右侧。先确定差的符号，再去掉绝对值。"
+msgstr ""
+
+#: Game/Levels/LeastSquares/L01_LagrangeIdentity.lean:12
+msgid "点积与面积的平方和"
 msgstr ""
 
 #: Game/Levels/Distance/L02_LeftError.lean:9
@@ -4993,7 +5273,7 @@ msgstr ""
 msgid "用 Ideal.Quotient.eq_zero_iff_mem.mpr ht 计算 t 的像。"
 msgstr ""
 
-#: Game.lean:39
+#: Game.lean:41
 msgid "用 Lean 学会拆解本科数学证明"
 msgstr ""
 
@@ -5015,6 +5295,14 @@ msgstr ""
 
 #: Game/Levels/Distance/L02_LeftError.lean:13
 msgid "用 abs_of_nonpos，再验证 -(x-c) 与 c-x 相等。"
+msgstr ""
+
+#: Game/Levels/Decisions/L07_DecidableDeMorgan.lean:11
+msgid "用 by_cases p : P 后决定给 Or.inl 还是 Or.inr。"
+msgstr ""
+
+#: Game/Levels/Decisions/L03_DecidableNegation.lean:11
+msgid "用 by_cases p : P 拆分。"
 msgstr ""
 
 #: Game/Levels/Matrices/L05_RowAction.lean:14
@@ -5117,6 +5405,10 @@ msgstr ""
 msgid "用 rfl 检查 lift 在一个明确代表元上的计算规则。"
 msgstr ""
 
+#: Game/Levels/LeastSquares/L01_LagrangeIdentity.lean:17
+msgid "用 ring 检查多项式恒等式。"
+msgstr ""
+
 #: Game/Levels/PolynomialRoots/L03_ReadRoot.lean:14
 msgid "用 simp [Polynomial.IsRoot] 展开求值；整数差为零当且仅当两数相等。"
 msgstr ""
@@ -5132,6 +5424,10 @@ msgstr ""
 
 #: Game/Levels/Sets/L02_Intersection.lean:11
 msgid "用 ⟨hs, ht⟩ 把左右两个成员条件配对。"
+msgstr ""
+
+#: Game/Levels/Decisions/L07_DecidableDeMorgan.lean:6
+msgid "用一个可判定条件定位失败"
 msgstr ""
 
 #: Game/Levels/Continuity/L07_SequenceImage.lean:11
@@ -5202,6 +5498,10 @@ msgstr ""
 
 #: Game/Levels/Invariants/L06_Nondecreasing.lean:9
 msgid "用归纳假设界住第 k 项，再接上新的一步。"
+msgstr ""
+
+#: Game/Levels/LeastSquares/L05_ThreeResiduals.lean:16
+msgid "用总和条件消去一个观测值。"
 msgstr ""
 
 #: Game/Levels/Divisibility.lean:12
@@ -5282,12 +5582,20 @@ msgstr ""
 msgid "用自反性证明两侧按定义相同的等式，也可以把 rfl 当作证明项。"
 msgstr ""
 
+#: Game/Levels/LeastSquares/L03_CauchyEquality.lean:26
+msgid "用行列式描述共线性，可以覆盖零向量的情形。"
+msgstr ""
+
 #: Game/Levels/Limits/L07_ReciprocalTail.lean:14
 msgid "用阿基米德性质找一个大于 1 / ε 的自然数。"
 msgstr ""
 
 #: Game/Levels/PrimeFactors/L06_Multiplicity.lean:20
 msgid "用集合代替带重复项的列表，不能从乘积恢复原数。"
+msgstr ""
+
+#: Game/Levels/Decisions/L06_RejectPair.lean:6
+msgid "由一个失败前提排除合取"
 msgstr ""
 
 #: Game/Levels/Relations/L03_SameValue.lean:6
@@ -5308,6 +5616,10 @@ msgstr ""
 
 #: Game/Levels/Bases/L04_Reconstruct.lean:7
 msgid "由有限坐标恢复向量"
+msgstr ""
+
+#: Game/Levels/Decisions/L08_TruthPuzzle.lean:7
+msgid "甲的陈述等价于乙为假，乙的陈述等价于甲和丙都为真。确定三人的真假。"
 msgstr ""
 
 #: Game/Levels/GroupMaps/L01_PreserveUnit.lean:10
@@ -5458,6 +5770,10 @@ msgstr ""
 msgid "等号条件给出唯一可能的相对位置。"
 msgstr ""
 
+#: Game/Levels/LeastSquares/L03_CauchyEquality.lean:16
+msgid "等号等价于面积平方为零。"
+msgstr ""
+
 #: Game/Levels/Natural/L04_AddSucc.lean:13
 msgid "等式来自右参数递归；任意变量作右参数时，还需归纳。"
 msgstr ""
@@ -5547,6 +5863,10 @@ msgstr ""
 msgid "给一个输入加上整倍数"
 msgstr ""
 
+#: Game/Levels/LeastSquares/L04_OrderedPairing.lean:12
+msgid "给两个排序列配对"
+msgstr ""
+
 #. §0: `have h := sq_nonneg x`
 #: Game/Doc/Tactics.lean:36
 msgid "给中间结论命名，例如 §0，随后可以引用 h。"
@@ -5570,6 +5890,10 @@ msgstr ""
 
 #: Game/Levels/Limits/L03_EventuallyFixed.lean:22
 msgid "给出带占位符的证明项，把尚缺的部分变成新目标。"
+msgstr ""
+
+#: Game/Levels/Decisions/L03_DecidableNegation.lean:7
+msgid "给定 P 的判定实例，从排除 ¬P 得到 P。"
 msgstr ""
 
 #: Game/Levels/Modes/L03_Challenge.lean:8
@@ -5688,6 +6012,10 @@ msgstr ""
 msgid "自然数的相互整除把两个数确定为相等，包括零的情形。"
 msgstr ""
 
+#: Game/Levels/Decisions/L06_RejectPair.lean:7
+msgid "至少一个条件不能成立时，证明两个条件不能同时成立。"
+msgstr ""
+
 #: Game/Levels/Divisibility/L07_Sign.lean:12
 msgid "若 a = -a，线性算术将推出 a=0，与 h 矛盾。"
 msgstr ""
@@ -5768,6 +6096,10 @@ msgstr ""
 msgid "若奖励只取零和一，平均奖励就是获奖概率。"
 msgstr ""
 
+#: Game/Levels/Decisions/L09_ExcludedMiddlePrinciple.lean:7
+msgid "若所有蕴含都能拆成否定前件或肯定后件，推出排中律；再从排中律恢复拆分原则。"
+msgstr ""
+
 #: Game/Levels/BigOps/L04_Range.lean:15
 msgid "范围上界是开端点，最后一项的下标比上界小一。"
 msgstr ""
@@ -5820,6 +6152,10 @@ msgstr ""
 msgid "要在 α 上比较 x 和 y，实际检验的是 β 上的 f x 与 f y。"
 msgstr ""
 
+#: Game/Levels/Decisions/L06_RejectPair.lean:10
+msgid "要证明 False，先检查哪一个否定可用。"
+msgstr ""
+
 #: Game/Levels/Divisibility/L01_Multiple.lean:11
 msgid "要证明 d ∣ n，可以给出满足 n = d * k 的见证 k。"
 msgstr ""
@@ -5858,6 +6194,10 @@ msgstr ""
 
 #: Game/Levels/QuotientRings/L03_SameClass.lean:8
 msgid "计算两个余类是否相等"
+msgstr ""
+
+#: Game/Levels/LeastSquares/L01_LagrangeIdentity.lean:13
+msgid "计算两个平面向量的点积与有向面积，用恒等式联结它们的平方。"
 msgstr ""
 
 #: Game/Levels/Expectation/L06_CoinPayout.lean:10
@@ -6081,6 +6421,10 @@ msgstr ""
 msgid "这一步同时给出了上误差和下误差的控制。"
 msgstr ""
 
+#: Game/Levels/Decisions/L02_TripleNegation.lean:18
+msgid "这一等价式可以用函数应用直接证明。"
+msgstr ""
+
 #: Game/Levels/Expectation/L03_MeanAdd.lean:18
 msgid "这一线性恒等式无需两个收益独立。"
 msgstr ""
@@ -6117,12 +6461,24 @@ msgstr ""
 msgid "这个恒等式把代数整理与下一关的序关系连接起来。"
 msgstr ""
 
+#: Game/Levels/Decisions/L06_RejectPair.lean:17
+msgid "这个方向不需要判定 P 或 Q。"
+msgstr ""
+
 #: Game/Levels/LinearMaps/L08_Projection.lean:15
 msgid "这个核是直线 y = -x。抽象的核成员关系已还原为具体坐标条件。"
 msgstr ""
 
+#: Game/Levels/LeastSquares/L02_PlanarCauchy.lean:20
+msgid "这个界允许零向量，也无需除以任一坐标。"
+msgstr ""
+
 #: Game/Levels/Natural/L02_AddZero.lean:13
 msgid "这将是下一关的归纳基例。"
+msgstr ""
+
+#: Game/Levels/Decisions/L04_DisjunctionElimination.lean:18
+msgid "这就是按输入分类讨论的逻辑形式。"
 msgstr ""
 
 #: Game/Levels/PolynomialRoots/L04_ProductRoots.lean:17
@@ -6241,7 +6597,7 @@ msgstr ""
 msgid "逐坐标相加"
 msgstr ""
 
-#: Game.lean:40
+#: Game.lean:42
 msgid "逐步练习逻辑、实数不等式和有限集合。每一步都会得到 Lean 的真实反馈。"
 msgstr ""
 
@@ -6275,6 +6631,10 @@ msgstr ""
 
 #: Game/Levels/LinearMaps/L05_SubtractKernel.lean:9
 msgid "通过像等于零，证明核在向量减法下封闭。"
+msgstr ""
+
+#: Game/Levels/Decisions/L03_DecidableNegation.lean:6
+msgid "通过判定恢复证据"
 msgstr ""
 
 #: Game/Levels/Continuity/L08_SquareAtZero.lean:11
@@ -6341,6 +6701,10 @@ msgstr ""
 msgid "集合里的一个数"
 msgstr ""
 
+#: Game/Levels/LeastSquares/L08_BiasVariance.lean:42
+msgid "零作为左边因子时乘积为零。"
+msgstr ""
+
 #: Game/Levels/Expectation/L06_CoinPayout.lean:11
 msgid "零号结果收益 u，另一结果收益 v。把抽象期望写成参数公式。"
 msgstr ""
@@ -6381,7 +6745,11 @@ msgstr ""
 msgid "面对新问题，可以先拆出数学事实，再决定将哪些机械步骤交给自动化。"
 msgstr ""
 
-#: Game.lean:36
+#: Game/Levels/LeastSquares/L01_LagrangeIdentity.lean:20
+msgid "面积项将成为柯西不等式的余量。"
+msgstr ""
+
+#: Game.lean:38
 msgid "题目与提示为本项目原创。项目基于 GameSkeleton 与 lean4game。源码与开发记录见 [GitHub](https://github.com/Anchen0823/lean-odyssey)。"
 msgstr ""
 

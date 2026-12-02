@@ -29,6 +29,8 @@ import OdysseyProofs.Derivatives
 import OdysseyProofs.Integrals
 import OdysseyProofs.FiniteEvents
 import OdysseyProofs.Expectation
+import OdysseyProofs.Decisions
+import OdysseyProofs.LeastSquares
 import OdysseyProofs.Compare
 
 -- Reject direct and indirect imports of game solutions in the independent proof library.

@@ -37,6 +37,7 @@ modules=(
   Mathlib.Algebra.Group.Subgroup.Ker
   Mathlib.Algebra.Group.Prod
   Mathlib.Tactic.Use
+  Mathlib.Tactic.LinearCombination
   Mathlib.Tactic.Linarith
   Mathlib.Tactic.Ring
   Mathlib.Tactic.Positivity
