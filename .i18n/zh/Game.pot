@@ -74,11 +74,27 @@ msgstr ""
 msgid "Finset.sum_insert 的条件说明这个元素之前没有被计入。"
 msgstr ""
 
+#: Game/Levels/QuotientRings/L01_AbsorbFactor.lean:13
+msgid "I.mul_mem_left r 接受 hx 作为最后一个前提。"
+msgstr ""
+
+#: Game/Levels/QuotientRings/L02_ZeroClass.lean:13
+msgid "Ideal.Quotient.eq_zero_iff_mem 正好连接目标的两侧。"
+msgstr ""
+
+#: Game/Levels/QuotientRings/L03_SameClass.lean:13
+msgid "Ideal.Quotient.mk_eq_mk_iff_sub_mem (I := I) a b 可直接使用。"
+msgstr ""
+
+#: Game/Levels/QuotientRings/L06_IntegerModulus.lean:13
+msgid "Ideal.mem_span_singleton 将属于单生成理想解释为整除。"
+msgstr ""
+
 #: Game/Levels/Divisibility/L04_Subtract.lean:12
 msgid "Int.dvd_sub hs ha 给出 d ∣ (a+b)-a。"
 msgstr ""
 
-#: Game.lean:27
+#: Game.lean:29
 msgid "Lean Odyssey · 本科数学证明之旅"
 msgstr ""
 
@@ -250,6 +266,14 @@ msgstr ""
 msgid "apply sub_nonneg.mp 后，给目标中的差另写一个平方形式的等式。"
 msgstr ""
 
+#: Game/Levels/Bases/L06_DetermineMap.lean:12
+msgid "b.ext 可以将基上逐项相等的条件直接用于线性映射。"
+msgstr ""
+
+#: Game/Levels/Bases/L03_ScaledBasis.lean:12
+msgid "b.repr_self 将基向量的坐标化成单点支撑函数。"
+msgstr ""
+
 #: Game/Levels/Gcd/L05_Trace.lean:20
 msgid "calc 书写相邻端点一致的分步等式。每一行说明一种合法变换。"
 msgstr ""
@@ -302,6 +326,10 @@ msgstr ""
 msgid "fin_cases 逐一处理有限类型中的所有可能值。"
 msgstr ""
 
+#: Game/Levels/Bases/L07_CountDimensions.lean:11
+msgid "finrank_eq_card_basis 的结论是指标类型的基数等于维数或其反向，先看目标。"
+msgstr ""
+
 #: Game/Levels/Matrices/L06_CoordinateShear.lean:23
 msgid "funext 将两个函数相等的目标转化为对任意输入证明输出相等。"
 msgstr ""
@@ -328,6 +356,14 @@ msgstr ""
 
 #: Game/Levels/Congruences/L08_ChineseRemainder.lean:19
 msgid "let 为当前证明中的一个表达式指定本地名字。"
+msgstr ""
+
+#: Game/Levels/QuotientRings/L07_DescendMap.lean:12
+msgid "lift 从商类中读取代表元，kills 保证读出的值一致。"
+msgstr ""
+
+#: Game/Levels/Bases/L02_CoordinateSum.lean:12
+msgid "map_add 展开后，有限支撑函数的加法逐点计算。"
 msgstr ""
 
 #: Game/Levels/GroupMaps/L02_ReverseProduct.lean:11
@@ -376,6 +412,10 @@ msgstr ""
 
 #: Game/Levels/BigOps/L04_Range.lean:11
 msgid "range n 只含小于 n 的自然数。新出现的指标是 n。"
+msgstr ""
+
+#: Game/Levels/Bases/L02_CoordinateSum.lean:11
+msgid "repr 是线性等价，先用它的加法律。"
 msgstr ""
 
 #: Game/Levels/Algebra/L02_Expand.lean:12
@@ -439,12 +479,20 @@ msgstr ""
 msgid "一个反例足以推翻全称"
 msgstr ""
 
+#: Game/Levels/Bases/L01_UnitCoordinate.lean:17
+msgid "一个基向量在自身编号的坐标为一，在其他位置为零。"
+msgstr ""
+
 #: Game/Levels/Limits/L07_ReciprocalTail.lean:41
 msgid "一个数减零等于它自身。"
 msgstr ""
 
 #: Game/Levels/Continuity/L08_SquareAtZero.lean:32
 msgid "一个数小于两个数的最小值，当且仅当它分别小于这两个数。"
+msgstr ""
+
+#: Game/Levels/QuotientRings/L04_AddNoise.lean:18
+msgid "一个环元素加零得到自身。"
 msgstr ""
 
 #: Game/Levels/PrimeFactors/L08_FactorialBarrier.lean:8
@@ -469,6 +517,10 @@ msgstr ""
 
 #: Game/Levels/Invariants/L02_UnitStep.lean:5
 msgid "一步一次的累积"
+msgstr ""
+
+#: Game/Levels/Bases/L01_UnitCoordinate.lean:21
+msgid "一组基将向量与有限支撑的坐标函数对应起来。"
 msgstr ""
 
 #: Game/Levels/GroupMaps/L02_ReverseProduct.lean:14
@@ -579,6 +631,10 @@ msgstr ""
 msgid "两个模数合成一个乘积模数；范围条件把同余强化为相等。"
 msgstr ""
 
+#: Game/Levels/QuotientRings/L08_UniqueDescent.lean:22
+msgid "两个环同态在所有输入处产生相同的像，就能推出同态相等。"
+msgstr ""
+
 #: Game/Levels/Invariants/L08_Conservation.lean:17
 msgid "两个相反的变化抵消，守恒的是总和。"
 msgstr ""
@@ -601,6 +657,10 @@ msgstr ""
 
 #: Game/Levels/GroupMaps/L06_SameImage.lean:6
 msgid "两个输入何时具有相同的像"
+msgstr ""
+
+#: Game/Levels/QuotientRings/L05_MultiplyClasses.lean:9
+msgid "两个输入都更换代表元后，证明乘积仍表示原来的商类。"
 msgstr ""
 
 #: Game/Levels/PrimeFactors/L07_UniqueFactors.lean:8
@@ -629,6 +689,10 @@ msgstr ""
 
 #: Game/Levels/Binomial/L01_Boundaries.lean:15
 msgid "两条边界提供递推所需的初值。"
+msgstr ""
+
+#: Game/Levels/QuotientRings/L05_MultiplyClasses.lean:13
+msgid "两次 map_mul 后，分别对两个因子应用商类等式。"
 msgstr ""
 
 #: Game/Levels/LinearMaps/L03_LinearCombination.lean:13
@@ -706,6 +770,14 @@ msgstr ""
 
 #: Game/Levels/Limits/L07_ReciprocalTail.lean:10
 msgid "为递减倒数列选阈值"
+msgstr ""
+
+#: Game/Levels/QuotientRings/L06_IntegerModulus.lean:8
+msgid "主理想上的整数余类"
+msgstr ""
+
+#: Game/Levels/QuotientRings/L05_MultiplyClasses.lean:8
+msgid "乘法与代表元的选择"
 msgstr ""
 
 #: Game/Levels/GroupMaps/L02_ReverseProduct.lean:6
@@ -838,6 +910,10 @@ msgstr ""
 
 #: Game/Levels/PrimeFactors/L01_PrimeDivisors.lean:8
 msgid "从 d 整除素数 p 的条件中分出两种可能，并留意 1 的特殊地位。"
+msgstr ""
+
+#: Game/Levels/Bases/L01_UnitCoordinate.lean:8
+msgid "从 repr 读出基向量的坐标函数，区分坐标位置相同与不同的情形。"
 msgstr ""
 
 #: Game/Levels/Logic/L05_Forall.lean:11
@@ -992,6 +1068,10 @@ msgstr ""
 msgid "从整除符号还原出一个整数商和一个乘法等式。"
 msgstr ""
 
+#: Game/Levels/Bases/L07_CountDimensions.lean:7
+msgid "从有限基读出维数"
+msgstr ""
+
 #: Game/Levels/PolynomialRoots/L05_FactorTheorem.lean:9
 msgid "从根提取一次因子"
 msgstr ""
@@ -1024,7 +1104,7 @@ msgstr ""
 msgid "从连续性读出输入半径"
 msgstr ""
 
-#: Game.lean:28
+#: Game.lean:30
 msgid "从逻辑之森开始。在每关输入一行证明，执行后读出新的目标。完成逻辑基础后，选择自然数、实数不等式或有限集合，再沿着地图进入谓词集合、函数与有限求和。用[课程复习](/odyssey-review/index.html)查找正在练习或看过提示的关卡；打开[技能树](/odyssey-review/index.html#skills)查看每道题的先修和后续应用。"
 msgstr ""
 
@@ -1052,12 +1132,24 @@ msgstr ""
 msgid "代数大陆第 3 关给出了教学路线。这里围绕同一不等式练习三种任务：手动拆解、工程自动化、无提示迁移。每条路线单独保存进度。"
 msgstr ""
 
+#: Game/Levels/QuotientRings/L03_SameClass.lean:18
+msgid "代表元的差属于理想当且仅当两者的商类相同。"
+msgstr ""
+
 #: Game/Levels/Gcd/L04_Remainder.lean:16
 msgid "以 b % a 和 a 替换 a 和 b，最大公约数保持。"
 msgstr ""
 
 #: Game/Levels/Finset.lean:10
 msgid "以有限自然数集合为例，通过成员关系理解插入、删除和集合相等。"
+msgstr ""
+
+#: Game/Levels/Bases/L07_CountDimensions.lean:21
+msgid "以自然数表示的模的有限秩，在有限维向量空间中就是维数。"
+msgstr ""
+
+#: Game/Levels/Bases/L06_DetermineMap.lean:11
+msgid "任一向量都可以按基展开，线性性把映射推过有限和。"
 msgstr ""
 
 #: Game/Levels/Finset/L04_EraseSelf.lean:16
@@ -1100,6 +1192,10 @@ msgstr ""
 msgid "你可以给出足够小的输入半径，也可以为每个候选半径给出破坏连续性的反例。"
 msgstr ""
 
+#: Game/Levels/QuotientRings.lean:14
+msgid "你已从理想的吸收性走到代表元上的计算，并在包含的两个理想之间构造商环映射。"
+msgstr ""
+
 #: Game/Levels/Binomial.lean:14
 msgid "你已用同一套计数方法处理边界、对称性、行和及插入新元素的递推。"
 msgstr ""
@@ -1120,7 +1216,7 @@ msgstr ""
 msgid "你已经把集合等式化为逐元素的归属问题。"
 msgstr ""
 
-#: Game.lean:29
+#: Game.lean:31
 msgid "你已经用 Lean 构造了逻辑证明、建立了平方不等式，也用成员关系证明了集合等式。回到一道变化题，试试另一条证明路线。"
 msgstr ""
 
@@ -1136,6 +1232,10 @@ msgstr ""
 msgid "你已给出约分的反例与正确条件，并证明两条相容余数约束有公共解。"
 msgstr ""
 
+#: Game/Levels/Bases.lean:14
+msgid "你已证明基上的值决定线性映射，并从两组基的指标数检验有限维数的刚性。"
+msgstr ""
+
 #: Game/Levels/PrimeFactors.lean:14
 msgid "你已验证分解的素性、乘积和唯一性，并从因数存在性推出素数无穷多。"
 msgstr ""
@@ -1146,6 +1246,14 @@ msgstr ""
 
 #: Game/Levels/Limits/L03_EventuallyFixed.lean:14
 msgid "使用 K 作见证，再把 u n 改写成 a。"
+msgstr ""
+
+#: Game/Levels/Bases/L01_UnitCoordinate.lean:12
+msgid "使用 b.repr_self_apply i j。"
+msgstr ""
+
+#: Game/Levels/Bases/L04_Reconstruct.lean:12
+msgid "使用 b.sum_repr x，注意目标的和在左。"
 msgstr ""
 
 #: Game/Levels/Logic/L05_Forall.lean:16
@@ -1168,6 +1276,10 @@ msgstr ""
 msgid "使用见证 g y，剩下的等式由 h y 提供。"
 msgstr ""
 
+#: Game/Levels/Bases/L05_ZeroCoordinates.lean:8
+msgid "使用重建公式，把逐点坐标条件提升为向量等式。"
+msgstr ""
+
 #: Game/Levels/SetMaps/L04_Image.lean:11
 msgid "依次给出 x、hx 和等式 f x = f x。"
 msgstr ""
@@ -1182,6 +1294,10 @@ msgstr ""
 
 #: Game/Levels/Natural/L08_EvenWitness.lean:5
 msgid "倍数带来了见证"
+msgstr ""
+
+#: Game/Levels/QuotientRings/L06_IntegerModulus.lean:18
+msgid "候选元素属于主理想，当且仅当生成元整除它。"
 msgstr ""
 
 #: Game/Levels/Distance/L07_Waypoint.lean:9
@@ -1248,6 +1364,10 @@ msgstr ""
 msgid "先写出经过 y 的折线路程。"
 msgstr ""
 
+#: Game/Levels/Bases/L02_CoordinateSum.lean:8
+msgid "先取和向量的表示，再读取其中一个坐标。"
+msgstr ""
+
 #: Game/Levels/PolynomialRoots/L08_DifferenceSquares.lean:23
 msgid "先取幂再求值等于先求值再取幂。"
 msgstr ""
@@ -1288,6 +1408,10 @@ msgstr ""
 msgid "先打开见证，再对该点所属的分支分类。"
 msgstr ""
 
+#: Game/Levels/QuotientRings/L05_MultiplyClasses.lean:12
+msgid "先把两个差条件译成商环等式，再分别改写乘积的两项。"
+msgstr ""
+
 #: Game/Levels/Quantifiers/L02_NoWitness.lean:10
 msgid "先拆 iff。正向要用任意 x 构出一个被禁止的见证。"
 msgstr ""
@@ -1298,6 +1422,10 @@ msgstr ""
 
 #: Game/Levels/SetMaps/L06_BackToTarget.lean:6
 msgid "先拉回再送出"
+msgstr ""
+
+#: Game/Levels/Bases/L03_ScaledBasis.lean:11
+msgid "先提出标量，再使用基向量在自身位置的坐标。"
 msgstr ""
 
 #: Game/Levels/Natural/L07_DoubleStep.lean:9
@@ -1330,6 +1458,10 @@ msgstr ""
 
 #: Game/Levels/Modes/L01_Manual.lean:12
 msgid "先用 sub_nonneg 的一个方向，把不等式换成一个非负目标。"
+msgstr ""
+
+#: Game/Levels/QuotientRings/L06_IntegerModulus.lean:12
+msgid "先用商类判等，再用主理想的整除判据。"
 msgstr ""
 
 #: Game/Levels/Distance/L06_SumError.lean:12
@@ -1553,6 +1685,10 @@ msgstr ""
 msgid "剪切变换保持第二坐标"
 msgstr ""
 
+#: Game/Levels/QuotientRings/L04_AddNoise.lean:8
+msgid "加上理想元素保持商类"
+msgstr ""
+
 #: Game/Levels/Natural/L05_Assoc.lean:5
 msgid "加法如何分组"
 msgstr ""
@@ -1641,6 +1777,10 @@ msgstr ""
 msgid "原式同余，去掉共同因子后却得到不同余的两个数。"
 msgstr ""
 
+#: Game/Levels/QuotientRings/L07_DescendMap.lean:22
+msgid "原环同态在理想上为零时，沿商映射得到一个新同态。"
+msgstr ""
+
 #: Game/Levels/Congruences/L02_DiscardMultiple.lean:14
 msgid "去掉倍数后，r 仍可能比 m 大；同余式仍然成立。"
 msgstr ""
@@ -1709,6 +1849,10 @@ msgstr ""
 msgid "取半径 a / 2，再从绝对值不等式抽取下界。"
 msgstr ""
 
+#: Game/Levels/Bases/L01_UnitCoordinate.lean:24
+msgid "取向量在给定基中的坐标表示。"
+msgstr ""
+
 #: Game/Levels/Distance/L08_Magnitude.lean:16
 msgid "取绝对值是一个不会放大实数距离的变换。"
 msgstr ""
@@ -1731,6 +1875,10 @@ msgstr ""
 
 #: Game/Levels/Limits/L03_EventuallyFixed.lean:11
 msgid "只有从 K 起的项已知相等。选出适用的阈值并处理未知的前缀。"
+msgstr ""
+
+#: Game/Levels/Bases/L05_ZeroCoordinates.lean:16
+msgid "只有零向量在所有基方向的系数都为零。"
 msgstr ""
 
 #: Game/Levels/Limits/L09_SqueezeZero.lean:9
@@ -1761,6 +1909,10 @@ msgstr ""
 
 #: Game/Levels/Congruences/L01_Residues.lean:11
 msgid "可以直接用 rfl。"
+msgstr ""
+
+#: Game/Levels/QuotientRings/L03_SameClass.lean:16
+msgid "可以自由更换代表元，只要两者相差一个理想元素。"
 msgstr ""
 
 #: Game/Levels/BigOps/L02_Single.lean:12
@@ -1837,6 +1989,10 @@ msgstr ""
 
 #: Game/Levels/Gcd/L02_Universal.lean:20
 msgid "同一个数整除两项时也整除它们的最大公约数。"
+msgstr ""
+
+#: Game/Levels/Bases/L09_IncompatibleSize.lean:8
+msgid "同一个空间已给出 n 个向量组成的基。证明不可能另有 n+1 个向量也组成基。"
 msgstr ""
 
 #: Game/Levels/Logic/L01_Identity.lean:16
@@ -1943,16 +2099,40 @@ msgstr ""
 msgid "否定是通向 False 的函数，先引入成员假设。"
 msgstr ""
 
+#: Game/Levels/QuotientRings/L01_AbsorbFactor.lean:16
+msgid "吸收性让我们能在商环中替换乘法的代表元。"
+msgstr ""
+
 #: Game/Levels/Distance/L06_SumError.lean:18
 msgid "和的绝对值至多是各项绝对值之和。"
+msgstr ""
+
+#: Game/Levels/QuotientRings/L02_ZeroClass.lean:8
+msgid "哪些元素变为零"
+msgstr ""
+
+#: Game/Levels/QuotientRings/L02_ZeroClass.lean:12
+msgid "商去 I 就是让 I 的全部元素成为零。"
 msgstr ""
 
 #: Game/Levels/Divisibility/L01_Multiple.lean:7
 msgid "商就是见证"
 msgstr ""
 
+#: Game/Levels/QuotientRings/L02_ZeroClass.lean:18
+msgid "商映射的像等于零当且仅当代表元属于理想。"
+msgstr ""
+
+#: Game/Levels/QuotientRings/L05_MultiplyClasses.lean:18
+msgid "商环的乘法可以在任意代表元上计算。"
+msgstr ""
+
 #: Game/Levels/Counting/L03_Remainder.lean:10
 msgid "因为 s ⊆ t，剩余部分与 s 不相交，合起来正是 t。"
+msgstr ""
+
+#: Game/Levels/QuotientRings/L08_UniqueDescent.lean:17
+msgid "因为每个商类都有代表元，所有代表元上的取值决定了整个映射。"
 msgstr ""
 
 #: Game/Levels/Matrices/L03_RowTimesColumn.lean:13
@@ -2015,6 +2195,10 @@ msgstr ""
 msgid "在具体数字上逐步检查余数、下一对参数及停止状态。"
 msgstr ""
 
+#: Game/Levels/QuotientRings/L01_AbsorbFactor.lean:22
+msgid "在加法下封闭，并吸收来自环的乘法因子的理想。"
+msgstr ""
+
 #: Game/Levels/LinearMaps/L08_Projection.lean:17
 msgid "在加法群中，x+y=0 当且仅当 x=-y。"
 msgstr ""
@@ -2029,6 +2213,10 @@ msgstr ""
 
 #: Game/Levels/Invariants/L04_Coupled.lean:9
 msgid "在后继分支，归纳假设是一个合取。"
+msgstr ""
+
+#: Game/Levels/Bases/L05_ZeroCoordinates.lean:11
+msgid "在和式中逐项利用 hx，零倍的向量都消失。"
 msgstr ""
 
 #: Game/Levels/Congruences/L04_PolynomialSubstitution.lean:6
@@ -2075,6 +2263,10 @@ msgstr ""
 msgid "在第二个参数中加上第一个参数的整数倍保留 gcd。"
 msgstr ""
 
+#: Game/Levels/Bases/L06_DetermineMap.lean:17
+msgid "在线性映射上，通过一组基的像判等。"
+msgstr ""
+
 #: Game/Levels/Limits/L07_ReciprocalTail.lean:31
 msgid "在给定实数的右侧选取一个自然数。"
 msgstr ""
@@ -2101,6 +2293,30 @@ msgstr ""
 
 #: Game/Levels/GroupMaps/L05_KernelConjugate.lean:7
 msgid "在非交换乘积的中间消去核元素的像，得到正规性的具体形式。"
+msgstr ""
+
+#: Game/Levels/Bases/L02_CoordinateSum.lean:7
+msgid "坐标函数读取和向量"
+msgstr ""
+
+#: Game/Levels/Bases/L07_CountDimensions.lean:15
+msgid "坐标编号的个数就是这个空间的维数。"
+msgstr ""
+
+#: Game/Levels/Bases/L03_ScaledBasis.lean:15
+msgid "坐标能恢复沿指定方向的缩放系数。"
+msgstr ""
+
+#: Game/Levels/Bases.lean:12
+msgid "基、坐标与有限维数"
+msgstr ""
+
+#: Game/Levels/Bases/L06_DetermineMap.lean:7
+msgid "基向量决定线性映射"
+msgstr ""
+
+#: Game/Levels/Bases/L01_UnitCoordinate.lean:11
+msgid "基向量只有自己的位置为一。"
 msgstr ""
 
 #: Game/Levels/Functions/L03_InjComp.lean:15
@@ -2395,8 +2611,16 @@ msgstr ""
 msgid "将 x = y 与 y = z 串成 x = z。"
 msgstr ""
 
+#: Game/Levels/Bases/L05_ZeroCoordinates.lean:12
+msgid "将 x 用 b.sum_repr 反向展开，然后 simp [hx]。"
+msgstr ""
+
 #: Game/Levels/Distance/L05_SwapEnds.lean:12
 msgid "将一个差写成另一个差的相反数。"
+msgstr ""
+
+#: Game/Levels/Bases/L06_DetermineMap.lean:8
+msgid "将两个映射在基上的一致性延伸到整个空间。"
 msgstr ""
 
 #: Game/Levels/BigOps/L05_TwoSums.lean:8
@@ -2459,6 +2683,14 @@ msgstr ""
 msgid "将同一模数的两条同余式逐项相加。"
 msgstr ""
 
+#: Game/Levels/Bases/L08_ChangeCoordinates.lean:8
+msgid "将向量按基 c 展开，再用基 b 读取第 i 个坐标，得到换基的逐行公式。"
+msgstr ""
+
+#: Game/Levels/QuotientRings/L02_ZeroClass.lean:9
+msgid "将商映射的零类和理想 I 的成员关系相互翻译。"
+msgstr ""
+
 #: Game/Levels/LinearMaps/L04_ReadKernel.lean:9
 msgid "将子空间中的成员关系翻译为一个具体方程。"
 msgstr ""
@@ -2477,6 +2709,10 @@ msgstr ""
 
 #: Game/Levels/PolynomialRoots/L03_ReadRoot.lean:10
 msgid "将根的定义改写成一次减法为零，并核对等式的方向。"
+msgstr ""
+
+#: Game/Levels/Bases/L04_Reconstruct.lean:8
+msgid "将每个坐标乘上对应基向量并求和，核对重建公式的方向。"
 msgstr ""
 
 #: Game/Levels/Functions/L04_Surj.lean:7
@@ -2642,6 +2878,10 @@ msgstr ""
 
 #: Game/Levels/Divisibility/L05_Linear.lean:19
 msgid "已知 d ∣ a，可推出 d ∣ m * a。"
+msgstr ""
+
+#: Game/Levels/QuotientRings/L01_AbsorbFactor.lean:9
+msgid "已知 x 落在理想中，使用一个任意环元素左乘它。"
 msgstr ""
 
 #: Game/Levels/Logic/L03_SwapOr.lean:7
@@ -2824,6 +3064,10 @@ msgstr ""
 msgid "成员条件把子群题改写为群运算题。"
 msgstr ""
 
+#: Game/Levels/Bases/L05_ZeroCoordinates.lean:7
+msgid "所有坐标为零"
+msgstr ""
+
 #: Game/Levels/Divisibility/L05_Linear.lean:7
 msgid "所有整数线性组合"
 msgstr ""
@@ -2838,6 +3082,10 @@ msgstr ""
 
 #: Game/Levels/SetMaps/L06_BackToTarget.lean:10
 msgid "打开像集见证后，它在原像中的成员资格正好提供目标。"
+msgstr ""
+
+#: Game/Levels/QuotientRings/L09_MapBetweenQuotients.lean:17
+msgid "扩大理想后，更多代表元被识别；映射沿着理想包含的方向前进。"
 msgstr ""
 
 #: Game/Levels/Matrices/L09_Noncommuting.lean:10
@@ -2932,6 +3180,10 @@ msgstr ""
 msgid "把不存在见证和逐点排除互相转化。"
 msgstr ""
 
+#: Game/Levels/QuotientRings/L03_SameClass.lean:9
+msgid "把两个代表元的商类相等归结为差在理想中。"
+msgstr ""
+
 #: Game/Levels/Distance/L06_SumError.lean:20
 msgid "把两个同向不等式逐项相加。"
 msgstr ""
@@ -3008,6 +3260,14 @@ msgstr ""
 msgid "把半开范围末尾的新项拆出来。"
 msgstr ""
 
+#: Game/Levels/QuotientRings/L02_ZeroClass.lean:22
+msgid "把原环元素送到它的商类。"
+msgstr ""
+
+#: Game/Levels/Bases/L08_ChangeCoordinates.lean:15
+msgid "把另一组基的坐标代入线性组合以计算换基。"
+msgstr ""
+
 #: Game/Doc/Tactics.lean:9
 msgid "把合取或双向蕴含拆成两个目标，按顺序分别完成。"
 msgstr ""
@@ -3022,6 +3282,10 @@ msgstr ""
 
 #: Game/Levels/Relations/L07_ResidueMap.lean:16
 msgid "把和的余数改写为两个余数相加后再取余。"
+msgstr ""
+
+#: Game/Levels/QuotientRings/L03_SameClass.lean:12
+msgid "把商环中的等式改写成差为零，再读取差的原像。"
 msgstr ""
 
 #: Game/Levels/PolynomialRoots/L05_FactorTheorem.lean:10
@@ -3072,6 +3336,10 @@ msgstr ""
 msgid "把成员送入并集"
 msgstr ""
 
+#: Game/Levels/Bases/L07_CountDimensions.lean:8
+msgid "把抽象有限维数转为基指标类型 Fin n 的基数。"
+msgstr ""
+
 #: Game/Levels/PolynomialRoots/L01_EvaluateAffine.lean:9
 msgid "把数代入一次多项式"
 msgstr ""
@@ -3088,6 +3356,10 @@ msgstr ""
 msgid "把新成员分进两种情况"
 msgstr ""
 
+#: Game/Levels/Bases/L04_Reconstruct.lean:17
+msgid "把有限坐标的线性组合重新合成为原向量。"
+msgstr ""
+
 #: Game/Levels/Sets/L01_Membership.lean:7
 msgid "把条件写成集合，再用已知的不等式证明成员关系。"
 msgstr ""
@@ -3098,6 +3370,10 @@ msgstr ""
 
 #: Game/Levels/Quantifiers/L04_AllAnd.lean:7
 msgid "把每一点满足的两项条件拆成两条全称命题。"
+msgstr ""
+
+#: Game/Levels/QuotientRings/L07_DescendMap.lean:8
+msgid "把环同态降到商环"
 msgstr ""
 
 #: Game/Levels/Logic/L05_Forall.lean:10
@@ -3297,12 +3573,20 @@ msgstr ""
 msgid "挑战：从兼容性取出公共解"
 msgstr ""
 
+#: Game/Levels/QuotientRings/L09_MapBetweenQuotients.lean:8
+msgid "挑战：从小理想换到大理想"
+msgstr ""
+
 #: Game/Levels/Matrices/L08_ComposeActions.lean:10
 msgid "挑战：先后作用与矩阵积"
 msgstr ""
 
 #: Game/Levels/Binomial/L09_FreshLayer.lean:7
 msgid "挑战：加入新元素后的大小层"
+msgstr ""
+
+#: Game/Levels/QuotientRings/L08_UniqueDescent.lean:8
+msgid "挑战：商上的映射由代表元决定"
 msgstr ""
 
 #: Game/Levels/LinearMaps/L08_Projection.lean:8
@@ -3323,6 +3607,14 @@ msgstr ""
 
 #: Game/Levels/PolynomialRoots/L08_DifferenceSquares.lean:9
 msgid "挑战：平方差的整数根"
+msgstr ""
+
+#: Game/Levels/Bases/L08_ChangeCoordinates.lean:7
+msgid "挑战：把一组坐标翻译为另一组"
+msgstr ""
+
+#: Game/Levels/Bases/L09_IncompatibleSize.lean:7
+msgid "挑战：排除多出一个方向的基"
 msgstr ""
 
 #: Game/Levels/GroupMaps/L09_ProjectionKernel.lean:7
@@ -3481,6 +3773,10 @@ msgstr ""
 msgid "是否可以约分由因子与模数的最大公约数决定。"
 msgstr ""
 
+#: Game/Levels/QuotientRings/L06_IntegerModulus.lean:16
+msgid "普通整数同余是主理想商环中的相等。"
+msgstr ""
+
 #: Game/Levels/Invariants/L03_SameOrbit.lean:9
 msgid "更新函数同时作用于等式的两边。"
 msgstr ""
@@ -3525,6 +3821,18 @@ msgstr ""
 msgid "有限和在逐点加法上可分配。"
 msgstr ""
 
+#: Game/Levels/Bases/L09_IncompatibleSize.lean:17
+msgid "有限基可以更换，但更换基不能改变基向量数。"
+msgstr ""
+
+#: Game/Levels/Bases/L04_Reconstruct.lean:15
+msgid "有限基的坐标给出了向量的完整信息。"
+msgstr ""
+
+#: Game/Levels/Bases/L07_CountDimensions.lean:17
+msgid "有限基的指标基数等于空间的有限维数。"
+msgstr ""
+
 #: Game/Levels/BigOps.lean:11
 msgid "有限求和与乘积"
 msgstr ""
@@ -3555,6 +3863,10 @@ msgstr ""
 
 #: Game/Levels/Limits/L05_PositiveTail.lean:23
 msgid "极限和零之间的空隙决定了可用的半径。"
+msgstr ""
+
+#: Game/Levels/QuotientRings/L09_MapBetweenQuotients.lean:9
+msgid "构造一个从第一个商到第二个商的环同态，证明它无需改变代表元。"
 msgstr ""
 
 #: Game/Levels/SetMaps/L04_Image.lean:7
@@ -3623,6 +3935,10 @@ msgstr ""
 
 #: Game/Levels/Congruences/L05_NonunitFactor.lean:7
 msgid "检查模 6 的一个具体反例，找出约去因子 2 时丢掉的信息。"
+msgstr ""
+
+#: Game/Levels/Bases/L06_DetermineMap.lean:15
+msgid "检验两个线性映射相等时，只需比较它们在基上的值。"
 msgstr ""
 
 #: Game/Levels/Congruences/L03_ReduceModulus.lean:14
@@ -3697,6 +4013,14 @@ msgstr ""
 msgid "每个元素与自身相关"
 msgstr ""
 
+#: Game/Levels/QuotientRings/L08_UniqueDescent.lean:19
+msgid "每个商环元素都有一个原环中的代表元。"
+msgstr ""
+
+#: Game/Levels/Bases/L02_CoordinateSum.lean:16
+msgid "每个坐标都是一个保持加法的观测量。"
+msgstr ""
+
 #: Game/Levels/Binomial/L04_ComplementSize.lean:15
 msgid "每个大小为 k 的子集唯一决定一个大小为 n-k 的补集。"
 msgstr ""
@@ -3731,6 +4055,10 @@ msgstr ""
 
 #: Game/Levels/Invariants/L07_Envelope.lean:6
 msgid "每步至多增加二，从初值上界推出任意时刻的上界。"
+msgstr ""
+
+#: Game/Levels/Bases/L04_Reconstruct.lean:11
+msgid "每项是 V 中的向量，系数在 K 中。"
 msgstr ""
 
 #: Game/Levels/PrimeFactors/L06_Multiplicity.lean:8
@@ -3773,6 +4101,10 @@ msgstr ""
 msgid "求和指标是局部变量；集合决定哪些值会出现。"
 msgstr ""
 
+#: Game/Levels/Bases/L08_ChangeCoordinates.lean:13
+msgid "求和的第一项说明新基向量在旧基中的位置，第二项给出输入坐标。"
+msgstr ""
+
 #: Game/Levels/SetMaps/L06_BackToTarget.lean:7
 msgid "没有关于 f 的额外条件时，推导一个总是成立的包含方向。"
 msgstr ""
@@ -3803,6 +4135,10 @@ msgstr ""
 
 #: Game/Levels/GroupMaps/L07_CompositeKernel.lean:7
 msgid "沿着两段同态追踪 x，判断复合之后是否到达单位元。"
+msgstr ""
+
+#: Game/Levels/QuotientRings/L04_AddNoise.lean:9
+msgid "沿着商映射计算和的像，追踪那一项为何消失。"
 msgstr ""
 
 #: Game/Levels/Continuity/L06_ComposeMaps.lean:10
@@ -3877,6 +4213,22 @@ msgstr ""
 msgid "现在目标是 P。刚引入的 «{hp}» 具有什么类型？"
 msgstr ""
 
+#: Game/Levels/QuotientRings.lean:12
+msgid "理想与商环"
+msgstr ""
+
+#: Game/Levels/QuotientRings/L01_AbsorbFactor.lean:18
+msgid "理想包含一个元素时，也包含任意环元素与它的乘积。"
+msgstr ""
+
+#: Game/Levels/QuotientRings/L01_AbsorbFactor.lean:8
+msgid "理想吸收外部因子"
+msgstr ""
+
+#: Game/Levels/QuotientRings/L01_AbsorbFactor.lean:12
+msgid "理想的吸收性允许 r 取遍整个环。"
+msgstr ""
+
 #: Game/Levels/BigOps/L02_Single.lean:8
 msgid "理解求和指标与函数参数的关系。"
 msgstr ""
@@ -3897,8 +4249,16 @@ msgstr ""
 msgid "用 Fin.sum_univ_two 将有限和展开为两项。"
 msgstr ""
 
-#: Game.lean:33
+#: Game/Levels/QuotientRings/L04_AddNoise.lean:13
+msgid "用 Ideal.Quotient.eq_zero_iff_mem.mpr ht 计算 t 的像。"
+msgstr ""
+
+#: Game.lean:35
 msgid "用 Lean 学会拆解本科数学证明"
+msgstr ""
+
+#: Game/Levels/Bases/L07_CountDimensions.lean:12
+msgid "用 Module.finrank_eq_card_basis b，再化简 Fintype.card (Fin n)。"
 msgstr ""
 
 #: Game/Levels/PolynomialRoots/L05_FactorTheorem.lean:14
@@ -3977,12 +4337,20 @@ msgstr ""
 msgid "用 map_add 展开后，mulVecLin 的取值与 mulVec 定义相同。"
 msgstr ""
 
+#: Game/Levels/QuotientRings/L04_AddNoise.lean:12
+msgid "用 map_add 展开，再用零类判据将 t 的像替成零。"
+msgstr ""
+
 #: Game/Levels/Continuity/L08_SquareAtZero.lean:27
 msgid "用 min 合并局部大小约束和精度约束，可以处理非线性函数。"
 msgstr ""
 
 #: Game/Levels/Continuity/L06_ComposeMaps.lean:15
 msgid "用 outer (inner hx) 把两条控制联系起来。"
+msgstr ""
+
+#: Game/Levels/QuotientRings/L07_DescendMap.lean:13
+msgid "用 rfl 检查 lift 在一个明确代表元上的计算规则。"
 msgstr ""
 
 #: Game/Levels/PolynomialRoots/L03_ReadRoot.lean:14
@@ -4013,6 +4381,10 @@ msgstr ""
 
 #: Game/Levels/Functions/L08_Biject.lean:11
 msgid "用一对 ⟨_, _⟩ 依次放入单射与满射证明。"
+msgstr ""
+
+#: Game/Levels/Bases.lean:13
+msgid "用一组有限基描述任意域上的向量。由坐标恢复向量、比较线性映射，再计算换基公式与维数。"
 msgstr ""
 
 #: Game/Levels/Matrices/L05_RowAction.lean:9
@@ -4056,6 +4428,10 @@ msgstr ""
 msgid "用同一项同时靠近两个候选极限的事实，独立证明极限唯一。"
 msgstr ""
 
+#: Game/Levels/QuotientRings/L08_UniqueDescent.lean:9
+msgid "用商映射的满射性，从代表元上的约束推出商环上两个映射相等。"
+msgstr ""
+
 #: Game/Levels/Invariants/L06_Nondecreasing.lean:9
 msgid "用归纳假设界住第 k 项，再接上新的一步。"
 msgstr ""
@@ -4086,6 +4462,10 @@ msgstr ""
 
 #: Game/Levels/PolynomialRoots/L02_FactorEvaluation.lean:10
 msgid "用求值把多项式环里的乘积转到整数乘积。"
+msgstr ""
+
+#: Game/Levels/QuotientRings/L06_IntegerModulus.lean:9
+msgid "用由单个整数生成的理想把差在理想中翻译成整除式。"
 msgstr ""
 
 #: Game/Levels/Congruences/L04_PolynomialSubstitution.lean:14
@@ -4144,6 +4524,10 @@ msgstr ""
 
 #: Game/Levels/Binomial/L04_ComplementSize.lean:8
 msgid "由取补集的双射解释同一行中关于中心对称的两个系数。"
+msgstr ""
+
+#: Game/Levels/Bases/L04_Reconstruct.lean:7
+msgid "由有限坐标恢复向量"
 msgstr ""
 
 #: Game/Levels/GroupMaps/L01_PreserveUnit.lean:10
@@ -4294,6 +4678,10 @@ msgstr ""
 msgid "线性映射保留同一组线性组合系数。"
 msgstr ""
 
+#: Game/Levels/Bases/L03_ScaledBasis.lean:17
+msgid "线性映射将数乘送到像的同一标量倍。"
+msgstr ""
+
 #: Game/Levels/LinearMaps.lean:13
 msgid "线性映射把方程和子空间联系起来。寻找同一输出的输入、判断单射、计算具体直线，都可以从核开始。"
 msgstr ""
@@ -4398,6 +4786,10 @@ msgstr ""
 
 #: Game/Levels/Continuity/L08_SquareAtZero.lean:50
 msgid "绝对值的平方等于原数的平方。"
+msgstr ""
+
+#: Game/Levels/Bases/L03_ScaledBasis.lean:7
+msgid "缩放一个基向量"
 msgstr ""
 
 #: Game/Levels/GroupMaps.lean:12
@@ -4600,8 +4992,16 @@ msgstr ""
 msgid "解释为什么从哪个端点开始测量都得到同一个距离。"
 msgstr ""
 
+#: Game/Levels/QuotientRings/L07_DescendMap.lean:9
+msgid "解释同态在 I 上为零如何让它沿商映射分解，再在代表元上计算。"
+msgstr ""
+
 #: Game/Levels/Counting/L03_Remainder.lean:14
 msgid "计数加法对应一个不相交且覆盖全体的划分。"
+msgstr ""
+
+#: Game/Levels/QuotientRings/L03_SameClass.lean:8
+msgid "计算两个余类是否相等"
 msgstr ""
 
 #: Game/Levels/Counting/L01_InsertFresh.lean:16
@@ -4618,6 +5018,10 @@ msgstr ""
 
 #: Game/Levels/Binomial/L05_CountSubsets.lean:8
 msgid "让二项式系数与实际有限集合的基数对应，读出 powersetCard 的两个参数。"
+msgstr ""
+
+#: Game/Levels/QuotientRings.lean:13
+msgid "让理想中的元素成为零。沿着零类、代表元、整数模数和环同态，验证商环的构造及其泛性质。"
 msgstr ""
 
 #: Game/Levels/Quantifiers/L01_Contra.lean:10
@@ -4729,6 +5133,10 @@ msgstr ""
 msgid "读出线性因子的根"
 msgstr ""
 
+#: Game/Levels/Bases/L01_UnitCoordinate.lean:7
+msgid "读取第 i 个基向量的第 j 个坐标"
+msgstr ""
+
 #: Game/Levels/LinearMaps/L01_AddVectors.lean:9
 msgid "读懂 (ℝ × ℝ) →ₗ[ℝ] ℝ 的定义域、标量域和值域，验证加法规律。"
 msgstr ""
@@ -4797,6 +5205,10 @@ msgstr ""
 msgid "这个刻画也适用于两个输入都是零的边界情况。"
 msgstr ""
 
+#: Game/Levels/Bases/L01_UnitCoordinate.lean:15
+msgid "这个坐标规律把抽象基向量与标准单位向量联系起来。"
+msgstr ""
+
 #: Game/Levels/Divisibility/L01_Multiple.lean:15
 msgid "这个定义也适用于零与负整数。"
 msgstr ""
@@ -4819,6 +5231,10 @@ msgstr ""
 
 #: Game/Levels/PolynomialRoots/L04_ProductRoots.lean:17
 msgid "这是整环假设在因式分解问题中的一次实际使用。"
+msgstr ""
+
+#: Game/Levels/QuotientRings/L04_AddNoise.lean:16
+msgid "这条等式说明了同一个商类为什么有多个写法。"
 msgstr ""
 
 #: Game/Levels/Finset/L03_EraseMember.lean:10
@@ -4851,6 +5267,10 @@ msgstr ""
 
 #: Game/Levels/Matrices/L06_CoordinateShear.lean:11
 msgid "追踪具体剪切矩阵对两个任意整数坐标的作用。"
+msgstr ""
+
+#: Game/Levels/Bases/L03_ScaledBasis.lean:8
+msgid "追踪在单个基向量方向加入的系数，计算同一位置的最终坐标。"
 msgstr ""
 
 #: Game/Levels/Quantifiers/L05_ExistsOr.lean:7
@@ -4925,7 +5345,7 @@ msgstr ""
 msgid "逐坐标相加"
 msgstr ""
 
-#: Game.lean:34
+#: Game.lean:36
 msgid "逐步练习逻辑、实数不等式和有限集合。每一步都会得到 Lean 的真实反馈。"
 msgstr ""
 
@@ -4935,6 +5355,10 @@ msgstr ""
 
 #: Game/Levels/Congruences/L07_Compatibility.lean:20
 msgid "通过一个公共代表元连接两条同模数的同余式。"
+msgstr ""
+
+#: Game/Levels/QuotientRings/L06_IntegerModulus.lean:21
+msgid "通过代表元之差是否属于理想判断商环元素相等。"
 msgstr ""
 
 #: Game/Levels/LinearMaps/L05_SubtractKernel.lean:9
@@ -4969,6 +5393,14 @@ msgstr ""
 msgid "阶乘与阶乘加一相差一，素数无法同时整除它们。"
 msgstr ""
 
+#: Game/Levels/QuotientRings/L07_DescendMap.lean:16
+msgid "降下来的同态把每个余类送到其任何代表元的像。"
+msgstr ""
+
+#: Game/Levels/QuotientRings/L07_DescendMap.lean:18
+msgid "降到商环的映射在代表元上与原映射一致。"
+msgstr ""
+
 #: Game/Levels/Sets.lean:11
 msgid "集合与谓词"
 msgstr ""
@@ -5001,6 +5433,10 @@ msgstr ""
 msgid "零的正整数次幂等于零。"
 msgstr ""
 
+#: Game/Levels/QuotientRings/L02_ZeroClass.lean:16
+msgid "零类包含的所有代表元正好构成这个理想。"
+msgstr ""
+
 #: Game/Levels/PrimeFactors/L05_RebuildNumber.lean:18
 msgid "非零自然数的素因数表乘积恢复原数。"
 msgstr ""
@@ -5013,7 +5449,7 @@ msgstr ""
 msgid "面对新问题，可以先拆出数学事实，再决定将哪些机械步骤交给自动化。"
 msgstr ""
 
-#: Game.lean:30
+#: Game.lean:32
 msgid "题目与提示为本项目原创。项目基于 GameSkeleton 与 lean4game。源码与开发记录见 [GitHub](https://github.com/Anchen0823/lean-odyssey)。"
 msgstr ""
 

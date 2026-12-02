@@ -222,6 +222,27 @@ async (page) => {
         ],
         result: "Two distinct polynomial roots gave a product of two linear factors",
       },
+      {
+        world: "bases", level: 9,
+        tactics: [
+          "intro other",
+          "obtain ⟨c⟩ := other",
+          "have left : Module.finrank K V = n := by simpa using Module.finrank_eq_card_basis b",
+          "have right : Module.finrank K V = n+1 := by simpa using Module.finrank_eq_card_basis c",
+          "omega",
+        ],
+        result: "Two finite basis sizes could not differ by one",
+      },
+      {
+        world: "quotientrings", level: 9,
+        tactics: [
+          "have vanishes : ∀ x ∈ I, Ideal.Quotient.mk J x = 0 := fun _ hx => Ideal.Quotient.eq_zero_iff_mem.mpr (hIJ hx)",
+          "refine ⟨Ideal.Quotient.lift I (Ideal.Quotient.mk J) vanishes, ?_⟩",
+          "intro x",
+          "rfl",
+        ],
+        result: "Constructed a ring homomorphism between quotient rings from ideal inclusion",
+      },
     ];
     for (const example of examples) {
       await open(example.world, example.level);
