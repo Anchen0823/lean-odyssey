@@ -74,6 +74,10 @@ msgstr ""
 msgid "Finset.sum_insert 的条件说明这个元素之前没有被计入。"
 msgstr ""
 
+#: Game/Levels/Derivatives/L04_ProductSlope.lean:17
+msgid "HasDerivAt.mul 的结论中，第一个斜率与第二个函数值相乘。"
+msgstr ""
+
 #: Game/Levels/QuotientRings/L01_AbsorbFactor.lean:13
 msgid "I.mul_mem_left r 接受 hx 作为最后一个前提。"
 msgstr ""
@@ -94,7 +98,7 @@ msgstr ""
 msgid "Int.dvd_sub hs ha 给出 d ∣ (a+b)-a。"
 msgstr ""
 
-#: Game.lean:29
+#: Game.lean:31
 msgid "Lean Odyssey · 本科数学证明之旅"
 msgstr ""
 
@@ -342,8 +346,24 @@ msgstr ""
 msgid "hR.refl (f x) 已经是新关系在 x 处的自反证据。"
 msgstr ""
 
+#: Game/Levels/Integrals/L04_SplitInterval.lean:15
+msgid "hf.intervalIntegrable _ _ 可以在给定端点之间构造所需证书。"
+msgstr ""
+
+#: Game/Levels/Derivatives/L06_ChainRule.lean:17
+msgid "hg.comp a hf 的第一个显式参数是输入点 a。"
+msgstr ""
+
 #: Game/Levels/PrimeFactors/L03_DistinctPrimes.lean:12
 msgid "hp.ne_one 排除第一种情况，hne 排除第二种。"
+msgstr ""
+
+#: Game/Levels/Integrals/L06_IntegrateIdentity.lean:15
+msgid "integral_id 已把这个特例整理成公式。"
+msgstr ""
+
+#: Game/Levels/Integrals/L03_ConstantArea.lean:15
+msgid "intervalIntegral.integral_const 的结果是标量作用，smul_eq_mul 可继续化简。"
 msgstr ""
 
 #: Game/Levels/Binomial/L02_OutsideRow.lean:11
@@ -491,6 +511,10 @@ msgstr ""
 msgid "一个数小于两个数的最小值，当且仅当它分别小于这两个数。"
 msgstr ""
 
+#: Game/Levels/Integrals/L02_ReverseDirection.lean:23
+msgid "一个数的相反数与它相加为零。"
+msgstr ""
+
 #: Game/Levels/QuotientRings/L04_AddNoise.lean:18
 msgid "一个环元素加零得到自身。"
 msgstr ""
@@ -511,6 +535,10 @@ msgstr ""
 msgid "一侧已被排除"
 msgstr ""
 
+#: Game/Levels/Derivatives.lean:12
+msgid "一元导数与链式法则"
+msgstr ""
+
 #: Game/Levels/PolynomialRoots/L03_ReadRoot.lean:17
 msgid "一次因子记录了唯一使它为零的代入值。"
 msgstr ""
@@ -525,6 +553,10 @@ msgstr ""
 
 #: Game/Levels/GroupMaps/L02_ReverseProduct.lean:14
 msgid "一般群的乘法未必交换。取逆会翻转因子顺序。"
+msgstr ""
+
+#: Game/Levels/Derivatives/L04_ProductSlope.lean:20
+msgid "一阶变化分别来自第一个因子或第二个因子的变化。"
 msgstr ""
 
 #: Game/Levels/Distance/L07_Waypoint.lean:19
@@ -663,6 +695,10 @@ msgstr ""
 msgid "两个输入都更换代表元后，证明乘积仍表示原来的商类。"
 msgstr ""
 
+#: Game/Levels/Derivatives/L04_ProductSlope.lean:12
+msgid "两个随点变化的因子"
+msgstr ""
+
 #: Game/Levels/PrimeFactors/L07_UniqueFactors.lean:8
 msgid "两份列表顺序可以不同。证明积相等且每项都是素数时，两表只差一个排列。"
 msgstr ""
@@ -735,8 +771,16 @@ msgstr ""
 msgid "中间值把两个存在证明连接起来。"
 msgstr ""
 
+#: Game/Levels/Integrals/L04_SplitInterval.lean:18
+msgid "中间端点可以用来分段处理被积函数。"
+msgstr ""
+
 #: Game/Levels/Divisibility/L03_Chain.lean:7
 msgid "串起两个商"
+msgstr ""
+
+#: Game/Levels/Integrals/L08_AffineArea.lean:11
+msgid "为两个加数提供可积性证明，然后合并一次函数积分与矩形面积。"
 msgstr ""
 
 #: Game/Levels/PrimeFactors/L09_BeyondBound.lean:8
@@ -800,6 +844,10 @@ msgstr ""
 msgid "乘积的逆等于逆序相乘的两个逆元。"
 msgstr ""
 
+#: Game/Levels/Derivatives/L05_SquareRule.lean:17
+msgid "也可以使用 hf.pow 2，再化简指数和系数。"
+msgstr ""
+
 #: Game/Levels/GroupMaps/L04_KernelProduct.lean:11
 msgid "也可以直接使用子群 f.ker 的 mul_mem。"
 msgstr ""
@@ -814,6 +862,10 @@ msgstr ""
 
 #: Game/Levels/Binomial.lean:12
 msgid "二项式系数与分层计数"
+msgstr ""
+
+#: Game/Levels/Integrals/L02_ReverseDirection.lean:20
+msgid "互换定积分两端点会得到相反数。"
 msgstr ""
 
 #: Game/Levels/Gcd/L07_NoCommon.lean:16
@@ -862,6 +914,10 @@ msgstr ""
 
 #: Game/Levels/Distance/L05_SwapEnds.lean:8
 msgid "交换端点"
+msgstr ""
+
+#: Game/Levels/Integrals/L02_ReverseDirection.lean:10
+msgid "交换端点改变符号"
 msgstr ""
 
 #: Game/Levels/Quantifiers/L07_Order.lean:6
@@ -980,6 +1036,10 @@ msgstr ""
 msgid "从中心向左量距离"
 msgstr ""
 
+#: Game/Levels/Derivatives/L05_SquareRule.lean:12
+msgid "从乘积法则得到平方求导"
+msgstr ""
+
 #: Game/Levels/Gcd.lean:12
 msgid "从公因数的整除刻画出发，追踪一次辗转相除，再使用互素条件消去乘积中的因子。"
 msgstr ""
@@ -1036,6 +1096,10 @@ msgstr ""
 msgid "从差集成员中取出不属于右侧集合的条件。"
 msgstr ""
 
+#: Game/Levels/Integrals/L06_IntegrateIdentity.lean:11
+msgid "从幂函数积分公式取指数 1，化简新指数和分母。"
+msgstr ""
+
 #: Game/Levels/Algebra/L05_Equality.lean:12
 msgid "从平方为零得到底数为零，再使用减法与等式的关系。"
 msgstr ""
@@ -1068,12 +1132,20 @@ msgstr ""
 msgid "从整除符号还原出一个整数商和一个乘法等式。"
 msgstr ""
 
+#: Game/Levels/Integrals/L01_ZeroLength.lean:11
+msgid "从有向区间积分出发，判断两个端点相同时的结果。"
+msgstr ""
+
 #: Game/Levels/Bases/L07_CountDimensions.lean:7
 msgid "从有限基读出维数"
 msgstr ""
 
 #: Game/Levels/PolynomialRoots/L05_FactorTheorem.lean:9
 msgid "从根提取一次因子"
+msgstr ""
+
+#: Game/Levels/Derivatives/L01_ReadSlope.lean:22
+msgid "从点导数证书读出标准导函数的数值。"
 msgstr ""
 
 #: Game/Levels/Invariants/L01_Constant.lean:6
@@ -1100,12 +1172,20 @@ msgstr ""
 msgid "从输出端读原像"
 msgstr ""
 
+#: Game/Levels/Integrals/L04_SplitInterval.lean:11
+msgid "从连续性给出两段各自的可积性，再用相邻区间可加性合并。"
+msgstr ""
+
 #: Game/Levels/Continuity/L01_Radius.lean:10
 msgid "从连续性读出输入半径"
 msgstr ""
 
-#: Game.lean:30
+#: Game.lean:32
 msgid "从逻辑之森开始。在每关输入一行证明，执行后读出新的目标。完成逻辑基础后，选择自然数、实数不等式或有限集合，再沿着地图进入谓词集合、函数与有限求和。用[课程复习](/odyssey-review/index.html)查找正在练习或看过提示的关卡；打开[技能树](/odyssey-review/index.html#skills)查看每道题的先修和后续应用。"
+msgstr ""
+
+#: Game/Levels/Integrals.lean:13
+msgid "从重合和反向区间开始，区别函数可加与区间可加，再用微积分基本定理比较端点值。"
 msgstr ""
 
 #: Game/Levels/Natural.lean:12
@@ -1172,6 +1252,10 @@ msgstr ""
 msgid "任意实数的平方非负。将底数作为参数。"
 msgstr ""
 
+#: Game/Levels/Derivatives/L03_AffineSlope.lean:12
+msgid "仿射函数的斜率"
+msgstr ""
+
 #: Game/Levels/Relations/L04_Both.lean:11
 msgid "传递性中，两份合取的第一项走 R 路线，第二项走 S 路线。"
 msgstr ""
@@ -1192,8 +1276,16 @@ msgstr ""
 msgid "你可以给出足够小的输入半径，也可以为每个候选半径给出破坏连续性的反例。"
 msgstr ""
 
+#: Game/Levels/Derivatives.lean:14
+msgid "你已从求导证书得到明确的导函数值，并通过代数方程确定临界点。"
+msgstr ""
+
 #: Game/Levels/QuotientRings.lean:14
 msgid "你已从理想的吸收性走到代表元上的计算，并在包含的两个理想之间构造商环映射。"
+msgstr ""
+
+#: Game/Levels/Integrals.lean:14
+msgid "你已把可积性写进证明，计算仿射函数的有向面积，并从相等积分恢复原函数的中点关系。"
 msgstr ""
 
 #: Game/Levels/Binomial.lean:14
@@ -1216,7 +1308,7 @@ msgstr ""
 msgid "你已经把集合等式化为逐元素的归属问题。"
 msgstr ""
 
-#: Game.lean:31
+#: Game.lean:33
 msgid "你已经用 Lean 构造了逻辑证明、建立了平方不等式，也用成员关系证明了集合等式。回到一道变化题，试试另一条证明路线。"
 msgstr ""
 
@@ -1364,12 +1456,20 @@ msgstr ""
 msgid "先写出经过 y 的折线路程。"
 msgstr ""
 
+#: Game/Levels/Derivatives/L05_SquareRule.lean:16
+msgid "先写成 f x * f x，两个交叉项可用环等式合并。"
+msgstr ""
+
 #: Game/Levels/Bases/L02_CoordinateSum.lean:8
 msgid "先取和向量的表示，再读取其中一个坐标。"
 msgstr ""
 
 #: Game/Levels/PolynomialRoots/L08_DifferenceSquares.lean:23
 msgid "先取幂再求值等于先求值再取幂。"
+msgstr ""
+
+#: Game/Levels/Derivatives/L07_PassLimit.lean:16
+msgid "先取得 hf.continuousAt。该点的连续性就是邻域滤子之间的收敛关系。"
 msgstr ""
 
 #: Game/Levels/PrimeFactors/L02_ProductChoice.lean:11
@@ -1462,6 +1562,10 @@ msgstr ""
 
 #: Game/Levels/QuotientRings/L06_IntegerModulus.lean:12
 msgid "先用商类判等，再用主理想的整除判据。"
+msgstr ""
+
+#: Game/Levels/Integrals/L02_ReverseDirection.lean:14
+msgid "先用端点交换的公式改写第一项，再消去相反数。"
 msgstr ""
 
 #: Game/Levels/Distance/L06_SumError.lean:12
@@ -1577,6 +1681,10 @@ msgstr ""
 msgid "减法保持性会把 f (u-v) 转成 f u-f v。"
 msgstr ""
 
+#: Game/Levels/Derivatives/L03_AffineSlope.lean:22
+msgid "函数 x ↦ c*x 的导数恒为 c。"
+msgstr ""
+
 #: Game/Levels/Functions.lean:11
 msgid "函数之城"
 msgstr ""
@@ -1591,6 +1699,10 @@ msgstr ""
 
 #: Game/Levels/Matrices/L02_SumEntry.lean:14
 msgid "函数在一对坐标上的加法按定义就是数值相加。"
+msgstr ""
+
+#: Game/Levels/Derivatives/L01_ReadSlope.lean:26
+msgid "函数在指定点有给定导数的命题。"
 msgstr ""
 
 #: Game/Levels/Congruences/L04_PolynomialSubstitution.lean:7
@@ -1627,6 +1739,10 @@ msgstr ""
 
 #: Game/Levels/Limits/L07_ReciprocalTail.lean:47
 msgid "分母为正时，可以将严格上界改写为乘法不等式。"
+msgstr ""
+
+#: Game/Levels/Derivatives/L01_ReadSlope.lean:13
+msgid "分辨 HasDerivAt 的函数、导数候选和取导点，把证书转成导函数的取值。"
 msgstr ""
 
 #: Game/Levels/Divisibility/L02_Add.lean:17
@@ -1689,6 +1805,10 @@ msgstr ""
 msgid "加上理想元素保持商类"
 msgstr ""
 
+#: Game/Levels/Derivatives/L03_AffineSlope.lean:17
+msgid "加入常数函数的导数后，化简 c+0。"
+msgstr ""
+
 #: Game/Levels/Natural/L05_Assoc.lean:5
 msgid "加法如何分组"
 msgstr ""
@@ -1711,6 +1831,18 @@ msgstr ""
 
 #: Game/Levels/Binomial/L02_OutsideRow.lean:8
 msgid "区分只有一种选法与完全没有选法，处理超过全集大小的情形。"
+msgstr ""
+
+#: Game/Levels/Integrals/L05_AddFunctions.lean:11
+msgid "区分拆区间与拆函数，确认两个函数的可积性在哪一步需要。"
+msgstr ""
+
+#: Game/Levels/Integrals/L01_ZeroLength.lean:18
+msgid "区间两端相同时，定义中的两个方向彼此抵消。"
+msgstr ""
+
+#: Game/Levels/Integrals/L01_ZeroLength.lean:24
+msgid "区间积分默认使用的实数勒贝格测度。"
 msgstr ""
 
 #: Game/Levels/GroupMaps/L01_PreserveUnit.lean:6
@@ -1841,6 +1973,10 @@ msgstr ""
 msgid "取余的一步保留 gcd"
 msgstr ""
 
+#: Game/Levels/Derivatives/L06_ChainRule.lean:20
+msgid "取值点不正确时，链式法则无法接上两个证书。"
+msgstr ""
+
 #: Game/Levels/Continuity/L01_Radius.lean:15
 msgid "取出 ⟨δ, hd, h⟩ 后，两次使用 Real.dist_eq 改写相应距离。"
 msgstr ""
@@ -1921,6 +2057,14 @@ msgstr ""
 
 #: Game/Levels/Continuity/L02_IdentityMap.lean:15
 msgid "可写 exact ⟨ε, he, fun _ hx => hx⟩。"
+msgstr ""
+
+#: Game/Levels/Derivatives/L07_PassLimit.lean:12
+msgid "可导性传递数列极限"
+msgstr ""
+
+#: Game/Levels/Derivatives/L07_PassLimit.lean:17
+msgid "可将 hf.continuousAt.tendsto 与 hu 复合。"
 msgstr ""
 
 #: Game/Levels/Counting/L06_Disjoint.lean:11
@@ -2011,8 +2155,20 @@ msgstr ""
 msgid "同一数的任意素数分解与规范表互为重排。"
 msgstr ""
 
+#: Game/Levels/Integrals/L01_ZeroLength.lean:20
+msgid "同一点之间的区间积分为零。"
+msgstr ""
+
+#: Game/Levels/Derivatives/L02_UniqueSlope.lean:12
+msgid "同一点的两个斜率"
+msgstr ""
+
 #: Game/Levels/SetMaps/L02_PreInter.lean:19
 msgid "同一点的两个条件可以逐项拉回。"
+msgstr ""
+
+#: Game/Levels/Derivatives/L02_UniqueSlope.lean:22
+msgid "同一点的点导数唯一。"
 msgstr ""
 
 #: Game/Levels/Congruences/L01_Residues.lean:6
@@ -2081,6 +2237,10 @@ msgstr ""
 
 #: Game/Levels/Relations/L07_ResidueMap.lean:6
 msgid "后继运算能否作用在余数类上"
+msgstr ""
+
+#: Game/Levels/Derivatives/L02_UniqueSlope.lean:20
+msgid "后续可以自由选择方便的求导证书，斜率相同。"
 msgstr ""
 
 #: Game/Levels/PrimeFactors/L03_DistinctPrimes.lean:19
@@ -2155,12 +2315,24 @@ msgstr ""
 msgid "固定第一个输入 a；第二个输入的变化量是 a 的倍数。"
 msgstr ""
 
+#: Game/Levels/Integrals/L08_AffineArea.lean:16
+msgid "图形的有向面积分解对应于积分的线性法则。"
+msgstr ""
+
 #: Game/Levels/Congruences/L01_Residues.lean:7
 msgid "在 Lean 中读出模数的位置，把同余记号还原成两个余数的等式。"
 msgstr ""
 
+#: Game/Levels/Derivatives/L06_ChainRule.lean:13
+msgid "在 f a 处取外函数的导数，在 a 处取内函数的导数，再组合一阶变化。"
+msgstr ""
+
 #: Game/Levels/Gcd/L03_Characterize.lean:11
 msgid "在 greatest 中把 c 选成 Nat.gcd a b。"
+msgstr ""
+
+#: Game/Levels/Integrals/L06_IntegrateIdentity.lean:14
+msgid "在 integral_pow 中令 n = 1。"
 msgstr ""
 
 #: Game/Levels/Functions/L01_Compose.lean:6
@@ -2189,6 +2361,10 @@ msgstr ""
 
 #: Game/Levels/Congruences/L06_CancelCoprime.lean:6
 msgid "在互素条件下恢复约分"
+msgstr ""
+
+#: Game/Levels/Derivatives/L03_AffineSlope.lean:20
+msgid "在任何点，线性部分的系数都是同一个 c。"
 msgstr ""
 
 #: Game/Levels/Gcd/L05_Trace.lean:7
@@ -2221,6 +2397,10 @@ msgstr ""
 
 #: Game/Levels/Congruences/L04_PolynomialSubstitution.lean:6
 msgid "在多项式里替换代表元"
+msgstr ""
+
+#: Game/Levels/Integrals/L07_FundamentalTheorem.lean:23
+msgid "在导数条件与可积性成立时，定积分等于原函数端点差。"
 msgstr ""
 
 #: Game/Levels/Finset/L05_EraseOther.lean:7
@@ -2355,6 +2535,10 @@ msgstr ""
 msgid "复用原数列的误差阈值，证明向后移动一项保持收敛。"
 msgstr ""
 
+#: Game/Levels/Derivatives/L06_ChainRule.lean:16
+msgid "外层求导的基点由内函数在 a 的取值决定。"
+msgstr ""
+
 #: Game/Levels/Finset/L06_Restore.lean:18
 msgid "外延性把集合等式化成逐元素问题；原先的成员假设保证能恢复原集合。"
 msgstr ""
@@ -2419,12 +2603,32 @@ msgstr ""
 msgid "定理可以作用于任意实数表达式。"
 msgstr ""
 
+#: Game/Levels/Integrals/L02_ReverseDirection.lean:18
+msgid "定积分记录方向，两个积分能相消而不要求 a ≤ b。"
+msgstr ""
+
+#: Game/Levels/Derivatives/L01_ReadSlope.lean:29
+msgid "实函数在一点的标准导数值。"
+msgstr ""
+
 #: Game/Levels/Continuity.lean:12
 msgid "实函数的连续性"
 msgstr ""
 
+#: Game/Levels/Integrals/L03_ConstantArea.lean:14
+msgid "实数上的标量乘法可以读成普通乘法。"
+msgstr ""
+
+#: Game/Levels/Integrals/L03_ConstantArea.lean:23
+msgid "实数对实数的标量乘法等于普通乘法。"
+msgstr ""
+
 #: Game/Levels/Continuity/L08_SquareAtZero.lean:47
 msgid "实数的绝对值非负。"
+msgstr ""
+
+#: Game/Levels/Integrals/L04_SplitInterval.lean:23
+msgid "实连续函数在有向区间上可积。"
 msgstr ""
 
 #: Game/Levels/Counting/L06_Disjoint.lean:14
@@ -2437,6 +2641,10 @@ msgstr ""
 
 #: Game/Levels/Matrices/L04_OffDiagonal.lean:19
 msgid "对 Fin 2 的求和展开为在 0 和 1 处的两项。"
+msgstr ""
+
+#: Game/Levels/Integrals/L04_SplitInterval.lean:14
+msgid "对 [a,b] 和 [b,c] 需要分别提供 IntervalIntegrable 证书。"
 msgstr ""
 
 #: Game/Levels/Continuity/L06_ComposeMaps.lean:14
@@ -2457,6 +2665,10 @@ msgstr ""
 
 #: Game/Levels/Finset/L04_EraseSelf.lean:13
 msgid "对 «{h}» 使用 mem_erase.mp。第一项会排除哪个等式？"
+msgstr ""
+
+#: Game/Levels/Derivatives/L05_SquareRule.lean:23
+msgid "对一个可导函数的自然数幂应用求导规则。"
 msgstr ""
 
 #: Game/Levels/PrimeFactors/L03_DistinctPrimes.lean:21
@@ -2503,6 +2715,10 @@ msgstr ""
 msgid "对具体整数、实数等规范化并验证数值等式或不等式。"
 msgstr ""
 
+#: Game/Levels/Derivatives/L04_ProductSlope.lean:25
+msgid "对写成逐点乘积的函数使用乘法求导法则。"
+msgstr ""
+
 #: Game/Levels/LinearMaps/L01_AddVectors.lean:18
 msgid "对可加映射，map_add f u v 将 f (u+v) 拆成两项。"
 msgstr ""
@@ -2545,6 +2761,10 @@ msgstr ""
 
 #: Game/Levels/Functions/L06_LeftInv.lean:10
 msgid "对输出等式两边都施加 g，再用左逆化简。"
+msgstr ""
+
+#: Game/Levels/Derivatives/L08_ShiftedSquare.lean:31
+msgid "对逐点取自然数次幂的函数求导。"
 msgstr ""
 
 #: Game/Levels/Continuity/L09_JumpAtZero.lean:11
@@ -2619,6 +2839,10 @@ msgstr ""
 msgid "将一个差写成另一个差的相反数。"
 msgstr ""
 
+#: Game/Levels/Derivatives/L04_ProductSlope.lean:22
+msgid "将两个导数证书组合为乘积法则。"
+msgstr ""
+
 #: Game/Levels/Bases/L06_DetermineMap.lean:8
 msgid "将两个映射在基上的一致性延伸到整个空间。"
 msgstr ""
@@ -2645,6 +2869,10 @@ msgstr ""
 
 #: Game/Levels/Invariants/L06_Nondecreasing.lean:19
 msgid "将两段自然数的上界连起来。"
+msgstr ""
+
+#: Game/Levels/Integrals/L05_AddFunctions.lean:20
+msgid "将两项可积函数的和的积分拆开。"
 msgstr ""
 
 #: Game/Levels/Limits/L05_PositiveTail.lean:25
@@ -2695,6 +2923,10 @@ msgstr ""
 msgid "将子空间中的成员关系翻译为一个具体方程。"
 msgstr ""
 
+#: Game/Levels/Derivatives/L05_SquareRule.lean:29
+msgid "将平方写成自身与自身的乘积。"
+msgstr ""
+
 #: Game/Levels/PolynomialRoots/L08_DifferenceSquares.lean:10
 msgid "将平方差在 x 处求值，分解成两个一次因子并恢复符号。"
 msgstr ""
@@ -2725,6 +2957,10 @@ msgstr ""
 
 #: Game/Levels/Divisibility/L05_Linear.lean:11
 msgid "将目标拆成左乘 m 与左乘 n 的两个整除关系。"
+msgstr ""
+
+#: Game/Levels/Derivatives/L03_AffineSlope.lean:13
+msgid "将直线拆成伸缩与平移，证明截距 d 不影响斜率。"
 msgstr ""
 
 #: Game/Levels/Matrices/L01_ReadEntry.lean:13
@@ -2912,12 +3148,36 @@ msgstr ""
 msgid "带符号的差会变号，距离保持不变。"
 msgstr ""
 
+#: Game/Levels/Derivatives/L01_ReadSlope.lean:20
+msgid "带证书的关系可以参与运算，导函数则方便写方程。"
+msgstr ""
+
+#: Game/Levels/Derivatives/L03_AffineSlope.lean:25
+msgid "常函数在任何点的导数为零。"
+msgstr ""
+
+#: Game/Levels/Integrals/L03_ConstantArea.lean:20
+msgid "常数函数的区间积分由有向长度与该常数给出。"
+msgstr ""
+
+#: Game/Levels/Integrals/L03_ConstantArea.lean:10
+msgid "常数函数的有向面积"
+msgstr ""
+
 #: Game/Levels/Limits/L02_ConstantSeq.lean:10
 msgid "常数列从第零项起收敛"
 msgstr ""
 
 #: Game/Levels/PolynomialRoots/L01_EvaluateAffine.lean:31
 msgid "常数多项式的求值仍是该常数。"
+msgstr ""
+
+#: Game/Levels/Derivatives/L08_ShiftedSquare.lean:22
+msgid "幂函数在任意点的导数。"
+msgstr ""
+
+#: Game/Levels/Integrals/L06_IntegrateIdentity.lean:10
+msgid "幂函数积分与一次函数"
 msgstr ""
 
 #: Game/Doc/Theorems.lean:9
@@ -2932,12 +3192,24 @@ msgstr ""
 msgid "平方差了多少"
 msgstr ""
 
+#: Game/Levels/Derivatives/L05_SquareRule.lean:21
+msgid "平方规则的系数 2 有两个来自乘积法则的来源。"
+msgstr ""
+
 #: Game/Levels/Continuity/L03_Translation.lean:10
 msgid "平移保持距离"
 msgstr ""
 
 #: Game/Levels/Distance/L04_Interval.lean:21
 msgid "平移保留顺序，中心只改变区间端点的位置。"
+msgstr ""
+
+#: Game/Levels/Derivatives/L08_ShiftedSquare.lean:28
+msgid "平移函数的值保留导数。"
+msgstr ""
+
+#: Game/Levels/Derivatives/L08_ShiftedSquare.lean:20
+msgid "平移改变平方的取值点，内层导数依旧是一。"
 msgstr ""
 
 #: Game/Levels/Counting/L05_Overlap.lean:16
@@ -2954,6 +3226,10 @@ msgstr ""
 
 #: Game/Levels/Distance/L08_Magnitude.lean:13
 msgid "库引理 abs_abs_sub_abs_le_abs_sub x y 正好给出第一步比较。"
+msgstr ""
+
+#: Game/Levels/Integrals/L07_FundamentalTheorem.lean:15
+msgid "应用 intervalIntegral.integral_eq_sub_of_hasDerivAt，分别填入导数与积分性。"
 msgstr ""
 
 #: Game/Levels/Modes/L01_Manual.lean:8
@@ -3008,6 +3284,10 @@ msgstr ""
 msgid "当 b ≠ a 时，成员条件 b ≠ a ∧ b ∈ s 可简化为 b ∈ s。"
 msgstr ""
 
+#: Game/Levels/Integrals/L03_ConstantArea.lean:18
+msgid "当 b 小于 a 时，代数公式仍然记录反向的积分。"
+msgstr ""
+
 #: Game/Levels/Natural/L05_Assoc.lean:10
 msgid "当 c = succ k 时，等式两边都是较小表达式再取一次后继。"
 msgstr ""
@@ -3036,6 +3316,10 @@ msgstr ""
 msgid "当每一项都是非负数时，一个趋零的上界就能把整个数列夹向零。"
 msgstr ""
 
+#: Game/Levels/Integrals/L07_FundamentalTheorem.lean:21
+msgid "微分与积分通过原函数的端点差相连接。"
+msgstr ""
+
 #: Game/Levels/Relations/L06_SameClass.lean:6
 msgid "怎样判定同一个类"
 msgstr ""
@@ -3050,6 +3334,10 @@ msgstr ""
 
 #: Game/Levels/Continuity/L02_IdentityMap.lean:10
 msgid "恒等函数沿用误差半径"
+msgstr ""
+
+#: Game/Levels/Derivatives/L08_ShiftedSquare.lean:25
+msgid "恒等函数的导数为一。"
 msgstr ""
 
 #: Game/Levels/Finset/L01_Member.lean:14
@@ -3070,6 +3358,10 @@ msgstr ""
 
 #: Game/Levels/Divisibility/L05_Linear.lean:7
 msgid "所有整数线性组合"
+msgstr ""
+
+#: Game/Levels/Integrals/L07_FundamentalTheorem.lean:14
+msgid "所需的导数只在两端点之间使用，hF 给得更强。"
 msgstr ""
 
 #: Game/Levels/Modes/L01_Manual.lean:20
@@ -3184,12 +3476,20 @@ msgstr ""
 msgid "把两个代表元的商类相等归结为差在理想中。"
 msgstr ""
 
+#: Game/Levels/Derivatives/L02_UniqueSlope.lean:16
+msgid "把两个候选值都和 deriv f a 比较。"
+msgstr ""
+
 #: Game/Levels/Distance/L06_SumError.lean:20
 msgid "把两个同向不等式逐项相加。"
 msgstr ""
 
 #: Game/Levels/Sets/L02_Intersection.lean:7
 msgid "把两个成员证明装入一个交集成员证明。"
+msgstr ""
+
+#: Game/Levels/Derivatives/L05_SquareRule.lean:32
+msgid "把两个数之和乘以第三个数展开。"
 msgstr ""
 
 #: Game/Levels/Divisibility/L02_Add.lean:8
@@ -3212,6 +3512,10 @@ msgstr ""
 msgid "把两个输出相同的问题转为一次核成员检验。"
 msgstr ""
 
+#: Game/Levels/Derivatives/L05_SquareRule.lean:26
+msgid "把两倍写成同一项的和。"
+msgstr ""
+
 #: Game/Levels/Functions/L08_Biject.lean:6
 msgid "把两种性质配对"
 msgstr ""
@@ -3230,6 +3534,14 @@ msgstr ""
 
 #: Game/Levels/Logic/L01_Identity.lean:6
 msgid "把假设交还给目标"
+msgstr ""
+
+#: Game/Levels/Derivatives.lean:13
+msgid "把函数在一点的斜率作为 Lean 能检验的证书，推导仿射、乘积、平方和复合函数的导数。"
+msgstr ""
+
+#: Game/Levels/Derivatives/L06_ChainRule.lean:25
+msgid "把函数复合展开为逐点应用的表达式。"
 msgstr ""
 
 #: Game/Levels/Congruences/L02_DiscardMultiple.lean:7
@@ -3256,6 +3568,10 @@ msgstr ""
 msgid "把包含关系移到另一侧"
 msgstr ""
 
+#: Game/Levels/Integrals/L03_ConstantArea.lean:11
+msgid "把区间长度与常数值组合起来，保留长度的符号。"
+msgstr ""
+
 #: Game/Levels/BigOps/L04_Range.lean:17
 msgid "把半开范围末尾的新项拆出来。"
 msgstr ""
@@ -3266,6 +3582,10 @@ msgstr ""
 
 #: Game/Levels/Bases/L08_ChangeCoordinates.lean:15
 msgid "把另一组基的坐标代入线性组合以计算换基。"
+msgstr ""
+
+#: Game/Levels/Derivatives/L07_PassLimit.lean:13
+msgid "把可导证书转成连续性，再复用数列极限的传递规则。"
 msgstr ""
 
 #: Game/Doc/Tactics.lean:9
@@ -3306,6 +3626,10 @@ msgstr ""
 
 #: Game/Levels/Limits/L01_Threshold.lean:11
 msgid "把实数列收敛的滤子记号翻译成一个可以使用的误差界。"
+msgstr ""
+
+#: Game/Levels/Derivatives/L01_ReadSlope.lean:12
+msgid "把导数证书读成数值等式"
 msgstr ""
 
 #: Game/Levels/Invariants/L01_Constant.lean:15
@@ -3461,6 +3785,10 @@ msgstr ""
 msgid "把逐点加法拆开求和"
 msgstr ""
 
+#: Game/Levels/Integrals/L07_FundamentalTheorem.lean:11
+msgid "把逐点导数证书和被积函数的连续性传给微积分基本定理。"
+msgstr ""
+
 #: Game/Levels/Binomial/L06_MarkedMember.lean:15
 msgid "把除法形式改写为乘法关系，就无需单独处理整除。"
 msgstr ""
@@ -3497,12 +3825,20 @@ msgstr ""
 msgid "拆开存在前提，保留见证与它的性质。"
 msgstr ""
 
+#: Game/Levels/Integrals/L04_SplitInterval.lean:10
+msgid "拆成两个相邻区间"
+msgstr ""
+
 #: Game/Levels/Congruences/L02_DiscardMultiple.lean:10
 msgid "按 Nat.ModEq 看余数，或取用 Nat.ModEq.modulus_mul_add。"
 msgstr ""
 
 #: Game/Doc/Tactics.lean:24
 msgid "按交换环运算规则整理多项式，自动证明多项式恒等式。"
+msgstr ""
+
+#: Game/Levels/Derivatives/L06_ChainRule.lean:12
+msgid "按取值点组合导数证书"
 msgstr ""
 
 #: Game/Levels/Invariants/L05_TwoSteps.lean:15
@@ -3609,6 +3945,10 @@ msgstr ""
 msgid "挑战：平方差的整数根"
 msgstr ""
 
+#: Game/Levels/Derivatives/L08_ShiftedSquare.lean:12
+msgid "挑战：平移再平方"
+msgstr ""
+
 #: Game/Levels/Bases/L08_ChangeCoordinates.lean:7
 msgid "挑战：把一组坐标翻译为另一组"
 msgstr ""
@@ -3629,6 +3969,10 @@ msgstr ""
 msgid "挑战：用任意半径内的点否定连续性"
 msgstr ""
 
+#: Game/Levels/Integrals/L09_RecoverIncrement.lean:10
+msgid "挑战：用区间积分恢复中点函数值"
+msgstr ""
+
 #: Game/Levels/Binomial/L08_RowTotal.lean:7
 msgid "挑战：用大小分层计算全部子集"
 msgstr ""
@@ -3641,12 +3985,20 @@ msgstr ""
 msgid "挑战：相邻整数的公因数"
 msgstr ""
 
+#: Game/Levels/Derivatives/L09_CriticalPoint.lean:12
+msgid "挑战：确定二次函数的临界点"
+msgstr ""
+
 #: Game/Levels/Relations/L08_NotIdentity.lean:6
 msgid "挑战：类相同就相等吗"
 msgstr ""
 
 #: Game/Levels/Congruences/L09_CanonicalResidue.lean:6
 msgid "挑战：规定区间里的唯一解"
+msgstr ""
+
+#: Game/Levels/Integrals/L08_AffineArea.lean:10
+msgid "挑战：计算整条仿射函数的积分"
 msgstr ""
 
 #: Game/Levels/PrimeFactors/L09_BeyondBound.lean:7
@@ -3809,6 +4161,14 @@ msgstr ""
 msgid "最大公约数首先是公因数"
 msgstr ""
 
+#: Game/Levels/Derivatives/L07_PassLimit.lean:20
+msgid "有一阶近似的函数不会破坏该点的数列极限。"
+msgstr ""
+
+#: Game/Levels/Integrals.lean:12
+msgid "有向区间积分与原函数"
+msgstr ""
+
 #: Game/Levels/Limits/L03_EventuallyFixed.lean:10
 msgid "有限个例外不影响极限"
 msgstr ""
@@ -3875,6 +4235,10 @@ msgstr ""
 
 #: Game/Levels/Finset/L02_Insert.lean:14
 msgid "构造成员关系时使用等价式的 .mpr 方向。"
+msgstr ""
+
+#: Game/Levels/Derivatives/L09_CriticalPoint.lean:13
+msgid "构造整个二次函数的导数证书，再判断斜率何时为零。"
 msgstr ""
 
 #: Game/Levels/PrimeFactors/L01_PrimeDivisors.lean:7
@@ -4129,8 +4493,20 @@ msgstr ""
 msgid "沿函数拉回关系"
 msgstr ""
 
+#: Game/Levels/Integrals/L02_ReverseDirection.lean:11
+msgid "沿同一段区间往返，算出总积累量。"
+msgstr ""
+
 #: Game/Levels/Limits/L07_ReciprocalTail.lean:34
 msgid "沿标准数值类型转换，把已知不等式用于转换后的目标。"
+msgstr ""
+
+#: Game/Levels/Derivatives/L06_ChainRule.lean:22
+msgid "沿正确的内外函数和取值点应用链式法则。"
+msgstr ""
+
+#: Game/Levels/Integrals/L04_SplitInterval.lean:20
+msgid "沿相邻区间的积分相加得到全段积分。"
 msgstr ""
 
 #: Game/Levels/GroupMaps/L07_CompositeKernel.lean:7
@@ -4177,6 +4553,10 @@ msgstr ""
 msgid "满射：每个输出值都有原像。"
 msgstr ""
 
+#: Game/Levels/Derivatives/L07_PassLimit.lean:22
+msgid "点可导蕴含在该点连续。"
+msgstr ""
+
 #: Game/Levels/Distance/L01_PositiveError.lean:9
 msgid "点在中心右侧。先确定差的符号，再去掉绝对值。"
 msgstr ""
@@ -4203,6 +4583,10 @@ msgstr ""
 
 #: Game/Levels/LinearMaps/L08_Projection.lean:9
 msgid "独立求出把两个坐标相加的线性映射的核，给出平面中的直线方程。"
+msgstr ""
+
+#: Game/Levels/Integrals/L05_AddFunctions.lean:18
+msgid "现在可以把较复杂的函数拆成若干已知积分。"
 msgstr ""
 
 #: Game/Levels/Continuity/L06_ComposeMaps.lean:19
@@ -4241,6 +4625,10 @@ msgstr ""
 msgid "用 Eq.symm (Nat.choose_symm hk) 交换等式方向。"
 msgstr ""
 
+#: Game/Levels/Derivatives/L02_UniqueSlope.lean:17
+msgid "用 Eq.trans 将第一个证书的等式反向连接到第二个。"
+msgstr ""
+
 #: Game/Levels/Relations/L02_CommonEnd.lean:11
 msgid "用 Equivalence.symm 将 hzy 转向，再将 hxy 与它连接。"
 msgstr ""
@@ -4253,7 +4641,7 @@ msgstr ""
 msgid "用 Ideal.Quotient.eq_zero_iff_mem.mpr ht 计算 t 的像。"
 msgstr ""
 
-#: Game.lean:35
+#: Game.lean:37
 msgid "用 Lean 学会拆解本科数学证明"
 msgstr ""
 
@@ -4301,6 +4689,10 @@ msgstr ""
 msgid "用 eval_mul。"
 msgstr ""
 
+#: Game/Levels/Derivatives/L01_ReadSlope.lean:17
+msgid "用 exact hf.deriv。"
+msgstr ""
+
 #: Game/Levels/Finset/L06_Restore.lean:10
 msgid "用 ext 把集合相等变成成员等价。单独考虑 b 就是 a 的情况。"
 msgstr ""
@@ -4325,12 +4717,32 @@ msgstr ""
 msgid "用 hN (n + 1) 取得界，omega 可以补出下标关系。"
 msgstr ""
 
+#: Game/Levels/Derivatives/L03_AffineSlope.lean:16
+msgid "用 hasDerivAt_const_mul 处理 c*x，再加入常数项。"
+msgstr ""
+
+#: Game/Levels/Derivatives/L04_ProductSlope.lean:16
+msgid "用 hf.mul hg，留意 f a 与 g a 都在同一点取值。"
+msgstr ""
+
 #: Game/Levels/Functions/L03_InjComp.lean:11
 msgid "用 hg h 消去 g，随后使用 hf。"
 msgstr ""
 
 #: Game/Levels/PrimeFactors/L02_ProductChoice.lean:12
 msgid "用 hp.dvd_mul.mp h 得到析取，再应用 resolve_left。"
+msgstr ""
+
+#: Game/Levels/Integrals/L05_AddFunctions.lean:15
+msgid "用 intervalIntegral.integral_add hf hg。"
+msgstr ""
+
+#: Game/Levels/Integrals/L01_ZeroLength.lean:15
+msgid "用 intervalIntegral.integral_same。"
+msgstr ""
+
+#: Game/Levels/Integrals/L02_ReverseDirection.lean:15
+msgid "用 intervalIntegral.integral_symm a b 改写从 b 到 a 的积分。"
 msgstr ""
 
 #: Game/Levels/Matrices/L07_MatrixLinear.lean:15
@@ -4522,6 +4934,10 @@ msgstr ""
 msgid "由函数值划分类别"
 msgstr ""
 
+#: Game/Levels/Integrals/L07_FundamentalTheorem.lean:10
+msgid "由原函数计算定积分"
+msgstr ""
+
 #: Game/Levels/Binomial/L04_ComplementSize.lean:8
 msgid "由取补集的双射解释同一行中关于中心对称的两个系数。"
 msgstr ""
@@ -4548,6 +4964,10 @@ msgstr ""
 
 #: Game/Levels/Divisibility/L07_Sign.lean:7
 msgid "相反数带来的反例"
+msgstr ""
+
+#: Game/Levels/Integrals/L09_RecoverIncrement.lean:11
+msgid "相邻两段积累了相同的量，独立把积分条件转成三个原函数值之间的等式。"
 msgstr ""
 
 #: Game/Levels/Divisibility/L08_Consecutive.lean:15
@@ -4580,6 +5000,22 @@ msgstr ""
 
 #: Game/Levels/Counting/L01_InsertFresh.lean:7
 msgid "确认新增元素以前不在集合中，再计算插入后的大小。"
+msgstr ""
+
+#: Game/Levels/Integrals/L06_IntegrateIdentity.lean:20
+msgid "积分一次函数得到平方端点差的一半。"
+msgstr ""
+
+#: Game/Levels/Integrals/L05_AddFunctions.lean:10
+msgid "积分对被积函数可加"
+msgstr ""
+
+#: Game/Levels/Integrals/L09_RecoverIncrement.lean:18
+msgid "积分条件给出的是函数值的中点关系，不要求输入 b 是区间的几何中点。"
+msgstr ""
+
+#: Game/Levels/Integrals/L05_AddFunctions.lean:14
+msgid "积分的线性法则需要分别检查 hf 与 hg。"
 msgstr ""
 
 #: Game/Levels/PrimeFactors/L06_Multiplicity.lean:28
@@ -4699,6 +5135,10 @@ msgstr ""
 msgid "组合多项式等式、不等式与非负事实。把关键事实放在方括号内，例如 §0。"
 msgstr ""
 
+#: Game/Levels/Derivatives/L08_ShiftedSquare.lean:13
+msgid "组合平移、平方与导数取值，在符号点 a 计算斜率。"
+msgstr ""
+
 #: Game/Levels/Binomial/L05_CountSubsets.lean:15
 msgid "组合数在这里计算一个可以枚举的集合。"
 msgstr ""
@@ -4726,6 +5166,10 @@ msgstr ""
 #. §0: `have h := sq_nonneg x`
 #: Game/Doc/Tactics.lean:36
 msgid "给中间结论命名，例如 §0，随后可以引用 h。"
+msgstr ""
+
+#: Game/Levels/Derivatives/L04_ProductSlope.lean:13
+msgid "给乘积的导数配对，读出每一项里哪一个因子被求导。"
 msgstr ""
 
 #: Game/Levels/SetMaps/L04_Image.lean:6
@@ -4964,6 +5408,10 @@ msgstr ""
 msgid "被删除的元素"
 msgstr ""
 
+#: Game/Levels/Integrals/L06_IntegrateIdentity.lean:18
+msgid "被积函数是一次幂，原函数出现的是二次幂与系数二分之一。"
+msgstr ""
+
 #: Game/Levels/Relations/L05_Pullback.lean:10
 msgid "要在 α 上比较 x 和 y，实际检验的是 β 上的 f x 与 f y。"
 msgstr ""
@@ -4986,6 +5434,10 @@ msgstr ""
 
 #: Game/Levels/LinearMaps/L04_ReadKernel.lean:12
 msgid "观察目标两边分别位于输入空间还是输出空间。"
+msgstr ""
+
+#: Game/Levels/Derivatives/L02_UniqueSlope.lean:13
+msgid "解释两个正确的一阶近似为何在同一点给出相同斜率。"
 msgstr ""
 
 #: Game/Levels/Distance/L05_SwapEnds.lean:9
@@ -5014,6 +5466,10 @@ msgstr ""
 
 #: Game/Levels/Matrices/L02_SumEntry.lean:10
 msgid "让两个矩阵在同一对下标处相加，读出矩阵加法的含义。"
+msgstr ""
+
+#: Game/Levels/Derivatives/L05_SquareRule.lean:13
+msgid "让乘积法则的两个因子相同，化简斜率中的两个重复贡献。"
 msgstr ""
 
 #: Game/Levels/Binomial/L05_CountSubsets.lean:8
@@ -5133,6 +5589,10 @@ msgstr ""
 msgid "读出线性因子的根"
 msgstr ""
 
+#: Game/Levels/Derivatives/L01_ReadSlope.lean:16
+msgid "读取 hf.deriv 即可得到标准导函数在 a 处的值。"
+msgstr ""
+
 #: Game/Levels/Bases/L01_UnitCoordinate.lean:7
 msgid "读取第 i 个基向量的第 j 个坐标"
 msgstr ""
@@ -5199,6 +5659,14 @@ msgstr ""
 
 #: Game/Levels/Distance/L03_TwoBounds.lean:16
 msgid "这一步同时给出了上误差和下误差的控制。"
+msgstr ""
+
+#: Game/Levels/Integrals/L01_ZeroLength.lean:14
+msgid "这一结论对任意实函数都成立。"
+msgstr ""
+
+#: Game/Levels/Derivatives/L09_CriticalPoint.lean:21
+msgid "这个临界点来自一阶必要条件。确定极值还需要额外论证。"
 msgstr ""
 
 #: Game/Levels/Gcd/L03_Characterize.lean:14
@@ -5345,12 +5813,20 @@ msgstr ""
 msgid "逐坐标相加"
 msgstr ""
 
-#: Game.lean:36
+#: Game.lean:38
 msgid "逐步练习逻辑、实数不等式和有限集合。每一步都会得到 Lean 的真实反馈。"
 msgstr ""
 
 #: Game/Levels/BigOps/L05_TwoSums.lean:15
 msgid "逐点加法的有限和等于两个有限和之和。"
+msgstr ""
+
+#: Game/Levels/Derivatives/L09_CriticalPoint.lean:23
+msgid "逐点相减的两个函数可以逐项求导。"
+msgstr ""
+
+#: Game/Levels/Derivatives/L03_AffineSlope.lean:28
+msgid "逐点相加的两个函数可以逐项求导。"
 msgstr ""
 
 #: Game/Levels/Congruences/L07_Compatibility.lean:20
@@ -5375,6 +5851,10 @@ msgstr ""
 
 #: Game/Levels/Logic.lean:9
 msgid "逻辑之森"
+msgstr ""
+
+#: Game/Levels/Integrals/L01_ZeroLength.lean:10
+msgid "重合端点没有净面积"
 msgstr ""
 
 #: Game/Levels/Quantifiers.lean:10
@@ -5449,7 +5929,7 @@ msgstr ""
 msgid "面对新问题，可以先拆出数学事实，再决定将哪些机械步骤交给自动化。"
 msgstr ""
 
-#: Game.lean:32
+#: Game.lean:34
 msgid "题目与提示为本项目原创。项目基于 GameSkeleton 与 lean4game。源码与开发记录见 [GitHub](https://github.com/Anchen0823/lean-odyssey)。"
 msgstr ""
 

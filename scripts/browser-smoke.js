@@ -243,6 +243,23 @@ async (page) => {
         ],
         result: "Constructed a ring homomorphism between quotient rings from ideal inclusion",
       },
+      {
+        world: "derivatives", level: 6,
+        tactics: [
+          "have combined := hg.comp a hf",
+          "simpa only [Function.comp_def] using combined",
+        ],
+        result: "Composed the outer derivative at the value of the inner function",
+      },
+      {
+        world: "integrals", level: 9,
+        tactics: [
+          "have left := intervalIntegral.integral_eq_sub_of_hasDerivAt (a := a) (b := b) (fun x _ => hF x) (hf.intervalIntegrable _ _)",
+          "have right := intervalIntegral.integral_eq_sub_of_hasDerivAt (a := b) (b := c) (fun x _ => hF x) (hf.intervalIntegrable _ _)",
+          "linarith",
+        ],
+        result: "Recovered the midpoint relation on primitive values from equal integrals",
+      },
     ];
     for (const example of examples) {
       await open(example.world, example.level);
