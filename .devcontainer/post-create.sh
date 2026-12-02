@@ -4,6 +4,10 @@ cd "$(dirname "${BASH_SOURCE[0]}")/.."
 
 # Fetch just the transitive closure of the modules used in this course.
 modules=(
+  Mathlib.Algebra.Order.BigOperators.Group.Finset
+  Mathlib.Algebra.BigOperators.Ring.Finset
+  Mathlib.Data.Fintype.BigOperators
+  Mathlib.Algebra.BigOperators.Fin
   Mathlib.Basic.Real.Basic
   Mathlib.Data.Finset.Basic
   Mathlib.Data.Finset.Card

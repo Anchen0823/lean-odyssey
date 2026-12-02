@@ -260,6 +260,26 @@ async (page) => {
         ],
         result: "Recovered the midpoint relation on primitive values from equal integrals",
       },
+      {
+        world: "finiteevents", level: 9,
+        tactics: [
+          "have u : P.mass (s ∪ t) ≤ ∑ x, P.weight x := Finset.sum_le_sum_of_subset_of_nonneg (Finset.subset_univ _) (fun i _ _ => P.nonneg i)",
+          "rw [P.total] at u",
+          "have count : P.mass (s ∪ t) + P.mass (s ∩ t) = P.mass s + P.mass t := Finset.sum_union_inter",
+          "linarith",
+        ],
+        result: "Bounded overlap from two marginal probabilities",
+      },
+      {
+        world: "expectation", level: 9,
+        tactics: [
+          "have inside := Finset.sum_le_sum (s := s) (fun i hi => mul_le_mul_of_nonneg_left (hs i hi) (P.nonneg i))",
+          "have outside : (∑ i ∈ s, P.weight i * X i) ≤ P.mean X := Finset.sum_le_sum_of_subset_of_nonneg (Finset.subset_univ _) (fun i _ _ => mul_nonneg (P.nonneg i) (hX i))",
+          "rw [mul_comm, FiniteLaw.mass, Finset.sum_mul]",
+          "exact le_trans inside outside",
+        ],
+        result: "Derived the Markov bound by comparing the event sum with the total mean",
+      },
     ];
     for (const example of examples) {
       await open(example.world, example.level);
