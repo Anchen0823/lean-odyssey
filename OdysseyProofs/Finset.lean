@@ -7,7 +7,7 @@ theorem member (s : Finset ℕ) (a : ℕ) (ha : a ∈ s) : a ∈ s := by
   assumption
 
 /-- 插入后怎样成为成员 -/
-theorem insert (s : Finset ℕ) (a b : ℕ) (hb : b ∈ s) : b ∈ insert a s := by
+theorem afterInsert (s : Finset ℕ) (a b : ℕ) (hb : b ∈ s) : b ∈ insert a s := by
   simp [hb]
 
 /-- 拆开删除后的成员条件 -/

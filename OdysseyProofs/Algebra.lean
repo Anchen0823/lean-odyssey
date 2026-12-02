@@ -1,4 +1,4 @@
-import Mathlib.Data.Real.Basic
+import Mathlib.Basic.Real.Basic
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Ring
 import Mathlib.Tactic.Positivity
@@ -23,7 +23,7 @@ theorem fixedSum (x y : ℝ) (hs : x + y = 1) : (1 : ℝ) / 2 ≤ x ^ 2 + y ^ 2 
 
 /-- 什么时候刚好相等 -/
 theorem equality (x y : ℝ) : (x - y) ^ 2 = 0 ↔ x = y := by
-  simp
+  simp [sq_eq_zero_iff, sub_eq_zero]
 
 /-- 变化题：偏离中点的代价 -/
 theorem distance (x m : ℝ) : 2 * x * m - m ^ 2 ≤ x ^ 2 := by
