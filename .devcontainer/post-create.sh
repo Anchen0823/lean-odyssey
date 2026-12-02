@@ -9,6 +9,9 @@ modules=(
   Mathlib.Data.Finset.Card
   Mathlib.Data.Nat.GCD.Basic
   Mathlib.Data.Nat.ModEq
+  Mathlib.Data.Nat.Choose.Sum
+  Mathlib.Data.Finset.Powerset
+  Mathlib.Tactic.NormNum
   Mathlib.LinearAlgebra.Matrix.Notation
   Mathlib.LinearAlgebra.Matrix.ToLin
   Mathlib.Tactic.FinCases

@@ -19,6 +19,8 @@ import OdysseyProofs.Limits
 import OdysseyProofs.GroupMaps
 import OdysseyProofs.Congruences
 import OdysseyProofs.Matrices
+import OdysseyProofs.Binomial
+import OdysseyProofs.Continuity
 import OdysseyProofs.Compare
 
 -- Reject direct and indirect imports of game solutions in the independent proof library.

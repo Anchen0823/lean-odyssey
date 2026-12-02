@@ -182,10 +182,33 @@ async (page) => {
         tactics: ["change (A * B) *ᵥ v = A *ᵥ (B *ᵥ v)", "exact Eq.symm (Matrix.mulVec_mulVec v A B)"],
         result: "Verified the order of composition for matrix linear maps",
       },
+      {
+        world: "binomial", level: 9,
+        tactics: [
+          "simp only [Finset.card_powersetCard, Finset.card_insert_of_notMem hx]",
+          "exact Nat.choose_succ_succ' s.card k",
+        ],
+        result: "Counted a fixed-size subset layer before and after inserting a fresh element",
+      },
+      {
+        world: "continuity", level: 6,
+        tactics: [
+          "apply Metric.continuousAt_iff.mpr",
+          "intro ε he",
+          "obtain ⟨budget, hb, outer⟩ := Metric.continuousAt_iff.mp hg ε he",
+          "obtain ⟨δ, hd, inner⟩ := Metric.continuousAt_iff.mp hf budget hb",
+          "exact ⟨δ, hd, fun _ hx => outer (inner hx)⟩",
+        ],
+        hintAfter: { step: 3, text: /现在外层要求输入距离小于.*budget/ },
+        result: "Chose nested radii for function composition and matched the hint to the student's name",
+      },
     ];
     for (const example of examples) {
       await open(example.world, example.level);
-      for (const tactic of example.tactics) await submit(tactic);
+      for (const [index, tactic] of example.tactics.entries()) {
+        await submit(tactic);
+        if (example.hintAfter?.step === index + 1) await student.getByText(example.hintAfter.text).first().waitFor();
+      }
       await completed.waitFor({ timeout: 120000 });
       results.push(example.result);
     }
