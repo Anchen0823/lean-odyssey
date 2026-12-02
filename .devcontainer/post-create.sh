@@ -31,6 +31,9 @@ modules=(
   Mathlib.Algebra.CharP.Frobenius
   Mathlib.Algebra.CharP.Reduced
   Mathlib.Data.ZMod.Basic
+  Mathlib.Data.Option.Basic
+  Mathlib.LinearAlgebra.Projection
+  Mathlib.Tactic.Abel
   Mathlib.Basic.Real.Basic
   Mathlib.Data.Finset.Basic
   Mathlib.Data.Finset.Card

@@ -594,6 +594,52 @@ async (page) => {
         ],
         result: "Determined the characteristic of a field from two vanishing integers",
       },
+      {
+        world: "strategygames", level: 9,
+        tactics: [
+          "by_cases winner : ∃ a, ∀ b, pay a b=true",
+          "exact Or.inl winner",
+          "right",
+          "apply OdysseyGame.pack pay",
+          "intro a",
+          "apply OdysseyGame.escape (pay a)",
+          "exact fun h => winner ⟨a,h⟩",
+        ],
+        result: "Certified a winning move or a counterstrategy for an arbitrary Boolean game",
+      },
+      {
+        world: "partialmaps", level: 9,
+        tactics: [
+          "constructor",
+          "exact fun a b => ⟨back a b,round a b⟩",
+          "intro x y b hx hy",
+          "exact OdysseyPartial.unique dec b x y (back x b hx) (back y b hy)",
+        ],
+        result: "Recovered both directions of a partial encoder and the uniqueness of each decoded input",
+      },
+      {
+        world: "certifieddivision", level: 9,
+        tactics: [
+          "have a := OdysseyDiv.rebuild d hd n",
+          "have bound := OdysseyDiv.bound d hd n",
+          "have q := OdysseyDiv.read n d _ _ hd a bound",
+          "have standard := Nat.div_add_mod n d",
+          "rw [q] at standard",
+          "exact Prod.ext q.symm (Nat.add_left_cancel (a.symm.trans standard.symm))",
+        ],
+        result: "Identified the two outputs of a terminating subtraction algorithm with quotient and remainder",
+      },
+      {
+        world: "linearprojections", level: 9,
+        tactics: [
+          "ext v",
+          "have visible : p v∈LinearMap.range q := image ▸ ⟨v,rfl⟩",
+          "have inKernel : v-p v∈LinearMap.ker q := kernel ▸ OdysseyProj.hidden p idem v",
+          "symm",
+          "exact OdysseyProj.visible q idemQ v (p v) (v-p v) visible inKernel (by abel)",
+        ],
+        result: "Recovered the complete linear projector from its image and kernel",
+      },
     ];
     for (const example of examples) {
       await open(example.world, example.level);

@@ -39,6 +39,9 @@ jobs:
         id: bundle
         if: ${{ github.event_name == 'workflow_dispatch' && inputs.package }}
         run: |
+          if [[ "$GITHUB_REF_TYPE" == tag ]]; then
+            python3 scripts/freeze_course.py "${GITHUB_REF_NAME#v}" --check
+          fi
           bash scripts/package-import.sh "$RUNNER_TEMP/game.zip"
           echo "sha256=$(sha256sum "$RUNNER_TEMP/game.zip" | cut -d ' ' -f 1)" >> "$GITHUB_OUTPUT"
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
@@ -109,4 +112,4 @@ jobs:
           test "$GITHUB_REF_NAME" = "v$version"
           gh release create "$GITHUB_REF_NAME" game.zip SHA256SUMS --verify-tag --repo "$GITHUB_REPOSITORY" \
             --title "Lean Odyssey $version" \
-            --notes "中文 Lean 证明课程。game.zip 是已在独立 Linux 运行器中复验的 GameServer 导入包，SHA256SUMS 用于校验下载。开发容器启动、课程覆盖与教学评估见同一标签的 README。"
+            --notes "中文 Lean 证明课程。game.zip 是已在独立 Linux 运行器中复验的 GameServer 导入包，SHA256SUMS 用于校验下载。开发容器启动、课程覆盖与教学评估见同一标签的 README。构建及独立复验 https://github.com/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"

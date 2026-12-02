@@ -20,6 +20,13 @@ async (page) => {
     await review.getByRole("link", { name: /把假设交还给目标/ }).waitFor();
     await review.locator("#version summary").click();
     await review.locator("#release-info").getByText(/0\.4\.0（250 关）/).waitFor();
+    const version = await review.evaluate(async () => {
+      const catalog = await fetch("/odyssey-review/course.json");
+      if (!catalog.ok) throw new Error("Could not read the installed curriculum");
+      return (await catalog.json()).version;
+    });
+    await review.locator("#release-info").getByText("当前课程 " + version.courseVersion, { exact: false }).waitFor();
+    await review.locator("#release-info").getByText(/1\.0\.0（520 关）/).waitFor();
     await review.close();
   }
 

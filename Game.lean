@@ -55,15 +55,19 @@ import Game.Levels.Couplings
 import Game.Levels.PathOptimization
 import Game.Levels.IntervalFeasibility
 import Game.Levels.RingCharacteristic
+import Game.Levels.StrategyGames
+import Game.Levels.PartialMaps
+import Game.Levels.CertifiedDivision
+import Game.Levels.LinearProjections
 
 Title "Lean Odyssey · 本科数学证明之旅"
-Introduction "从逻辑之森开始。在每关输入一行证明，执行后读出新的目标。完成逻辑基础后，选择自然数、实数不等式或有限集合，再沿着地图进入谓词集合、函数与有限求和。打开[个性化复习](/odyssey-review/index.html#practice)按本机记录选择下一次练习。用[课程复习](/odyssey-review/index.html)查找正在练习或看过提示的关卡；打开[技能树](/odyssey-review/index.html#skills)查看每道题的先修和后续应用。"
-Conclusion "你已经用 Lean 构造了逻辑证明、建立了平方不等式，也用成员关系证明了集合等式。回到一道变化题，试试另一条证明路线。"
+Introduction "从逻辑之森开始。在每关输入一行证明，执行后读出新的目标。完成逻辑基础后，选择自然数、实数不等式或有限集合，再沿地图进入函数、数论与组合。后续路线可以证明几何级数的误差界、判断投影能恢复哪些信息，或验证路径最优化程序。打开[个性化复习](/odyssey-review/index.html#practice)按本机记录选择下一次练习。用[课程复习](/odyssey-review/index.html)查找正在练习或看过提示的关卡；打开[技能树](/odyssey-review/index.html#skills)查看每道题的先修和后续应用。"
+Conclusion "回到你熟悉的一条路线，选一道无提示挑战，试着说明哪个假设让结论成立。例如，去掉多项式的次数上界后，原来的采样还足以确定它吗？"
 Info "题目与提示为本项目原创。项目基于 GameSkeleton 与 lean4game。源码与开发记录见 [GitHub](https://github.com/Anchen0823/lean-odyssey)。"
 Languages "zh"
 Settings (printGoalText := true) (unbundleHyps := true)
 CaptionShort "用 Lean 学会拆解本科数学证明"
-CaptionLong "逐步练习逻辑、实数不等式和有限集合。每一步都会得到 Lean 的真实反馈。"
+CaptionLong "十二个数学方向，从逻辑推理、归纳与集合到线性代数、分析、概率和算法验证。逐步提交证明，读出 Lean 给出的新目标。"
 CoverImage "images/cover.png"
 Dependency Logic → Algebra
 Dependency Logic → Finset
@@ -139,6 +143,12 @@ Dependency Invariants → PathOptimization
 Dependency Distance → IntervalFeasibility
 Dependency QuotientRings → RingCharacteristic
 Dependency PrimeFactors → RingCharacteristic
+Dependency FormulaSemantics → StrategyGames
+Dependency Quantifiers → StrategyGames
+Dependency Retractions → PartialMaps
+Dependency BinaryCoding → CertifiedDivision
+Dependency RankNullity → LinearProjections
+Dependency Retractions → LinearProjections
 Dependency Algebra → Distance
 Dependency Natural → Invariants
 Dependency Natural → BigOps
