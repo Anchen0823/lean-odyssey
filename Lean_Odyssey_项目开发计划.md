@@ -6,7 +6,7 @@
 >
 > 核心技术：Lean 4、Mathlib、lean4game、TypeScript/React（按需扩展）。
 >
-> 技术基线固定为 GameSkeleton 提交 `b4a0a675`。原样模板已在浏览器中通关，阶段 0–2 已完成。阶段 3 的首批九个世界、60 关及复习页已公开；当前批次与验证证据见[任务看板](docs/BOARD.md)和[开发记录](docs/STATUS.md)。
+> 技术基线固定为 GameSkeleton 提交 `b4a0a675`。原样模板已在浏览器中通关，阶段 0–2 已完成。阶段 3 已公开十个世界、68 关及复习页；当前批次与验证证据见[任务看板](docs/BOARD.md)和[开发记录](docs/STATUS.md)。
 
 ## 1. 项目定位
 
@@ -217,19 +217,15 @@ S05 的变化题要求在 `b ≠ a` 的条件下证明 `b ∈ s.erase a ↔ b �
 
 按模板的导入约定，跨世界复用已完成课程时导入整个世界。两个世界都需要的普通数学定义提取到共享模块，避免交叉导入对方的单个关卡。新增关卡后执行 `lake build` 并刷新浏览器。
 
-首批由作者直接维护 Lean 源码。课程清单只记录 Lean 文件没有表达的教学信息，并把稳定的课程 ID 对应到世界和关号。例如：
+作者维护 Lean 题面、主解和提示。[课程清单](curriculum/levels.tsv)将每个稳定 ID 映射到真实关卡、独立证明及建议先修。以删除自身一关为例：
 
-```yaml
-id: finset.erase.self
-world: Finset
-level: 4
-module: Game.Levels.Finset.L04_EraseSelf
-learning_objectives: [从否定目标推出矛盾, 从成员假设提取不等条件]
-prerequisites: [finset.erase.membership]
-review_status: draft
-```
+| 稳定 ID | 世界与关号 | 模块 | 独立证明名 | 先修 ID | 模式 |
+| --- | --- | --- | --- | --- | --- |
+| finset.erase.self | Finset 4 | L04_EraseSelf | eraseSelf | finset.erase.membership | 教学 |
 
-题面、主解和提示以关卡文件为准。Phase 2 的脚本读取清单，检查 ID 唯一、模块存在、编号与导入一致、前置可达。已发布关卡调整顺序时，用旧进度回归测试记录实际影响。 `sofi.sh` 可协助批量重排文件、编号与导入，使用后检查差异。
+该行还保存学习目标。只有同题的不同模式填写 variant_of，验证脚本会检查它与原题的命题类型。保留已发布关卡的世界标识和编号，以便上游存档能找回原题。
+
+运行 `python scripts/sync_course.py` 从清单更新世界、游戏总入口和独立证明的导入。CI 用 `--check` 检查偏差，再构建并运行 `python scripts/check_course.py`，核对编译后的题面、编号、先修图、模式、独立证明类型及公理依赖。
 
 ### 6.2 Agent 生产流程
 
@@ -255,7 +251,7 @@ flowchart TD
 ### 7.1 数学验证
 
 - 固定 Lean/Mathlib/lean4game 兼容版本，记录 `lean-toolchain` 和依赖锁定文件。
-- `lake build` 检查每关 `Statement` 内的主解及游戏汇总。另在 `Test/` 为每道正式题验证同签名的纯 Lean 证明，通过 `lake test` 运行；签名须核对，测试禁止引用本关已证明的答案定理。浏览器另测学生实际输入的完成判断。
+- `lake build` 检查每关 `Statement` 内的主解及游戏汇总。另在 `OdysseyProofs/` 为每道正式题验证同签名的纯 Lean 证明，通过 `lake test` 运行；签名须核对，测试禁止引用本关已证明的答案定理。浏览器另测学生实际输入的完成判断。
 - 锁定关卡原声明及允许上下文；拒绝通过更改题目、增加任意假设或自定义公理获得通关。
 - 对独立参考定理及最终证明审计公理依赖，拒绝 `sorryAx` 和未经批准的公理；区分上游可信教学脚手架与最终答案。
 - 如 lean4game 上游采用专门的关卡占位机制，应在可信范围内处理占位；不要因正常教学骨架的占位误判，也不能接受最终证明中的未完成目标。
@@ -291,7 +287,7 @@ flowchart TD
 
 ### 8.1 课程仓库布局
 
-下列路径以现有工作区为根。先以模板的 HelloWorld 验证环境，再替换为三个中文世界。
+下列路径以仓库根目录为起点。课程文件以首发三个世界为例，完整的世界与关卡清单见 curriculum/levels.tsv。
 
 ```text
 Game.lean                             # 导入世界，设置游戏信息，执行 MakeGame
@@ -305,7 +301,10 @@ Game/
     Algebra.lean                      # 对应 A01–A06
     Finset.lean                       # 对应 S01–S06
     Finset/L04_EraseSelf.lean
-Test/                                 # 项目增设独立证明回归，可用模板 test_driver
+OdysseyProofs/                        # 独立证明与 Lean 类型、公理审计
+curriculum/levels.tsv                 # 稳定 ID、先修与模式
+review/                               # 同源复习页面
+scripts/                              # 清单同步、安装与浏览器验证
 images/                               # 封面、世界图片及授权说明
 .i18n/config.json
 .devcontainer/                        # 模板本地运行环境
@@ -315,7 +314,7 @@ lakefile.lean
 lake-manifest.json                    # 首次解析后由本项目提交
 ```
 
-游戏共享入口及导入约定见 [Game/Metadata.lean](https://github.com/hhu-adam/GameSkeleton/blob/b4a0a67581d2e7f83d96c86d6a8fac130546479f/Game/Metadata.lean)。首个世界和关卡分别参照 [世界汇总示例](https://github.com/hhu-adam/GameSkeleton/blob/b4a0a67581d2e7f83d96c86d6a8fac130546479f/Game/Levels/HelloWorld.lean) 和 [带提示、分支及工具解锁的关卡](https://github.com/hhu-adam/GameSkeleton/blob/b4a0a67581d2e7f83d96c86d6a8fac130546479f/Game/Levels/HelloWorld/L01_HelloWorld.lean)。独立证明回归随首批课程增加，课程检查脚本在 Phase 2 引入。
+游戏共享入口及导入约定见 [Game/Metadata.lean](https://github.com/hhu-adam/GameSkeleton/blob/b4a0a67581d2e7f83d96c86d6a8fac130546479f/Game/Metadata.lean)。首个世界和关卡分别参照 [世界汇总示例](https://github.com/hhu-adam/GameSkeleton/blob/b4a0a67581d2e7f83d96c86d6a8fac130546479f/Game/Levels/HelloWorld.lean) 和 [带提示、分支及工具解锁的关卡](https://github.com/hhu-adam/GameSkeleton/blob/b4a0a67581d2e7f83d96c86d6a8fac130546479f/Game/Levels/HelloWorld/L01_HelloWorld.lean)。首发独立证明和阶段 2 的清单检查都已接入公开 CI。
 
 ## 9. 开发路线与阶段验收
 
@@ -337,12 +336,12 @@ lake-manifest.json                    # 首次解析后由本项目提交
 
 ### Phase 1 — v0.1 可玩游戏（首轮最高优先）
 
-- [ ] 按 L01 → A01 → S01 的顺序先打通三个世界的代表关，再分别补齐另外五关。A01 检查实数与 `sq_nonneg` 的导入和词条，S01 检查 `Finset ℕ` 的类型与成员符号。
-- [ ] 按第 5 节组织 18 关，v0.1 最低验收仍为 15 关，三个世界均需可玩。少交的关卡逐项记入待办。
-- [ ] 每关具备中文解释、前置技能、分级提示和独立参考证明。
-- [ ] 支持真实编辑器、proof state、错误提示、完成判断和基础进度机制。
-- [ ] 为 `intro`、`rw`、`constructor`、`use`、`have` 等编写初步词典。
-- [ ] 完成至少一次真实浏览器端到端通关验证（每个模块至少覆盖代表关卡，另测试跨关卡导航）。
+- [x] 三个世界的代表关均可通关，每个世界已补齐六关。A01 检查实数与 `sq_nonneg` 的导入和词条，S01 检查 `Finset ℕ` 的类型与成员符号。
+- [x] 按第 5 节组织 18 关，v0.1 最低验收仍为 15 关，三个世界均需可玩。少交的关卡逐项记入待办。
+- [x] 每关具备中文解释、前置技能、分级提示和独立参考证明。
+- [x] 支持真实编辑器、proof state、错误提示、完成判断和基础进度机制。
+- [x] 为 `intro`、`rw`、`constructor`、`use`、`have` 等编写初步词典。
+- [x] 完成至少一次真实浏览器端到端通关验证（每个模块至少覆盖代表关卡，另测试跨关卡导航）。
 
 **验收：** 可从首页进入三个模块，正确证明完成关卡，错误证明不会完成，参考解答通过真实 Lean 验证，启动过程可复现。
 

@@ -10,7 +10,53 @@ function readGame() {
   const raw = localStorage.getItem("game_progress");
   const games = raw ? JSON.parse(raw).games : {};
   const key = Object.keys(games ?? {}).find(name => name.toLowerCase() === game.gameId);
-  return games?.[key]?.data ?? {};
+  return games?.[key] ?? {};
+}
+
+function levelUrl(level) {
+  return `/${game.gameId}/${encodeURIComponent(level.world.toLowerCase())}/${level.number}`;
+}
+
+function showSkills(levels) {
+  const byId = new Map(levels.map(level => [level.id, level]));
+  const requirements = level => level.prerequisites.map(id => byId.get(id));
+  const ready = level => requirements(level).every(parent => parent.done);
+  const skill = byId.get($("skill").value);
+  const status = level => {
+    if (level.done) return "已掌握";
+    if (level.locked) return "尚未解锁";
+    if (level.state === "unfinished") return "练习中";
+    return ready(level) ? "可开始" : "建议先学前置";
+  };
+
+  const next = levels.find(level => !level.locked && level.state === "unfinished")
+    ?? levels.find(level => !level.locked && !level.done && ready(level));
+  $("resume").hidden = !next;
+  if (next) {
+    $("next-action").textContent = next.state === "unfinished" ? "继续练习" : "学习下一关";
+    $("next-action").href = levelUrl(next);
+    $("next-title").textContent = `${next.worldTitle} · ${next.title}`;
+  }
+
+  const parents = requirements(skill);
+  $("skill-status").textContent = `${status(skill)} · 已完成 ${parents.filter(parent => parent.done).length} / ${parents.length} 项建议先修。`;
+  $("enter-skill").hidden = Boolean(skill.locked);
+  $("enter-skill").href = levelUrl(skill);
+  if (skill.locked) $("skill-status").textContent += "游戏规则要求先完成" + skill.locked + "。";
+  function showBranches(target, nodes, fallback) {
+    const buttons = nodes.map(level => {
+      const button = document.createElement("button");
+      button.type = "button";
+      button.dataset.level = level.id;
+      button.textContent = `${level.title} · ${status(level)}`;
+      return button;
+    });
+    const focused = document.activeElement?.dataset.level;
+    target.replaceChildren(...(buttons.length ? buttons : [fallback]));
+    if (focused) buttons.find(button => button.dataset.level === focused)?.focus();
+  }
+  showBranches($("parents"), parents, "可从本关开始。");
+  showBranches($("children"), levels.filter(level => level.prerequisites.includes(skill.id)), "本条学习路径已到末关。");
 }
 
 function refresh() {
@@ -22,12 +68,26 @@ function refresh() {
     history = null;
   }
   const enriched = game.levels.map(level => {
-    const saved = history?.[level.world]?.[level.number];
+    const saved = history?.data?.[level.world]?.[level.number];
     const done = saved?.completed === true;
     const hinted = Array.isArray(saved?.help) && saved.help.length > 0;
     const attempted = Boolean(saved?.proof?.length || saved?.code?.trim?.() || hinted);
     return { ...level, done, hinted, state: done ? "done" : attempted ? "unfinished" : "new" };
   });
+  // Match the level nodes in the pinned lean4game WorldTree for regular difficulty.
+  if ((history?.difficulty ?? 2) >= 2) {
+    const missingWorlds = new Set(enriched.filter(level => !level.done).map(level => level.world));
+    for (const level of enriched) {
+      if (level.done) continue;
+      if (level.number === 1) {
+        level.locked = game.edges.filter(([parent, child]) => child === level.world && missingWorlds.has(parent))
+          .map(([parent]) => "「" + game.worlds[parent] + "」").join("、");
+      } else if (!history?.data?.[level.world]?.[level.number - 1]?.completed) {
+        level.locked = "本世界第 " + (level.number - 1) + " 关";
+      }
+    }
+  }
+  showSkills(enriched);
   const total = enriched.length;
   const done = enriched.filter(item => item.done).length;
   const partial = enriched.filter(item => item.state === "unfinished").length;
@@ -53,12 +113,12 @@ function refresh() {
     const list = document.createElement("ol");
     for (const level of levels) {
       const row = document.createElement("li");
-      const link = document.createElement("a");
-      link.href = `/${game.gameId}/${encodeURIComponent(world.toLowerCase())}/${level.number}`;
+      const link = document.createElement(level.locked ? "strong" : "a");
+      if (!level.locked) link.href = levelUrl(level);
       link.textContent = `第 ${level.number} 关 · ${level.title}`;
       const status = document.createElement("span");
       status.className = level.done ? "status done" : "status";
-      status.textContent = { done: "已通关", unfinished: "练习中", new: "未开始" }[level.state] + (level.hinted ? " · 看过提示" : "");
+      status.textContent = { done: "已通关", unfinished: "练习中", new: "未开始" }[level.state] + (level.hinted ? " · 看过提示" : "") + (level.locked ? " · 尚未解锁" : "");
       const target = document.createElement("p");
       target.className = "target";
       target.textContent = level.objective;
@@ -75,6 +135,28 @@ if (game) {
   $("back").hidden = false;
   $("back").href = "/" + game.gameId;
   for (const [world, title] of Object.entries(game.worlds)) $("world").add(new Option(title, world));
+
+  for (const [world, title] of Object.entries(game.worlds)) {
+    const group = document.createElement("optgroup");
+    group.label = title;
+    for (const level of game.levels.filter(level => level.world === world)) {
+      group.append(new Option(`${level.number} · ${level.title}`, level.id));
+    }
+    $("skill").append(group);
+  }
+  $("skill").addEventListener("change", refresh);
+  $("skills").addEventListener("click", event => {
+    const id = event.target.closest("button[data-level]")?.dataset.level;
+    if (!id) return;
+    $("skill").value = id;
+    refresh();
+    $("skill").focus();
+  });
+  function openLinkedPanel() {
+    if (location.hash === "#skills") $("skills").open = true;
+  }
+  window.addEventListener("hashchange", openLinkedPanel);
+  openLinkedPanel();
   $("filters").addEventListener("submit", event => event.preventDefault());
   $("filters").addEventListener("input", refresh);
   window.addEventListener("pageshow", refresh);

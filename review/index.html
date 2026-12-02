@@ -16,6 +16,19 @@
       <div class="meter"><span id="fraction"></span><progress id="progress" aria-label="课程完成度" value="0" max="1"></progress></div>
     </section>
     <section id="course" hidden aria-label="关卡目录">
+      <div id="resume" class="resume" hidden><a id="next-action"></a><span id="next-title"></span></div>
+      <details id="skills">
+        <summary>技能树</summary>
+        <div class="skill-panel">
+          <div class="field"><label for="skill">选择技能关卡</label><select id="skill"></select></div>
+          <p id="skill-status" role="status"></p>
+          <div class="branches">
+            <section><h2>建议先修</h2><div id="parents"></div></section>
+            <section><h2>后续应用</h2><div id="children"></div></section>
+          </div>
+          <a id="enter-skill">进入所选关卡</a>
+        </div>
+      </details>
       <form id="filters" role="search">
         <div class="field"><label for="query">查找关卡</label><input id="query" type="search" placeholder="题目、学习目标或 Lean 命题" autocomplete="off"></div>
         <div class="field"><label for="world">世界</label><select id="world"><option value="">全部世界</option></select></div>
