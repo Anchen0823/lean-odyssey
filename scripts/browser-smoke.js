@@ -334,6 +334,26 @@ async (page) => {
         ],
         result: "Combined Euler periods for two coprime moduli",
       },
+      {
+        world: "partitions", level: 9,
+        tactics: [
+          "refine ⟨Quotient.lift f (fun x y xy => h x y xy),fun _ => rfl,?_⟩",
+          "intro g hg",
+          "exact funext (fun q => Quotient.inductionOn q (fun x => hg x))",
+        ],
+        result: "Descended a class-constant function and verified uniqueness on representatives",
+      },
+      {
+        world: "bijections", level: 9,
+        tactics: [
+          "intro allSets",
+          "obtain ⟨a,h⟩ := allSets {x | x ∉ f x}",
+          "have contrary : (a ∈ f a) = (a ∉ f a) := congrArg (fun s : Set α => a ∈ s) h",
+          "have impossible : a ∉ f a := fun member => (Eq.mp contrary member) member",
+          "exact impossible (Eq.mpr contrary impossible)",
+        ],
+        result: "Used the diagonal set to rule out a surjection onto a powerset",
+      },
     ];
     for (const example of examples) {
       await open(example.world, example.level);

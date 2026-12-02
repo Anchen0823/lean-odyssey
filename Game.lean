@@ -33,6 +33,8 @@ import Game.Levels.Decisions
 import Game.Levels.LeastSquares
 import Game.Levels.Fibonacci
 import Game.Levels.ModularPowers
+import Game.Levels.Partitions
+import Game.Levels.Bijections
 
 Title "Lean Odyssey · 本科数学证明之旅"
 Introduction "从逻辑之森开始。在每关输入一行证明，执行后读出新的目标。完成逻辑基础后，选择自然数、实数不等式或有限集合，再沿着地图进入谓词集合、函数与有限求和。打开[个性化复习](/odyssey-review/index.html#practice)按本机记录选择下一次练习。用[课程复习](/odyssey-review/index.html)查找正在练习或看过提示的关卡；打开[技能树](/odyssey-review/index.html#skills)查看每道题的先修和后续应用。"
@@ -82,6 +84,9 @@ Dependency Derivatives → Integrals
 Dependency Matrices → Bases
 Dependency GroupMaps → QuotientRings
 Dependency Congruences → QuotientRings
+Dependency Relations → Partitions
+Dependency Functions → Partitions
+Dependency Partitions → Bijections
 Dependency Algebra → Distance
 Dependency Natural → Invariants
 Dependency Natural → BigOps
