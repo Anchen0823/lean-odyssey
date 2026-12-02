@@ -8,6 +8,8 @@ GAME_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 GAME="$(basename "$GAME_DIR" | tr '[:upper:]' '[:lower:]')"
 URL="http://localhost:3000/g/local/$GAME"
 
+node "$GAME_DIR/scripts/install-review.mjs" /workspaces/leangame/client/public "$GAME"
+
 # e.g. after reloading the window, the server may still be running
 if curl --silent --fail --max-time 2 --output /dev/null http://localhost:3000; then
   echo "The game server is already running: $URL"
