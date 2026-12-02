@@ -28,6 +28,9 @@ modules=(
   Mathlib.Data.Nat.Basic
   Mathlib.LinearAlgebra.Lagrange
   Mathlib.Data.Nat.Bits
+  Mathlib.Algebra.CharP.Frobenius
+  Mathlib.Algebra.CharP.Reduced
+  Mathlib.Data.ZMod.Basic
   Mathlib.Basic.Real.Basic
   Mathlib.Data.Finset.Basic
   Mathlib.Data.Finset.Card
