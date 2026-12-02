@@ -1,0 +1,19 @@
+id	world	level	module	proof	prerequisites	objective
+logic.identity	Logic	1	L01_Identity	identity		引入蕴含的前提，然后从上下文中找到目标 P。
+logic.and.swap	Logic	2	L02_SwapAnd	swapAnd	logic.identity	从一对同时成立的条件构造顺序相反的一对。
+logic.or.swap	Logic	3	L03_SwapOr	swapOr	logic.and.swap	已知两种可能之一成立，证明顺序调换后的析取。
+logic.negation	Logic	4	L04_NegateOr	negateOr	logic.or.swap	排除 P 后，P 或 Q 的真值完全取决于 Q。
+logic.forall.apply	Logic	5	L05_Forall	atPoint	logic.negation	给定逐点蕴含与处处成立的前提，证明结论也处处成立。
+logic.exists.map	Logic	6	L06_Witness	witness	logic.forall.apply	已知至少一点满足 P，在相同的点建立 Q。
+real.square.nonneg	Algebra	1	L01_Square	square	logic.identity	将库定理 sq_nonneg 用于一个完整的表达式。
+real.square.expand	Algebra	2	L02_Expand	expand	real.square.nonneg	把二次式整理成完全平方。
+real.two.mul	Algebra	3	L03_TwoAB	twoAB	real.square.expand	找到一个非负平方，控制乘积和平方和的大小。
+real.fixed.sum	Algebra	4	L04_FixedSum	fixedSum	real.two.mul	x 与 y 的和为 1。通过代换把二元问题化成一元问题。
+real.equality	Algebra	5	L05_Equality	equality	real.fixed.sum	用双向证明刻画平方为零的条件。
+real.distance	Algebra	6	L06_Distance	distance	real.equality	识别平移后的同一个非负平方。
+finset.member	Finset	1	L01_Member	member	logic.identity	读懂成员关系：a 是自然数，s 是由自然数组成的有限集合。
+finset.insert.membership	Finset	2	L02_Insert	afterInsert	finset.member	证明插入新元素时原有成员仍在集合中。
+finset.erase.membership	Finset	3	L03_EraseMember	eraseMember	finset.insert.membership	把删除后的成员假设还原为排除条件与原集合中的成员条件。
+finset.erase.self	Finset	4	L04_EraseSelf	eraseSelf	finset.erase.membership	证明从 s 删除 a 后，a 已经不在其中。
+finset.erase.other	Finset	5	L05_EraseOther	eraseOther	finset.erase.self	在已知 b 与 a 不同的条件下比较删除前后的成员关系。
+finset.restore	Finset	6	L06_Restore	restore	finset.erase.other	对任意 b 比较两侧的成员资格，证明恢复原集合。

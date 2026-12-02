@@ -23,6 +23,7 @@ jobs:
         run: |
           bash .devcontainer/post-create.sh
           lake test
+          python3 scripts/check_course.py
           git diff --exit-code -- lake-manifest.json
       - name: Package for server import
         if: ${{ github.event_name == 'workflow_dispatch' && inputs.package }}
