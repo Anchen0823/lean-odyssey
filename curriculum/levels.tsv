@@ -303,3 +303,21 @@ bij.involution	Bijections	6	L06_SelfInverse	selfInverse	bij.domain	教学		同�
 bij.range	Bijections	7	L07_EquivalentRange	equivalentRange	bij.involution	教学		把单射的目标限制到它实际到达的值，使正向计算保持原样。
 bij.hotel	Bijections	8	L08_HilbertHotel	hilbertHotel	bij.range	挑战		构造新增一个元素后的自然数类型与自然数之间的双射，新元素住零号，旧住客依次后移。
 bij.diagonal	Bijections	9	L09_CantorDiagonal	cantorDiagonal	bij.hotel	挑战		若 f 声称给底集的每个元素分配一个集合并列出所有集合，构造一个必定漏掉的集合。
+cond.joint	Conditioning	1	L01_JointBound	jointBound	prob.lower mean.indicator	教学		同时发生两个事件的概率至多等于条件事件的概率。
+cond.bounds	Conditioning	2	L02_ConditionalBounds	conditionalBounds	cond.joint	教学		条件事件概率严格为正，核对给定它之后任一事件的概率仍在零和一之间。
+cond.product	Conditioning	3	L03_MultiplyCondition	multiplyCondition	cond.bounds	教学		从定义消去归一化的分母，得到条件概率的乘法公式。
+cond.self	Conditioning	4	L04_GivenItself	givenItself	cond.product	教学		给定一个正概率事件，证明它自身的条件概率为一。
+cond.split	Conditioning	5	L05_SplitEvent	splitEvent	cond.self	教学		按 b 是否发生将 a 分为两块，证明两块的概率之和等于原概率。
+cond.total	Conditioning	6	L06_TotalProbability	totalProbability	cond.split	教学		将某个事件的概率写成两个条件概率的加权平均。
+cond.indep	Conditioning	7	L07_IndependentCondition	independentCondition	cond.total	教学		证明在正概率条件下，条件概率等于边缘概率恰好刻画事件独立。
+cond.bayes	Conditioning	8	L08_ReverseCondition	reverseCondition	cond.indep	挑战		两个条件事件的概率均为正，从反向条件概率恢复正向条件概率。
+cond.alarm	Conditioning	9	L09_AlarmPosterior	alarmPosterior	cond.bayes	挑战		故障率为百分之一。故障时报警率为十分之九，正常时误报率为十分之一。求报警后确有故障的概率。
+cov.center	Covariance	1	L01_CenteredMean	centeredMean	mean.tail fit.unique	教学		减去均值后，证明新的平均值正好为零。
+cov.symmetric	Covariance	2	L02_CovarianceSymmetry	covarianceSymmetry	cov.center	教学		用可交换的实数乘法验证协方差对两个变量对称。
+cov.diagonal	Covariance	3	L03_CovarianceDiagonal	covarianceDiagonal	cov.symmetric	教学		比较方差与一个变量和自身之间的协方差。
+cov.constant	Covariance	4	L04_ConstantCovariance	constantCovariance	cov.diagonal	教学		如果其中一个随机变量的收益恒定，求它与任意收益的协方差。
+cov.product	Covariance	5	L05_ProductMoment	productMoment	cov.constant	教学		展开中心化乘法，用归一化与均值关系消去额外项。
+cov.add	Covariance	6	L06_CovarianceAdd	covarianceAdd	cov.product	教学		证明协方差可以按第一个变量的加法分配。
+cov.sum	Covariance	7	L07_VarianceOfSum	varianceOfSum	cov.add	教学		算出总方差中两个变量共同变化带来的校正项。
+cov.coin	Covariance	8	L08_TwoPointCovariance	twoPointCovariance	cov.sum	挑战		两个收益都依赖同一枚偏币。推导它们的协方差与两个收益差、以及 p 和 1-p 的关系。
+cov.cauchy	Covariance	9	L09_CovarianceBound	covarianceBound	cov.coin	挑战		对任意有限分布证明协方差的平方不超过两个方差的乘积，包括方差为零的情形。

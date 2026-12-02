@@ -10,6 +10,8 @@ modules=(
   Mathlib.Algebra.BigOperators.Fin
   Mathlib.Order.Setoid.Partition
   Mathlib.Logic.Equiv.Set
+  Mathlib.Algebra.Order.BigOperators.Ring.Finset
+  Mathlib.Tactic.FieldSimp
   Mathlib.Basic.Real.Basic
   Mathlib.Data.Finset.Basic
   Mathlib.Data.Finset.Card

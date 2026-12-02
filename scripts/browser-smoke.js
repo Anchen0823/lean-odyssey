@@ -354,6 +354,35 @@ async (page) => {
         ],
         result: "Used the diagonal set to rule out a surjection onto a powerset",
       },
+      {
+        world: "conditioning", level: 9,
+        tactics: [
+          "have joint := OdysseyCondition.product P alarm fault hf",
+          "have alternative := OdysseyCondition.product P alarm faultᶜ hc",
+          "have total := OdysseyCondition.split P alarm fault",
+          "have norm : P.mass faultᶜ + P.mass fault = 1 := Eq.trans (Finset.sum_compl_add_sum fault P.weight) P.total",
+          "rw [hit,prior] at joint",
+          "rw [falseAlarm] at alternative",
+          "apply (div_eq_iff (ne_of_gt ha)).mpr",
+          "rw [Finset.inter_comm]",
+          "linarith",
+        ],
+        result: "Computed the posterior probability of a rare fault from the two alarm rates",
+      },
+      {
+        world: "covariance", level: 9,
+        tactics: [
+          "apply Finset.sum_sq_le_sum_mul_sum_of_sq_le_mul",
+          "intro i _",
+          "exact mul_nonneg (P.nonneg i) (sq_nonneg _)",
+          "intro i _",
+          "exact mul_nonneg (P.nonneg i) (sq_nonneg _)",
+          "intro i _",
+          "apply le_of_eq",
+          "ring",
+        ],
+        result: "Proved the covariance bound for arbitrary finite laws including zero variance",
+      },
     ];
     for (const example of examples) {
       await open(example.world, example.level);

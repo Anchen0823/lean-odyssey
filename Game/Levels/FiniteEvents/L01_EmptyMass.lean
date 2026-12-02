@@ -27,3 +27,7 @@ DefinitionDoc Odyssey.FiniteLaw.mass as "Odyssey.FiniteLaw.mass" in "有限概�
 TheoremDoc Finset.sum_empty as "Finset.sum_empty" in "有限概率"
 NewDefinition Odyssey.FiniteLaw Odyssey.FiniteLaw.mass
 NewTheorem Finset.sum_empty
+
+/-- 将指定定义替换为其定义体，以便逐项计算。 -/
+TacticDoc unfold
+NewTactic unfold
