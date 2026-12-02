@@ -30,12 +30,20 @@ msgstr ""
 msgid "Int.dvd_sub hs ha 给出 d ∣ (a+b)-a。"
 msgstr ""
 
-#: Game.lean:16
+#: Game.lean:17
 msgid "Lean Odyssey · 本科数学证明之旅"
 msgstr ""
 
 #: Game/Levels/Natural/L01_Succ.lean:13
 msgid "Lean 只展开定义就能看出两边相等。"
+msgstr ""
+
+#: Game/Levels/LinearMaps/L04_ReadKernel.lean:22
+msgid "LinearMap.ker f 是所有映到零的输入向量组成的子模。"
+msgstr ""
+
+#: Game/Levels/LinearMaps/L04_ReadKernel.lean:13
+msgid "LinearMap.mem_ker 给出两种表述之间的等价。"
 msgstr ""
 
 #: Game/Levels/Natural/L06_AddCancel.lean:10
@@ -58,6 +66,10 @@ msgstr ""
 msgid "Set α 是由成员谓词描述的集合。"
 msgstr ""
 
+#: Game/Levels/LinearMaps/L01_AddVectors.lean:21
+msgid "V →ₗ[R] W 表示带加法律和数乘相容性的线性映射。"
+msgstr ""
+
 #: Game/Levels/Distance/L06_SumError.lean:13
 msgid "abs_add_le x y 后可接 add_le_add hx hy。"
 msgstr ""
@@ -78,12 +90,24 @@ msgstr ""
 msgid "apply sub_nonneg.mp 后，给目标中的差另写一个平方形式的等式。"
 msgstr ""
 
+#: Game/Levels/LinearMaps/L04_ReadKernel.lean:26
+msgid "change 将目标换写为定义上相等的表达式，同时保留原有证明义务。"
+msgstr ""
+
 #: Game/Levels/Invariants/L02_UnitStep.lean:10
 msgid "congrArg Nat.succ ih 会把两边都增加一。"
 msgstr ""
 
 #: Game/Levels/Divisibility/L05_Linear.lean:12
 msgid "dvd_mul_of_dvd_right 会在给定倍数左侧再乘一个整数。"
+msgstr ""
+
+#: Game/Levels/LinearMaps/L01_AddVectors.lean:12
+msgid "f 已经携带线性证明，可以直接取用加法律。"
+msgstr ""
+
+#: Game/Levels/LinearMaps/L02_Scale.lean:12
+msgid "f.map_smul 接受标量 c 和向量 v；在实数上数乘就是乘法。"
 msgstr ""
 
 #: Game/Levels/Relations/L05_Pullback.lean:11
@@ -126,6 +150,10 @@ msgstr ""
 msgid "step k 的右侧是 u k，接上归纳假设 ih。"
 msgstr ""
 
+#: Game/Levels/LinearMaps/L04_ReadKernel.lean:19
+msgid "v 属于线性映射 f 的核，当且仅当 f v = 0。"
+msgstr ""
+
 #: Game/Levels/Algebra/L04_FixedSum.lean:9
 msgid "x 与 y 的和为 1。通过代换把二元问题化成一元问题。"
 msgstr ""
@@ -133,6 +161,10 @@ msgstr ""
 #. §0: `exact`
 #: Game/Levels/Finset/L01_Member.lean:11
 msgid "§0 后可以写与目标同类型的局部假设名称。"
+msgstr ""
+
+#: Game/Levels/LinearMaps/L01_AddVectors.lean:13
+msgid "→ₗ[ℝ] 标出标量环，map_add f u v 给出加法律。"
 msgstr ""
 
 #: Game/Levels/Logic/L04_NegateOr.lean:10
@@ -165,6 +197,10 @@ msgstr ""
 
 #: Game/Levels/Relations/L03_SameValue.lean:10
 msgid "三项任务变成等式的自反、对称和传递。"
+msgstr ""
+
+#: Game/Levels/LinearMaps/L02_Scale.lean:13
+msgid "不要先拆向量坐标；映射类型已提供数乘相容性。"
 msgstr ""
 
 #: Game/Levels/Quantifiers/L06_Diagonal.lean:10
@@ -229,6 +265,10 @@ msgstr ""
 
 #: Game/Levels/Logic/L03_SwapOr.lean:6
 msgid "两条可能的路"
+msgstr ""
+
+#: Game/Levels/LinearMaps/L03_LinearCombination.lean:13
+msgid "两次使用 f.map_smul 后，实数上的 • 按定义是乘法。"
 msgstr ""
 
 #: Game/Levels/Natural/L04_AddSucc.lean:5
@@ -420,6 +460,10 @@ msgstr ""
 msgid "从平方读出不等式"
 msgstr ""
 
+#: Game/Levels/LinearMaps.lean:12
+msgid "从平面到实数的线性映射出发，识别数乘与加法、计算像与核，再将零核推出单射的论证推广到实向量空间。"
+msgstr ""
+
 #: Game/Levels/BigOps/L07_RangeProd.lean:15
 msgid "从库定理的命名可以迁移到乘法版本，但初始值与运算都发生了变化。"
 msgstr ""
@@ -448,7 +492,7 @@ msgstr ""
 msgid "从输出端读原像"
 msgstr ""
 
-#: Game.lean:17
+#: Game.lean:18
 msgid "从逻辑之森开始。在每关输入一行证明，执行后读出新的目标。完成逻辑基础后，选择自然数、实数不等式或有限集合，再沿着地图进入谓词集合、函数与有限求和。用[课程复习](/odyssey-review/index.html)查找正在练习或看过提示的关卡；打开[技能树](/odyssey-review/index.html#skills)查看每道题的先修和后续应用。"
 msgstr ""
 
@@ -458,6 +502,10 @@ msgstr ""
 
 #: Game/Levels/BigOps/L01_EmptySum.lean:8
 msgid "从零个加数的情形认识有限求和符号。"
+msgstr ""
+
+#: Game/Levels/LinearMaps/L07_TrivialKernel.lean:8
+msgid "从零核推出单射"
 msgstr ""
 
 #: Game/Levels/Algebra/L04_FixedSum.lean:18
@@ -478,6 +526,10 @@ msgstr ""
 
 #: Game/Levels/Finset/L04_EraseSelf.lean:16
 msgid "任何数都等于自己，因而不可能满足删除条件中的自不等。"
+msgstr ""
+
+#: Game/Levels/LinearMaps/L05_SubtractKernel.lean:21
+msgid "任意加法群中的元素减去自身等于零。"
 msgstr ""
 
 #: Game/Doc/Theorems.lean:6
@@ -508,7 +560,7 @@ msgstr ""
 msgid "你已经把集合等式化为逐元素的归属问题。"
 msgstr ""
 
-#: Game.lean:18
+#: Game.lean:19
 msgid "你已经用 Lean 构造了逻辑证明、建立了平方不等式，也用成员关系证明了集合等式。回到一道变化题，试试另一条证明路线。"
 msgstr ""
 
@@ -530,6 +582,10 @@ msgstr ""
 
 #: Game/Levels/SetMaps/L04_Image.lean:11
 msgid "依次给出 x、hx 和等式 f x = f x。"
+msgstr ""
+
+#: Game/Levels/LinearMaps/L05_SubtractKernel.lean:19
+msgid "保持加法的群同态也保持减法。"
 msgstr ""
 
 #: Game/Levels/Natural/L08_EvenWitness.lean:5
@@ -584,6 +640,10 @@ msgstr ""
 msgid "先固定谁、再选择谁，决定了见证能依赖什么。"
 msgstr ""
 
+#: Game/Levels/LinearMaps/L03_LinearCombination.lean:12
+msgid "先处理表达式最外层的加法，保留每一项内部的数乘。"
+msgstr ""
+
 #: Game/Levels/Functions/L05_SurjComp.lean:10
 msgid "先对外层 g 使用满射性，再给得到的中间值寻找 f 的原像。"
 msgstr ""
@@ -596,12 +656,20 @@ msgstr ""
 msgid "先拆 iff。正向要用任意 x 构出一个被禁止的见证。"
 msgstr ""
 
+#: Game/Levels/LinearMaps/L03_LinearCombination.lean:9
+msgid "先拆加法，再逐项提出系数，比较两个向量的线性组合。"
+msgstr ""
+
 #: Game/Levels/SetMaps/L06_BackToTarget.lean:6
 msgid "先拉回再送出"
 msgstr ""
 
 #: Game/Levels/Natural/L07_DoubleStep.lean:9
 msgid "先数一数两侧的 n 与常数分别有几个。"
+msgstr ""
+
+#: Game/Levels/LinearMaps/L05_SubtractKernel.lean:13
+msgid "先用 LinearMap.mem_ker，再用 map_sub 和两个已知的零。"
 msgstr ""
 
 #: Game/Levels/SetMaps/L02_PreInter.lean:11
@@ -673,6 +741,10 @@ msgstr ""
 msgid "写出 §0，观察新的局部假设。"
 msgstr ""
 
+#: Game/Levels/LinearMaps/L06_SameFiber.lean:12
+msgid "减法保持性会把 f (u-v) 转成 f u-f v。"
+msgstr ""
+
 #: Game/Levels/Functions.lean:11
 msgid "函数之城"
 msgstr ""
@@ -723,6 +795,10 @@ msgstr ""
 
 #: Game/Levels/Functions/L03_InjComp.lean:6
 msgid "单射的复合"
+msgstr ""
+
+#: Game/Levels/LinearMaps/L07_TrivialKernel.lean:12
+msgid "单射的起点是假设 f u = f v，随后研究 u - v。"
 msgstr ""
 
 #: Game/Levels/Functions/L02_Inject.lean:14
@@ -805,6 +881,10 @@ msgstr ""
 msgid "只有一项"
 msgstr ""
 
+#: Game/Levels/LinearMaps/L07_TrivialKernel.lean:19
+msgid "只要核不含非零向量，两个输入就不能拥有同一输出。"
+msgstr ""
+
 #: Game/Levels/Functions/L02_Inject.lean:11
 msgid "只须把 h 交给 hf；x 与 y 可以由 Lean 推断。"
 msgstr ""
@@ -863,8 +943,16 @@ msgstr ""
 msgid "同一个证明项可以直接用来关闭相同的目标。"
 msgstr ""
 
+#: Game/Levels/LinearMaps/L06_SameFiber.lean:17
+msgid "同一个输出的所有输入，彼此相差一个核中的向量。"
+msgstr ""
+
 #: Game/Levels/SetMaps/L02_PreInter.lean:19
 msgid "同一点的两个条件可以逐项拉回。"
+msgstr ""
+
+#: Game/Levels/LinearMaps/L06_SameFiber.lean:8
+msgid "同像向量相差多少"
 msgstr ""
 
 #: Game/Levels/Sets/L02_Intersection.lean:6
@@ -935,12 +1023,20 @@ msgstr ""
 msgid "在不重复的条件下从和中拆出新增项。"
 msgstr ""
 
+#: Game/Levels/LinearMaps/L06_SameFiber.lean:13
+msgid "在两个方向中都用到 sub_eq_zero 的等价关系。"
+msgstr ""
+
 #: Game/Levels/Distance/L04_Interval.lean:13
 msgid "在两个方向分别取出 h.1 与 h.2，移项即可。"
 msgstr ""
 
 #: Game/Levels/BigOps/L06_EmptyProd.lean:12
 msgid "在乘法下起同样作用的单位元是 1。"
+msgstr ""
+
+#: Game/Levels/LinearMaps/L08_Projection.lean:17
+msgid "在加法群中，x+y=0 当且仅当 x=-y。"
 msgstr ""
 
 #: Game/Levels/Natural/L03_ZeroAdd.lean:10
@@ -1007,6 +1103,10 @@ msgstr ""
 msgid "如果先对 y 应用 g，再应用 f，假设给出了什么？"
 msgstr ""
 
+#: Game/Levels/LinearMaps/L05_SubtractKernel.lean:17
+msgid "子空间封闭性可以从线性方程直接读出。"
+msgstr ""
+
 #: Game/Levels/Sets/L04_Subset.lean:15
 msgid "子集关系是一条逐元素的蕴含。"
 msgstr ""
@@ -1053,6 +1153,10 @@ msgstr ""
 
 #: Game/Levels/Sets/L07_InterComm.lean:10
 msgid "对元素使用 ext，然后交换合取的左右两项。"
+msgstr ""
+
+#: Game/Levels/LinearMaps/L01_AddVectors.lean:18
+msgid "对可加映射，map_add f u v 将 f (u+v) 拆成两项。"
 msgstr ""
 
 #: Game/Levels/Sets/L05_Trans.lean:10
@@ -1151,6 +1255,14 @@ msgstr ""
 msgid "将同一函数作用于等式的两侧。"
 msgstr ""
 
+#: Game/Levels/LinearMaps/L04_ReadKernel.lean:9
+msgid "将子空间中的成员关系翻译为一个具体方程。"
+msgstr ""
+
+#: Game/Levels/LinearMaps/L07_TrivialKernel.lean:9
+msgid "将平面的思路迁移到由类型类描述的任意实向量空间。"
+msgstr ""
+
 #: Game/Levels/Algebra/L01_Square.lean:9
 msgid "将库定理 sq_nonneg 用于一个完整的表达式。"
 msgstr ""
@@ -1185,6 +1297,10 @@ msgstr ""
 
 #: Game/Levels/Distance/L04_Interval.lean:9
 msgid "将误差界翻译为以 c 为中心的闭区间条件。"
+msgstr ""
+
+#: Game/Levels/LinearMaps/L02_Scale.lean:18
+msgid "将输入中的标量移到映射外面。"
 msgstr ""
 
 #: Game/Levels/Relations/L05_Pullback.lean:7
@@ -1412,6 +1528,10 @@ msgstr ""
 msgid "把 hf 看成接受输出等式的函数。"
 msgstr ""
 
+#: Game/Levels/LinearMaps/L05_SubtractKernel.lean:12
+msgid "把 hu、hv 和目标都改写成关于 f 的方程。"
+msgstr ""
+
 #: Game/Levels/Natural/L02_AddZero.lean:10
 msgid "把 n + 0 代入加法的零分支。"
 msgstr ""
@@ -1442,6 +1562,10 @@ msgstr ""
 
 #: Game/Levels/Distance/L06_SumError.lean:9
 msgid "把两个独立的误差界用于总误差。"
+msgstr ""
+
+#: Game/Levels/LinearMaps/L06_SameFiber.lean:9
+msgid "把两个输出相同的问题转为一次核成员检验。"
 msgstr ""
 
 #: Game/Levels/Functions/L08_Biject.lean:6
@@ -1530,6 +1654,10 @@ msgstr ""
 
 #: Game/Levels/Divisibility/L07_Sign.lean:8
 msgid "把相互整除的判等方法放到整数上，构造一族反例。"
+msgstr ""
+
+#: Game/Levels/LinearMaps/L01_AddVectors.lean:16
+msgid "把线性映射打包进类型后，每次使用它都可以取出相应的保持性质。"
 msgstr ""
 
 #: Game/Levels/Quantifiers/L03_Counterexample.lean:10
@@ -1637,6 +1765,10 @@ msgstr ""
 msgid "按顺序计算复合函数的值。"
 msgstr ""
 
+#: Game/Levels/LinearMaps/L08_Projection.lean:8
+msgid "挑战：坐标和映射的核"
+msgstr ""
+
 #: Game/Levels/Divisibility/L08_Consecutive.lean:7
 msgid "挑战：相邻整数的公因数"
 msgstr ""
@@ -1739,6 +1871,18 @@ msgstr ""
 
 #: Game/Levels/Finset/L02_Insert.lean:14
 msgid "构造成员关系时使用等价式的 .mpr 方向。"
+msgstr ""
+
+#: Game/Levels/LinearMaps/L02_Scale.lean:8
+msgid "标量怎样移出映射"
+msgstr ""
+
+#: Game/Levels/LinearMaps/L05_SubtractKernel.lean:8
+msgid "核中的向量之差"
+msgstr ""
+
+#: Game/Levels/LinearMaps/L04_ReadKernel.lean:17
+msgid "核是定义域中的子空间，零位于值域。"
 msgstr ""
 
 #: Game/Levels/BigOps/L07_RangeProd.lean:12
@@ -1849,6 +1993,10 @@ msgstr ""
 msgid "比较目标与上下文中 ha 的完整类型。"
 msgstr ""
 
+#: Game/Levels/LinearMaps/L03_LinearCombination.lean:8
+msgid "比较线性组合的像"
+msgstr ""
+
 #: Game/Levels/BigOps/L02_Single.lean:15
 msgid "求和指标是局部变量；集合决定哪些值会出现。"
 msgstr ""
@@ -1921,6 +2069,10 @@ msgstr ""
 msgid "独立构造反例，检验按奇偶分类能否恢复原来的自然数。"
 msgstr ""
 
+#: Game/Levels/LinearMaps/L08_Projection.lean:9
+msgid "独立求出把两个坐标相加的线性映射的核，给出平面中的直线方程。"
+msgstr ""
+
 #: Game/Levels/Logic/L01_Identity.lean:13
 msgid "现在目标是 P。刚引入的 «{hp}» 具有什么类型？"
 msgstr ""
@@ -1933,7 +2085,7 @@ msgstr ""
 msgid "用 Equivalence.symm 将 hzy 转向，再将 hxy 与它连接。"
 msgstr ""
 
-#: Game.lean:22
+#: Game.lean:23
 msgid "用 Lean 学会拆解本科数学证明"
 msgstr ""
 
@@ -1955,6 +2107,10 @@ msgstr ""
 
 #: Game/Levels/Distance/L01_PositiveError.lean:13
 msgid "用 h 将 0 ≤ x - c 化为已知的线性不等式。"
+msgstr ""
+
+#: Game/Levels/LinearMaps/L07_TrivialKernel.lean:13
+msgid "用 h0 得出 u-v=0，再通过 sub_eq_zero.mp 返回 u=v。"
 msgstr ""
 
 #: Game/Levels/Functions/L03_InjComp.lean:11
@@ -2092,6 +2248,22 @@ msgstr ""
 
 #: Game/Levels/Logic/L01_Identity.lean:10
 msgid "箭头右边是你最终要交出的命题。"
+msgstr ""
+
+#: Game/Levels/LinearMaps.lean:11
+msgid "线性映射与核"
+msgstr ""
+
+#: Game/Levels/LinearMaps/L01_AddVectors.lean:8
+msgid "线性映射保持向量加法"
+msgstr ""
+
+#: Game/Levels/LinearMaps/L03_LinearCombination.lean:17
+msgid "线性映射保留同一组线性组合系数。"
+msgstr ""
+
+#: Game/Levels/LinearMaps.lean:13
+msgid "线性映射把方程和子空间联系起来。寻找同一输出的输入、判断单射、计算具体直线，都可以从核开始。"
 msgstr ""
 
 #: Game/Levels/Functions/L08_Biject.lean:7
@@ -2264,6 +2436,10 @@ msgstr ""
 msgid "见证来自 s，目标却是当前输入属于 s。两者的像相等。"
 msgstr ""
 
+#: Game/Levels/LinearMaps/L04_ReadKernel.lean:12
+msgid "观察目标两边分别位于输入空间还是输出空间。"
+msgstr ""
+
 #: Game/Levels/Distance/L05_SwapEnds.lean:9
 msgid "解释为什么从哪个端点开始测量都得到同一个距离。"
 msgstr ""
@@ -2317,6 +2493,10 @@ msgstr ""
 msgid "识别平移后的同一个非负平方。"
 msgstr ""
 
+#: Game/Levels/LinearMaps/L02_Scale.lean:9
+msgid "识别输入向量的数乘与输出实数的乘法。"
+msgstr ""
+
 #: Game/Levels/Sets/L05_Trans.lean:11
 msgid "试着先写出 h₁ hx 的类型，再考虑如何使用 h₂。"
 msgstr ""
@@ -2333,6 +2513,14 @@ msgstr ""
 msgid "误差的和可能抵消；两项上界的和始终有效。"
 msgstr ""
 
+#: Game/Levels/LinearMaps/L04_ReadKernel.lean:8
+msgid "读出核的成员条件"
+msgstr ""
+
+#: Game/Levels/LinearMaps/L01_AddVectors.lean:9
+msgid "读懂 (ℝ × ℝ) →ₗ[ℝ] ℝ 的定义域、标量域和值域，验证加法规律。"
+msgstr ""
+
 #: Game/Levels/Algebra/L01_Square.lean:8
 msgid "读懂平方非负"
 msgstr ""
@@ -2343,6 +2531,10 @@ msgstr ""
 
 #: Game/Levels/Sets/L07_InterComm.lean:19
 msgid "谓词集合和有限集合都支持外延证明。"
+msgstr ""
+
+#: Game/Levels/LinearMaps/L02_Scale.lean:16
+msgid "输入与输出可以属于不同空间，同一个标量作用在两侧。"
 msgstr ""
 
 #: Game/Levels/SetMaps/L01_Preimage.lean:7
@@ -2367,6 +2559,10 @@ msgstr ""
 
 #: Game/Levels/Algebra/L02_Expand.lean:16
 msgid "这个恒等式把代数整理与下一关的序关系连接起来。"
+msgstr ""
+
+#: Game/Levels/LinearMaps/L08_Projection.lean:15
+msgid "这个核是直线 y = -x。抽象的核成员关系已还原为具体坐标条件。"
 msgstr ""
 
 #: Game/Levels/Natural/L02_AddZero.lean:13
@@ -2437,12 +2633,16 @@ msgstr ""
 msgid "逐元素证明连接了谓词集合与有限集合，吸收律也可以按逻辑结构逐步构造。"
 msgstr ""
 
-#: Game.lean:23
+#: Game.lean:24
 msgid "逐步练习逻辑、实数不等式和有限集合。每一步都会得到 Lean 的真实反馈。"
 msgstr ""
 
 #: Game/Levels/BigOps/L05_TwoSums.lean:15
 msgid "逐点加法的有限和等于两个有限和之和。"
+msgstr ""
+
+#: Game/Levels/LinearMaps/L05_SubtractKernel.lean:9
+msgid "通过像等于零，证明核在向量减法下封闭。"
 msgstr ""
 
 #: Game/Levels/Sets/L07_InterComm.lean:7
@@ -2493,6 +2693,6 @@ msgstr ""
 msgid "面对新问题，可以先拆出数学事实，再决定将哪些机械步骤交给自动化。"
 msgstr ""
 
-#: Game.lean:19
+#: Game.lean:20
 msgid "题目与提示为本项目原创。项目基于 GameSkeleton 与 lean4game。源码与开发记录见 [GitHub](https://github.com/Anchen0823/lean-odyssey)。"
 msgstr ""

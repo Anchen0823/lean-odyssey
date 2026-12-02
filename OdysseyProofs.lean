@@ -12,6 +12,7 @@ import OdysseyProofs.Distance
 import OdysseyProofs.Invariants
 import OdysseyProofs.Divisibility
 import OdysseyProofs.Relations
+import OdysseyProofs.LinearMaps
 import OdysseyProofs.Compare
 
 -- Reject direct and indirect imports of game solutions in the independent proof library.
