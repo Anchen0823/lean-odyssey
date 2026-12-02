@@ -383,11 +383,48 @@ async (page) => {
         ],
         result: "Proved the covariance bound for arbitrary finite laws including zero variance",
       },
+      {
+        world: "modelcounts", level: 9,
+        mistake: "exact ⟨Fintype.equivFinOfCardEq (by simp)⟩",
+        partialAfter: 2,
+        tactics: [
+          "constructor",
+          "exact ⟨Fintype.equivFinOfCardEq (by simp)⟩",
+          "intro m hm",
+          "rintro ⟨f,hf⟩",
+          "have bound := Fintype.card_le_of_injective f hf",
+          "simp at bound",
+          "omega",
+        ],
+        result: "Constructed an optimal bit encoding and ruled out every smaller alphabet",
+      },
+      {
+        world: "incidence", level: 9,
+        mistake: "exact ⟨0, h 0⟩",
+        partialAfter: 2,
+        tactics: [
+          "by_contra none",
+          "have upper (b : Fin 9) : degree (fun b a => R a b) b ≤ 4 := by by_contra big; exact none ⟨b,by omega⟩",
+          "have count := OdysseyIncidence.capacity R 4 4 h upper",
+          "simp at count",
+        ],
+        result: "Found an overloaded station by combining row demand and column capacity",
+      },
     ];
     for (const example of examples) {
       await open(example.world, example.level);
+      if (example.mistake) {
+        await submit(example.mistake, { expectError: true });
+        if (await completed.isVisible()) throw new Error("Incorrect mathematical argument completed " + example.world);
+        results.push("Rejected the incomplete or misdirected argument in " + example.world);
+      }
       for (const [index, tactic] of example.tactics.entries()) {
         await submit(tactic);
+        if (example.partialAfter === index + 1) {
+          await student.getByRole("button", { name: /Active Goal|当前目标/ }).last().waitFor();
+          if (await completed.isVisible()) throw new Error("Partial solution completed " + example.world);
+          results.push("Retained an open goal after valid intermediate steps in " + example.world);
+        }
         if (example.hintAfter?.step === index + 1) await student.getByText(example.hintAfter.text).first().waitFor();
       }
       await completed.waitFor({ timeout: 120000 });

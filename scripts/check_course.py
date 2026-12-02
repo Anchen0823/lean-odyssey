@@ -11,6 +11,7 @@ from graphlib import TopologicalSorter
 from pathlib import Path
 
 from course_compatibility import check_compatibility
+from course_coverage import subject_report
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -25,6 +26,7 @@ def main():
         rows = list(csv.DictReader(stream, delimiter="\t"))
     data = json.loads((ROOT / ".lake/gamedata/game.json").read_text(encoding="utf-8"))
     check(rows, "empty curriculum")
+    subject_report(rows)
     ids = {row["id"] for row in rows}
     check(len(ids) == len(rows), "duplicate stable ID")
     graph = {row["id"]: row["prerequisites"].split() for row in rows}

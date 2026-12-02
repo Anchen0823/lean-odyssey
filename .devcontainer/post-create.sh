@@ -12,6 +12,9 @@ modules=(
   Mathlib.Logic.Equiv.Set
   Mathlib.Algebra.Order.BigOperators.Ring.Finset
   Mathlib.Tactic.FieldSimp
+  Mathlib.Data.Fintype.Powerset
+  Mathlib.Data.Finset.Prod
+  Mathlib.Logic.Equiv.Fin.Basic
   Mathlib.Basic.Real.Basic
   Mathlib.Data.Finset.Basic
   Mathlib.Data.Finset.Card
