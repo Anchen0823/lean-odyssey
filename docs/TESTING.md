@@ -34,3 +34,5 @@ playwright-cli -s=odyssey run-code --filename scripts/browser-smoke.js
 清单的 mode 字段控制复习筛选，variant_of 只用于同一命题的不同证明路线。编译审计要求变体与原题具有相同 Lean 类型。挑战关省略提示，其他路线保留教学提示。scripts/modes-smoke.js 实际检查默认难度下底层路线拒绝直接使用 nlinarith，工程路线接受它，并以 Lean 返回的 completed 判断未完成证明。
 
 技能树复验也在 scripts/review-smoke.js 中。它在常规难度核对技能前置与解锁，使用上游 Game Rules 切换到 relaxed，然后从复习页进入原本锁住的题目。证明工坊测试导入 tests/fixtures/workshop-prerequisites.json 以模拟已完成逻辑和代数的学生。scripts/progress-smoke.js 在独立上下文测试取消重置、清除单关与清除整份游戏，再用实际导出的文件恢复。
+
+OdysseyProofs.lean 同时检查独立证明模块的传递导入，不允许依赖 Game 或 Game 的任何子模块。若需要复现负例，可将该文件复制到临时目录，在开头额外加入 import Game.Levels.Logic，然后执行 lake env lean 指向该副本；应返回非零并指出被引入的游戏模块。
