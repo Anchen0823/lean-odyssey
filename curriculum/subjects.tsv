@@ -6,7 +6,7 @@ W04	集合群岛	45	Finset Sets SetMaps Relations Partitions
 W05	函数之城	35	Functions Bijections
 W06	数论矿洞	45	Divisibility Gcd Congruences PrimeFactors ModularPowers
 W07	组合迷宫	45	BigOps Counting Binomial ModelCounts Incidence
-W08	线性代数高塔	50	LinearMaps Matrices Bases
+W08	线性代数高塔	50	LinearMaps Matrices Bases Determinants RankNullity
 W09	分析之海	60	Limits Continuity Derivatives Integrals MetricGeometry Series
 W10	抽象代数神殿	50	GroupMaps QuotientRings
 W11	概率之境	45	FiniteEvents Expectation Conditioning Covariance

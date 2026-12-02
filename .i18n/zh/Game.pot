@@ -66,6 +66,10 @@ msgstr ""
 msgid "Equivalence.refl hR x 直接给出 R x x。"
 msgstr ""
 
+#: Game/Levels/Determinants/L06_ScalarOrientation.lean:17
+msgid "Fin 3 恰好有三个指标。"
+msgstr ""
+
 #: Game/Levels/Matrices/L01_ReadEntry.lean:21
 msgid "Fin n 表示小于 n 的自然数，可作一个维度的坐标下标。"
 msgstr ""
@@ -138,7 +142,7 @@ msgstr ""
 msgid "Int.dvd_sub hs ha 给出 d ∣ (a+b)-a。"
 msgstr ""
 
-#: Game.lean:45
+#: Game.lean:47
 msgid "Lean Odyssey · 本科数学证明之旅"
 msgstr ""
 
@@ -264,6 +268,10 @@ msgstr ""
 
 #: Game/Levels/Finset/L02_Insert.lean:11
 msgid "Or.inr hb 证明了 b = a ∨ b ∈ s。"
+msgstr ""
+
+#: Game/Levels/Determinants/L08_ConjugationInvariant.lean:13
+msgid "P 与 Q 给出复合为恒等的坐标变换。证明用 P、Q 夹住任意 A 不改变行列式。"
 msgstr ""
 
 #: Game/Levels/PolynomialRoots/L01_EvaluateAffine.lean:19
@@ -595,6 +603,10 @@ msgstr ""
 msgid "一个实数序列的无穷和唯一。"
 msgstr ""
 
+#: Game/Levels/Determinants/L03_DiagonalScale.lean:13
+msgid "一个对角变换重复 k 次，求其有向体积倍率。"
+msgstr ""
+
 #: Game/Levels/Limits/L07_ReciprocalTail.lean:41
 msgid "一个数减零等于它自身。"
 msgstr ""
@@ -697,6 +709,10 @@ msgstr ""
 
 #: Game/Levels/LeastSquares/L05_ThreeResiduals.lean:22
 msgid "三倍的中心位移平方正是新增损失。"
+msgstr ""
+
+#: Game/Levels/Determinants/L07_CyclicProduct.lean:13
+msgid "三次变换一般不能换序；证明把乘积 ABC 循环写成 BCA 后行列式相同。"
 msgstr ""
 
 #: Game/Levels/LeastSquares/L05_ThreeResiduals.lean:12
@@ -971,8 +987,20 @@ msgstr ""
 msgid "两侧使用相同的指标集合，所以只需改变加法的分组。"
 msgstr ""
 
+#: Game/Levels/Determinants/L09_IntegerInverseObstruction.lean:21
+msgid "两倍的整数不可能是一，从而在整数系数下无法逆转该矩阵。"
+msgstr ""
+
+#: Game/Levels/Determinants/L07_CyclicProduct.lean:23
+msgid "两因子相乘可在取行列式后换序。"
+msgstr ""
+
 #: Game/Levels/Distance/L05_SwapEnds.lean:20
 msgid "两数之差取反等于交换相减顺序。"
+msgstr ""
+
+#: Game/Levels/Determinants/L04_RepeatedRow.lean:25
+msgid "两条不同指标的行相同时，行列式为零。"
 msgstr ""
 
 #: Game/Levels/Congruences/L07_Compatibility.lean:6
@@ -1176,12 +1204,20 @@ msgstr ""
 msgid "乘积矩公式往往比中心化定义更适合计算。"
 msgstr ""
 
+#: Game/Levels/Determinants/L04_RepeatedRow.lean:22
+msgid "乘积矩阵的行列式等于两个行列式相乘。"
+msgstr ""
+
 #: Game/Levels/Derivatives/L05_SquareRule.lean:17
 msgid "也可以使用 hf.pow 2，再化简指数和系数。"
 msgstr ""
 
 #: Game/Levels/GroupMaps/L04_KernelProduct.lean:11
 msgid "也可以直接使用子群 f.ker 的 mul_mem。"
+msgstr ""
+
+#: Game/Levels/Determinants/L07_CyclicProduct.lean:17
+msgid "也可先用矩阵乘法结合律，再用两因子行列式交换律。"
 msgstr ""
 
 #: Game/Levels/Series/L02_IdentifySum.lean:18
@@ -1198,6 +1234,14 @@ msgstr ""
 
 #: Game/Levels/Continuity/L08_SquareAtZero.lean:59
 msgid "二次幂等于原数与自身相乘。"
+msgstr ""
+
+#: Game/Levels/Determinants/L01_SignedArea.lean:25
+msgid "二阶矩阵的行列式等于两个对角乘积之差。"
+msgstr ""
+
+#: Game/Levels/Determinants/L01_SignedArea.lean:17
+msgid "二阶行列式是主对角乘积减反对角乘积。"
 msgstr ""
 
 #: Game/Levels/Binomial.lean:12
@@ -1270,6 +1314,10 @@ msgstr ""
 
 #: Game/Levels/Logic/L02_SwapAnd.lean:6
 msgid "交换两个条件"
+msgstr ""
+
+#: Game/Levels/Determinants/L01_SignedArea.lean:20
+msgid "交换两列会改变有向面积的符号。"
 msgstr ""
 
 #: Game/Levels/Limits/L08_UniqueLimit.lean:30
@@ -1660,6 +1708,10 @@ msgstr ""
 msgid "从标签、独立字段和变长记录计数，逐步计算无损编码需要多少可区分的码字。"
 msgstr ""
 
+#: Game/Levels/RankNullity/L01_DimensionBalance.lean:9
+msgid "从核维数恢复秩"
+msgstr ""
+
 #: Game/Levels/PolynomialRoots/L05_FactorTheorem.lean:9
 msgid "从根提取一次因子"
 msgstr ""
@@ -1672,6 +1724,10 @@ msgstr ""
 msgid "从正增量得到严格增长"
 msgstr ""
 
+#: Game/Levels/RankNullity/L03_FullImage.lean:9
+msgid "从满射恢复完整输出维数"
+msgstr ""
+
 #: Game/Levels/Derivatives/L01_ReadSlope.lean:22
 msgid "从点导数证书读出标准导函数的数值。"
 msgstr ""
@@ -1682,6 +1738,10 @@ msgstr ""
 
 #: Game/Levels/Matrices.lean:13
 msgid "从矩形矩阵的下标开始，计算一行与一列的点积，再把矩阵解释为线性映射。"
+msgstr ""
+
+#: Game/Levels/RankNullity/L02_RankAtMostDomain.lean:10
+msgid "从秩与零化度的等式导出像的维数以源空间维数为上界。"
 msgstr ""
 
 #: Game/Levels/PrimeFactors/L05_RebuildNumber.lean:7
@@ -1700,6 +1760,10 @@ msgstr ""
 msgid "从证据排除反证"
 msgstr ""
 
+#: Game/Levels/RankNullity/L05_RankDeficit.lean:9
+msgid "从输出容量得到核的下界"
+msgstr ""
+
 #: Game/Levels/SetMaps/L01_Preimage.lean:6
 msgid "从输出端读原像"
 msgstr ""
@@ -1716,7 +1780,7 @@ msgstr ""
 msgid "从逐点平方界与非负界得到两个有限和乘积的柯西上界。"
 msgstr ""
 
-#: Game.lean:46
+#: Game.lean:48
 msgid "从逻辑之森开始。在每关输入一行证明，执行后读出新的目标。完成逻辑基础后，选择自然数、实数不等式或有限集合，再沿着地图进入谓词集合、函数与有限求和。打开[个性化复习](/odyssey-review/index.html#practice)按本机记录选择下一次练习。用[课程复习](/odyssey-review/index.html)查找正在练习或看过提示的关卡；打开[技能树](/odyssey-review/index.html#skills)查看每道题的先修和后续应用。"
 msgstr ""
 
@@ -1876,6 +1940,10 @@ msgstr ""
 msgid "你已从理想的吸收性走到代表元上的计算，并在包含的两个理想之间构造商环映射。"
 msgstr ""
 
+#: Game/Levels/RankNullity.lean:14
+msgid "你已从维数构造无法辨识的输入，并证明降维编码不能拥有逐点恢复的解码器。"
+msgstr ""
+
 #: Game/Levels/Conditioning.lean:14
 msgid "你已区分故障导致报警的概率和报警后确有故障的概率，并用基准发生率连接两者。"
 msgstr ""
@@ -1904,6 +1972,10 @@ msgstr ""
 msgid "你已用核说明等像关系，计算复合的核，并把核的大小与单射性联系起来。"
 msgstr ""
 
+#: Game/Levels/Determinants.lean:14
+msgid "你已用行列式判别变换的取向与退化，并排除了整数矩阵中的不可能逆。"
+msgstr ""
+
 #: Game/Levels/FiniteEvents.lean:14
 msgid "你已由可加性和归一化证明两个事件交集的概率下界。"
 msgstr ""
@@ -1916,7 +1988,7 @@ msgstr ""
 msgid "你已经把集合等式化为逐元素的归属问题。"
 msgstr ""
 
-#: Game.lean:47
+#: Game.lean:49
 msgid "你已经用 Lean 构造了逻辑证明、建立了平方不等式，也用成员关系证明了集合等式。回到一道变化题，试试另一条证明路线。"
 msgstr ""
 
@@ -2128,8 +2200,20 @@ msgstr ""
 msgid "假设统一的见证为 y。除了比较两个固定输入，也可以令输入正好是 y。"
 msgstr ""
 
+#: Game/Levels/RankNullity/L02_RankAtMostDomain.lean:9
+msgid "像不能大于输入空间"
+msgstr ""
+
 #: Game/Levels/SetMaps.lean:11
 msgid "像与原像"
+msgstr ""
+
+#: Game/Levels/RankNullity/L01_DimensionBalance.lean:20
+msgid "像与核的维数和为定义域的维数。"
+msgstr ""
+
+#: Game/Levels/RankNullity/L01_DimensionBalance.lean:14
+msgid "像与核都是子空间，分别对它们取 finrank。"
 msgstr ""
 
 #: Game/Levels/Partitions/L06_FunctionFiber.lean:10
@@ -2138,6 +2222,10 @@ msgstr ""
 
 #: Game/Levels/GroupMaps/L06_SameImage.lean:14
 msgid "像相等时，两个输入可以相差一个核元素。"
+msgstr ""
+
+#: Game/Levels/RankNullity/L05_RankDeficit.lean:13
+msgid "像空间包含在整个输出空间之内。"
 msgstr ""
 
 #: Game/Levels/Counting/L07_ImageSize.lean:19
@@ -2172,12 +2260,20 @@ msgstr ""
 msgid "先从指标互素推出对应项互素，再给出两个不互素的指标，它们的数值仍互素。"
 msgstr ""
 
+#: Game/Levels/RankNullity/L07_InvisibleVector.lean:13
+msgid "先从维数严格减少推出核不是底子空间。"
+msgstr ""
+
 #: Game/Levels/PrimeFactors/L04_ReadFactorList.lean:11
 msgid "先从表中读出素性，再检验整除；反向利用素数在表中的判据。"
 msgstr ""
 
 #: Game/Levels/Covariance/L06_CovarianceAdd.lean:14
 msgid "先使用乘积矩公式。"
+msgstr ""
+
+#: Game/Levels/RankNullity/L06_EqualDimension.lean:13
+msgid "先借助维数条件把单射证据变成满射证据。"
 msgstr ""
 
 #: Game/Levels/Functions/L01_Compose.lean:10
@@ -2398,6 +2494,10 @@ msgstr ""
 
 #: Game/Levels/Congruences/L02_DiscardMultiple.lean:11
 msgid "先观察 m 与 k 的位置，库引理以 m * k + r 表示整倍数加余数。"
+msgstr ""
+
+#: Game/Levels/Determinants/L03_DiagonalScale.lean:16
+msgid "先计算单次变换的行列式。"
 msgstr ""
 
 #: Game/Levels/Continuity/L06_ComposeMaps.lean:11
@@ -2625,6 +2725,10 @@ msgstr ""
 msgid "分母非零时，可把除法等式变为乘法等式。"
 msgstr ""
 
+#: Game/Levels/Determinants/L03_DiagonalScale.lean:12
+msgid "分轴缩放的总倍率"
+msgstr ""
+
 #: Game/Levels/Derivatives/L01_ReadSlope.lean:13
 msgid "分辨 HasDerivAt 的函数、导数候选和取导点，把证书转成导函数的取值。"
 msgstr ""
@@ -2639,6 +2743,14 @@ msgstr ""
 
 #: Game/Levels/Partitions/L04_DisjointBlocks.lean:16
 msgid "划分的覆盖与不同块不交这两个性质现在都有证据。"
+msgstr ""
+
+#: Game/Levels/Determinants/L02_RowAddition.lean:12
+msgid "初等行加法与面积"
+msgstr ""
+
+#: Game/Levels/Determinants/L02_RowAddition.lean:21
+msgid "初等行加法保持面积，可用于消去矩阵中的元素。"
 msgstr ""
 
 #: Game/Levels/Counting/L02_EraseOne.lean:6
@@ -2701,6 +2813,10 @@ msgstr ""
 msgid "前 n 个奇数的和"
 msgstr ""
 
+#: Game/Levels/RankNullity/L02_RankAtMostDomain.lean:14
+msgid "剩下的差是非负的核维数。"
+msgstr ""
+
 #: Game/Levels/MetricGeometry/L04_RoomInsideBall.lean:15
 msgid "剩余空间是原半径减去 y 到中心的距离。"
 msgstr ""
@@ -2721,8 +2837,16 @@ msgstr ""
 msgid "加权有限和的柯西不等式直接给出边界，方差为零时也无需相除。"
 msgstr ""
 
+#: Game/Levels/RankNullity/L09_DecoderObstruction.lean:25
+msgid "加法同态或线性映射把零向量送到零。"
+msgstr ""
+
 #: Game/Levels/Natural/L05_Assoc.lean:5
 msgid "加法如何分组"
+msgstr ""
+
+#: Game/Levels/RankNullity/L08_EveryInputAmbiguous.lean:29
+msgid "加法等式两边相同的左加数可同时消去。"
 msgstr ""
 
 #: Game/Levels/ModelCounts/L02_TaggedAlternatives.lean:18
@@ -2797,6 +2921,10 @@ msgstr ""
 msgid "单位元的像"
 msgstr ""
 
+#: Game/Levels/Determinants/L08_ConjugationInvariant.lean:25
+msgid "单位矩阵的行列式为一。"
+msgstr ""
+
 #: Game/Levels/Counting/L08_Pigeonhole.lean:15
 msgid "单射会保留像集大小，目标集合却容纳不下这么多不同元素。"
 msgstr ""
@@ -2863,6 +2991,10 @@ msgstr ""
 
 #: Game/Levels/Invariants/L07_Envelope.lean:16
 msgid "即使每步增量不恒定，相同的预算也能给出统一上界。"
+msgstr ""
+
+#: Game/Levels/RankNullity/L07_InvisibleVector.lean:9
+msgid "压缩产生不可见方向"
 msgstr ""
 
 #: Game/Levels/MetricGeometry/L07_FixedPointUniqueness.lean:11
@@ -3059,6 +3191,10 @@ msgstr ""
 
 #: Game/Levels/Partitions/L06_FunctionFiber.lean:7
 msgid "只记录函数的输出时，判断两个输入何时落入同一纤维。"
+msgstr ""
+
+#: Game/Levels/Determinants/L08_ConjugationInvariant.lean:23
+msgid "只需复合为恒等的证据，就能在标量行列式中消去两个坐标变换。"
 msgstr ""
 
 #: Game/Levels/Decisions/L07_DecidableDeMorgan.lean:17
@@ -3387,6 +3523,10 @@ msgstr ""
 msgid "后续可以自由选择方便的求导证书，斜率相同。"
 msgstr ""
 
+#: Game/Levels/Determinants/L04_RepeatedRow.lean:20
+msgid "后续相乘无法恢复已经丢失的有向体积。"
+msgstr ""
+
 #: Game/Levels/PrimeFactors/L03_DistinctPrimes.lean:19
 msgid "后面讨论素因数表时，可以分别追踪不同的素数。"
 msgstr ""
@@ -3409,6 +3549,10 @@ msgstr ""
 
 #: Game/Levels/Finset/L04_EraseSelf.lean:10
 msgid "否定是通向 False 的函数，先引入成员假设。"
+msgstr ""
+
+#: Game/Levels/Determinants/L02_RowAddition.lean:17
+msgid "含有 t 的两项相互抵消。"
 msgstr ""
 
 #: Game/Levels/QuotientRings/L01_AbsorbFactor.lean:16
@@ -3513,6 +3657,10 @@ msgstr ""
 
 #: Game/Levels/Functions/L01_Compose.lean:6
 msgid "在一点计算复合"
+msgstr ""
+
+#: Game/Levels/Determinants/L06_ScalarOrientation.lean:13
+msgid "在三个实维度上同时把每个输出取反，证明有向体积倍率变号。"
 msgstr ""
 
 #: Game/Levels/BigOps/L03_InsertTerm.lean:8
@@ -3639,6 +3787,10 @@ msgstr ""
 msgid "在有表头的列表中，一个成员等于表头或出现在表尾。"
 msgstr ""
 
+#: Game/Levels/RankNullity/L04_NullityZero.lean:20
+msgid "在有限维条件下，子空间维数为零当且仅当子空间为底。"
+msgstr ""
+
 #: Game/Levels/MetricGeometry/L04_RoomInsideBall.lean:11
 msgid "在球内再放一个球"
 msgstr ""
@@ -3661,6 +3813,10 @@ msgstr ""
 
 #: Game/Levels/Gcd/L06_Shift.lean:16
 msgid "在第二个参数中加上第一个参数的整数倍保留 gcd。"
+msgstr ""
+
+#: Game/Levels/RankNullity/L06_EqualDimension.lean:17
+msgid "在等维条件下可辨认输入也就足以重建任意输出。"
 msgstr ""
 
 #: Game/Levels/Bases/L06_DetermineMap.lean:17
@@ -3831,6 +3987,14 @@ msgstr ""
 msgid "奇数倍增指标的值是相邻两项的平方和。"
 msgstr ""
 
+#: Game/Levels/Determinants/L06_ScalarOrientation.lean:21
+msgid "奇数维的整体反向改变取向。"
+msgstr ""
+
+#: Game/Levels/Determinants/L06_ScalarOrientation.lean:12
+msgid "奇数维空间的反向缩放"
+msgstr ""
+
 #: Game/Levels/Series/L02_IdentifySum.lean:13
 msgid "如何确定一个无穷和"
 msgstr ""
@@ -3845,6 +4009,10 @@ msgstr ""
 
 #: Game/Levels/LinearMaps/L05_SubtractKernel.lean:17
 msgid "子空间封闭性可以从线性方程直接读出。"
+msgstr ""
+
+#: Game/Levels/RankNullity/L05_RankDeficit.lean:21
+msgid "子空间维数不超过整个空间的维数。"
 msgstr ""
 
 #: Game/Levels/Counting/L03_Remainder.lean:6
@@ -3913,6 +4081,10 @@ msgstr ""
 
 #: Game/Levels/Integrals/L03_ConstantArea.lean:14
 msgid "实数上的标量乘法可以读成普通乘法。"
+msgstr ""
+
+#: Game/Levels/Determinants/L05_GramDeterminant.lean:26
+msgid "实数与自身的乘积非负。"
 msgstr ""
 
 #: Game/Levels/Integrals/L03_ConstantArea.lean:23
@@ -4031,6 +4203,10 @@ msgstr ""
 msgid "对任意 g 的共轭都封闭，这是核具有的额外性质。"
 msgstr ""
 
+#: Game/Levels/RankNullity/L08_EveryInputAmbiguous.lean:10
+msgid "对任意指定输入，构造另一输入，使两个输入具有完全相同的观测值。"
+msgstr ""
+
 #: Game/Levels/LeastSquares/L09_UniqueBestPredictor.lean:13
 msgid "对任意有限分布与实值收益，证明常数 m 使平方损失达到全局最小，当且仅当它恰为均值。"
 msgstr ""
@@ -4111,6 +4287,10 @@ msgstr ""
 msgid "对模数的因数也保持同余。"
 msgstr ""
 
+#: Game/Levels/RankNullity.lean:13
+msgid "对比线性系统输入、像、核的维数，从方程组的可解性追踪信息是否可恢复。"
+msgstr ""
+
 #: Game/Levels/Conditioning/L07_IndependentCondition.lean:11
 msgid "对独立事件进行条件化"
 msgstr ""
@@ -4137,6 +4317,10 @@ msgstr ""
 
 #: Game/Levels/Incidence/L03_ExactlyOneNeighbor.lean:21
 msgid "对角关系给出了左右标签之间的一一配对。"
+msgstr ""
+
+#: Game/Levels/Determinants/L03_DiagonalScale.lean:22
+msgid "对角矩阵的行列式是对角元素之积。"
 msgstr ""
 
 #: Game/Levels/Bijections/L09_CantorDiagonal.lean:20
@@ -4692,6 +4876,10 @@ msgstr ""
 msgid "已知整除一个加数，可以在整除总和与整除另一加数之间转换。"
 msgstr ""
 
+#: Game/Levels/Determinants/L04_RepeatedRow.lean:13
+msgid "已知矩阵 A 有两行相同。求先后复合 A、B 所得矩阵的行列式。"
+msgstr ""
+
 #: Game/Levels/Conditioning/L04_GivenItself.lean:11
 msgid "已知自身发生"
 msgstr ""
@@ -4702,6 +4890,10 @@ msgstr ""
 
 #: Game/Levels/Distance/L01_PositiveError.lean:8
 msgid "已知误差方向"
+msgstr ""
+
+#: Game/Levels/RankNullity/L06_EqualDimension.lean:10
+msgid "已知输入与输出空间等维且编码单射。为任意指定输出找出一个原像。"
 msgstr ""
 
 #: Game/Levels/Continuity/L05_Triple.lean:11
@@ -4782,6 +4974,14 @@ msgstr ""
 
 #: Game/Levels/Algebra/L02_Expand.lean:8
 msgid "平方差了多少"
+msgstr ""
+
+#: Game/Levels/Determinants/L05_GramDeterminant.lean:13
+msgid "平方矩阵的 Gram 矩阵是转置乘原矩阵，证明其行列式非负。"
+msgstr ""
+
+#: Game/Levels/Determinants/L05_GramDeterminant.lean:21
+msgid "平方结构解释了这个非负性结论。"
 msgstr ""
 
 #: Game/Levels/Derivatives/L05_SquareRule.lean:21
@@ -4958,6 +5158,10 @@ msgstr ""
 
 #: Game/Levels/Limits/L09_SqueezeZero.lean:22
 msgid "当每一项都是非负数时，一个趋零的上界就能把整个数列夹向零。"
+msgstr ""
+
+#: Game/Levels/Determinants/L07_CyclicProduct.lean:12
+msgid "循环移动一个矩阵因子"
 msgstr ""
 
 #: Game/Levels/Integrals/L07_FundamentalTheorem.lean:21
@@ -5238,6 +5442,10 @@ msgstr ""
 
 #: Game/Levels/Series/L03_LinearCombination.lean:26
 msgid "把两个级数逐项相加。"
+msgstr ""
+
+#: Game/Levels/Determinants/L02_RowAddition.lean:16
+msgid "把两个行列式都写成坐标式。"
 msgstr ""
 
 #: Game/Levels/Binomial/L01_Boundaries.lean:11
@@ -5592,12 +5800,24 @@ msgstr ""
 msgid "把相邻的两项视为状态，先推进或逆推一步，再追踪前缀和、倍增和最大公约数。"
 msgstr ""
 
+#: Game/Levels/Determinants/L07_CyclicProduct.lean:16
+msgid "把矩阵乘积的行列式写成标量的乘积。"
+msgstr ""
+
 #: Game/Levels/Matrices/L07_MatrixLinear.lean:21
 msgid "把矩阵表示成作用在坐标向量上的线性映射。"
 msgstr ""
 
 #: Game/Levels/Matrices/L07_MatrixLinear.lean:10
 msgid "把矩阵解释成线性映射"
+msgstr ""
+
+#: Game/Levels/RankNullity/L05_RankDeficit.lean:14
+msgid "把秩至多等于输出维数代入总维数公式。"
+msgstr ""
+
+#: Game/Levels/Determinants/L02_RowAddition.lean:13
+msgid "把第二行加上第一行的 t 倍，证明二阶矩阵的行列式保持原值。"
 msgstr ""
 
 #: Game/Levels/GroupMaps/L06_SameImage.lean:7
@@ -5667,6 +5887,10 @@ msgstr ""
 
 #: Game/Levels/MetricGeometry/L06_LipschitzComposition.lean:24
 msgid "把距离倍率应用于具体输入。"
+msgstr ""
+
+#: Game/Levels/RankNullity/L02_RankAtMostDomain.lean:13
+msgid "把输入维数换成两个自然数的和。"
 msgstr ""
 
 #: Game/Levels/Relations/L03_SameValue.lean:7
@@ -5897,6 +6121,10 @@ msgstr ""
 msgid "挑战：从小理想换到大理想"
 msgstr ""
 
+#: Game/Levels/Determinants/L08_ConjugationInvariant.lean:12
+msgid "挑战：从换坐标证据消去因子"
+msgstr ""
+
 #: Game/Levels/Expectation/L08_BernoulliVariance.lean:10
 msgid "挑战：伯努利变量的方差"
 msgstr ""
@@ -5985,8 +6213,16 @@ msgstr ""
 msgid "挑战：指标互素传到数值，但逆向呢"
 msgstr ""
 
+#: Game/Levels/RankNullity/L09_DecoderObstruction.lean:10
+msgid "挑战：排除任意无损解码器"
+msgstr ""
+
 #: Game/Levels/Bases/L09_IncompatibleSize.lean:7
 msgid "挑战：排除多出一个方向的基"
+msgstr ""
+
+#: Game/Levels/Determinants/L09_IntegerInverseObstruction.lean:12
+msgid "挑战：整数逆矩阵的障碍"
 msgstr ""
 
 #: Game/Levels/ModelCounts/L09_EncodingCapacity.lean:10
@@ -5999,6 +6235,10 @@ msgstr ""
 
 #: Game/Levels/Incidence/L08_CapacityBound.lean:8
 msgid "挑战：有限容量的关联上界"
+msgstr ""
+
+#: Game/Levels/RankNullity/L08_EveryInputAmbiguous.lean:9
+msgid "挑战：每个输入都有不可区分的伙伴"
 msgstr ""
 
 #: Game/Levels/GroupMaps/L09_ProjectionKernel.lean:7
@@ -6081,6 +6321,10 @@ msgstr ""
 msgid "挑战：集合幂集不能被底集列尽"
 msgstr ""
 
+#: Game/Levels/RankNullity/L01_DimensionBalance.lean:18
+msgid "损失的自由度可以从像的维数中直接读出。"
+msgstr ""
+
 #: Game/Levels/Natural/L03_ZeroAdd.lean:5
 msgid "换一侧的零"
 msgstr ""
@@ -6161,6 +6405,14 @@ msgstr ""
 msgid "整体概率可以由两组条件概率及各组权重重建。"
 msgstr ""
 
+#: Game/Levels/Determinants/L06_ScalarOrientation.lean:16
+msgid "整体缩放对行列式的因子是标量的维数次幂。"
+msgstr ""
+
+#: Game/Levels/Determinants/L06_ScalarOrientation.lean:23
+msgid "整体缩放矩阵后，行列式带上缩放常数的维数次幂。"
+msgstr ""
+
 #: Game/Levels/Natural/L08_EvenWitness.lean:15
 msgid "整数 Int 也写作 ℤ。在整数中探索倍数时，商也可以取负值。"
 msgstr ""
@@ -6209,6 +6461,10 @@ msgstr ""
 msgid "方差的符号"
 msgstr ""
 
+#: Game/Levels/Determinants/L01_SignedArea.lean:22
+msgid "方阵的行列式，乘积转化为标量乘积。"
+msgstr ""
+
 #: Game/Levels/Binomial/L02_OutsideRow.lean:7
 msgid "无从选择的大小"
 msgstr ""
@@ -6253,6 +6509,10 @@ msgstr ""
 msgid "最后一个非零余数给出答案，具体计算也与整除刻画一致。"
 msgstr ""
 
+#: Game/Levels/Determinants/L05_GramDeterminant.lean:17
+msgid "最后得到的是相同实数的乘积。"
+msgstr ""
+
 #: Game/Levels/Gcd.lean:13
 msgid "最大公约数一方面由普遍性质唯一确定，另一方面可由余数递推计算。这两种观点在互素性中汇合。"
 msgstr ""
@@ -6287,6 +6547,10 @@ msgstr ""
 
 #: Game/Levels/Integrals.lean:12
 msgid "有向区间积分与原函数"
+msgstr ""
+
+#: Game/Levels/Determinants/L01_SignedArea.lean:12
+msgid "有向面积的两个乘积"
 msgstr ""
 
 #: Game/Levels/ModelCounts/L01_IndependentLabels.lean:20
@@ -6345,12 +6609,24 @@ msgstr ""
 msgid "有限求和与乘积"
 msgstr ""
 
+#: Game/Levels/RankNullity/L06_EqualDimension.lean:19
+msgid "有限等维空间之间的线性映射单射当且仅当满射。"
+msgstr ""
+
 #: Game/Levels/ModelCounts/L01_IndependentLabels.lean:24
 msgid "有限类型中所有元素的数目。"
 msgstr ""
 
 #: Game/Levels/Incidence/L04_MoreEdges.lean:20
 msgid "有限类型中的每个对象都属于有限全集。"
+msgstr ""
+
+#: Game/Levels/RankNullity/L04_NullityZero.lean:13
+msgid "有限维子空间维数为零当且仅当它是底子空间。"
+msgstr ""
+
+#: Game/Levels/RankNullity/L04_NullityZero.lean:18
+msgid "有限维的零化度可以代替逐点可辨识性测试。"
 msgstr ""
 
 #: Game/Levels/ModelCounts.lean:12
@@ -6449,8 +6725,16 @@ msgstr ""
 msgid "枚举两个样本点。"
 msgstr ""
 
+#: Game/Levels/Determinants/L09_IntegerInverseObstruction.lean:13
+msgid "某个整数矩阵行列式为二。证明不存在整数矩阵 B 能在右侧将它乘成单位矩阵。"
+msgstr ""
+
 #: Game/Levels/ModelCounts/L01_IndependentLabels.lean:18
 msgid "标签数为零时，乘积中没有可选记录。"
+msgstr ""
+
+#: Game/Levels/Determinants/L07_CyclicProduct.lean:21
+msgid "标量不变量可以相等，即使原矩阵并不相等。"
 msgstr ""
 
 #: Game/Levels/LinearMaps/L02_Scale.lean:8
@@ -6475,6 +6759,10 @@ msgstr ""
 
 #: Game/Levels/GroupMaps/L03_ReadKernel.lean:6
 msgid "核的成员条件"
+msgstr ""
+
+#: Game/Levels/RankNullity/L04_NullityZero.lean:9
+msgid "核维数为零保证可辨识"
 msgstr ""
 
 #: Game/Levels/PolynomialRoots/L09_TwoDistinctFactors.lean:18
@@ -6615,6 +6903,10 @@ msgstr ""
 
 #: Game/Levels/Covariance/L03_CovarianceDiagonal.lean:14
 msgid "此时两个中心化因子完全相同。"
+msgstr ""
+
+#: Game/Levels/Determinants/L03_DiagonalScale.lean:20
+msgid "每一坐标的缩放共同决定总体积的变化。"
 msgstr ""
 
 #: Game/Levels/Incidence/L05_MissingEdges.lean:12
@@ -6893,6 +7185,10 @@ msgstr ""
 msgid "注意球成员给出的是点到中心的距离。"
 msgstr ""
 
+#: Game/Levels/Determinants/L01_SignedArea.lean:16
+msgid "注意输入是两列，各自的坐标要落在矩阵对应的位置。"
+msgstr ""
+
 #: Game/Levels/Decisions/L02_TripleNegation.lean:6
 msgid "消去三重否定"
 msgstr ""
@@ -6913,12 +7209,28 @@ msgstr ""
 msgid "满射假设会交出原像和它符合要求的证明。"
 msgstr ""
 
+#: Game/Levels/RankNullity/L06_EqualDimension.lean:14
+msgid "满射可在任何指定 y 处给出原像。"
+msgstr ""
+
+#: Game/Levels/RankNullity/L03_FullImage.lean:20
+msgid "满射当且仅当像空间等于整个目标空间。"
+msgstr ""
+
 #: Game/Levels/Functions/L04_Surj.lean:10
 msgid "满射性的最外层是针对输出值的全称量词。"
 msgstr ""
 
 #: Game/Levels/SetMaps/L07_SurjRestore.lean:6
 msgid "满射恢复输出集合"
+msgstr ""
+
+#: Game/Levels/RankNullity/L03_FullImage.lean:13
+msgid "满射的像是整个目标空间。"
+msgstr ""
+
+#: Game/Levels/RankNullity/L03_FullImage.lean:18
+msgid "满射能够覆盖整个目标维数。"
 msgstr ""
 
 #: Game/Levels/Functions/L04_Surj.lean:16
@@ -7057,7 +7369,7 @@ msgstr ""
 msgid "用 Ideal.Quotient.eq_zero_iff_mem.mpr ht 计算 t 的像。"
 msgstr ""
 
-#: Game.lean:51
+#: Game.lean:53
 msgid "用 Lean 学会拆解本科数学证明"
 msgstr ""
 
@@ -7280,6 +7592,10 @@ msgstr ""
 msgid "用严格距离上界定义以给定点为中心的开球。"
 msgstr ""
 
+#: Game/Levels/Determinants/L04_RepeatedRow.lean:17
+msgid "用乘积公式把这一性质传到复合变换。"
+msgstr ""
+
 #: Game/Levels/Gcd/L07_NoCommon.lean:7
 msgid "用互素条件压缩公因数的可选范围。"
 msgstr ""
@@ -7346,6 +7662,10 @@ msgstr ""
 
 #: Game/Levels/Series/L03_LinearCombination.lean:23
 msgid "用固定系数缩放无穷和证书。"
+msgstr ""
+
+#: Game/Levels/Determinants.lean:13
+msgid "用坐标计算有向面积，再寻找在复合、换序、缩放和换基中保留的信息。"
 msgstr ""
 
 #: Game/Levels/ModelCounts/L09_EncodingCapacity.lean:24
@@ -7458,6 +7778,14 @@ msgstr ""
 msgid "用行列式描述共线性，可以覆盖零向量的情形。"
 msgstr ""
 
+#: Game/Levels/Determinants/L05_GramDeterminant.lean:16
+msgid "用转置保持行列式和乘积公式。"
+msgstr ""
+
+#: Game/Levels/RankNullity/L05_RankDeficit.lean:10
+msgid "用输入和输出维数之差给出核维数的下界。"
+msgstr ""
+
 #: Game/Levels/Bijections/L01_ReadInverse.lean:6
 msgid "用逆映射识别输入"
 msgstr ""
@@ -7472,6 +7800,10 @@ msgstr ""
 
 #: Game/Levels/PrimeFactors/L06_Multiplicity.lean:20
 msgid "用集合代替带重复项的列表，不能从乘积恢复原数。"
+msgstr ""
+
+#: Game/Levels/RankNullity/L08_EveryInputAmbiguous.lean:20
+msgid "用非零核向量平移每个输入，能系统构造所有输入端的歧义。"
 msgstr ""
 
 #: Game/Levels/ModularPowers/L07_PrimePeriod.lean:11
@@ -7540,6 +7872,10 @@ msgstr ""
 
 #: Game/Levels/Distance/L01_PositiveError.lean:12
 msgid "目标的竖线包住 x - c。需要证明这个差非负。"
+msgstr ""
+
+#: Game/Levels/RankNullity/L07_InvisibleVector.lean:25
+msgid "目标维数较小的线性映射把某个非零向量送到零。"
 msgstr ""
 
 #: Game/Levels/ModelCounts/L02_TaggedAlternatives.lean:14
@@ -7611,12 +7947,20 @@ msgstr ""
 msgid "矩阵与线性变换"
 msgstr ""
 
+#: Game/Levels/Determinants/L03_DiagonalScale.lean:17
+msgid "矩阵乘方变为标量乘方。"
+msgstr ""
+
 #: Game/Levels/Matrices/L03_RowTimesColumn.lean:19
 msgid "矩阵乘积的一个坐标是一行与一列逐项乘积之和。"
 msgstr ""
 
 #: Game/Levels/Matrices/L02_SumEntry.lean:17
 msgid "矩阵加法逐项进行，乘法还需要一个中间指标。"
+msgstr ""
+
+#: Game/Levels/Determinants/L03_DiagonalScale.lean:25
+msgid "矩阵幂的行列式等于其行列式的幂。"
 msgstr ""
 
 #: Game/Levels/Covariance.lean:13
@@ -7633,6 +7977,18 @@ msgstr ""
 
 #: Game/Levels/Counting/L01_InsertFresh.lean:7
 msgid "确认新增元素以前不在集合中，再计算插入后的大小。"
+msgstr ""
+
+#: Game/Levels/RankNullity.lean:12
+msgid "秩与信息损失"
+msgstr ""
+
+#: Game/Levels/RankNullity/L02_RankAtMostDomain.lean:18
+msgid "秩与定义域维数的比较可以直接用于排除不可能的规格。"
+msgstr ""
+
+#: Game/Levels/RankNullity/L01_DimensionBalance.lean:13
+msgid "秩和零化度相加，得到输入空间的维数。"
 msgstr ""
 
 #: Game/Levels/Integrals/L06_IntegrateIdentity.lean:20
@@ -7677,6 +8033,10 @@ msgstr ""
 
 #: Game/Levels/Matrices/L06_CoordinateShear.lean:19
 msgid "第一分量吸收了第二分量，第二分量原样保留。"
+msgstr ""
+
+#: Game/Levels/Determinants/L01_SignedArea.lean:13
+msgid "第一列取 (a,b)，第二列取 (c,d)，给出有序平行四边形的有向面积。"
 msgstr ""
 
 #: Game/Levels/Congruences/L07_Compatibility.lean:11
@@ -7733,6 +8093,10 @@ msgstr ""
 
 #: Game/Levels/Natural/L04_AddSucc.lean:13
 msgid "等式来自右参数递归；任意变量作右参数时，还需归纳。"
+msgstr ""
+
+#: Game/Levels/RankNullity/L06_EqualDimension.lean:9
+msgid "等维时由唯一解推到存在解"
 msgstr ""
 
 #: Game/Levels/Covariance/L07_VarianceOfSum.lean:11
@@ -7815,12 +8179,24 @@ msgstr ""
 msgid "线性映射保留同一组线性组合系数。"
 msgstr ""
 
+#: Game/Levels/RankNullity/L04_NullityZero.lean:14
+msgid "线性映射单射当且仅当核为底。"
+msgstr ""
+
+#: Game/Levels/RankNullity/L01_DimensionBalance.lean:24
+msgid "线性映射实际到达的向量所组成的子空间。"
+msgstr ""
+
 #: Game/Levels/Bases/L03_ScaledBasis.lean:17
 msgid "线性映射将数乘送到像的同一标量倍。"
 msgstr ""
 
 #: Game/Levels/LinearMaps.lean:13
 msgid "线性映射把方程和子空间联系起来。寻找同一输出的输入、判断单射、计算具体直线，都可以从核开始。"
+msgstr ""
+
+#: Game/Levels/RankNullity/L09_DecoderObstruction.lean:20
+msgid "线性编码若压缩维数，即使允许任意非线性解码器也不能逐个恢复全部输入。"
 msgstr ""
 
 #: Game/Levels/Functions/L08_Biject.lean:7
@@ -7901,12 +8277,20 @@ msgstr ""
 msgid "给出所有指数形如 4q+2 的三的幂的十进制末位。"
 msgstr ""
 
+#: Game/Levels/RankNullity/L04_NullityZero.lean:10
+msgid "给出核维数为零的证据，证明不同输入不会产生同一输出。"
+msgstr ""
+
 #: Game/Levels/Decisions/L03_DecidableNegation.lean:7
 msgid "给定 P 的判定实例，从排除 ¬P 得到 P。"
 msgstr ""
 
 #: Game/Levels/Conditioning/L04_GivenItself.lean:12
 msgid "给定一个正概率事件，证明它自身的条件概率为一。"
+msgstr ""
+
+#: Game/Levels/RankNullity/L01_DimensionBalance.lean:10
+msgid "给定七维输入和二维核，求输出像的维数。"
 msgstr ""
 
 #: Game/Levels/Modes/L03_Challenge.lean:8
@@ -7995,6 +8379,10 @@ msgstr ""
 
 #: Game/Levels/ModelCounts/L07_DependentChoices.lean:18
 msgid "统一乘法公式由各纤维同样大这一特殊情况得到。"
+msgstr ""
+
+#: Game/Levels/RankNullity/L07_InvisibleVector.lean:28
+msgid "维数减少的线性映射，其核不是底子空间。"
 msgstr ""
 
 #: Game/Levels/Bases/L03_ScaledBasis.lean:7
@@ -8193,6 +8581,10 @@ msgstr ""
 msgid "若元素原本已在集合中，插入不会增加一项。"
 msgstr ""
 
+#: Game/Levels/RankNullity/L09_DecoderObstruction.lean:22
+msgid "若可以从输出恢复每个输入，原映射一定单射。"
+msgstr ""
+
 #: Game/Levels/Counting/L04_EqualSize.lean:10
 msgid "若大集合多出一个元素，它的基数必须严格更大。"
 msgstr ""
@@ -8217,6 +8609,14 @@ msgstr ""
 msgid "若每个右侧对象都关联，计算一个左侧对象的度数。"
 msgstr ""
 
+#: Game/Levels/RankNullity/L07_InvisibleVector.lean:10
+msgid "若目标空间比源空间维数低，构造一个非零输入，使它的像等于零。"
+msgstr ""
+
+#: Game/Levels/RankNullity/L03_FullImage.lean:10
+msgid "若线性映射能到达每个输出，计算其像相对于整个输出空间的维数。"
+msgstr ""
+
 #: Game/Levels/BigOps/L04_Range.lean:15
 msgid "范围上界是开端点，最后一项的下标比上界小一。"
 msgstr ""
@@ -8235,6 +8635,10 @@ msgstr ""
 
 #: Game/Levels/Sets/L05_Trans.lean:15
 msgid "蕴含的组合给出子集关系的传递性。"
+msgstr ""
+
+#: Game/Levels/Determinants.lean:12
+msgid "行列式与体积"
 msgstr ""
 
 #: Game/Levels/Incidence/L07_CountBothSides.lean:8
@@ -8457,6 +8861,10 @@ msgstr ""
 msgid "证明逐点选择后继是可行的，但找不到适用于所有输入的同一个输出。"
 msgstr ""
 
+#: Game/Levels/RankNullity/L09_DecoderObstruction.lean:11
+msgid "证明降维的线性编码不可能有恢复每个输入的解码器，允许解码器是任意函数。"
+msgstr ""
+
 #. §0: `ext b`
 #: Game/Doc/Tactics.lean:42
 msgid "证明集合相等时，可用 §0 转为检查任意 b 的成员关系。"
@@ -8590,6 +8998,14 @@ msgstr ""
 msgid "跨越零点时同一个距离估计仍然有效。"
 msgstr ""
 
+#: Game/Levels/Determinants/L05_GramDeterminant.lean:12
+msgid "转置乘原矩阵"
+msgstr ""
+
+#: Game/Levels/Determinants/L05_GramDeterminant.lean:23
+msgid "转置保持行列式。"
+msgstr ""
+
 #: Game/Levels/Fibonacci/L05_PrefixTotal.lean:19
 msgid "较远的一项是此前缀和加一。"
 msgstr ""
@@ -8612,6 +9028,10 @@ msgstr ""
 
 #: Game/Levels/Relations/L05_Pullback.lean:20
 msgid "输出相等的例子只是取 R 为等号的特例。"
+msgstr ""
+
+#: Game/Levels/RankNullity/L05_RankDeficit.lean:19
+msgid "输出维数不足时，至少有一个确定数量的自由度被消掉。"
 msgstr ""
 
 #: Game/Levels/PolynomialRoots/L01_EvaluateAffine.lean:10
@@ -8652,6 +9072,10 @@ msgstr ""
 
 #: Game/Levels/Derivatives/L09_CriticalPoint.lean:21
 msgid "这个临界点来自一阶必要条件。确定极值还需要额外论证。"
+msgstr ""
+
+#: Game/Levels/RankNullity/L07_InvisibleVector.lean:19
+msgid "这个具体的见证可以加在任何信号上而不改变观测值。"
 msgstr ""
 
 #: Game/Levels/Conditioning/L05_SplitEvent.lean:28
@@ -8850,7 +9274,7 @@ msgstr ""
 msgid "逐坐标运输两个等价，得到乘积类型之间的等价。"
 msgstr ""
 
-#: Game.lean:52
+#: Game.lean:54
 msgid "逐步练习逻辑、实数不等式和有限集合。每一步都会得到 Lean 的真实反馈。"
 msgstr ""
 
@@ -8922,6 +9346,14 @@ msgstr ""
 msgid "重复命名同一个块不会制造新的块。"
 msgstr ""
 
+#: Game/Levels/Determinants/L04_RepeatedRow.lean:12
+msgid "重复行会使复合变换退化"
+msgstr ""
+
+#: Game/Levels/Determinants/L04_RepeatedRow.lean:16
+msgid "重复行先使 A 的行列式为零。"
+msgstr ""
+
 #: Game/Levels/Bijections/L05_ChangeDomain.lean:17
 msgid "重标输入索引不会丢失任何函数。"
 msgstr ""
@@ -8952,6 +9384,10 @@ msgstr ""
 
 #: Game/Levels/QuotientRings/L07_DescendMap.lean:18
 msgid "降到商环的映射在代表元上与原映射一致。"
+msgstr ""
+
+#: Game/Levels/RankNullity/L08_EveryInputAmbiguous.lean:26
+msgid "降维的线性映射在每个输入处都有不可区分的另一输入。"
 msgstr ""
 
 #: Game/Levels/Conditioning/L02_ConditionalBounds.lean:16
@@ -9018,6 +9454,11 @@ msgstr ""
 msgid "非互斥的两项相加时要扣除重叠。"
 msgstr ""
 
+#: Game/Levels/RankNullity/L07_InvisibleVector.lean:14
+#: Game/Levels/RankNullity/L07_InvisibleVector.lean:31
+msgid "非平凡子空间中存在非零向量。"
+msgstr ""
+
 #: Game/Levels/Series/L08_GeometricTail.lean:32
 msgid "非负公比严格小于一时几何级数可求和。"
 msgstr ""
@@ -9050,7 +9491,15 @@ msgstr ""
 msgid "面积项将成为柯西不等式的余量。"
 msgstr ""
 
-#: Game.lean:48
+#: Game/Levels/RankNullity/L03_FullImage.lean:23
+msgid "顶子空间与环境空间具有相同有限维数。"
+msgstr ""
+
+#: Game/Levels/RankNullity/L03_FullImage.lean:14
+msgid "顶子空间和环境空间的维数相等。"
+msgstr ""
+
+#: Game.lean:50
 msgid "题目与提示为本项目原创。项目基于 GameSkeleton 与 lean4game。源码与开发记录见 [GitHub](https://github.com/Anchen0823/lean-odyssey)。"
 msgstr ""
 

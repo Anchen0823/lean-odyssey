@@ -357,3 +357,21 @@ series.geometric	Series	6	L06_GeometricScale	geometricScale	series.necessary	教
 series.alternating	Series	7	L07_AlternatingThirds	alternatingThirds	series.geometric	教学		每项变号且大小变为上一项的三分之一。证明该级数的和为四分之三。
 series.tail	Series	8	L08_GeometricTail	geometricTail	series.alternating	挑战		对任意非负且严格小于一的公比，给出前 k 项几何和的精确余项。
 series.budget	Series	9	L09_HalvingBudget	halvingBudget	series.tail	挑战		每轮支出依次为 1、1/2、1/4 等。证明任意截断点的剩余量非负，并且再执行一轮后剩余量恰好减半。
+det.area	Determinants	1	L01_SignedArea	signedArea	mat.noncommute	教学		第一列取 (a,b)，第二列取 (c,d)，给出有序平行四边形的有向面积。
+det.row	Determinants	2	L02_RowAddition	rowAddition	det.area	教学		把第二行加上第一行的 t 倍，证明二阶矩阵的行列式保持原值。
+det.diagonal	Determinants	3	L03_DiagonalScale	diagonalScale	det.row	教学		一个对角变换重复 k 次，求其有向体积倍率。
+det.singular	Determinants	4	L04_RepeatedRow	repeatedRow	det.diagonal	教学		已知矩阵 A 有两行相同。求先后复合 A、B 所得矩阵的行列式。
+det.gram	Determinants	5	L05_GramDeterminant	gramDeterminant	det.singular	教学		平方矩阵的 Gram 矩阵是转置乘原矩阵，证明其行列式非负。
+det.orientation	Determinants	6	L06_ScalarOrientation	scalarOrientation	det.gram	教学		在三个实维度上同时把每个输出取反，证明有向体积倍率变号。
+det.cyclic	Determinants	7	L07_CyclicProduct	cyclicProduct	det.orientation	教学		三次变换一般不能换序；证明把乘积 ABC 循环写成 BCA 后行列式相同。
+det.conjugate	Determinants	8	L08_ConjugationInvariant	conjugationInvariant	det.cyclic	挑战		P 与 Q 给出复合为恒等的坐标变换。证明用 P、Q 夹住任意 A 不改变行列式。
+det.noinverse	Determinants	9	L09_IntegerInverseObstruction	integerInverseObstruction	det.conjugate	挑战		某个整数矩阵行列式为二。证明不存在整数矩阵 B 能在右侧将它乘成单位矩阵。
+rank.balance	RankNullity	1	L01_DimensionBalance	dimensionBalance	basis.rigid linear.projection	教学		给定七维输入和二维核，求输出像的维数。
+rank.rank	RankNullity	2	L02_RankAtMostDomain	rankAtMostDomain	rank.balance	教学		从秩与零化度的等式导出像的维数以源空间维数为上界。
+rank.onto	RankNullity	3	L03_FullImage	fullImage	rank.rank	教学		若线性映射能到达每个输出，计算其像相对于整个输出空间的维数。
+rank.zero	RankNullity	4	L04_NullityZero	nullityZero	rank.onto	教学		给出核维数为零的证据，证明不同输入不会产生同一输出。
+rank.deficit	RankNullity	5	L05_RankDeficit	rankDeficit	rank.zero	教学		用输入和输出维数之差给出核维数的下界。
+rank.rigid	RankNullity	6	L06_EqualDimension	equalDimension	rank.deficit	教学		已知输入与输出空间等维且编码单射。为任意指定输出找出一个原像。
+rank.invisible	RankNullity	7	L07_InvisibleVector	invisibleVector	rank.rigid	教学		若目标空间比源空间维数低，构造一个非零输入，使它的像等于零。
+rank.ambiguity	RankNullity	8	L08_EveryInputAmbiguous	everyInputAmbiguous	rank.invisible	挑战		对任意指定输入，构造另一输入，使两个输入具有完全相同的观测值。
+rank.decoder	RankNullity	9	L09_DecoderObstruction	decoderObstruction	rank.ambiguity	挑战		证明降维的线性编码不可能有恢复每个输入的解码器，允许解码器是任意函数。

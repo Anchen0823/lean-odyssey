@@ -22,7 +22,8 @@
 | P4 有限概率与期望 | [PR #21](https://github.com/Anchen0823/lean-odyssey/pull/21) | 共享有限分布模型、事件交集下界、伯努利方差与马尔可夫不等式 |
 | P5 个性化复习 | [PR #22](https://github.com/Anchen0823/lean-odyssey/pull/22) | 有效提交的 Lean 错误、按世界选择、间隔七天与解锁条件；固定时钟单测和真实浏览器回归 |
 | P5 综合课程首批 | [PR #23](https://github.com/Anchen0823/lean-odyssey/pull/23) | 判定性与真假推理、平面柯西、均方误差分解和最优常数预测，累计 268 关 |
-| P5 度量与级数 | 本批提交 | 区分不动点存在、唯一和全局吸引，量化几何级数截断误差，累计 358 关 |
+| P5 行列式与秩 | 本批提交 | 有向体积、换基和不可逆性，降维观测与解码障碍，累计 376 关 |
+| P5 度量与级数 | [PR #30](https://github.com/Anchen0823/lean-odyssey/pull/30) | 区分不动点存在、唯一和全局吸引，量化几何级数截断误差，累计 358 关 |
 | P5 有限编码与双计数 | [PR #29](https://github.com/Anchen0823/lean-odyssey/pull/29) | 码字的最小容量、二部关系的度数恒等式与负载挑战，累计 340 关 |
 | P5 条件概率与协方差 | [PR #28](https://github.com/Anchen0823/lean-odyssey/pull/28) | 全概率、稀有故障后验、方差加法与加权柯西不等式，累计 322 关 |
 | P5 划分与无限集合 | [PR #27](https://github.com/Anchen0823/lean-odyssey/pull/27) | 商映射的唯一性、双射运输、无限旅馆与康托对角线，累计 304 关 |

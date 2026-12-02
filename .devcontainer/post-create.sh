@@ -18,6 +18,8 @@ modules=(
   Mathlib.Topology.MetricSpace.Contracting
   Mathlib.Analysis.SpecificLimits.Normed
   Mathlib.Topology.Algebra.InfiniteSum.Real
+  Mathlib.LinearAlgebra.Matrix.Determinant.Basic
+  Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
   Mathlib.Basic.Real.Basic
   Mathlib.Data.Finset.Basic
   Mathlib.Data.Finset.Card
