@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "courseVersion": "0.5.0-dev.1",
+  "compatibleWith": [
+    {
+      "version": "0.4.0",
+      "levels": 250,
+      "commit": "8c57f6db6890aea1d014f3d3d940ddb1e0f60742"
+    }
+  ]
+}
