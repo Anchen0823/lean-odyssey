@@ -7,4 +7,5 @@ import OdysseyProofs.Functions
 import OdysseyProofs.BigOps
 import OdysseyProofs.Modes
 import OdysseyProofs.Quantifiers
+import OdysseyProofs.SetMaps
 import OdysseyProofs.Compare
