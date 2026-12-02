@@ -15,7 +15,7 @@ async (page) => {
     await student.getByRole("button", { name: /Active Goal|当前目标/ }).last().waitFor({ timeout: 120000 });
   }
 
-  async function submit(tactic) {
+  async function submit(tactic, { expectError = false } = {}) {
     await input.fill(tactic);
     const checked = student.waitForResponse(response =>
       response.url().endsWith("/check") && response.request().method() === "POST" &&
@@ -23,12 +23,20 @@ async (page) => {
     await input.press("Enter");
     const result = await checked;
     if (!result.ok()) throw new Error("Lean check failed (" + result.status() + "): " + await result.text());
+    const proof = await result.json();
+    const step = proof.steps.at(-1);
+    if (step?.tactic !== tactic) throw new Error("Missing checked step: " + tactic);
+    const errors = step.diagnostics.filter(diagnostic => diagnostic.severity === 1);
+    if (Boolean(errors.length) !== expectError) {
+      throw new Error([tactic, ...errors.map(error => error.message)].join("\n"));
+    }
+    if (!expectError) await student.getByText(tactic, { exact: true }).first().waitFor();
   }
 
   try {
     await open("logic", 1);
     await student.getByText("把假设交还给目标", { exact: false }).first().waitFor();
-    await submit("exact odysseyUnknown");
+    await submit("exact odysseyUnknown", { expectError: true });
     await student.getByText(/Unknown identifier/i).first().waitFor({ timeout: 120000 });
     if (await completed.isVisible()) throw new Error("Invalid proof awarded completion");
     results.push("L01 unknown identifier rejected");
@@ -131,6 +139,30 @@ async (page) => {
           "omega",
         ],
         result: "The pigeonhole principle ruled out an injective function",
+      },
+      {
+        world: "limits", level: 4,
+        tactics: [
+          "apply Metric.tendsto_atTop.mpr",
+          "intro ε he",
+          "obtain ⟨N, hN⟩ := Metric.tendsto_atTop.mp hu ε he",
+          "exact ⟨N, fun n hn => hN (n + 1) (by omega)⟩",
+        ],
+        result: "An explicit threshold proved convergence of the shifted sequence",
+      },
+      {
+        world: "groupmaps", level: 8,
+        tactics: [
+          "intro x y hxy",
+          "have member : x / y ∈ f.ker := f.div_mem_ker_iff.mpr hxy",
+          "exact div_eq_one.mp (hker _ member)",
+        ],
+        result: "The trivial kernel forced equal inputs from equal images",
+      },
+      {
+        world: "groupmaps", level: 9,
+        tactics: ["rcases p with ⟨x, y⟩", "change x = 1 ↔ ∃ h : H, (x, y) = (1, h)", "simp"],
+        result: "Computed the kernel of the first projection in a product group",
       },
     ];
     for (const example of examples) {

@@ -123,3 +123,21 @@ count.overlap	Counting	5	L05_Overlap	overlap	count.rigidity	教学		说明为什
 count.disjoint	Counting	6	L06_Disjoint	disjoint	count.overlap	教学		检查容斥公式在交集为空时如何化简。
 count.image	Counting	7	L07_ImageSize	imageSize	count.disjoint fn.inject.use	教学		区分任意映射造成的计数上界和单射带来的等式。
 count.pigeonhole	Counting	8	L08_Pigeonhole	pigeonhole	count.image	挑战		独立使用基数比较证明从较大集合映入较小集合时函数不可能单射。
+lim.threshold	Limits	1	L01_Threshold	threshold	dist.waypoint	教学		把实数列收敛的滤子记号翻译成一个可以使用的误差界。
+lim.constant	Limits	2	L02_ConstantSeq	constantSeq	lim.threshold	教学		给出一个适用于所有正误差的具体下标。
+lim.fixed	Limits	3	L03_EventuallyFixed	eventuallyFixed	lim.constant	教学		只有从 K 起的项已知相等。选出适用的阈值并处理未知的前缀。
+lim.shift	Limits	4	L04_ShiftIndex	shiftIndex	lim.fixed	教学		复用原数列的误差阈值，证明向后移动一项保持收敛。
+lim.positive	Limits	5	L05_PositiveTail	positiveTail	lim.shift	教学		为正极限选择合适的误差半径，排除尾部的非正项。
+lim.sum	Limits	6	L06_SumLimit	sumLimit	lim.positive	教学		分别选择两个阈值，证明从较大的阈值起和数列满足要求。
+lim.reciprocal	Limits	7	L07_ReciprocalTail	reciprocalTail	lim.sum	教学		给出一个自然数阈值，使每个后续倒数都落入指定误差内。
+lim.unique	Limits	8	L08_UniqueLimit	uniqueLimit	lim.reciprocal	挑战		用同一项同时靠近两个候选极限的事实，独立证明极限唯一。
+lim.squeeze	Limits	9	L09_SqueezeZero	squeezeZero	lim.unique	挑战		只知道 v 的逐项上下界。用收敛的上界控制未知数列，证明它也趋于零。
+grp.unit	GroupMaps	1	L01_PreserveUnit	preserveUnit	fn.bijective	教学		识别同态 f 的源群与目标群，确定两个单位元各属于哪里。
+grp.inverse	GroupMaps	2	L02_ReverseProduct	reverseProduct	grp.unit	教学		跟踪两个因子取逆后的位置，在一般群中保留乘法顺序。
+grp.kernel	GroupMaps	3	L03_ReadKernel	readKernel	grp.inverse	教学		把子群成员关系翻译为目标群中的等式。
+grp.product	GroupMaps	4	L04_KernelProduct	kernelProduct	grp.kernel	教学		从两个已知成员的像出发，证明它们的乘积仍属于核。
+grp.conjugate	GroupMaps	5	L05_KernelConjugate	kernelConjugate	grp.product	教学		在非交换乘积的中间消去核元素的像，得到正规性的具体形式。
+grp.fiber	GroupMaps	6	L06_SameImage	sameImage	grp.conjugate	教学		把等像关系编码成单个元素的核成员条件。
+grp.comp	GroupMaps	7	L07_CompositeKernel	compositeKernel	grp.fiber	教学		沿着两段同态追踪 x，判断复合之后是否到达单位元。
+grp.injective	GroupMaps	8	L08_DetectInjective	detectInjective	grp.comp	挑战		只知道核中元素都等于单位元。独立恢复任意一对等像输入的相等性。
+grp.projection	GroupMaps	9	L09_ProjectionKernel	projectionKernel	grp.injective	挑战		投影忘记第二个坐标。求它的核，证明核恰好由第一坐标为单位元的所有点组成。

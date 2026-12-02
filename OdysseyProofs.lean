@@ -15,6 +15,8 @@ import OdysseyProofs.Relations
 import OdysseyProofs.LinearMaps
 import OdysseyProofs.Gcd
 import OdysseyProofs.Counting
+import OdysseyProofs.Limits
+import OdysseyProofs.GroupMaps
 import OdysseyProofs.Compare
 
 -- Reject direct and indirect imports of game solutions in the independent proof library.

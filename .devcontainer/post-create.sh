@@ -8,6 +8,10 @@ modules=(
   Mathlib.Data.Finset.Basic
   Mathlib.Data.Finset.Card
   Mathlib.Data.Nat.GCD.Basic
+  Mathlib.Topology.Instances.Real.Lemmas
+  Mathlib.Analysis.SpecificLimits.Basic
+  Mathlib.Algebra.Group.Subgroup.Ker
+  Mathlib.Algebra.Group.Prod
   Mathlib.Tactic.Use
   Mathlib.Tactic.Linarith
   Mathlib.Tactic.Ring
