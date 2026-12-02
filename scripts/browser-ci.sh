@@ -2,6 +2,7 @@
 # Run against the same release of the upstream client used by the Dev Container.
 set -euo pipefail
 root="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+node "$root/tests/practice-queue.mjs"
 work="$(mktemp -d)"
 runtime="$work/leangame"
 bash "$root/.devcontainer/fetch-runtime.sh" "$runtime"
@@ -32,3 +33,4 @@ curl -fsS http://127.0.0.1:18740/odyssey-review/course.json >/dev/null
 "$cli" -s=odyssey-ci run-code --filename "$root/scripts/progress-smoke.js"
 "$cli" -s=odyssey-ci run-code --filename "$root/scripts/modes-smoke.js"
 "$cli" -s=odyssey-ci run-code --filename "$root/scripts/goals-smoke.js"
+"$cli" -s=odyssey-ci run-code --filename "$root/scripts/practice-smoke.js"

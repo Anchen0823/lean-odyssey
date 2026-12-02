@@ -40,3 +40,7 @@ OdysseyProofs.lean 同时检查独立证明模块的传递导入，不允许依�
 中文目标视图由 scripts/goals-smoke.js 复验。在桌面用 ?lang=zh 打开 L02，检查 P 与 Q 各占一行、目标标签可见。输入 constructor 后，通过键盘进入第二个子目标，再返回当前目标并依次完成证明。check_course.py 同时检查编译世界图的依赖方向，避免新增世界变成早期已发布世界的前置。
 
 开发容器和浏览器 CI 使用同一份 .devcontainer/lean4game-revision 及 fetch-runtime.sh，直接检出指定上游提交。Lean 工具链由 lean-toolchain 锁定，Mathlib 与 GameServer 由 lake-manifest.json 锁定。升级客户端时更新提交号，重跑现有存档和学生端回归。涉及镜像或版本锁的 PR 还将构建实际 Docker 镜像，并在断网条件下检查学生账户、客户端工具和 Lean 版本。
+
+## 个性化复习
+
+用 `node tests/practice-queue.mjs` 检查优先级、旧存档、损坏的时间值、世界解锁、新错误和七天边界。安装复习页后，运行 `playwright-cli run-code --filename scripts/practice-smoke.js`。测试会重新打开含报错的真实证明，核对报错时间保持相同，再完成该关并确认“已复习”使它离开当前队列。测试使用独立浏览器上下文。

@@ -29,7 +29,7 @@ li a { font-weight: 650; justify-self: start; }
 @media(prefers-color-scheme:dark) { :root { --page:#19221f; --panel:#26302c; --ink:#edf0e7; --muted:#b5bfb3; --line:#48554c; --accent:#93d2af; } }
 .resume { margin: 1rem 0; display: flex; align-items: baseline; flex-wrap: wrap; gap: .5rem 1rem; }
 .resume[hidden] { display: none; }
-#next-action, #skills summary, #library summary { font-weight: 650; }
+#next-action, #practice summary, #skills summary, #library summary { font-weight: 650; }
 #next-title { color: var(--muted); }
 #skills { border-block: 1px solid var(--line); }
 #skills summary, #library summary { padding: .8rem 0; cursor: pointer; color: var(--accent); }
@@ -46,3 +46,6 @@ li a { font-weight: 650; justify-self: start; }
 .branches h2 { font-size: 1rem; margin: 0 0 .4rem; }
 .branches button { display: block; padding: .3rem 0; text-align: start; color: var(--accent); font: inherit; background: none; border: 0; text-decoration: underline; text-underline-offset: .2em; cursor: pointer; }
 @media(max-width: 38rem) { .branches { grid-template-columns: 1fr; } }
+#practice-list { list-style: none; margin: 0; padding: 0; }
+#practice-list .target { margin-block: .2rem; }
+#practice-list button { grid-column: 2; grid-row: 1; justify-self: end; font: inherit; color: var(--accent); background: transparent; border: 1px solid var(--line); border-radius: .3rem; padding: .2rem .6rem; cursor: pointer; }

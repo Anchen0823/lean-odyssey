@@ -1,3 +1,5 @@
+import { practiceKey, practicePrefix, practiceQueue } from './practice.mjs';
+
 const $ = id => document.getElementById(id);
 const game = await fetch("course.json", { cache: "no-cache" })
   .then(response => {
@@ -15,6 +17,62 @@ function readGame() {
 
 function levelUrl(level) {
   return `/${game.gameId}/${encodeURIComponent(level.world.toLowerCase())}/${level.number}`;
+}
+
+function practiceStore() {
+  try { return window.localStorage; } catch { return null; }
+}
+
+function showPractice(levels) {
+  const storage = practiceStore();
+  const queue = practiceQueue(levels, { storage, gameId: game.gameId, world: $("practice-world").value });
+  const items = queue.map(({ level, reason }) => {
+    const row = document.createElement("li");
+    const link = document.createElement("a");
+    link.href = levelUrl(level);
+    link.textContent = level.worldTitle + " · " + level.title;
+    const detail = document.createElement("p");
+    detail.className = "target";
+    detail.textContent = reason;
+    row.append(link, detail);
+    if (level.done && storage) {
+      const button = document.createElement("button");
+      button.type = "button";
+      button.textContent = "已复习";
+      button.setAttribute("aria-label", "标记已复习：" + level.title);
+      button.addEventListener("click", () => {
+        try {
+          storage.setItem(practiceKey(game.gameId, level, "reviewed"), String(Date.now()));
+        } catch {
+          $("practice-status").textContent = "浏览器未能保存复习日期。";
+          return;
+        }
+        showPractice(levels);
+        $("practice-status").textContent = "已记录「" + level.title + "」的复习日期。七天后可再次安排。";
+        $("practice-world").focus();
+      });
+      row.append(button);
+    }
+    return row;
+  });
+  $("practice-list").replaceChildren(...items);
+  $("practice-status").textContent = queue.length
+    ? "本次推荐 " + queue.length + " 关。"
+    : "这个范围内暂无可复习的已解锁关卡。";
+}
+
+function initPractice() {
+  const focus = $("practice-world");
+  for (const [world, title] of Object.entries(game.worlds)) focus.add(new Option(title, world));
+  const key = practicePrefix(game.gameId) + "focus";
+  try {
+    const saved = practiceStore()?.getItem(key);
+    if (saved && Object.hasOwn(game.worlds, saved)) focus.value = saved;
+  } catch { /* Keep the default world selection. */ }
+  focus.addEventListener("change", () => {
+    try { practiceStore()?.setItem(key, focus.value); } catch { /* Keep the current session selection. */ }
+    refresh();
+  });
 }
 
 function showSkills(levels) {
@@ -125,6 +183,7 @@ function refresh() {
     }
   }
   showSkills(enriched);
+  showPractice(enriched);
   const total = enriched.length;
   const done = enriched.filter(item => item.done).length;
   const partial = enriched.filter(item => item.state === "unfinished").length;
@@ -191,6 +250,7 @@ if (game) {
     refresh();
     $("skill").focus();
   });
+  initPractice();
   searchTheorems();
   $("skills").addEventListener("click", event => {
     const id = event.target.closest("button[data-level]")?.dataset.level;
@@ -200,6 +260,7 @@ if (game) {
     $("skill").focus();
   });
   function openLinkedPanel() {
+    if (location.hash === "#practice") $("practice").open = true;
     if (location.hash === "#skills") $("skills").open = true;
     if (location.hash === "#library") $("library").open = true;
   }
@@ -208,7 +269,7 @@ if (game) {
   $("filters").addEventListener("submit", event => event.preventDefault());
   $("filters").addEventListener("input", refresh);
   window.addEventListener("pageshow", refresh);
-  window.addEventListener("storage", event => { if (!event.key || event.key === "game_progress") refresh(); });
+  window.addEventListener("storage", event => { if (!event.key || event.key === "game_progress" || event.key.startsWith(practicePrefix(game.gameId))) refresh(); });
   refresh();
 } else {
   $("summary").textContent = "课程目录读取失败。请检查游戏构建结果并刷新。";
