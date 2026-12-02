@@ -393,3 +393,21 @@ coset.order	CosetIndex	6	L06_SubgroupDivides	subgroupDivides	coset.tower	教学	
 coset.single	CosetIndex	7	L07_OneCoset	oneCoset	coset.order	教学		如果每个陪集都等于单位元的陪集，证明 H 包含整个群。
 coset.forbidden	CosetIndex	8	L08_NoIndexBetween	noIndexBetween	coset.single	挑战		若 H 的指数为十二，证明不存在一个包含 H 且在环境群中指数为五的中间子群。
 coset.prime	CosetIndex	9	L09_PrimeIndexMaximal	primeIndexMaximal	coset.forbidden	挑战		H 在 G 中的指数是素数，且 H ≤ K。证明中间子群 K 只能等于 H 或整个群。
+truth.atom	FormulaSemantics	1	L01_ReadAtom	readAtom	dec.principle	教学		假定编号 i 的开关打开，计算表示该原子的公式在这份赋值下的真值。
+truth.negative	FormulaSemantics	2	L02_NegativeEvidence	negativeEvidence	truth.atom	教学		证明一个否定公式取真，当且仅当被否定的子公式在相同赋值下取假。
+truth.mixed	FormulaSemantics	3	L03_ReadMixedConnectives	readMixedConnectives	truth.negative	教学		在 q 为假的赋值下，若 p 或 q 为真且 r 为真，恢复 p 和 r 都为真的证据。
+truth.swap	FormulaSemantics	4	L04_ConjunctionOrder	conjunctionOrder	truth.mixed	教学		给任意两个公式和任意赋值，证明交换合取的两个分支保持求值结果。
+truth.project	FormulaSemantics	5	L05_EntailmentProjection	entailmentProjection	truth.swap	教学		证明对所有赋值，若 p 与 q 的合取为真，则 p 为真。
+truth.chain	FormulaSemantics	6	L06_EntailmentChain	entailmentChain	truth.project	教学		从 p 蕴涵 q 与 q 蕴涵 r 的证书组合出 p 蕴涵 r。
+truth.contradiction	FormulaSemantics	7	L07_ContradictoryPremise	contradictoryPremise	truth.chain	教学		证明 p 与非 p 的合取无法在任何赋值中取真。
+truth.local	FormulaSemantics	8	L08_LocalDependence	localDependence	truth.contradiction	挑战		两份赋值在公式出现的全部原子处相同。证明它们给整棵公式树相同的真值。
+truth.countermodel	FormulaSemantics	9	L09_ExplicitCountermodel	explicitCountermodel	truth.local	挑战		否定“零号或一号原子为真便可推出零号原子为真”，给出击穿推理的具体赋值。
+norm.literal	Normalization	1	L01_SignedLiteral	signedLiteral	truth.local inv.conserve	教学		证明从原子产生的负文字在任何赋值下都读出原子真值的反面。
+norm.double	Normalization	2	L02_CancelTwoSigns	cancelTwoSigns	norm.literal	教学		输入公式外层嵌套两次否定。证明无论初始标记为何，得到的规范树都和原公式的规范树一样。
+norm.shape	Normalization	3	L03_DeMorganShape	deMorganShape	norm.double	教学		把 p 或者 (q 并且 r) 的整体否定编入范式，写出每个分支的联结词和极性。
+norm.example	Normalization	4	L04_ComplementaryLiterals	complementaryLiterals	norm.shape	教学		同一个编号的正、负文字组成一项合取，证明无论开关取何值它都不能为真。
+norm.sound	Normalization	5	L05_SignedCorrectness	signedCorrectness	norm.example	教学		对任意公式及标记，证明输出的真值是原公式真值或它的否定，取决于标记。
+norm.size	Normalization	6	L06_NoNodeGrowth	noNodeGrowth	norm.sound	教学		以节点个数度量输入公式与输出范式，证明无论标记取何值，输出节点数都不会增加。
+norm.witness	Normalization	7	L07_TransportWitness	transportWitness	norm.size	教学		给一个让 p 为真且 q 为假的赋值，证明它能满足 p 的正范式与 q 的负范式的合取。
+norm.account	Normalization	8	L08_ExactNodeAccount	exactNodeAccount	norm.witness	挑战		证明输出节点数加上原树中的否定节点数，恰好等于输入节点数，对两种标记均成立。
+norm.refute	Normalization	9	L09_EntailmentByRefutation	entailmentByRefutation	norm.account	挑战		把 p 蕴涵 q 转成一个范式公式在所有赋值下一律为假，证明该检验的两个方向。

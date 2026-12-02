@@ -150,7 +150,7 @@ msgstr ""
 msgid "Int.dvd_sub hs ha 给出 d ∣ (a+b)-a。"
 msgstr ""
 
-#: Game.lean:49
+#: Game.lean:51
 msgid "Lean Odyssey · 本科数学证明之旅"
 msgstr ""
 
@@ -506,6 +506,10 @@ msgstr ""
 msgid "powersetCard k s 枚举 s 的所有 k 元子集。"
 msgstr ""
 
+#: Game/Levels/FormulaSemantics/L03_ReadMixedConnectives.lean:13
+msgid "q 为假时，p 或 q 的值就是 p 的值。"
+msgstr ""
+
 #: Game/Levels/Partitions/L05_SharingABlock.lean:11
 msgid "r.rel_iff_exists_classes 给出两种描述之间的对应。"
 msgstr ""
@@ -583,6 +587,10 @@ msgstr ""
 msgid "一个与样本点无关的右乘因子可移出期望。"
 msgstr ""
 
+#: Game/Levels/Normalization/L04_ComplementaryLiterals.lean:16
+msgid "一个互补文字对足以使合取无法满足。"
+msgstr ""
+
 #: Game/Levels/GroupMaps/L05_KernelConjugate.lean:20
 msgid "一个元素右乘自己的逆元等于单位元。"
 msgstr ""
@@ -603,6 +611,10 @@ msgstr ""
 msgid "一个反例足以推翻全称"
 msgstr ""
 
+#: Game/Levels/FormulaSemantics/L09_ExplicitCountermodel.lean:16
+msgid "一个取零号为假、一号为真的赋值就能推翻全称蕴涵。"
+msgstr ""
+
 #: Game/Levels/Bases/L01_UnitCoordinate.lean:17
 msgid "一个基向量在自身编号的坐标为一，在其他位置为零。"
 msgstr ""
@@ -617,6 +629,10 @@ msgstr ""
 
 #: Game/Levels/Determinants/L03_DiagonalScale.lean:13
 msgid "一个对角变换重复 k 次，求其有向体积倍率。"
+msgstr ""
+
+#: Game/Levels/FormulaSemantics/L05_EntailmentProjection.lean:13
+msgid "一个布尔合取为真时，两边都为真。"
 msgstr ""
 
 #: Game/Levels/Limits/L07_ReciprocalTail.lean:41
@@ -797,6 +813,10 @@ msgstr ""
 
 #: Game/Levels/Decisions/L07_DecidableDeMorgan.lean:7
 msgid "不能同时满足 P 与 Q，并且可以判定 P。给出一个确定的失败分支。"
+msgstr ""
+
+#: Game/Levels/FormulaSemantics/L07_ContradictoryPremise.lean:16
+msgid "不能构造出满足这种前提的赋值。"
 msgstr ""
 
 #: Game/Levels/Congruences/L05_NonunitFactor.lean:6
@@ -1015,6 +1035,14 @@ msgstr ""
 msgid "两份列表顺序可以不同。证明积相等且每项都是素数时，两表只差一个排列。"
 msgstr ""
 
+#: Game/Levels/FormulaSemantics/L06_EntailmentChain.lean:12
+msgid "两份证书要作用在同一份赋值上。"
+msgstr ""
+
+#: Game/Levels/FormulaSemantics/L08_LocalDependence.lean:9
+msgid "两份赋值在公式出现的全部原子处相同。证明它们给整棵公式树相同的真值。"
+msgstr ""
+
 #: Game/Levels/Incidence/L03_ExactlyOneNeighbor.lean:9
 msgid "两侧使用同一标签集，只允许两个标签相同的配对。"
 msgstr ""
@@ -1071,6 +1099,10 @@ msgstr ""
 msgid "两次使用 f.map_smul 后，实数上的 • 按定义是乘法。"
 msgstr ""
 
+#: Game/Levels/Normalization/L02_CancelTwoSigns.lean:8
+msgid "两次翻转标记"
+msgstr ""
+
 #: Game/Levels/Natural/L04_AddSucc.lean:5
 msgid "两步之后"
 msgstr ""
@@ -1081,6 +1113,10 @@ msgstr ""
 
 #: Game/Levels/LeastSquares/L06_WeightedLoss.lean:12
 msgid "两点模型的平方损失"
+msgstr ""
+
+#: Game/Levels/Normalization/L05_SignedCorrectness.lean:26
+msgid "两种极性下的范式求值都符合原公式的语义。"
 msgstr ""
 
 #: Game/Levels/Binomial/L06_MarkedMember.lean:11
@@ -1111,12 +1147,20 @@ msgstr ""
 msgid "两集合计数中的重复项"
 msgstr ""
 
+#: Game/Levels/FormulaSemantics/L03_ReadMixedConnectives.lean:21
+msgid "两项同时取真时为真。"
+msgstr ""
+
 #: Game/Levels/Expectation/L05_MeanOrder.lean:11
 msgid "两项收益逐点有序，证明非负权重的平均值也有序。"
 msgstr ""
 
 #: Game/Levels/Fibonacci/L02_PairUpdate.lean:16
 msgid "两项状态足以决定其后的全部项。"
+msgstr ""
+
+#: Game/Levels/FormulaSemantics/L03_ReadMixedConnectives.lean:18
+msgid "两项至少一项取真时为真。"
 msgstr ""
 
 #: Game/Levels/Continuity/L08_SquareAtZero.lean:53
@@ -1268,6 +1312,10 @@ msgstr ""
 msgid "事件与自身的交集仍是自身。"
 msgstr ""
 
+#: Game/Levels/Normalization/L06_NoNodeGrowth.lean:13
+msgid "二元分支分别应用两个子树的大小界，再加上根节点。"
+msgstr ""
+
 #: Game/Levels/Binomial/L07_AdjacentPairs.lean:17
 msgid "二元子集数等于有序互异对数的一半。"
 msgstr ""
@@ -1322,6 +1370,10 @@ msgstr ""
 
 #: Game/Levels/Gcd/L07_NoCommon.lean:18
 msgid "互素表示最大公约数等于一。"
+msgstr ""
+
+#: Game/Levels/Normalization/L04_ComplementaryLiterals.lean:8
+msgid "互补文字无法同时满足"
 msgstr ""
 
 #: Game/Levels/Conditioning/L01_JointBound.lean:11
@@ -1382,6 +1434,10 @@ msgstr ""
 
 #: Game/Levels/Limits/L07_ReciprocalTail.lean:50
 msgid "交换实数乘积中的因子。"
+msgstr ""
+
+#: Game/Levels/FormulaSemantics/L04_ConjunctionOrder.lean:18
+msgid "交换布尔合取的两边保持结果。"
 msgstr ""
 
 #: Game/Levels/SetMaps/L08_InjRestore.lean:7
@@ -1488,6 +1544,10 @@ msgstr ""
 msgid "从 n+1 个编号中禁止一个任意指定编号，计算剩余合法元素数。"
 msgstr ""
 
+#: Game/Levels/FormulaSemantics/L06_EntailmentChain.lean:9
+msgid "从 p 蕴涵 q 与 q 蕴涵 r 的证书组合出 p 蕴涵 r。"
+msgstr ""
+
 #: Game/Levels/ModelCounts/L05_OneMoreBit.lean:15
 msgid "从 pow_succ 得到新增位置的贡献。"
 msgstr ""
@@ -1554,6 +1614,10 @@ msgstr ""
 
 #: Game/Levels/GroupMaps.lean:13
 msgid "从一般群中的乘法顺序出发，追踪像、核和共轭，再从平凡核判别单射。"
+msgstr ""
+
+#: Game/Levels/FormulaSemantics/L09_ExplicitCountermodel.lean:22
+msgid "从上下文中找出互相矛盾的证据并结束证明。"
 msgstr ""
 
 #: Game/Levels/Fibonacci/L03_PositiveIncrement.lean:23
@@ -1632,6 +1696,10 @@ msgstr ""
 msgid "从包含关系与各点权重非负推出概率的单调性。"
 msgstr ""
 
+#: Game/Levels/Normalization/L09_EntailmentByRefutation.lean:21
+msgid "从原始逻辑规格到范式不可满足性检验，两方向都有可复核的证明。"
+msgstr ""
+
 #: Game/Levels/Bijections/L03_UniquePreimage.lean:6
 msgid "从双射恢复唯一输入"
 msgstr ""
@@ -1654,6 +1722,10 @@ msgstr ""
 
 #: Game/Levels/Sets/L03_Union.lean:7
 msgid "从右边集合的成员证明出发，构造并集成员。"
+msgstr ""
+
+#: Game/Levels/FormulaSemantics/L05_EntailmentProjection.lean:8
+msgid "从合取消去一条约束"
 msgstr ""
 
 #: Game/Levels/Finset/L04_EraseSelf.lean:11
@@ -1784,6 +1856,10 @@ msgstr ""
 msgid "从正增量得到严格增长"
 msgstr ""
 
+#: Game/Levels/FormulaSemantics/L03_ReadMixedConnectives.lean:8
+msgid "从混合联结词恢复子证据"
+msgstr ""
+
 #: Game/Levels/RankNullity/L03_FullImage.lean:9
 msgid "从满射恢复完整输出维数"
 msgstr ""
@@ -1820,6 +1896,10 @@ msgstr ""
 msgid "从证据排除反证"
 msgstr ""
 
+#: Game/Levels/FormulaSemantics/L01_ReadAtom.lean:8
+msgid "从赋值表读取原子"
+msgstr ""
+
 #: Game/Levels/RankNullity/L05_RankDeficit.lean:9
 msgid "从输出容量得到核的下界"
 msgstr ""
@@ -1840,7 +1920,7 @@ msgstr ""
 msgid "从逐点平方界与非负界得到两个有限和乘积的柯西上界。"
 msgstr ""
 
-#: Game.lean:50
+#: Game.lean:52
 msgid "从逻辑之森开始。在每关输入一行证明，执行后读出新的目标。完成逻辑基础后，选择自然数、实数不等式或有限集合，再沿着地图进入谓词集合、函数与有限求和。打开[个性化复习](/odyssey-review/index.html#practice)按本机记录选择下一次练习。用[课程复习](/odyssey-review/index.html)查找正在练习或看过提示的关卡；打开[技能树](/odyssey-review/index.html#skills)查看每道题的先修和后续应用。"
 msgstr ""
 
@@ -1926,6 +2006,10 @@ msgstr ""
 
 #: Game/Levels/GroupActions/L07_OrbitMultiplicity.lean:39
 msgid "以自然数表示类型的大小，在有限群中用于数元素和状态。"
+msgstr ""
+
+#: Game/Levels/Normalization/L06_NoNodeGrowth.lean:9
+msgid "以节点个数度量输入公式与输出范式，证明无论标记取何值，输出节点数都不会增加。"
 msgstr ""
 
 #: Game/Levels/Bases/L06_DetermineMap.lean:11
@@ -2064,7 +2148,7 @@ msgstr ""
 msgid "你已经把集合等式化为逐元素的归属问题。"
 msgstr ""
 
-#: Game.lean:51
+#: Game.lean:53
 msgid "你已经用 Lean 构造了逻辑证明、建立了平方不等式，也用成员关系证明了集合等式。回到一道变化题，试试另一条证明路线。"
 msgstr ""
 
@@ -2100,6 +2184,10 @@ msgstr ""
 msgid "你已能区分不动点唯一性、收敛速率和完备空间中的存在性。"
 msgstr ""
 
+#: Game/Levels/FormulaSemantics.lean:14
+msgid "你已能区分公式的语法和含义，从树中读出所需变量，并用赋值反驳无效推理。"
+msgstr ""
+
 #: Game/Levels/Series.lean:14
 msgid "你已能用收敛条件判断无穷和的合法性，并为有限轮次的计算给出精确误差。"
 msgstr ""
@@ -2122,6 +2210,10 @@ msgstr ""
 
 #: Game/Levels/LeastSquares.lean:14
 msgid "你已证明有限分布的均值是平方损失下唯一的最优常数预测。"
+msgstr ""
+
+#: Game/Levels/Normalization.lean:14
+msgid "你已验证一个递归转换的语义与大小，并把它接到可复核的逻辑规格。"
 msgstr ""
 
 #: Game/Levels/PrimeFactors.lean:14
@@ -2270,6 +2362,10 @@ msgstr ""
 
 #: Game/Levels/Series/L05_TermTest.lean:17
 msgid "假定可求和，通项就必须趋于零。"
+msgstr ""
+
+#: Game/Levels/FormulaSemantics/L01_ReadAtom.lean:9
+msgid "假定编号 i 的开关打开，计算表示该原子的公式在这份赋值下的真值。"
 msgstr ""
 
 #: Game/Levels/Quantifiers/L06_Diagonal.lean:7
@@ -2448,6 +2544,10 @@ msgstr ""
 msgid "先将两个方向的距离都写成绝对值，再比较。"
 msgstr ""
 
+#: Game/Levels/FormulaSemantics/L03_ReadMixedConnectives.lean:12
+msgid "先展开最外面的合取。"
+msgstr ""
+
 #: Game/Levels/PolynomialRoots/L01_EvaluateAffine.lean:13
 msgid "先展开求值的加法，再计算常数项和 X 的值。"
 msgstr ""
@@ -2528,6 +2628,10 @@ msgstr ""
 msgid "先施加逆操作再施加原操作会回到原点。"
 msgstr ""
 
+#: Game/Levels/FormulaSemantics/L07_ContradictoryPremise.lean:12
+msgid "先检查 p 的真值，再求反。"
+msgstr ""
+
 #: Game/Levels/Bijections/L05_ChangeDomain.lean:22
 msgid "先正向应用再取逆像会返回输入。"
 msgstr ""
@@ -2582,6 +2686,10 @@ msgstr ""
 
 #: Game/Levels/LeastSquares/L05_ThreeResiduals.lean:17
 msgid "先由 linarith 表达 z，再归一化多项式。"
+msgstr ""
+
+#: Game/Levels/FormulaSemantics/L06_EntailmentChain.lean:13
+msgid "先由 p 的真值得到 q 的真值，再交给第二份证书。"
 msgstr ""
 
 #: Game/Levels/Distance/L06_SumError.lean:12
@@ -2817,6 +2925,10 @@ msgstr ""
 msgid "分别试用 Nat.choose_zero_right 和 Nat.choose_self。"
 msgstr ""
 
+#: Game/Levels/Normalization/L03_DeMorganShape.lean:13
+msgid "分别追踪 p 与内部合取的标记。"
+msgstr ""
+
 #: Game/Levels/Limits/L06_SumLimit.lean:11
 msgid "分别选择两个阈值，证明从较大的阈值起和数列满足要求。"
 msgstr ""
@@ -2903,6 +3015,10 @@ msgstr ""
 
 #: Game/Levels/Counting/L07_ImageSize.lean:17
 msgid "判断映射是否丢失计数，要检查它在所考虑的输入上有没有碰撞。"
+msgstr ""
+
+#: Game/Levels/Normalization/L02_CancelTwoSigns.lean:13
+msgid "判断标记为真和为假两个分支即可。"
 msgstr ""
 
 #: Game/Levels/Invariants/L03_SameOrbit.lean:10
@@ -3145,6 +3261,10 @@ msgstr ""
 msgid "原像的成员条件由函数值在目标集合中的归属决定。"
 msgstr ""
 
+#: Game/Levels/FormulaSemantics/L01_ReadAtom.lean:12
+msgid "原子不会引入任何逻辑运算。"
+msgstr ""
+
 #: Game/Levels/Congruences/L05_NonunitFactor.lean:14
 msgid "原式同余，去掉共同因子后却得到不同余的两个数。"
 msgstr ""
@@ -3265,6 +3385,14 @@ msgstr ""
 msgid "取半径 a / 2，再从绝对值不等式抽取下界。"
 msgstr ""
 
+#: Game/Levels/Normalization/L05_SignedCorrectness.lean:29
+msgid "取反一个布尔合取等于对两个否定作析取。"
+msgstr ""
+
+#: Game/Levels/Normalization/L05_SignedCorrectness.lean:32
+msgid "取反一个布尔析取等于对两个否定作合取。"
+msgstr ""
+
 #: Game/Levels/Bases/L01_UnitCoordinate.lean:24
 msgid "取向量在给定基中的坐标表示。"
 msgstr ""
@@ -3361,6 +3489,10 @@ msgstr ""
 
 #: Game/Levels/Expectation/L01_MeanConstant.lean:15
 msgid "可以反向使用 Finset.sum_mul。"
+msgstr ""
+
+#: Game/Levels/FormulaSemantics/L02_NegativeEvidence.lean:13
+msgid "可以按子公式的值分情况检查。"
 msgstr ""
 
 #: Game/Levels/Bijections/L02_BuildEquivalence.lean:11
@@ -3491,6 +3623,10 @@ msgstr ""
 msgid "合取的第一项说明 b 存活的原因，第二项说明它原来在哪里。"
 msgstr ""
 
+#: Game/Levels/FormulaSemantics/L04_ConjunctionOrder.lean:8
+msgid "合取顺序与真值无关"
+msgstr ""
+
 #: Game/Levels/Distance/L06_SumError.lean:8
 msgid "合并两项误差"
 msgstr ""
@@ -3523,6 +3659,10 @@ msgstr ""
 msgid "同一个空间已给出 n 个向量组成的基。证明不可能另有 n+1 个向量也组成基。"
 msgstr ""
 
+#: Game/Levels/Normalization/L04_ComplementaryLiterals.lean:9
+msgid "同一个编号的正、负文字组成一项合取，证明无论开关取何值它都不能为真。"
+msgstr ""
+
 #: Game/Levels/Logic/L01_Identity.lean:16
 msgid "同一个证明项可以直接用来关闭相同的目标。"
 msgstr ""
@@ -3539,6 +3679,10 @@ msgstr ""
 msgid "同一中心的球，半径增大后原来的点仍然在球内。"
 msgstr ""
 
+#: Game/Levels/FormulaSemantics/L01_ReadAtom.lean:16
+msgid "同一公式可随赋值不同而产生不同真值。"
+msgstr ""
+
 #: Game/Levels/Bijections/L06_SelfInverse.lean:7
 msgid "同一变换做两次回到原点。把它作为自身的正向函数和逆函数。"
 msgstr ""
@@ -3549,6 +3693,10 @@ msgstr ""
 
 #: Game/Levels/Series/L05_TermTest.lean:27
 msgid "同一序列在实数中不可能趋向两个不同的点。"
+msgstr ""
+
+#: Game/Levels/Normalization/L05_SignedCorrectness.lean:20
+msgid "同一归纳命题涵盖了编译正公式与编译否定公式两种用法。"
 msgstr ""
 
 #: Game/Levels/PrimeFactors/L06_Multiplicity.lean:22
@@ -3573,6 +3721,10 @@ msgstr ""
 
 #: Game/Levels/Incidence/L06_IncidenceMatrix.lean:16
 msgid "同一矩阵也可以按列求和。"
+msgstr ""
+
+#: Game/Levels/Normalization/L07_TransportWitness.lean:16
+msgid "同一赋值可以原样穿过这一变换。"
 msgstr ""
 
 #: Game/Levels/Series/L02_IdentifySum.lean:17
@@ -3707,6 +3859,14 @@ msgstr ""
 msgid "向 nlinarith 提供 sq_nonneg (x*v-y*u)。"
 msgstr ""
 
+#: Game/Levels/FormulaSemantics/L09_ExplicitCountermodel.lean:9
+msgid "否定“零号或一号原子为真便可推出零号原子为真”，给出击穿推理的具体赋值。"
+msgstr ""
+
+#: Game/Levels/Normalization/L01_SignedLiteral.lean:18
+msgid "否定仅在文字中通过标记表示的公式树。"
+msgstr ""
+
 #: Game/Levels/Quantifiers/L01_Contra.lean:15
 msgid "否定命题可以接受一个前提并返回矛盾。"
 msgstr ""
@@ -3733,6 +3893,10 @@ msgstr ""
 
 #: Game/Levels/Expectation/L08_BernoulliVariance.lean:17
 msgid "命中必然或不可能时方差为零；两种结果都有机会时出现波动。"
+msgstr ""
+
+#: Game/Levels/FormulaSemantics.lean:12
+msgid "命题公式与反模型"
 msgstr ""
 
 #: Game/Levels/Distance/L06_SumError.lean:18
@@ -3821,6 +3985,10 @@ msgstr ""
 
 #: Game/Levels/Integrals/L06_IntegrateIdentity.lean:14
 msgid "在 integral_pow 中令 n = 1。"
+msgstr ""
+
+#: Game/Levels/FormulaSemantics/L03_ReadMixedConnectives.lean:9
+msgid "在 q 为假的赋值下，若 p 或 q 为真且 r 为真，恢复 p 和 r 都为真的证据。"
 msgstr ""
 
 #: Game/Levels/Functions/L01_Compose.lean:6
@@ -3931,6 +4099,10 @@ msgstr ""
 msgid "在已知 b 与 a 不同的条件下比较删除前后的成员关系。"
 msgstr ""
 
+#: Game/Levels/FormulaSemantics/L05_EntailmentProjection.lean:19
+msgid "在所有使前提为真的赋值上结论也为真。"
+msgstr ""
+
 #: Game/Levels/Logic/L05_Forall.lean:6
 msgid "在指定点使用全称命题"
 msgstr ""
@@ -3961,6 +4133,10 @@ msgstr ""
 
 #: Game/Levels/CosetIndex/L04_CountQuotient.lean:18
 msgid "在有限群里，陪集计数将元素总数分成等大的块。"
+msgstr ""
+
+#: Game/Levels/Normalization/L05_SignedCorrectness.lean:13
+msgid "在每个二元节点对标记分情况，负标记进入德摩根律。"
 msgstr ""
 
 #: Game/Levels/MetricGeometry/L04_RoomInsideBall.lean:11
@@ -4001,6 +4177,10 @@ msgstr ""
 
 #: Game/Doc/Tactics.lean:30
 msgid "在给定线性约束下以线性组合证明目标。"
+msgstr ""
+
+#: Game/Levels/Normalization/L01_SignedLiteral.lean:21
+msgid "在给定赋值下读取范式真值。"
 msgstr ""
 
 #: Game/Levels/GroupMaps/L06_SameImage.lean:22
@@ -4189,6 +4369,10 @@ msgstr ""
 
 #: Game/Levels/CosetIndex/L07_OneCoset.lean:8
 msgid "如果每个陪集都等于单位元的陪集，证明 H 包含整个群。"
+msgstr ""
+
+#: Game/Levels/FormulaSemantics/L02_NegativeEvidence.lean:12
+msgid "子公式只有两个可能的布尔值。"
 msgstr ""
 
 #: Game/Levels/LinearMaps/L05_SubtractKernel.lean:17
@@ -4383,6 +4567,10 @@ msgstr ""
 msgid "对两点空间的一次命中收益，推导方差随命中概率变化的公式。"
 msgstr ""
 
+#: Game/Levels/Normalization/L05_SignedCorrectness.lean:8
+msgid "对两种标记同时证明语义保持"
+msgstr ""
+
 #: Game/Levels/Invariants/L05_TwoSteps.lean:9
 msgid "对乘二之前的 n 归纳，下一次取样正好经过两步。"
 msgstr ""
@@ -4395,6 +4583,10 @@ msgstr ""
 msgid "对事件中的样本点求权重之和。"
 msgstr ""
 
+#: Game/Levels/FormulaSemantics/L08_LocalDependence.lean:24
+msgid "对二元运算的两个输入同时使用相等证据。"
+msgstr ""
+
 #: Game/Levels/Counting/L03_Remainder.lean:16
 msgid "对于 s⊆t，将 t 分为 s 与 t\\\\\\\\s 两块。"
 msgstr ""
@@ -4405,6 +4597,10 @@ msgstr ""
 
 #: Game/Levels/GroupMaps/L05_KernelConjugate.lean:15
 msgid "对任意 g 的共轭都封闭，这是核具有的额外性质。"
+msgstr ""
+
+#: Game/Levels/Normalization/L05_SignedCorrectness.lean:9
+msgid "对任意公式及标记，证明输出的真值是原公式真值或它的否定，取决于标记。"
 msgstr ""
 
 #: Game/Levels/RankNullity/L08_EveryInputAmbiguous.lean:10
@@ -4823,6 +5019,10 @@ msgstr ""
 msgid "将直线拆成伸缩与平移，证明截距 d 不影响斜率。"
 msgstr ""
 
+#: Game/Levels/FormulaSemantics/L02_NegativeEvidence.lean:18
+msgid "将真和假互换的布尔操作。"
+msgstr ""
+
 #: Game/Levels/Matrices/L01_ReadEntry.lean:13
 msgid "将矩阵看作带有两个下标的函数，转置交换参数。"
 msgstr ""
@@ -4896,6 +5096,10 @@ msgstr ""
 msgid "局部单调条件沿路径串联起来。"
 msgstr ""
 
+#: Game/Levels/FormulaSemantics/L01_ReadAtom.lean:13
+msgid "展开 Formula.eval 时，原子分支直接返回 v i。"
+msgstr ""
+
 #: Game/Levels/Congruences/L01_Residues.lean:10
 msgid "展开 Nat.ModEq 后，两边是同一个命题。"
 msgstr ""
@@ -4910,6 +5114,10 @@ msgstr ""
 
 #: Game/Levels/Covariance/L07_VarianceOfSum.lean:15
 msgid "展开两个变量，注意交叉项出现两遍。"
+msgstr ""
+
+#: Game/Levels/FormulaSemantics/L04_ConjunctionOrder.lean:13
+msgid "展开两个求值后，使用布尔合取的交换律。"
 msgstr ""
 
 #: Game/Levels/Modes/L03_Challenge.lean:13
@@ -4944,6 +5152,10 @@ msgstr ""
 msgid "展开单点有限和和 twoPoint。"
 msgstr ""
 
+#: Game/Levels/Normalization/L01_SignedLiteral.lean:13
+msgid "展开原子分支后，读取标记为真的文字。"
+msgstr ""
+
 #: Game/Levels/Expectation/L04_MeanScale.lean:14
 msgid "展开右侧的常数乘和。"
 msgstr ""
@@ -4962,6 +5174,10 @@ msgstr ""
 
 #: Game/Levels/Sets/L01_Membership.lean:10
 msgid "展开花括号的含义，得到哪条已知不等式？"
+msgstr ""
+
+#: Game/Levels/Normalization/L04_ComplementaryLiterals.lean:13
+msgid "展开范式的求值函数，再检查两种布尔值。"
 msgstr ""
 
 #: Game/Levels/Covariance/L06_CovarianceAdd.lean:15
@@ -5158,6 +5374,22 @@ msgstr ""
 
 #: Game/Levels/Bijections/L02_BuildEquivalence.lean:7
 msgid "已给定往返函数及其左右逆证据，把它们打包并验证正向计算。"
+msgstr ""
+
+#: Game/Levels/FormulaSemantics/L01_ReadAtom.lean:27
+msgid "布尔值假，对应开关关闭。"
+msgstr ""
+
+#: Game/Levels/FormulaSemantics/L01_ReadAtom.lean:24
+msgid "布尔值真，对应开关打开。"
+msgstr ""
+
+#: Game/Levels/FormulaSemantics/L02_NegativeEvidence.lean:16
+msgid "布尔假值可以作为真值表中的否定证据。"
+msgstr ""
+
+#: Game/Levels/FormulaSemantics/L05_EntailmentProjection.lean:22
+msgid "布尔合取为真当且仅当两项都为真。"
 msgstr ""
 
 #: Game/Levels/Series/L07_AlternatingThirds.lean:17
@@ -5604,6 +5836,14 @@ msgstr ""
 msgid "把 n + 0 代入加法的零分支。"
 msgstr ""
 
+#: Game/Levels/Normalization/L03_DeMorganShape.lean:9
+msgid "把 p 或者 (q 并且 r) 的整体否定编入范式，写出每个分支的联结词和极性。"
+msgstr ""
+
+#: Game/Levels/Normalization/L09_EntailmentByRefutation.lean:9
+msgid "把 p 蕴涵 q 转成一个范式公式在所有赋值下一律为假，证明该检验的两个方向。"
+msgstr ""
+
 #: Game/Levels/Modes/L02_Engineering.lean:12
 msgid "把 sq_nonneg (b - a) 作为 nlinarith 的额外输入。"
 msgstr ""
@@ -5706,6 +5946,10 @@ msgstr ""
 
 #: Game/Levels/Series/L03_LinearCombination.lean:26
 msgid "把两个级数逐项相加。"
+msgstr ""
+
+#: Game/Levels/Normalization/L07_TransportWitness.lean:12
+msgid "把两个范式的求值都换回输入语义。"
 msgstr ""
 
 #: Game/Levels/Determinants/L02_RowAddition.lean:16
@@ -5848,6 +6092,10 @@ msgstr ""
 msgid "把另一组基的坐标代入线性组合以计算换基。"
 msgstr ""
 
+#: Game/Levels/FormulaSemantics/L09_ExplicitCountermodel.lean:18
+msgid "把可判定的命题作为布尔值计算。"
+msgstr ""
+
 #: Game/Levels/Derivatives/L07_PassLimit.lean:13
 msgid "把可导证书转成连续性，再复用数列极限的传递规则。"
 msgstr ""
@@ -5878,6 +6126,10 @@ msgstr ""
 
 #: Game/Levels/BigOps/L07_RangeProd.lean:20
 msgid "把后继次幂拆成原来的幂乘一个因子。"
+msgstr ""
+
+#: Game/Levels/FormulaSemantics.lean:13
+msgid "把命题写成语法树，用布尔赋值解释原子与联结词。全称蕴涵和一个具体反模型在此获得可计算的含义。"
 msgstr ""
 
 #: Game/Levels/Relations/L07_ResidueMap.lean:16
@@ -6293,6 +6545,10 @@ msgstr ""
 msgid "按余数拆分指数"
 msgstr ""
 
+#: Game/Levels/Normalization/L05_SignedCorrectness.lean:12
+msgid "按公式结构归纳，先泛化标记，使归纳假设同时覆盖两个分支。"
+msgstr ""
+
 #: Game/Levels/Derivatives/L06_ChainRule.lean:12
 msgid "按取值点组合导数证书"
 msgstr ""
@@ -6387,6 +6643,10 @@ msgstr ""
 
 #: Game/Levels/Matrices/L09_Noncommuting.lean:9
 msgid "挑战：两次变换不能换序"
+msgstr ""
+
+#: Game/Levels/FormulaSemantics/L09_ExplicitCountermodel.lean:8
+msgid "挑战：为无效推理构造赋值"
 msgstr ""
 
 #: Game/Levels/Series/L09_HalvingBudget.lean:13
@@ -6501,6 +6761,10 @@ msgstr ""
 msgid "挑战：把一组坐标翻译为另一组"
 msgstr ""
 
+#: Game/Levels/Normalization/L09_EntailmentByRefutation.lean:8
+msgid "挑战：把蕴涵化为不可满足性"
+msgstr ""
+
 #: Game/Levels/Fibonacci/L09_CoprimeIndices.lean:8
 msgid "挑战：指标互素传到数值，但逆向呢"
 msgstr ""
@@ -6535,6 +6799,10 @@ msgstr ""
 
 #: Game/Levels/RankNullity/L08_EveryInputAmbiguous.lean:9
 msgid "挑战：每个输入都有不可区分的伙伴"
+msgstr ""
+
+#: Game/Levels/FormulaSemantics/L08_LocalDependence.lean:8
+msgid "挑战：求值只依赖出现过的变量"
 msgstr ""
 
 #: Game/Levels/GroupMaps/L09_ProjectionKernel.lean:7
@@ -6579,6 +6847,10 @@ msgstr ""
 
 #: Game/Levels/Relations/L08_NotIdentity.lean:6
 msgid "挑战：类相同就相等吗"
+msgstr ""
+
+#: Game/Levels/Normalization/L08_ExactNodeAccount.lean:8
+msgid "挑战：精确说明哪些节点被消去"
 msgstr ""
 
 #: Game/Levels/CosetIndex/L09_PrimeIndexMaximal.lean:7
@@ -6829,6 +7101,10 @@ msgstr ""
 msgid "最后把 K 的基数换回具体数值。"
 msgstr ""
 
+#: Game/Levels/Normalization/L03_DeMorganShape.lean:12
+msgid "最外层析取在负极性下变为合取。"
+msgstr ""
+
 #: Game/Levels/Gcd.lean:13
 msgid "最大公约数一方面由普遍性质唯一确定，另一方面可由余数递推计算。这两种观点在互素性中汇合。"
 msgstr ""
@@ -6967,6 +7243,10 @@ msgstr ""
 
 #: Game/Levels/Expectation/L01_MeanConstant.lean:18
 msgid "期望保持常数。"
+msgstr ""
+
+#: Game/Levels/FormulaSemantics/L08_LocalDependence.lean:18
+msgid "未出现的变量无论怎样取值，都不会干扰当前公式。"
 msgstr ""
 
 #: Game/Levels/Expectation/L05_MeanOrder.lean:14
@@ -7261,6 +7541,10 @@ msgstr ""
 msgid "每个元素与自身相关"
 msgstr ""
 
+#: Game/Levels/Normalization/L02_CancelTwoSigns.lean:12
+msgid "每个否定节点翻转一次上层标记。"
+msgstr ""
+
 #: Game/Levels/QuotientRings/L08_UniqueDescent.lean:19
 msgid "每个商环元素都有一个原环中的代表元。"
 msgstr ""
@@ -7327,6 +7611,10 @@ msgstr ""
 
 #: Game/Levels/Logic/L03_SwapOr.lean:19
 msgid "每个输入分支都给出了构造输出所需的一项。"
+msgstr ""
+
+#: Game/Levels/Normalization/L08_ExactNodeAccount.lean:28
+msgid "每个输入否定恰好消去一个节点，两个子树不会被重复复制。"
 msgstr ""
 
 #: Game/Levels/CosetIndex/L04_CountQuotient.lean:11
@@ -7709,7 +7997,7 @@ msgstr ""
 msgid "用 Ideal.Quotient.eq_zero_iff_mem.mpr ht 计算 t 的像。"
 msgstr ""
 
-#: Game.lean:55
+#: Game.lean:57
 msgid "用 Lean 学会拆解本科数学证明"
 msgstr ""
 
@@ -7878,6 +8166,10 @@ msgstr ""
 msgid "用一个可判定条件定位失败"
 msgstr ""
 
+#: Game/Levels/Normalization.lean:13
+msgid "用一个极性标记在遍历语法树时推出否定。为程序分别建立语义保持、节点预算和基于反例的蕴涵检查。"
+msgstr ""
+
 #: Game/Levels/Continuity/L07_SequenceImage.lean:11
 msgid "用一个正半径连接函数的 ε–δ 定义和数列的 ε–N 定义。"
 msgstr ""
@@ -7885,6 +8177,10 @@ msgstr ""
 #. §0: `exact h.2`
 #: Game/Doc/Tactics.lean:6
 msgid "用一个类型与目标匹配的证明项关闭目标。例如 §0 取合取的右半部分。"
+msgstr ""
+
+#: Game/Levels/FormulaSemantics/L01_ReadAtom.lean:21
+msgid "用一份布尔赋值解释命题公式。"
 msgstr ""
 
 #: Game/Levels/Functions/L08_Biject.lean:11
@@ -7946,6 +8242,10 @@ msgstr ""
 
 #: Game/Levels/Series/L01_PartialSums.lean:29
 msgid "用任意正误差刻画趋于给定点。"
+msgstr ""
+
+#: Game/Levels/FormulaSemantics/L02_NegativeEvidence.lean:8
+msgid "用假值解释否定"
 msgstr ""
 
 #: Game/Levels/MetricGeometry/L06_LipschitzComposition.lean:21
@@ -8206,6 +8506,10 @@ msgstr ""
 msgid "由相等导出非严格不等式。"
 msgstr ""
 
+#: Game/Levels/FormulaSemantics/L01_ReadAtom.lean:18
+msgid "由编号原子、否定、合取、析取递归构成的语法树。"
+msgstr ""
+
 #: Game/Levels/Decisions/L08_TruthPuzzle.lean:7
 msgid "甲的陈述等价于乙为假，乙的陈述等价于甲和丙都为真。确定三人的真假。"
 msgstr ""
@@ -8297,6 +8601,10 @@ msgstr ""
 
 #: Game/Levels/Fibonacci/L06_CoprimeNeighbors.lean:8
 msgid "相邻项的共同因子"
+msgstr ""
+
+#: Game/Levels/FormulaSemantics/L07_ContradictoryPremise.lean:8
+msgid "矛盾前提的模型"
 msgstr ""
 
 #: Game/Levels/GroupActions/L01_ReachWitness.lean:11
@@ -8599,6 +8907,10 @@ msgstr ""
 msgid "组合上一组关卡中独立的两个性质。"
 msgstr ""
 
+#: Game/Levels/FormulaSemantics/L06_EntailmentChain.lean:8
+msgid "组合两份蕴涵证书"
+msgstr ""
+
 #: Game/Levels/Sets/L05_Trans.lean:6
 msgid "组合两次包含"
 msgstr ""
@@ -8632,6 +8944,10 @@ msgstr ""
 msgid "给 sq_nonneg 的唯一参数应是 x - 1。"
 msgstr ""
 
+#: Game/Levels/Normalization/L07_TransportWitness.lean:9
+msgid "给一个让 p 为真且 q 为假的赋值，证明它能满足 p 的正范式与 q 的负范式的合取。"
+msgstr ""
+
 #: Game/Levels/Gcd/L06_Shift.lean:6
 msgid "给一个输入加上整倍数"
 msgstr ""
@@ -8647,6 +8963,10 @@ msgstr ""
 
 #: Game/Levels/Derivatives/L04_ProductSlope.lean:13
 msgid "给乘积的导数配对，读出每一项里哪一个因子被求导。"
+msgstr ""
+
+#: Game/Levels/FormulaSemantics/L04_ConjunctionOrder.lean:9
+msgid "给任意两个公式和任意赋值，证明交换合取的两个分支保持求值结果。"
 msgstr ""
 
 #: Game/Levels/SetMaps/L04_Image.lean:6
@@ -8677,6 +8997,10 @@ msgstr ""
 msgid "给出核维数为零的证据，证明不同输入不会产生同一输出。"
 msgstr ""
 
+#: Game/Levels/Normalization/L01_SignedLiteral.lean:8
+msgid "给原子附加否定标记"
+msgstr ""
+
 #: Game/Levels/CosetIndex/L01_ReadCoset.lean:8
 msgid "给定 H 和两个元素 x、y，将它们代表相同左陪集的条件写成一次子群成员检验。"
 msgstr ""
@@ -8705,8 +9029,16 @@ msgstr ""
 msgid "给定两个右侧候选集相同的关系，第一种关系中的每条边也存在于第二种关系中。"
 msgstr ""
 
+#: Game/Levels/FormulaSemantics/L03_ReadMixedConnectives.lean:16
+msgid "给定的局部赋值能排除析取中的一个分支。"
+msgstr ""
+
 #: Game/Levels/Matrices/L05_RowAction.lean:10
 msgid "给定矩阵的一行，计算它作用在未知二维向量上的对应坐标。"
+msgstr ""
+
+#: Game/Levels/FormulaSemantics/L08_LocalDependence.lean:20
+msgid "给定编号是否在公式的某个原子处出现。"
 msgstr ""
 
 #: Game/Levels/Limits/L01_Threshold.lean:10
@@ -8857,6 +9189,10 @@ msgstr ""
 msgid "自己与自己的协方差"
 msgstr ""
 
+#: Game/Levels/Normalization/L06_NoNodeGrowth.lean:32
+msgid "自然数不大于其后继。"
+msgstr ""
+
 #: Game/Levels/Invariants/L06_Nondecreasing.lean:17
 msgid "自然数不大于自身。"
 msgstr ""
@@ -8867,6 +9203,10 @@ msgstr ""
 
 #: Game/Levels/Divisibility/L06_Mutual.lean:7
 msgid "自然数中的相互整除"
+msgstr ""
+
+#: Game/Levels/Normalization/L06_NoNodeGrowth.lean:29
+msgid "自然数加法保留两个分支的上界。"
 msgstr ""
 
 #: Game/Levels/Natural/L01_Succ.lean:9
@@ -9065,12 +9405,28 @@ msgstr ""
 msgid "范围的递推式把有限求和转化为可归纳的命题；同一结构也适用于有限乘积。"
 msgstr ""
 
+#: Game/Levels/Normalization/L01_SignedLiteral.lean:12
+msgid "范式只在文字上保存否定标记。"
+msgstr ""
+
+#: Game/Levels/Normalization/L01_SignedLiteral.lean:16
+msgid "范式类型已经排除了任意嵌套否定的语法。"
+msgstr ""
+
+#: Game/Levels/Normalization/L06_NoNodeGrowth.lean:25
+msgid "范式语法树的节点数。"
+msgstr ""
+
 #: Game/Levels/Series/L07_AlternatingThirds.lean:18
 msgid "范数小于一时，和仍为 (1-r)⁻¹。"
 msgstr ""
 
 #: Game/Levels/Sets/L05_Trans.lean:15
 msgid "蕴含的组合给出子集关系的传递性。"
+msgstr ""
+
+#: Game/Levels/FormulaSemantics/L05_EntailmentProjection.lean:12
+msgid "蕴涵对所有赋值量化。"
 msgstr ""
 
 #: Game/Levels/Determinants.lean:12
@@ -9161,6 +9517,10 @@ msgstr ""
 msgid "观测结果的后处理无法拆开原先的同一纤维。"
 msgstr ""
 
+#: Game/Levels/Normalization/L06_NoNodeGrowth.lean:8
+msgid "规范化不会增大树"
+msgstr ""
+
 #: Game/Levels/Derivatives/L02_UniqueSlope.lean:13
 msgid "解释两个正确的一阶近似为何在同一点给出相同斜率。"
 msgstr ""
@@ -9241,8 +9601,16 @@ msgstr ""
 msgid "记录要么来自左边表，要么来自右边表。即使两个表有相同的编号，也保留来源标签。"
 msgstr ""
 
+#: Game/Levels/FormulaSemantics/L07_ContradictoryPremise.lean:9
+msgid "证明 p 与非 p 的合取无法在任何赋值中取真。"
+msgstr ""
+
 #: Game/Levels/Quantifiers/L01_Contra.lean:10
 msgid "证明 ¬ P 时先假设 P，看看 f 能产生什么。"
+msgstr ""
+
+#: Game/Levels/FormulaSemantics/L02_NegativeEvidence.lean:9
+msgid "证明一个否定公式取真，当且仅当被否定的子公式在相同赋值下取假。"
 msgstr ""
 
 #: Game/Levels/Relations/L06_SameClass.lean:7
@@ -9269,6 +9637,14 @@ msgstr ""
 msgid "证明从一次观测可辨认出操作，当且仅当固定起点的每个群元素都是单位元。"
 msgstr ""
 
+#: Game/Levels/Normalization/L01_SignedLiteral.lean:9
+msgid "证明从原子产生的负文字在任何赋值下都读出原子真值的反面。"
+msgstr ""
+
+#: Game/Levels/Normalization.lean:12
+msgid "证明公式规范化程序"
+msgstr ""
+
 #: Game/Levels/Covariance/L06_CovarianceAdd.lean:11
 msgid "证明协方差可以按第一个变量的加法分配。"
 msgstr ""
@@ -9279,6 +9655,10 @@ msgstr ""
 
 #: Game/Levels/Conditioning/L07_IndependentCondition.lean:12
 msgid "证明在正概率条件下，条件概率等于边缘概率恰好刻画事件独立。"
+msgstr ""
+
+#: Game/Levels/FormulaSemantics/L05_EntailmentProjection.lean:9
+msgid "证明对所有赋值，若 p 与 q 的合取为真，则 p 为真。"
 msgstr ""
 
 #: Game/Levels/Partitions/L02_PartitionCover.lean:11
@@ -9303,6 +9683,10 @@ msgstr ""
 
 #: Game/Levels/Fibonacci/L04_ReverseStep.lean:9
 msgid "证明自然数的截断减法在本递推中能准确恢复前一项。"
+msgstr ""
+
+#: Game/Levels/Normalization/L08_ExactNodeAccount.lean:9
+msgid "证明输出节点数加上原树中的否定节点数，恰好等于输入节点数，对两种标记均成立。"
 msgstr ""
 
 #: Game/Levels/Quantifiers/L07_Order.lean:7
@@ -9342,6 +9726,18 @@ msgstr ""
 msgid "试着按定义展开符号 ∘，再使用 rfl。"
 msgstr ""
 
+#: Game/Levels/FormulaSemantics/L06_EntailmentChain.lean:17
+msgid "语义推理可以沿多次保真变换继续传递。"
+msgstr ""
+
+#: Game/Levels/FormulaSemantics/L05_EntailmentProjection.lean:17
+msgid "语义蕴涵是在所有赋值上保留真值。"
+msgstr ""
+
+#: Game/Levels/FormulaSemantics/L04_ConjunctionOrder.lean:16
+msgid "语法树可以不同而在任意赋值下具有相同的语义。"
+msgstr ""
+
 #: Game/Levels/Continuity/L05_Triple.lean:10
 msgid "误差放大三倍"
 msgstr ""
@@ -9368,6 +9764,10 @@ msgstr ""
 
 #: Game/Levels/PrimeFactors/L04_ReadFactorList.lean:7
 msgid "读出因数表的成员"
+msgstr ""
+
+#: Game/Levels/Normalization/L03_DeMorganShape.lean:8
+msgid "读出嵌套德摩根变换的树形"
 msgstr ""
 
 #: Game/Levels/LinearMaps/L04_ReadKernel.lean:8
@@ -9430,6 +9830,14 @@ msgstr ""
 msgid "负数的绝对值等于其相反数。"
 msgstr ""
 
+#: Game/Levels/Normalization/L04_ComplementaryLiterals.lean:12
+msgid "负文字和正文字读取的是同一个编号。"
+msgstr ""
+
+#: Game/Levels/Normalization/L07_TransportWitness.lean:13
+msgid "负标记使 q 为假的赋值满足右边。"
+msgstr ""
+
 #: Game/Levels/Gcd/L05_Trace.lean:6
 msgid "走完一次辗转相除"
 msgstr ""
@@ -9486,6 +9894,18 @@ msgstr ""
 msgid "输入与输出可以属于不同空间，同一个标量作用在两侧。"
 msgstr ""
 
+#: Game/Levels/Normalization/L02_CancelTwoSigns.lean:9
+msgid "输入公式外层嵌套两次否定。证明无论初始标记为何，得到的规范树都和原公式的规范树一样。"
+msgstr ""
+
+#: Game/Levels/Normalization/L06_NoNodeGrowth.lean:22
+msgid "输入公式的树节点总数。"
+msgstr ""
+
+#: Game/Levels/Normalization/L06_NoNodeGrowth.lean:12
+msgid "输入否定节点不需要在输出中新建一个节点。"
+msgstr ""
+
 #: Game/Levels/Continuity/L02_IdentityMap.lean:14
 msgid "输入和输出的距离相同，可以选择 δ = ε。"
 msgstr ""
@@ -9498,6 +9918,10 @@ msgstr ""
 msgid "输入是自然数，输出是整数。判断原像与目标集合各自包含哪种元素。"
 msgstr ""
 
+#: Game/Levels/Normalization/L08_ExactNodeAccount.lean:30
+msgid "输入树中否定节点的总数。"
+msgstr ""
+
 #: Game/Levels/Relations/L05_Pullback.lean:20
 msgid "输出相等的例子只是取 R 为等号的特例。"
 msgstr ""
@@ -9506,8 +9930,16 @@ msgstr ""
 msgid "输出维数不足时，至少有一个确定数量的自由度被消掉。"
 msgstr ""
 
+#: Game/Levels/Normalization/L03_DeMorganShape.lean:16
+msgid "输出语法不仅控制真假，也记录哪些联结词留在了树上。"
+msgstr ""
+
 #: Game/Levels/PolynomialRoots/L01_EvaluateAffine.lean:10
 msgid "辨认多项式里的常数嵌入 C 和不定元 X，再把 x 代入。"
+msgstr ""
+
+#: Game/Levels/Normalization/L07_TransportWitness.lean:8
+msgid "迁移一个满足赋值"
 msgstr ""
 
 #: Game/Levels/Incidence/L01_NoIncidence.lean:12
@@ -9630,6 +10062,10 @@ msgstr ""
 msgid "这解释了为什么许多代表元可以描述同一状态。"
 msgstr ""
 
+#: Game/Levels/FormulaSemantics/L04_ConjunctionOrder.lean:12
+msgid "这道题要求对所有赋值成立。"
+msgstr ""
+
 #: Game/Levels/SetMaps/L08_InjRestore.lean:20
 msgid "这里使用的是从输出相等返回输入相等的能力，正好由单射提供。"
 msgstr ""
@@ -9642,12 +10078,20 @@ msgstr ""
 msgid "这里的下界适用于任何编码函数，而合适大小的编号表确实能实现。"
 msgstr ""
 
+#: Game/Levels/Normalization/L06_NoNodeGrowth.lean:20
+msgid "这里的保证针对树节点数，可在任何输入上使用。"
+msgstr ""
+
 #: Game/Levels/Distance/L06_SumError.lean:22
 msgid "连接 a ≤ b 与 b ≤ c。"
 msgstr ""
 
 #: Game/Levels/Limits/L09_SqueezeZero.lean:24
 msgid "连接一个非严格上界和一个严格上界。"
+msgstr ""
+
+#: Game/Levels/Normalization/L02_CancelTwoSigns.lean:16
+msgid "连续两次否定不会在输出树中制造任何节点。"
 msgstr ""
 
 #: Game/Levels/Matrices/L08_ComposeActions.lean:19
@@ -9750,7 +10194,7 @@ msgstr ""
 msgid "逐坐标运输两个等价，得到乘积类型之间的等价。"
 msgstr ""
 
-#: Game.lean:56
+#: Game.lean:58
 msgid "逐步练习逻辑、实数不等式和有限集合。每一步都会得到 Lean 的真实反馈。"
 msgstr ""
 
@@ -9800,6 +10244,14 @@ msgstr ""
 
 #: Game/Levels/Continuity/L08_SquareAtZero.lean:11
 msgid "通过同时控制 |x| 小于 1 和小于 ε，直接从定义证明零点处的连续性。"
+msgstr ""
+
+#: Game/Levels/Normalization/L01_SignedLiteral.lean:24
+msgid "通过极性标记把公式递归转换为否定范式。"
+msgstr ""
+
+#: Game/Levels/FormulaSemantics/L07_ContradictoryPremise.lean:13
+msgid "通过枚举两个可能值可直接核对。"
 msgstr ""
 
 #: Game/Levels/Sets/L07_InterComm.lean:7
@@ -9983,7 +10435,7 @@ msgstr ""
 msgid "顶子空间和环境空间的维数相等。"
 msgstr ""
 
-#: Game.lean:52
+#: Game.lean:54
 msgid "题目与提示为本项目原创。项目基于 GameSkeleton 与 lean4game。源码与开发记录见 [GitHub](https://github.com/Anchen0823/lean-odyssey)。"
 msgstr ""
 

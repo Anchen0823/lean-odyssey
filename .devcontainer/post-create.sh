@@ -24,6 +24,8 @@ modules=(
   Mathlib.GroupTheory.GroupAction.Quotient
   Mathlib.Data.Nat.Prime.Basic
   Mathlib.GroupTheory.Index
+  Mathlib.Data.Bool.Basic
+  Mathlib.Data.Nat.Basic
   Mathlib.Basic.Real.Basic
   Mathlib.Data.Finset.Basic
   Mathlib.Data.Finset.Card
