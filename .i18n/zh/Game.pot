@@ -10,6 +10,10 @@ msgstr "Project-Id-Version: Game v4.36.0\n"
 "X-Poedit-Basepath: ../..\n"
 "X-Poedit-SearchPath-0: ."
 
+#: Game/Levels/PrimeFactors/L05_RebuildNumber.lean:16
+msgid "0 和 1 的素因数表都为空，非零条件不能随意删去。"
+msgstr ""
+
 #: Game/Levels/BigOps/L01_EmptySum.lean:15
 msgid "0 是加入第一项之前的初值。"
 msgstr ""
@@ -20,6 +24,10 @@ msgstr ""
 
 #: Game/Levels/Gcd/L05_Trace.lean:11
 msgid "42 % 21 = 0，下一个状态为 gcd 0 21。"
+msgstr ""
+
+#: Game/Levels/PrimeFactors/L06_Multiplicity.lean:11
+msgid "84 = 4 × 21，其中素数 2 贡献了两次。"
 msgstr ""
 
 #: Game/Levels/Matrices/L05_RowAction.lean:20
@@ -70,7 +78,7 @@ msgstr ""
 msgid "Int.dvd_sub hs ha 给出 d ∣ (a+b)-a。"
 msgstr ""
 
-#: Game.lean:25
+#: Game.lean:27
 msgid "Lean Odyssey · 本科数学证明之旅"
 msgstr ""
 
@@ -88,6 +96,10 @@ msgstr ""
 
 #: Game/Levels/LinearMaps/L04_ReadKernel.lean:13
 msgid "LinearMap.mem_ker 给出两种表述之间的等价。"
+msgstr ""
+
+#: Game/Levels/PrimeFactors/L07_UniqueFactors.lean:12
+msgid "List.Perm.trans 可以拼接两个重排，第二个重排需要反向。"
 msgstr ""
 
 #: Game/Levels/Matrices/L01_ReadEntry.lean:19
@@ -166,6 +178,10 @@ msgstr ""
 msgid "Nat.dvd_one.mp 将最后的整除变成等式。"
 msgstr ""
 
+#: Game/Levels/PrimeFactors/L01_PrimeDivisors.lean:11
+msgid "Nat.dvd_prime 将整除关系化为两个可能的等式。"
+msgstr ""
+
 #: Game/Levels/Gcd/L06_Shift.lean:11
 msgid "Nat.gcd_add_mul_right_right 的第二个参数是未变换的 b。"
 msgstr ""
@@ -182,12 +198,32 @@ msgstr ""
 msgid "Or.inr hb 证明了 b = a ∨ b ∈ s。"
 msgstr ""
 
+#: Game/Levels/PolynomialRoots/L01_EvaluateAffine.lean:19
+msgid "Polynomial.eval 把不定元替换为系数环中的一个元素。"
+msgstr ""
+
 #: Game/Levels/Sets/L01_Membership.lean:16
 msgid "Set α 是由成员谓词描述的集合。"
 msgstr ""
 
 #: Game/Levels/LinearMaps/L01_AddVectors.lean:21
 msgid "V →ₗ[R] W 表示带加法律和数乘相容性的线性映射。"
+msgstr ""
+
+#: Game/Levels/PolynomialRoots/L05_FactorTheorem.lean:19
+msgid "X-C a 整除 p 当且仅当 a 是 p 的根。"
+msgstr ""
+
+#: Game/Levels/PolynomialRoots/L05_FactorTheorem.lean:13
+msgid "X-C a 整除 p 的含义就是存在商 q。"
+msgstr ""
+
+#: Game/Levels/PolynomialRoots/L03_ReadRoot.lean:19
+msgid "X-C a 的一个根必须等于 a。"
+msgstr ""
+
+#: Game/Levels/PolynomialRoots/L03_ReadRoot.lean:23
+msgid "a 是多项式 p 的根，即 p 在 a 处求值为零。"
 msgstr ""
 
 #: Game/Levels/Continuity/L04_AbsoluteValue.lean:15
@@ -278,6 +314,10 @@ msgstr ""
 msgid "hR.refl (f x) 已经是新关系在 x 处的自反证据。"
 msgstr ""
 
+#: Game/Levels/PrimeFactors/L03_DistinctPrimes.lean:12
+msgid "hp.ne_one 排除第一种情况，hne 排除第二种。"
+msgstr ""
+
 #: Game/Levels/Binomial/L02_OutsideRow.lean:11
 msgid "k 比 n 大时，不存在含 k 个不同元素的子集。"
 msgstr ""
@@ -342,6 +382,14 @@ msgstr ""
 msgid "ring 可以比较等式两侧的多项式系数。"
 msgstr ""
 
+#: Game/Levels/PolynomialRoots/L07_MultiplicityCount.lean:13
+msgid "roots 是多重集，card 统计重复根出现的次数。"
+msgstr ""
+
+#: Game/Levels/PolynomialRoots/L01_EvaluateAffine.lean:14
+msgid "simp 可以利用求值的加法、乘法、常数和不定元规则。"
+msgstr ""
+
 #: Game/Levels/Invariants/L04_Coupled.lean:14
 msgid "sp 需要旧的 Q，sq 需要旧的 P。先看 ih 的哪一侧可用。"
 msgstr ""
@@ -399,12 +447,24 @@ msgstr ""
 msgid "一个数小于两个数的最小值，当且仅当它分别小于这两个数。"
 msgstr ""
 
+#: Game/Levels/PrimeFactors/L08_FactorialBarrier.lean:8
+msgid "一个素数整除 n!+1。证明它不可能出现在从 1 到 n 的因子中。"
+msgstr ""
+
 #: Game/Levels/Invariants/L08_Conservation.lean:6
 msgid "一个计数器每步加一，另一个每步减一。找出跨越所有时刻的守恒等式。"
 msgstr ""
 
+#: Game/Levels/PolynomialRoots/L07_MultiplicityCount.lean:17
+msgid "一个非零多项式的次数为其根数提供预算。"
+msgstr ""
+
 #: Game/Levels/Logic/L04_NegateOr.lean:6
 msgid "一侧已被排除"
+msgstr ""
+
+#: Game/Levels/PolynomialRoots/L03_ReadRoot.lean:17
+msgid "一次因子记录了唯一使它为零的代入值。"
 msgstr ""
 
 #: Game/Levels/Invariants/L02_UnitStep.lean:5
@@ -427,8 +487,20 @@ msgstr ""
 msgid "三项任务变成等式的自反、对称和传递。"
 msgstr ""
 
+#: Game/Levels/PrimeFactors/L03_DistinctPrimes.lean:7
+msgid "不同素数没有非平凡公因子"
+msgstr ""
+
 #: Game/Levels/Counting/L07_ImageSize.lean:10
 msgid "不同输入可以有相同输出；若 f 单射，合并就不会发生。"
+msgstr ""
+
+#: Game/Levels/PolynomialRoots/L01_EvaluateAffine.lean:28
+msgid "不定元的求值给出代入的数。"
+msgstr ""
+
+#: Game/Levels/PrimeFactors/L09_BeyondBound.lean:20
+msgid "不等于 1 的自然数具有素因数。"
 msgstr ""
 
 #: Game/Levels/Congruences/L05_NonunitFactor.lean:6
@@ -437,6 +509,10 @@ msgstr ""
 
 #: Game/Levels/LinearMaps/L02_Scale.lean:13
 msgid "不要先拆向量坐标；映射类型已提供数乘相容性。"
+msgstr ""
+
+#: Game/Levels/PrimeFactors/L08_FactorialBarrier.lean:18
+msgid "不超过 n 的正整数都整除 n!。"
 msgstr ""
 
 #: Game/Levels/Quantifiers/L06_Diagonal.lean:10
@@ -527,6 +603,10 @@ msgstr ""
 msgid "两个输入何时具有相同的像"
 msgstr ""
 
+#: Game/Levels/PrimeFactors/L07_UniqueFactors.lean:8
+msgid "两份列表顺序可以不同。证明积相等且每项都是素数时，两表只差一个排列。"
+msgstr ""
+
 #: Game/Levels/BigOps/L05_TwoSums.lean:11
 msgid "两侧使用相同的指标集合，所以只需改变加法的分组。"
 msgstr ""
@@ -595,6 +675,10 @@ msgstr ""
 msgid "串起两个商"
 msgstr ""
 
+#: Game/Levels/PrimeFactors/L09_BeyondBound.lean:8
+msgid "为任意自然数界构造更大的素数，连接因数存在性与阶乘加一的障碍。"
+msgstr ""
+
 #: Game/Levels/Functions/L05_SurjComp.lean:6
 msgid "为复合寻找原像"
 msgstr ""
@@ -626,6 +710,14 @@ msgstr ""
 
 #: Game/Levels/GroupMaps/L02_ReverseProduct.lean:6
 msgid "乘积取逆的次序"
+msgstr ""
+
+#: Game/Levels/PolynomialRoots/L04_ProductRoots.lean:14
+msgid "乘积求值后的目标可以交给 mul_eq_zero。"
+msgstr ""
+
+#: Game/Levels/PolynomialRoots/L04_ProductRoots.lean:9
+msgid "乘积没有额外的根"
 msgstr ""
 
 #: Game/Levels/Matrices/L03_RowTimesColumn.lean:17
@@ -742,6 +834,10 @@ msgstr ""
 
 #: Game/Levels/Divisibility/L03_Chain.lean:12
 msgid "从 b=a*u、c=b*v 得到 c=a*(u*v)。"
+msgstr ""
+
+#: Game/Levels/PrimeFactors/L01_PrimeDivisors.lean:8
+msgid "从 d 整除素数 p 的条件中分出两种可能，并留意 1 的特殊地位。"
 msgstr ""
 
 #: Game/Levels/Logic/L05_Forall.lean:11
@@ -884,6 +980,10 @@ msgstr ""
 msgid "从数轴上某点到中心的误差开始，建立区间估计，再用三角不等式比较绕行和直达的距离。"
 msgstr ""
 
+#: Game/Levels/PolynomialRoots.lean:13
+msgid "从整数系数的代入运算开始，把具体根、乘积、整除见证和带重数的根表联系起来。"
+msgstr ""
+
 #: Game/Levels/Congruences/L03_ReduceModulus.lean:7
 msgid "从整除模数的条件出发，说明同余关系如何变弱。"
 msgstr ""
@@ -892,12 +992,20 @@ msgstr ""
 msgid "从整除符号还原出一个整数商和一个乘法等式。"
 msgstr ""
 
+#: Game/Levels/PolynomialRoots/L05_FactorTheorem.lean:9
+msgid "从根提取一次因子"
+msgstr ""
+
 #: Game/Levels/Invariants/L01_Constant.lean:6
 msgid "从相邻两项相等，证明任意一项等于初项。"
 msgstr ""
 
 #: Game/Levels/Matrices.lean:13
 msgid "从矩形矩阵的下标开始，计算一行与一列的点积，再把矩阵解释为线性映射。"
+msgstr ""
+
+#: Game/Levels/PrimeFactors/L05_RebuildNumber.lean:7
+msgid "从素因数表重建原数"
 msgstr ""
 
 #: Game/Levels/Relations.lean:12
@@ -916,7 +1024,7 @@ msgstr ""
 msgid "从连续性读出输入半径"
 msgstr ""
 
-#: Game.lean:26
+#: Game.lean:28
 msgid "从逻辑之森开始。在每关输入一行证明，执行后读出新的目标。完成逻辑基础后，选择自然数、实数不等式或有限集合，再沿着地图进入谓词集合、函数与有限求和。用[课程复习](/odyssey-review/index.html)查找正在练习或看过提示的关卡；打开[技能树](/odyssey-review/index.html#skills)查看每道题的先修和后续应用。"
 msgstr ""
 
@@ -956,6 +1064,10 @@ msgstr ""
 msgid "任何数都等于自己，因而不可能满足删除条件中的自不等。"
 msgstr ""
 
+#: Game/Levels/PrimeFactors/L09_BeyondBound.lean:18
+msgid "任意候选上界都能被一个素数超过，因此素数没有最大元。"
+msgstr ""
+
 #: Game/Levels/LinearMaps/L05_SubtractKernel.lean:21
 msgid "任意加法群中的元素减去自身等于零。"
 msgstr ""
@@ -992,6 +1104,10 @@ msgstr ""
 msgid "你已用同一套计数方法处理边界、对称性、行和及插入新元素的递推。"
 msgstr ""
 
+#: Game/Levels/PolynomialRoots.lean:14
+msgid "你已用无零因子性质追踪乘积的根，并将两个不同根转换成一个二次因子的整除结论。"
+msgstr ""
+
 #: Game/Levels/GroupMaps.lean:14
 msgid "你已用核说明等像关系，计算复合的核，并把核的大小与单射性联系起来。"
 msgstr ""
@@ -1004,7 +1120,7 @@ msgstr ""
 msgid "你已经把集合等式化为逐元素的归属问题。"
 msgstr ""
 
-#: Game.lean:27
+#: Game.lean:29
 msgid "你已经用 Lean 构造了逻辑证明、建立了平方不等式，也用成员关系证明了集合等式。回到一道变化题，试试另一条证明路线。"
 msgstr ""
 
@@ -1018,6 +1134,10 @@ msgstr ""
 
 #: Game/Levels/Congruences.lean:14
 msgid "你已给出约分的反例与正确条件，并证明两条相容余数约束有公共解。"
+msgstr ""
+
+#: Game/Levels/PrimeFactors.lean:14
+msgid "你已验证分解的素性、乘积和唯一性，并从因数存在性推出素数无穷多。"
 msgstr ""
 
 #: Game/Levels/Binomial/L05_CountSubsets.lean:12
@@ -1034,6 +1154,10 @@ msgstr ""
 
 #: Game/Levels/Functions/L02_Inject.lean:6
 msgid "使用单射条件"
+msgstr ""
+
+#: Game/Levels/PolynomialRoots/L07_MultiplicityCount.lean:10
+msgid "使用带重数的根表，把已知次数上界传给根的个数。"
 msgstr ""
 
 #: Game/Levels/Sets/L03_Union.lean:14
@@ -1100,6 +1224,14 @@ msgstr ""
 msgid "元素的互异性是计数公式的一部分。"
 msgstr ""
 
+#: Game/Levels/PolynomialRoots/L06_CandidateRoots.lean:10
+msgid "先从乘积找候选因子，再把每个线性因子译回坐标相等。"
+msgstr ""
+
+#: Game/Levels/PrimeFactors/L04_ReadFactorList.lean:11
+msgid "先从表中读出素性，再检验整除；反向利用素数在表中的判据。"
+msgstr ""
+
 #: Game/Levels/Functions/L01_Compose.lean:10
 msgid "先做内层函数，随后把结果交给外层函数。"
 msgstr ""
@@ -1114,6 +1246,14 @@ msgstr ""
 
 #: Game/Levels/Distance/L07_Waypoint.lean:12
 msgid "先写出经过 y 的折线路程。"
+msgstr ""
+
+#: Game/Levels/PolynomialRoots/L08_DifferenceSquares.lean:23
+msgid "先取幂再求值等于先求值再取幂。"
+msgstr ""
+
+#: Game/Levels/PrimeFactors/L02_ProductChoice.lean:11
+msgid "先取得 p 整除 a 或 b，再去掉左侧。"
 msgstr ""
 
 #: Game/Levels/Natural/L05_Assoc.lean:9
@@ -1134,6 +1274,10 @@ msgstr ""
 
 #: Game/Levels/Continuity/L04_AbsoluteValue.lean:14
 msgid "先将两个方向的距离都写成绝对值，再比较。"
+msgstr ""
+
+#: Game/Levels/PolynomialRoots/L01_EvaluateAffine.lean:13
+msgid "先展开求值的加法，再计算常数项和 X 的值。"
 msgstr ""
 
 #: Game/Levels/Gcd/L07_NoCommon.lean:10
@@ -1272,6 +1416,10 @@ msgstr ""
 msgid "共轭仍落在核中"
 msgstr ""
 
+#: Game/Levels/PrimeFactors/L06_Multiplicity.lean:7
+msgid "具体分解中的重复因子"
+msgstr ""
+
 #: Game/Levels/Matrices/L03_RowTimesColumn.lean:9
 msgid "内层指标消失"
 msgstr ""
@@ -1357,6 +1505,10 @@ msgstr ""
 msgid "删去一个已知成员"
 msgstr ""
 
+#: Game/Levels/PrimeFactors/L06_Multiplicity.lean:31
+msgid "删去析取右侧不可能成立的分支。"
+msgstr ""
+
 #: Game/Levels/Limits/L04_ShiftIndex.lean:10
 msgid "删去首项"
 msgstr ""
@@ -1387,6 +1539,10 @@ msgstr ""
 
 #: Game/Levels/Functions/L06_LeftInv.lean:7
 msgid "利用左逆把等像的两个输入恢复出来。"
+msgstr ""
+
+#: Game/Levels/PolynomialRoots/L04_ProductRoots.lean:10
+msgid "利用整数没有零因子，说明乘积的根来自至少一个因子。"
 msgstr ""
 
 #: Game/Levels/BigOps/L08_Odds.lean:7
@@ -1451,6 +1607,10 @@ msgstr ""
 
 #: Game/Levels/Invariants/L04_Coupled.lean:17
 msgid "单独归纳只保留一半信息，将结论加强成合取就能闭合归纳步。"
+msgstr ""
+
+#: Game/Levels/PolynomialRoots/L06_CandidateRoots.lean:17
+msgid "即使 a = b，所有候选根仍被同一个析取式覆盖。"
 msgstr ""
 
 #: Game/Levels/Algebra/L06_Distance.lean:16
@@ -1521,12 +1681,20 @@ msgstr ""
 msgid "反向只需选择右分支，正向用否定排除了左分支。"
 msgstr ""
 
+#: Game/Levels/PrimeFactors/L04_ReadFactorList.lean:12
+msgid "反向可先拆出 hp 和 hd，再用 Nat.mem_primeFactorsList_iff_dvd。"
+msgstr ""
+
 #: Game/Levels/Finset/L05_EraseOther.lean:11
 msgid "反向需要把 hne 与成员证明打包为一对。"
 msgstr ""
 
 #: Game/Levels/Continuity/L08_SquareAtZero.lean:29
 msgid "取两个半径中较小的一个，同时满足两个上界。"
+msgstr ""
+
+#: Game/Levels/PrimeFactors/L05_RebuildNumber.lean:11
+msgid "取两边的 List.prod，然后把非零数的素因数乘积还原。"
 msgstr ""
 
 #: Game/Levels/Gcd/L04_Remainder.lean:6
@@ -1651,6 +1819,10 @@ msgstr ""
 msgid "合并两项误差"
 msgstr ""
 
+#: Game/Levels/PrimeFactors/L02_ProductChoice.lean:15
+msgid "合数不能普遍这样拆分乘积的整除性。"
+msgstr ""
+
 #: Game/Levels/Modes/L02_Engineering.lean:8
 msgid "同一个 A03 命题，改用工程路线。选择 Mathlib 中最有信息量的非负事实，再让 nlinarith 处理展开和移项。"
 msgstr ""
@@ -1677,6 +1849,10 @@ msgstr ""
 
 #: Game/Levels/Limits/L04_ShiftIndex.lean:21
 msgid "同一个阈值足以控制右移后的尾部。"
+msgstr ""
+
+#: Game/Levels/PrimeFactors/L06_Multiplicity.lean:22
+msgid "同一数的任意素数分解与规范表互为重排。"
 msgstr ""
 
 #: Game/Levels/SetMaps/L02_PreInter.lean:19
@@ -1751,6 +1927,10 @@ msgstr ""
 msgid "后继运算能否作用在余数类上"
 msgstr ""
 
+#: Game/Levels/PrimeFactors/L03_DistinctPrimes.lean:19
+msgid "后面讨论素因数表时，可以分别追踪不同的素数。"
+msgstr ""
+
 #: Game/Levels/BigOps/L04_Range.lean:12
 msgid "向 Finset.sum_range_succ 依次提供 f 和 n。"
 msgstr ""
@@ -1781,6 +1961,10 @@ msgstr ""
 
 #: Game/Levels/Algebra/L04_FixedSum.lean:8
 msgid "固定和时的下界"
+msgstr ""
+
+#: Game/Levels/PolynomialRoots/L09_TwoDistinctFactors.lean:20
+msgid "固定因子顺序时可以改变乘法括号。"
 msgstr ""
 
 #: Game/Levels/Binomial/L05_CountSubsets.lean:17
@@ -1861,6 +2045,18 @@ msgstr ""
 
 #: Game/Levels/Divisibility/L04_Subtract.lean:17
 msgid "在整数中可以用减法剥离一个已知倍数。"
+msgstr ""
+
+#: Game/Levels/PolynomialRoots/L04_ProductRoots.lean:19
+msgid "在整环上，乘积的根属于至少一个因子。"
+msgstr ""
+
+#: Game/Levels/PolynomialRoots/L04_ProductRoots.lean:22
+msgid "在无零因子的环中，乘积为零当且仅当至少一个因子为零。"
+msgstr ""
+
+#: Game/Levels/PrimeFactors/L06_Multiplicity.lean:25
+msgid "在有表头的列表中，一个成员等于表头或出现在表尾。"
 msgstr ""
 
 #: Game/Levels/GroupMaps/L01_PreserveUnit.lean:11
@@ -1945,6 +2141,18 @@ msgstr ""
 
 #: Game/Levels/Finset/L06_Restore.lean:18
 msgid "外延性把集合等式化成逐元素问题；原先的成员假设保证能恢复原集合。"
+msgstr ""
+
+#: Game/Levels/PolynomialRoots/L01_EvaluateAffine.lean:17
+msgid "多项式含有不定元，求值后得到系数环里的元素。"
+msgstr ""
+
+#: Game/Levels/PolynomialRoots/L08_DifferenceSquares.lean:18
+msgid "多项式因式分解解释了平方根的两种符号。"
+msgstr ""
+
+#: Game/Levels/PolynomialRoots.lean:12
+msgid "多项式求值与一次因子"
 msgstr ""
 
 #: Game/Levels/Binomial/L04_ComplementSize.lean:17
@@ -2035,6 +2243,10 @@ msgstr ""
 msgid "对 «{h}» 使用 mem_erase.mp。第一项会排除哪个等式？"
 msgstr ""
 
+#: Game/Levels/PrimeFactors/L03_DistinctPrimes.lean:21
+msgid "对一个素数，互素等价于它不整除另一个数。"
+msgstr ""
+
 #: Game/Levels/Congruences/L04_PolynomialSubstitution.lean:22
 msgid "对两个同余的代表元加上同一个自然数。"
 msgstr ""
@@ -2043,8 +2255,16 @@ msgstr ""
 msgid "对两个数列各使用 ε / 2。绝对值三角不等式合并误差。"
 msgstr ""
 
+#: Game/Levels/PolynomialRoots/L06_CandidateRoots.lean:13
+msgid "对两个线性因子分别使用它们的根判据。"
+msgstr ""
+
 #: Game/Levels/Invariants/L05_TwoSteps.lean:9
 msgid "对乘二之前的 n 归纳，下一次取样正好经过两步。"
+msgstr ""
+
+#: Game/Levels/PolynomialRoots/L02_FactorEvaluation.lean:19
+msgid "对乘积求值等于两个值的乘积。"
 msgstr ""
 
 #: Game/Levels/Counting/L03_Remainder.lean:16
@@ -2115,6 +2335,10 @@ msgstr ""
 msgid "对零点处的阶跃函数，找一个固定输出误差，再为任意正半径构造违反它的输入。"
 msgstr ""
 
+#: Game/Levels/PrimeFactors/L04_ReadFactorList.lean:21
+msgid "对非零数，一个素数在因数表中出现当且仅当它整除原数。"
+msgstr ""
+
 #: Game/Levels/Distance/L03_TwoBounds.lean:12
 msgid "寻找形如 |e| ≤ r ↔ … 的等价引理。"
 msgstr ""
@@ -2133,6 +2357,14 @@ msgstr ""
 
 #: Game/Levels/BigOps/L08_Odds.lean:12
 msgid "将 Finset.sum_range_succ 与归纳假设一起改写，再整理 (k+1)²。"
+msgstr ""
+
+#: Game/Levels/PolynomialRoots/L06_CandidateRoots.lean:14
+msgid "将 IsRoot 展开后，使用整数的 mul_eq_zero。"
+msgstr ""
+
+#: Game/Levels/PolynomialRoots/L07_MultiplicityCount.lean:14
+msgid "将 Polynomial.card_roots' p 与 bound 连接起来。"
 msgstr ""
 
 #: Game/Levels/Relations/L02_CommonEnd.lean:16
@@ -2175,6 +2407,14 @@ msgstr ""
 msgid "将两套分类标准取交集，检验得到的关系是否仍是等价关系。"
 msgstr ""
 
+#: Game/Levels/PrimeFactors/L07_UniqueFactors.lean:11
+msgid "将两张表都连接到同一个乘积的规范分解。"
+msgstr ""
+
+#: Game/Levels/PrimeFactors/L07_UniqueFactors.lean:22
+msgid "将两次列表重排连接起来。"
+msgstr ""
+
 #: Game/Levels/Gcd/L02_Universal.lean:22
 msgid "将两段自然数整除关系相接。"
 msgstr ""
@@ -2185,6 +2425,10 @@ msgstr ""
 
 #: Game/Levels/Limits/L05_PositiveTail.lean:25
 msgid "将严格的绝对值上界拆成严格的下界和上界。"
+msgstr ""
+
+#: Game/Levels/PrimeFactors/L03_DistinctPrimes.lean:8
+msgid "将互素性改写为不整除，再用素数之间的整除判据排除相等。"
 msgstr ""
 
 #: Game/Levels/Quantifiers/L06_Diagonal.lean:19
@@ -2219,12 +2463,20 @@ msgstr ""
 msgid "将子空间中的成员关系翻译为一个具体方程。"
 msgstr ""
 
+#: Game/Levels/PolynomialRoots/L08_DifferenceSquares.lean:10
+msgid "将平方差在 x 处求值，分解成两个一次因子并恢复符号。"
+msgstr ""
+
 #: Game/Levels/LinearMaps/L07_TrivialKernel.lean:9
 msgid "将平面的思路迁移到由类型类描述的任意实向量空间。"
 msgstr ""
 
 #: Game/Levels/Algebra/L01_Square.lean:9
 msgid "将库定理 sq_nonneg 用于一个完整的表达式。"
+msgstr ""
+
+#: Game/Levels/PolynomialRoots/L03_ReadRoot.lean:10
+msgid "将根的定义改写成一次减法为零，并核对等式的方向。"
 msgstr ""
 
 #: Game/Levels/Functions/L04_Surj.lean:7
@@ -2384,6 +2636,10 @@ msgstr ""
 msgid "已有输入界 «{hx}»。把输出差改写为 3 与输入差的乘积，就可以使用它。"
 msgstr ""
 
+#: Game/Levels/PolynomialRoots/L09_TwoDistinctFactors.lean:10
+msgid "已知 a 与 b 是不同的根。提取第一个因子之后，证明第二个根仍落在商上。"
+msgstr ""
+
 #: Game/Levels/Divisibility/L05_Linear.lean:19
 msgid "已知 d ∣ a，可推出 d ∣ m * a。"
 msgstr ""
@@ -2394,6 +2650,10 @@ msgstr ""
 
 #: Game/Levels/Divisibility/L04_Subtract.lean:8
 msgid "已知和与一个加数都是 d 的倍数，恢复另一个加数。"
+msgstr ""
+
+#: Game/Levels/PrimeFactors/L08_FactorialBarrier.lean:21
+msgid "已知整除一个加数，可以在整除总和与整除另一加数之间转换。"
 msgstr ""
 
 #: Game/Levels/Logic/L06_Witness.lean:7
@@ -2414,6 +2674,10 @@ msgstr ""
 
 #: Game/Levels/Limits/L02_ConstantSeq.lean:10
 msgid "常数列从第零项起收敛"
+msgstr ""
+
+#: Game/Levels/PolynomialRoots/L01_EvaluateAffine.lean:31
+msgid "常数多项式的求值仍是该常数。"
 msgstr ""
 
 #: Game/Doc/Theorems.lean:9
@@ -2458,6 +2722,10 @@ msgstr ""
 
 #: Game/Levels/Quantifiers/L01_Contra.lean:11
 msgid "引入 hn : ¬ Q 与 hp : P，试着将 f hp 交给 hn。"
+msgstr ""
+
+#: Game/Levels/PrimeFactors/L04_ReadFactorList.lean:34
+msgid "引入一个前提并立即用给定模式拆解它。"
 msgstr ""
 
 #: Game/Levels/Sets/L04_Subset.lean:10
@@ -2548,6 +2816,10 @@ msgstr ""
 msgid "成员关系本身是可以传递的证明。"
 msgstr ""
 
+#: Game/Levels/PrimeFactors/L04_ReadFactorList.lean:19
+msgid "成员关系给出某个素数是否出现，重复次数则包含更多信息。"
+msgstr ""
+
 #: Game/Levels/GroupMaps/L03_ReadKernel.lean:14
 msgid "成员条件把子群题改写为群运算题。"
 msgstr ""
@@ -2572,12 +2844,24 @@ msgstr ""
 msgid "找出一个坐标，区分先做 A 再做 B 与先做 B 再做 A 的结果。"
 msgstr ""
 
+#: Game/Levels/PolynomialRoots/L05_FactorTheorem.lean:17
+msgid "找到一个根后可以降阶处理剩余的商。"
+msgstr ""
+
 #: Game/Levels/Algebra/L03_TwoAB.lean:9
 msgid "找到一个非负平方，控制乘积和平方和的大小。"
 msgstr ""
 
 #: Game/Levels/Relations/L02_CommonEnd.lean:18
 msgid "把 R x y 与 R y z 连接成 R x z。"
+msgstr ""
+
+#: Game/Levels/PolynomialRoots/L03_ReadRoot.lean:13
+msgid "把 X-C a 在 b 处的值写成 b-a。"
+msgstr ""
+
+#: Game/Levels/PolynomialRoots/L02_FactorEvaluation.lean:13
+msgid "把 a 固定后，求值是一个保持环运算的映射。"
 msgstr ""
 
 #: Game/Levels/Divisibility/L04_Subtract.lean:11
@@ -2624,8 +2908,20 @@ msgstr ""
 msgid "把“越来越近”写成可选择的下标。先处理常数列，再追踪两组误差预算，最后为倒数列构造阈值。"
 msgstr ""
 
+#: Game/Levels/PrimeFactors/L07_UniqueFactors.lean:19
+msgid "把一个列表重排关系反向使用。"
+msgstr ""
+
+#: Game/Levels/PolynomialRoots/L01_EvaluateAffine.lean:25
+msgid "把一个系数嵌入为常数多项式。"
+msgstr ""
+
 #: Game/Levels/Distance/L03_TwoBounds.lean:8
 msgid "把一个误差界拆成两个"
+msgstr ""
+
+#: Game/Levels/PrimeFactors/L04_ReadFactorList.lean:8
+msgid "把一张含重复元素的素因数表翻译成关于单个素数的两个命题。"
 msgstr ""
 
 #: Game/Levels/Gcd/L06_Shift.lean:7
@@ -2692,6 +2988,10 @@ msgstr ""
 msgid "把列向量的两个分量代回公式，就能计算坐标变换。"
 msgstr ""
 
+#: Game/Levels/PrimeFactors/L05_RebuildNumber.lean:22
+msgid "把列表中的所有数相乘，空列表的乘积为一。"
+msgstr ""
+
 #: Game/Levels/Finset/L03_EraseMember.lean:7
 msgid "把删除后的成员假设还原为排除条件与原集合中的成员条件。"
 msgstr ""
@@ -2722,6 +3022,10 @@ msgstr ""
 
 #: Game/Levels/Relations/L07_ResidueMap.lean:16
 msgid "把和的余数改写为两个余数相加后再取余。"
+msgstr ""
+
+#: Game/Levels/PolynomialRoots/L05_FactorTheorem.lean:10
+msgid "把因式定理的整除结论还原为一个未知商多项式的存在性。"
 msgstr ""
 
 #: Game/Levels/Counting/L03_Remainder.lean:7
@@ -2768,6 +3072,10 @@ msgstr ""
 msgid "把成员送入并集"
 msgstr ""
 
+#: Game/Levels/PolynomialRoots/L01_EvaluateAffine.lean:9
+msgid "把数代入一次多项式"
+msgstr ""
+
 #: Game/Levels/Algebra/L03_TwoAB.lean:18
 msgid "把数学信息作为引理交给 nlinarith，再由它完成代数整理。"
 msgstr ""
@@ -2802,6 +3110,10 @@ msgstr ""
 
 #: Game/Levels/Divisibility/L07_Sign.lean:8
 msgid "把相互整除的判等方法放到整数上，构造一族反例。"
+msgstr ""
+
+#: Game/Levels/PrimeFactors/L05_RebuildNumber.lean:8
+msgid "把相等的列表映到它们的乘积，解释为何要排除零。"
 msgstr ""
 
 #: Game/Levels/Matrices/L07_MatrixLinear.lean:21
@@ -2957,6 +3269,14 @@ msgstr ""
 msgid "按谓词定义的集合允许直接使用该谓词的证明。"
 msgstr ""
 
+#: Game/Levels/PolynomialRoots/L07_MultiplicityCount.lean:19
+msgid "按重数计数的根不超过自然数表示的次数。"
+msgstr ""
+
+#: Game/Levels/PrimeFactors/L04_ReadFactorList.lean:24
+msgid "按非降次序记录每个素因数，保留重数。"
+msgstr ""
+
 #: Game/Levels/Relations/L07_ResidueMap.lean:11
 msgid "按顺序用 Nat.add_mod 改写两侧，再用 h 替换余数。"
 msgstr ""
@@ -3001,6 +3321,10 @@ msgstr ""
 msgid "挑战：平方函数在零点连续"
 msgstr ""
 
+#: Game/Levels/PolynomialRoots/L08_DifferenceSquares.lean:9
+msgid "挑战：平方差的整数根"
+msgstr ""
+
 #: Game/Levels/GroupMaps/L09_ProjectionKernel.lean:7
 msgid "挑战：求直积投影的核"
 msgstr ""
@@ -3031,6 +3355,18 @@ msgstr ""
 
 #: Game/Levels/Congruences/L09_CanonicalResidue.lean:6
 msgid "挑战：规定区间里的唯一解"
+msgstr ""
+
+#: Game/Levels/PrimeFactors/L09_BeyondBound.lean:7
+msgid "挑战：越过任意素数上界"
+msgstr ""
+
+#: Game/Levels/PolynomialRoots/L09_TwoDistinctFactors.lean:9
+msgid "挑战：逐个提取两个不同根"
+msgstr ""
+
+#: Game/Levels/PrimeFactors/L08_FactorialBarrier.lean:7
+msgid "挑战：阶乘加一排除旧素数"
 msgstr ""
 
 #: Game/Levels/Natural/L03_ZeroAdd.lean:5
@@ -3229,6 +3565,10 @@ msgstr ""
 msgid "构造成员关系时使用等价式的 .mpr 方向。"
 msgstr ""
 
+#: Game/Levels/PrimeFactors/L01_PrimeDivisors.lean:7
+msgid "枚举一个素数的正因数"
+msgstr ""
+
 #: Game/Levels/LinearMaps/L02_Scale.lean:8
 msgid "标量怎样移出映射"
 msgstr ""
@@ -3253,8 +3593,16 @@ msgstr ""
 msgid "核的成员条件"
 msgstr ""
 
+#: Game/Levels/PolynomialRoots/L09_TwoDistinctFactors.lean:18
+msgid "根必须不同才能排除 b 已经被第一个一次因子吸收。"
+msgstr ""
+
 #: Game/Levels/Congruences/L08_ChineseRemainder.lean:15
 msgid "根据最大公约数上的相容性，构造同时满足两条余数约束的自然数。"
+msgstr ""
+
+#: Game/Levels/PolynomialRoots/L07_MultiplicityCount.lean:9
+msgid "根表中的根数上界"
 msgstr ""
 
 #: Game/Levels/BigOps/L07_RangeProd.lean:12
@@ -3369,6 +3717,10 @@ msgstr ""
 msgid "每个无序对可以按两种次序列出。"
 msgstr ""
 
+#: Game/Levels/PrimeFactors/L09_BeyondBound.lean:23
+msgid "每个自然数的阶乘都是正数。"
+msgstr ""
+
 #: Game/Levels/Logic/L03_SwapOr.lean:19
 msgid "每个输入分支都给出了构造输出所需的一项。"
 msgstr ""
@@ -3381,8 +3733,16 @@ msgstr ""
 msgid "每步至多增加二，从初值上界推出任意时刻的上界。"
 msgstr ""
 
+#: Game/Levels/PrimeFactors/L06_Multiplicity.lean:8
+msgid "比较 84 的素因数表与不保留重复项的版本，检查丢失的倍数。"
+msgstr ""
+
 #: Game/Levels/Natural/L01_Succ.lean:10
 msgid "比较 Nat.succ n 与 n + 1，尝试只做定义化简。"
+msgstr ""
+
+#: Game/Levels/PrimeFactors/L07_UniqueFactors.lean:7
+msgid "比较两份候选分解"
 msgstr ""
 
 #: Game/Levels/Natural/L04_AddSucc.lean:6
@@ -3399,6 +3759,14 @@ msgstr ""
 
 #: Game/Levels/LinearMaps/L03_LinearCombination.lean:8
 msgid "比较线性组合的像"
+msgstr ""
+
+#: Game/Levels/PolynomialRoots/L02_FactorEvaluation.lean:9
+msgid "求值保持乘法"
+msgstr ""
+
+#: Game/Levels/PolynomialRoots/L08_DifferenceSquares.lean:20
+msgid "求值保留多项式相减。"
 msgstr ""
 
 #: Game/Levels/BigOps/L02_Single.lean:15
@@ -3513,6 +3881,10 @@ msgstr ""
 msgid "理解求和指标与函数参数的关系。"
 msgstr ""
 
+#: Game/Levels/PrimeFactors/L01_PrimeDivisors.lean:12
+msgid "用 (Nat.dvd_prime hp).mp hd。"
+msgstr ""
+
 #: Game/Levels/Binomial/L04_ComplementSize.lean:12
 msgid "用 Eq.symm (Nat.choose_symm hk) 交换等式方向。"
 msgstr ""
@@ -3525,8 +3897,12 @@ msgstr ""
 msgid "用 Fin.sum_univ_two 将有限和展开为两项。"
 msgstr ""
 
-#: Game.lean:31
+#: Game.lean:33
 msgid "用 Lean 学会拆解本科数学证明"
+msgstr ""
+
+#: Game/Levels/PolynomialRoots/L05_FactorTheorem.lean:14
+msgid "用 Polynomial.dvd_iff_isRoot.mpr h 得到带见证的整除证明。"
 msgstr ""
 
 #: Game/Levels/Continuity/L03_Translation.lean:15
@@ -3545,12 +3921,24 @@ msgstr ""
 msgid "用 change 将乘向量的一个坐标写成 ∑ j, A i j * v j。"
 msgstr ""
 
+#: Game/Levels/PrimeFactors/L05_RebuildNumber.lean:12
+msgid "用 congrArg List.prod lists 取得乘积等式。"
+msgstr ""
+
 #: Game/Levels/Functions/L05_SurjComp.lean:11
 msgid "用 congrArg g hx 运输中间值的等式，再与 hy 连接。"
 msgstr ""
 
 #: Game/Levels/Relations/L03_SameValue.lean:11
 msgid "用 constructor 后，以 rfl、Eq.symm、Eq.trans 处理三个目标。"
+msgstr ""
+
+#: Game/Levels/PolynomialRoots/L04_ProductRoots.lean:13
+msgid "用 eval_mul 将问题转成整数乘积等于零。"
+msgstr ""
+
+#: Game/Levels/PolynomialRoots/L02_FactorEvaluation.lean:14
+msgid "用 eval_mul。"
 msgstr ""
 
 #: Game/Levels/Finset/L06_Restore.lean:10
@@ -3581,6 +3969,10 @@ msgstr ""
 msgid "用 hg h 消去 g，随后使用 hf。"
 msgstr ""
 
+#: Game/Levels/PrimeFactors/L02_ProductChoice.lean:12
+msgid "用 hp.dvd_mul.mp h 得到析取，再应用 resolve_left。"
+msgstr ""
+
 #: Game/Levels/Matrices/L07_MatrixLinear.lean:15
 msgid "用 map_add 展开后，mulVecLin 的取值与 mulVec 定义相同。"
 msgstr ""
@@ -3591,6 +3983,10 @@ msgstr ""
 
 #: Game/Levels/Continuity/L06_ComposeMaps.lean:15
 msgid "用 outer (inner hx) 把两条控制联系起来。"
+msgstr ""
+
+#: Game/Levels/PolynomialRoots/L03_ReadRoot.lean:14
+msgid "用 simp [Polynomial.IsRoot] 展开求值；整数差为零当且仅当两数相等。"
 msgstr ""
 
 #. §0: `rcases h with hp | hq`
@@ -3676,12 +4072,20 @@ msgstr ""
 msgid "用整除的反对称性确认一个候选公因数。"
 msgstr ""
 
+#: Game/Levels/PrimeFactors.lean:13
+msgid "用整除筛出素数，追踪规范因数表的重复项，并用阶乘加一把素数推出任意有限上界。"
+msgstr ""
+
 #: Game/Levels/Binomial/L05_CountSubsets.lean:7
 msgid "用有限集合实现按大小计数"
 msgstr ""
 
 #: Game/Levels/Limits/L01_Threshold.lean:21
 msgid "用每个正误差对应的尾部距离界描述收敛。"
+msgstr ""
+
+#: Game/Levels/PolynomialRoots/L02_FactorEvaluation.lean:10
+msgid "用求值把多项式环里的乘积转到整数乘积。"
 msgstr ""
 
 #: Game/Levels/Congruences/L04_PolynomialSubstitution.lean:14
@@ -3702,6 +4106,14 @@ msgstr ""
 msgid "用等式改写目标。§0 从左到右改写，§1 反向改写。"
 msgstr ""
 
+#: Game/Levels/PrimeFactors/L06_Multiplicity.lean:12
+msgid "用素因数分解唯一性验证候选表及其乘积；删掉一个 2 后，实际乘积可以直接计算。"
+msgstr ""
+
+#: Game/Levels/PrimeFactors/L02_ProductChoice.lean:8
+msgid "用素数整除乘积所得的析取与排除条件锁定一个因子。"
+msgstr ""
+
 #: Game/Levels/Natural/L07_DoubleStep.lean:6
 msgid "用线性自然数算术整理后继。"
 msgstr ""
@@ -3720,6 +4132,10 @@ msgstr ""
 
 #: Game/Levels/Limits/L07_ReciprocalTail.lean:14
 msgid "用阿基米德性质找一个大于 1 / ε 的自然数。"
+msgstr ""
+
+#: Game/Levels/PrimeFactors/L06_Multiplicity.lean:20
+msgid "用集合代替带重复项的列表，不能从乘积恢复原数。"
 msgstr ""
 
 #: Game/Levels/Relations/L03_SameValue.lean:6
@@ -3782,6 +4198,10 @@ msgstr ""
 msgid "确认新增元素以前不在集合中，再计算插入后的大小。"
 msgstr ""
 
+#: Game/Levels/PrimeFactors/L06_Multiplicity.lean:28
+msgid "空列表不含任何元素。"
+msgstr ""
+
 #: Game/Levels/BigOps/L01_EmptySum.lean:11
 msgid "空和等于加法单位元。"
 msgstr ""
@@ -3840,6 +4260,26 @@ msgstr ""
 
 #: Game/Levels/Logic/L01_Identity.lean:10
 msgid "箭头右边是你最终要交出的命题。"
+msgstr ""
+
+#: Game/Levels/PrimeFactors.lean:12
+msgid "素因数分解与素数无穷性"
+msgstr ""
+
+#: Game/Levels/PrimeFactors/L07_UniqueFactors.lean:17
+msgid "素因数分解的唯一性保留每种素数的重数，允许重排。"
+msgstr ""
+
+#: Game/Levels/PrimeFactors/L02_ProductChoice.lean:7
+msgid "素数从乘积追到一个因子"
+msgstr ""
+
+#: Game/Levels/PrimeFactors/L02_ProductChoice.lean:17
+msgid "素数整除乘积当且仅当它整除至少一个因子。"
+msgstr ""
+
+#: Game/Levels/PrimeFactors/L01_PrimeDivisors.lean:17
+msgid "素数的自然数因数只有 1 和自身。"
 msgstr ""
 
 #: Game/Levels/LinearMaps.lean:11
@@ -4076,6 +4516,14 @@ msgstr ""
 msgid "若 hx : x ∈ s ∩ t，目标需要 hx.2。"
 msgstr ""
 
+#: Game/Levels/PrimeFactors/L03_DistinctPrimes.lean:11
+msgid "若 p 整除素数 q，则 p = 1 或 p = q，都与前提冲突。"
+msgstr ""
+
+#: Game/Levels/PolynomialRoots/L09_TwoDistinctFactors.lean:22
+msgid "若 u 整除 v，则同时左乘同一因子后仍然整除。"
+msgstr ""
+
 #: Game/Levels/Limits/L08_UniqueLimit.lean:24
 msgid "若候选极限不同，取它们距离的一半就会产生矛盾。"
 msgstr ""
@@ -4104,6 +4552,18 @@ msgstr ""
 msgid "蕴含的组合给出子集关系的传递性。"
 msgstr ""
 
+#: Game/Levels/PrimeFactors/L04_ReadFactorList.lean:31
+msgid "表中每一项都整除原自然数。"
+msgstr ""
+
+#: Game/Levels/PrimeFactors/L04_ReadFactorList.lean:28
+msgid "表中每一项都是素数。"
+msgstr ""
+
+#: Game/Levels/PolynomialRoots/L01_EvaluateAffine.lean:22
+msgid "表示系数环上的不定元。"
+msgstr ""
+
 #: Game/Levels/Counting/L02_EraseOne.lean:14
 msgid "表达式 card + 1 避免了把空集减一误读为一般整数减法。"
 msgstr ""
@@ -4122,6 +4582,10 @@ msgstr ""
 
 #: Game/Levels/Gcd/L03_Characterize.lean:10
 msgid "要证明两个自然数相等，可以证明两者互相整除。"
+msgstr ""
+
+#: Game/Levels/PrimeFactors/L01_PrimeDivisors.lean:15
+msgid "要证明某个因数等于 p，只需再排除它等于 1。"
 msgstr ""
 
 #: Game/Levels/SetMaps/L08_InjRestore.lean:10
@@ -4253,8 +4717,16 @@ msgstr ""
 msgid "读出一个二行三列矩阵转置以后第 j 行第 i 列的值。"
 msgstr ""
 
+#: Game/Levels/PrimeFactors/L04_ReadFactorList.lean:7
+msgid "读出因数表的成员"
+msgstr ""
+
 #: Game/Levels/LinearMaps/L04_ReadKernel.lean:8
 msgid "读出核的成员条件"
+msgstr ""
+
+#: Game/Levels/PolynomialRoots/L03_ReadRoot.lean:9
+msgid "读出线性因子的根"
 msgstr ""
 
 #: Game/Levels/LinearMaps/L01_AddVectors.lean:9
@@ -4309,6 +4781,10 @@ msgstr ""
 msgid "输出相等的例子只是取 R 为等号的特例。"
 msgstr ""
 
+#: Game/Levels/PolynomialRoots/L01_EvaluateAffine.lean:10
+msgid "辨认多项式里的常数嵌入 C 和不定元 X，再把 x 代入。"
+msgstr ""
+
 #: Game/Levels/Relations/L07_ResidueMap.lean:14
 msgid "运算保持代表元之间的等价关系，才可在余数类上良好定义。"
 msgstr ""
@@ -4325,6 +4801,10 @@ msgstr ""
 msgid "这个定义也适用于零与负整数。"
 msgstr ""
 
+#: Game/Levels/PolynomialRoots/L02_FactorEvaluation.lean:17
+msgid "这个性质会把关于根的命题转成整数上的零积问题。"
+msgstr ""
+
 #: Game/Levels/Algebra/L02_Expand.lean:16
 msgid "这个恒等式把代数整理与下一关的序关系连接起来。"
 msgstr ""
@@ -4335,6 +4815,10 @@ msgstr ""
 
 #: Game/Levels/Natural/L02_AddZero.lean:13
 msgid "这将是下一关的归纳基例。"
+msgstr ""
+
+#: Game/Levels/PolynomialRoots/L04_ProductRoots.lean:17
+msgid "这是整环假设在因式分解问题中的一次实际使用。"
 msgstr ""
 
 #: Game/Levels/Finset/L03_EraseMember.lean:10
@@ -4441,7 +4925,7 @@ msgstr ""
 msgid "逐坐标相加"
 msgstr ""
 
-#: Game.lean:32
+#: Game.lean:34
 msgid "逐步练习逻辑、实数不等式和有限集合。每一步都会得到 Lean 的真实反馈。"
 msgstr ""
 
@@ -4481,6 +4965,10 @@ msgstr ""
 msgid "阈值可以随 ε 缩小而变大，这正是非恒定数列的情形。"
 msgstr ""
 
+#: Game/Levels/PrimeFactors/L08_FactorialBarrier.lean:16
+msgid "阶乘与阶乘加一相差一，素数无法同时整除它们。"
+msgstr ""
+
 #: Game/Levels/Sets.lean:11
 msgid "集合与谓词"
 msgstr ""
@@ -4513,6 +5001,10 @@ msgstr ""
 msgid "零的正整数次幂等于零。"
 msgstr ""
 
+#: Game/Levels/PrimeFactors/L05_RebuildNumber.lean:18
+msgid "非零自然数的素因数表乘积恢复原数。"
+msgstr ""
+
 #: Game/Levels/Algebra.lean:11
 msgid "面对新的不等式，先试着计算两侧之差并寻找完全平方。"
 msgstr ""
@@ -4521,8 +5013,12 @@ msgstr ""
 msgid "面对新问题，可以先拆出数学事实，再决定将哪些机械步骤交给自动化。"
 msgstr ""
 
-#: Game.lean:28
+#: Game.lean:30
 msgid "题目与提示为本项目原创。项目基于 GameSkeleton 与 lean4game。源码与开发记录见 [GitHub](https://github.com/Anchen0823/lean-odyssey)。"
+msgstr ""
+
+#: Game/Levels/PolynomialRoots/L06_CandidateRoots.lean:9
+msgid "验算两个给定的根"
 msgstr ""
 
 #: Game/Levels/Gcd/L01_Common.lean:7
