@@ -4,8 +4,7 @@ set -euo pipefail
 root="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 work="$(mktemp -d)"
 runtime="$work/leangame"
-git clone --quiet --depth 1 --branch v4.36.0 https://github.com/leanprover-community/lean4game.git "$runtime"
-test "$(git -C "$runtime" rev-parse HEAD)" = 8e19f0f298cf34654a5c7d68482987b44296e010
+bash "$root/.devcontainer/fetch-runtime.sh" "$runtime"
 ln -s "$root" "$work/lean-odyssey"
 (cd "$runtime" && CYPRESS_INSTALL_BINARY=0 npm ci --no-audit --no-fund)
 node "$root/scripts/install-review.mjs" "$runtime/client/public" lean-odyssey

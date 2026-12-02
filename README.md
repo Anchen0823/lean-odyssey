@@ -28,7 +28,7 @@
 2. 执行 **Dev Containers: Reopen in Container**。第一次创建容器时会安装 Lean 4.36.0、下载 Mathlib 缓存并构建游戏。
 3. 打开启动日志里的本地地址。若目录名为 `lean-odyssey`，地址为 `http://localhost:3000/g/local/lean-odyssey`。选择「逻辑之森」第一关，输入 `intro h` 并执行，查看新目标后再输入 `exact h`。开发容器默认使用中文，界面语言菜单可以切换语言。桌面目标区会逐行列出同类型对象，并为当前目标标出“目标”。
 
-修改课程后，在容器内执行 `lake build` 并刷新浏览器。执行 `lake test` 运行独立证明回归。手动安装的步骤见 [上游运行说明](https://github.com/leanprover-community/lean4game/blob/v4.36.0/doc/game/running_locally.md)。
+修改课程后，在容器内执行 `lake build` 并刷新浏览器。执行 `lake test` 运行独立证明回归。开发容器和浏览器 CI 使用同一个上游客户端提交，锁定文件见 [.devcontainer/lean4game-revision](.devcontainer/lean4game-revision)。手动安装的步骤见 [上游运行说明](https://github.com/leanprover-community/lean4game/blob/v4.36.0/doc/game/running_locally.md)。
 
 ## 复习与进度
 

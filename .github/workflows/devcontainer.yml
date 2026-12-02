@@ -1,0 +1,30 @@
+name: Dev Container verification
+on:
+  pull_request:
+    paths:
+      - .devcontainer/Dockerfile
+      - .devcontainer/fetch-runtime.sh
+      - .devcontainer/lean4game-revision
+      - .dockerignore
+      - lean-toolchain
+      - .github/workflows/devcontainer.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  image:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      - name: Build the student's development image
+        run: docker build -f .devcontainer/Dockerfile -t lean-odyssey-dev:test .
+      - name: Check the locked runtime and the student account offline
+        run: |
+          docker run --rm --network none -e EXPECTED_REVISION="$(cat .devcontainer/lean4game-revision)" \
+            lean-odyssey-dev:test bash -euc '
+              test "$(id -un)" = node
+              test "$(git -C /workspaces/leangame rev-parse HEAD)" = "$EXPECTED_REVISION"
+              test -w /workspaces/leangame/client/public
+              test -x /workspaces/leangame/node_modules/.bin/vite
+              lake --version
+            '
