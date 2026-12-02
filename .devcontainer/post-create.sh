@@ -12,6 +12,10 @@ modules=(
   Mathlib.Data.Nat.Factors
   Mathlib.Data.Nat.Prime.Infinite
   Mathlib.Algebra.Polynomial.Roots
+  Mathlib.LinearAlgebra.Basis.Basic
+  Mathlib.LinearAlgebra.Dimension.StrongRankCondition
+  Mathlib.RingTheory.Ideal.Quotient.Basic
+  Mathlib.RingTheory.Ideal.Span
   Mathlib.Data.Nat.Choose.Sum
   Mathlib.Data.Finset.Powerset
   Mathlib.Tactic.NormNum

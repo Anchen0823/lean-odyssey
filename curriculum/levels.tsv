@@ -195,3 +195,21 @@ poly.candidates	PolynomialRoots	6	L06_CandidateRoots	candidateRoots	poly.factor	
 poly.degree	PolynomialRoots	7	L07_MultiplicityCount	multiplicityCount	poly.candidates	教学		使用带重数的根表，把已知次数上界传给根的个数。
 poly.squares	PolynomialRoots	8	L08_DifferenceSquares	differenceSquares	poly.degree	挑战		将平方差在 x 处求值，分解成两个一次因子并恢复符号。
 poly.two	PolynomialRoots	9	L09_TwoDistinctFactors	twoDistinctFactors	poly.squares	挑战		已知 a 与 b 是不同的根。提取第一个因子之后，证明第二个根仍落在商上。
+basis.unit	Bases	1	L01_UnitCoordinate	unitCoordinate	mat.compose	教学		从 repr 读出基向量的坐标函数，区分坐标位置相同与不同的情形。
+basis.add	Bases	2	L02_CoordinateSum	coordinateSum	basis.unit	教学		先取和向量的表示，再读取其中一个坐标。
+basis.scale	Bases	3	L03_ScaledBasis	scaledBasis	basis.add	教学		追踪在单个基向量方向加入的系数，计算同一位置的最终坐标。
+basis.recover	Bases	4	L04_Reconstruct	reconstruct	basis.scale	教学		将每个坐标乘上对应基向量并求和，核对重建公式的方向。
+basis.zero	Bases	5	L05_ZeroCoordinates	zeroCoordinates	basis.recover	教学		使用重建公式，把逐点坐标条件提升为向量等式。
+basis.map	Bases	6	L06_DetermineMap	determineMap	basis.zero	教学		将两个映射在基上的一致性延伸到整个空间。
+basis.dimension	Bases	7	L07_CountDimensions	countDimensions	basis.map	教学		把抽象有限维数转为基指标类型 Fin n 的基数。
+basis.change	Bases	8	L08_ChangeCoordinates	changeCoordinates	basis.dimension	挑战		将向量按基 c 展开，再用基 b 读取第 i 个坐标，得到换基的逐行公式。
+basis.rigid	Bases	9	L09_IncompatibleSize	incompatibleSize	basis.change	挑战		同一个空间已给出 n 个向量组成的基。证明不可能另有 n+1 个向量也组成基。
+ideal.absorb	QuotientRings	1	L01_AbsorbFactor	absorbFactor	grp.comp mod.unique	教学		已知 x 落在理想中，使用一个任意环元素左乘它。
+ideal.zero	QuotientRings	2	L02_ZeroClass	zeroClass	ideal.absorb	教学		将商映射的零类和理想 I 的成员关系相互翻译。
+ideal.equal	QuotientRings	3	L03_SameClass	sameClass	ideal.zero	教学		把两个代表元的商类相等归结为差在理想中。
+ideal.add	QuotientRings	4	L04_AddNoise	addNoise	ideal.equal	教学		沿着商映射计算和的像，追踪那一项为何消失。
+ideal.mul	QuotientRings	5	L05_MultiplyClasses	multiplyClasses	ideal.add	教学		两个输入都更换代表元后，证明乘积仍表示原来的商类。
+ideal.integer	QuotientRings	6	L06_IntegerModulus	integerModulus	ideal.mul	教学		用由单个整数生成的理想把差在理想中翻译成整除式。
+ideal.lift	QuotientRings	7	L07_DescendMap	descendMap	ideal.integer	教学		解释同态在 I 上为零如何让它沿商映射分解，再在代表元上计算。
+ideal.unique	QuotientRings	8	L08_UniqueDescent	uniqueDescent	ideal.lift	挑战		用商映射的满射性，从代表元上的约束推出商环上两个映射相等。
+ideal.factor	QuotientRings	9	L09_MapBetweenQuotients	mapBetweenQuotients	ideal.unique	挑战		构造一个从第一个商到第二个商的环同态，证明它无需改变代表元。
