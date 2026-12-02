@@ -1,5 +1,13 @@
 # 开发记录与交接
 
+## 当前接力点 · 2026-12-03
+
+主分支提交 `dafa4dc` 带有 [v1.0.0 标签](https://github.com/Anchen0823/lean-odyssey/tree/v1.0.0)。其源码树与通过[整套 Linux 和 Chrome 验收](https://github.com/Anchen0823/lean-odyssey/actions/runs/46964455457)的课程提交 `b7e0f50` 一致。520 关中 518 个不同题面、94 道无提示挑战。可用[稳定快照](../curriculum/releases/1.0.0.tsv)逐项核对坐标与题面。
+
+[正式发行记录](https://github.com/Anchen0823/lean-odyssey/actions/runs/46966960346)对应同一个标签。其三个作业分别构建及测试课程、在第二台运行器上校验并导入、发布相同哈希的资产。部署校验使用禁止重建的 Game 和 GameServer 构建、学生证明及静态复习目录。发行资产为 [game.zip](https://github.com/Anchen0823/lean-odyssey/releases/download/v1.0.0/game.zip) 和 [SHA256SUMS](https://github.com/Anchen0823/lean-odyssey/releases/download/v1.0.0/SHA256SUMS)。从源码运行见 [README](../README.md)，重放发布过程见[验证说明](TESTING.md)。
+
+尚待开展的真人试学已列出迁移题、数据字段和采样方法。新增课程时保留 0.4.0 与 1.0.0 的既有坐标，先在功能分支验证。以下条目按时间保存包括失败尝试在内的逐批记录。[教学评估](TEACHING-REVIEW.md)
+
 ## 2026-12-02 · 初始化
 
 从 hhu-adam/GameSkeleton 的 `b4a0a67581d2e7f83d96c86d6a8fac130546479f` 导入模板，保留代码许可和图片署名。游戏目标仓库为 [Anchen0823/lean-odyssey](https://github.com/Anchen0823/lean-odyssey)。本机已有 Windows Lean 4.36.0；首次检查时 Docker Desktop Linux Engine 未启动。Phase 0 同时检查原样模板构建与匹配版本的客户端。
