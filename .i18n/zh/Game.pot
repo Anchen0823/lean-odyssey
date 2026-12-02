@@ -10,6 +10,10 @@ msgstr "Project-Id-Version: Game v4.36.0\n"
 "X-Poedit-Basepath: ../..\n"
 "X-Poedit-SearchPath-0: ."
 
+#: Game/Levels/MetricGeometry/L06_LipschitzComposition.lean:16
+msgid "(hg.comp hf).dist_le_mul 给出复合映射的界。"
+msgstr ""
+
 #: Game/Levels/PrimeFactors/L05_RebuildNumber.lean:16
 msgid "0 和 1 的素因数表都为空，非零条件不能随意删去。"
 msgstr ""
@@ -110,6 +114,10 @@ msgstr ""
 msgid "HasDerivAt.mul 的结论中，第一个斜率与第二个函数值相乘。"
 msgstr ""
 
+#: Game/Levels/Series/L03_LinearCombination.lean:18
+msgid "HasSum.mul_left 与 HasSum.add 保留完整的收敛证据。"
+msgstr ""
+
 #: Game/Levels/QuotientRings/L01_AbsorbFactor.lean:13
 msgid "I.mul_mem_left r 接受 hx 作为最后一个前提。"
 msgstr ""
@@ -130,7 +138,7 @@ msgstr ""
 msgid "Int.dvd_sub hs ha 给出 d ∣ (a+b)-a。"
 msgstr ""
 
-#: Game.lean:43
+#: Game.lean:45
 msgid "Lean Odyssey · 本科数学证明之旅"
 msgstr ""
 
@@ -340,6 +348,10 @@ msgstr ""
 
 #: Game/Levels/Limits/L01_Threshold.lean:31
 msgid "dist x y 表示度量空间里两点的距离。"
+msgstr ""
+
+#: Game/Levels/MetricGeometry/L01_TriangleBudget.lean:16
+msgid "dist_triangle x y z 给出需要的中转点 y。"
 msgstr ""
 
 #: Game/Levels/GroupMaps/L06_SameImage.lean:11
@@ -579,6 +591,10 @@ msgstr ""
 msgid "一个字段可以缺失，另一个字段必须填写。计算所有记录数。"
 msgstr ""
 
+#: Game/Levels/Series/L02_IdentifySum.lean:23
+msgid "一个实数序列的无穷和唯一。"
+msgstr ""
+
 #: Game/Levels/Limits/L07_ReciprocalTail.lean:41
 msgid "一个数减零等于它自身。"
 msgstr ""
@@ -727,6 +743,10 @@ msgstr ""
 msgid "不定元的求值给出代入的数。"
 msgstr ""
 
+#: Game/Levels/MetricGeometry/L07_FixedPointUniqueness.lean:12
+msgid "不用假设空间完备，由严格小于一的误差倍率证明两个给定的不动点相同。"
+msgstr ""
+
 #: Game/Levels/ModelCounts/L05_OneMoreBit.lean:11
 msgid "不直接枚举比特串，证明每加一个位置，可编码的消息数就翻倍。"
 msgstr ""
@@ -763,12 +783,20 @@ msgstr ""
 msgid "与模数互素的因子可以从同余式两侧约去。"
 msgstr ""
 
+#: Game/Levels/MetricGeometry/L06_LipschitzComposition.lean:12
+msgid "两个 Lipschitz 映射依次作用时，推导输出距离的乘法界。"
+msgstr ""
+
 #: Game/Levels/Counting/L06_Disjoint.lean:16
 msgid "两个不交有限集的并可按加法计数。"
 msgstr ""
 
 #: Game/Levels/Bijections/L07_EquivalentRange.lean:14
 msgid "两个不同输入不会在缩小值域后碰撞。"
+msgstr ""
+
+#: Game/Levels/MetricGeometry/L07_FixedPointUniqueness.lean:33
+msgid "两个严格正数的乘积严格为正。"
 msgstr ""
 
 #: Game/Levels/Covariance/L02_CovarianceSymmetry.lean:14
@@ -817,6 +845,10 @@ msgstr ""
 
 #: Game/Levels/LeastSquares/L04_OrderedPairing.lean:17
 msgid "两个差均非负。"
+msgstr ""
+
+#: Game/Levels/MetricGeometry/L05_SeparatedBalls.lean:11
+msgid "两个开球不能重叠"
 msgstr ""
 
 #: Game/Levels/Invariants/L04_Coupled.lean:5
@@ -959,6 +991,10 @@ msgstr ""
 msgid "两条方向分别使用左右逆。"
 msgstr ""
 
+#: Game/Levels/Series/L03_LinearCombination.lean:13
+msgid "两条误差序列的线性组合"
+msgstr ""
+
 #: Game/Levels/Binomial/L01_Boundaries.lean:15
 msgid "两条边界提供递推所需的初值。"
 msgstr ""
@@ -1021,6 +1057,10 @@ msgstr ""
 
 #: Game/Levels/Continuity/L08_SquareAtZero.lean:53
 msgid "严格上界也给出非严格上界。"
+msgstr ""
+
+#: Game/Levels/MetricGeometry/L09_BanachLimit.lean:19
+msgid "严格压缩、完备与非空三个条件共同支持从任意初值找到同一个解。"
 msgstr ""
 
 #: Game/Levels/Covariance/L01_CenteredMean.lean:10
@@ -1142,6 +1182,10 @@ msgstr ""
 
 #: Game/Levels/GroupMaps/L04_KernelProduct.lean:11
 msgid "也可以直接使用子群 f.ker 的 mul_mem。"
+msgstr ""
+
+#: Game/Levels/Series/L02_IdentifySum.lean:18
+msgid "也可把两个和都化到同一个 tsum。"
 msgstr ""
 
 #: Game/Levels/Conditioning/L04_GivenItself.lean:15
@@ -1336,6 +1380,10 @@ msgstr ""
 msgid "从 d 整除素数 p 的条件中分出两种可能，并留意 1 的特殊地位。"
 msgstr ""
 
+#: Game/Levels/MetricGeometry/L03_NestedRadii.lean:16
+msgid "从 dist y x < r 与 r ≤ s 传递得到结论。"
+msgstr ""
+
 #: Game/Levels/Bijections/L01_ReadInverse.lean:7
 msgid "从 e x = y 恢复输入 x，再从恢复的输入推出原等式。"
 msgstr ""
@@ -1404,6 +1452,10 @@ msgstr ""
 msgid "从一步增长到全程下界"
 msgstr ""
 
+#: Game/Levels/Series/L09_HalvingBudget.lean:26
+msgid "从一般的截断定理得到了可反复使用的二分预算规则。"
+msgstr ""
+
 #: Game/Levels/GroupMaps.lean:13
 msgid "从一般群中的乘法顺序出发，追踪像、核和共轭，再从平凡核判别单射。"
 msgstr ""
@@ -1448,6 +1500,10 @@ msgstr ""
 msgid "从事件的有限和定义读出空事件的概率。"
 msgstr ""
 
+#: Game/Levels/MetricGeometry/L09_BanachLimit.lean:33
+msgid "从任意起点迭代都趋于同一不动点。"
+msgstr ""
+
 #: Game/Levels/ModelCounts/L06_RemoveOneLabel.lean:21
 msgid "从全集的基数减去被删子类型的基数。"
 msgstr ""
@@ -1486,6 +1542,10 @@ msgstr ""
 
 #: Game/Levels/Quantifiers/L03_Counterexample.lean:7
 msgid "从反例构造全称命题的否定。"
+msgstr ""
+
+#: Game/Levels/Series/L04_CutAfter.lean:14
+msgid "从可求和性推出，截断后的误差恰好等于剩余级数的和。"
 msgstr ""
 
 #: Game/Levels/Sets/L03_Union.lean:7
@@ -1560,6 +1620,10 @@ msgstr ""
 msgid "从库定理的命名可以迁移到乘法版本，但初始值与运算都发生了变化。"
 msgstr ""
 
+#: Game/Levels/MetricGeometry.lean:13
+msgid "从抽象距离和开球出发，跟踪同一映射反复迭代时的误差，并说明极限所在的空间条件。"
+msgstr ""
+
 #: Game/Levels/Distance.lean:12
 msgid "从数轴上某点到中心的误差开始，建立区间估计，再用三角不等式比较绕行和直达的距离。"
 msgstr ""
@@ -1574,6 +1638,10 @@ msgstr ""
 
 #: Game/Levels/Divisibility/L01_Multiple.lean:8
 msgid "从整除符号还原出一个整数商和一个乘法等式。"
+msgstr ""
+
+#: Game/Levels/Series/L01_PartialSums.lean:13
+msgid "从无穷和读出部分和极限"
 msgstr ""
 
 #: Game/Levels/Integrals/L01_ZeroLength.lean:11
@@ -1648,7 +1716,7 @@ msgstr ""
 msgid "从逐点平方界与非负界得到两个有限和乘积的柯西上界。"
 msgstr ""
 
-#: Game.lean:44
+#: Game.lean:46
 msgid "从逻辑之森开始。在每关输入一行证明，执行后读出新的目标。完成逻辑基础后，选择自然数、实数不等式或有限集合，再沿着地图进入谓词集合、函数与有限求和。打开[个性化复习](/odyssey-review/index.html#practice)按本机记录选择下一次练习。用[课程复习](/odyssey-review/index.html)查找正在练习或看过提示的关卡；打开[技能树](/odyssey-review/index.html#skills)查看每道题的先修和后续应用。"
 msgstr ""
 
@@ -1716,6 +1784,10 @@ msgstr ""
 msgid "以有限自然数集合为例，通过成员关系理解插入、删除和集合相等。"
 msgstr ""
 
+#: Game/Levels/MetricGeometry/L05_SeparatedBalls.lean:27
+msgid "以相同中转点的两段距离控制直达距离。"
+msgstr ""
+
 #: Game/Levels/Bases/L07_CountDimensions.lean:21
 msgid "以自然数表示的模的有限秩，在有限维向量空间中就是维数。"
 msgstr ""
@@ -1730,6 +1802,10 @@ msgstr ""
 
 #: Game/Levels/Fibonacci/L06_CoprimeNeighbors.lean:9
 msgid "任意一个同时整除两项的自然数必须整除一。"
+msgstr ""
+
+#: Game/Levels/MetricGeometry/L09_BanachLimit.lean:30
+msgid "任意不动点都等于选定点。"
 msgstr ""
 
 #: Game/Levels/PrimeFactors/L09_BeyondBound.lean:18
@@ -1840,7 +1916,7 @@ msgstr ""
 msgid "你已经把集合等式化为逐元素的归属问题。"
 msgstr ""
 
-#: Game.lean:45
+#: Game.lean:47
 msgid "你已经用 Lean 构造了逻辑证明、建立了平方不等式，也用成员关系证明了集合等式。回到一道变化题，试试另一条证明路线。"
 msgstr ""
 
@@ -1866,6 +1942,14 @@ msgstr ""
 
 #: Game/Levels/ModelCounts.lean:14
 msgid "你已能从记录的数据类型得到计数公式，也能证明低于容量的编码必然碰撞。"
+msgstr ""
+
+#: Game/Levels/MetricGeometry.lean:14
+msgid "你已能区分不动点唯一性、收敛速率和完备空间中的存在性。"
+msgstr ""
+
+#: Game/Levels/Series.lean:14
+msgid "你已能用收敛条件判断无穷和的合法性，并为有限轮次的计算给出精确误差。"
 msgstr ""
 
 #: Game/Levels/Partitions.lean:14
@@ -1988,6 +2072,10 @@ msgstr ""
 msgid "保留 Finset.univ 中的所有点。"
 msgstr ""
 
+#: Game/Levels/Series/L08_GeometricTail.lean:23
+msgid "保留了公比和截断位置的精确依赖，因此可以计算误差预算。"
+msgstr ""
+
 #: Game/Levels/ModularPowers/L01_PowerOfCongruence.lean:7
 msgid "保留模数和指数，同时替换幂运算的底数。"
 msgstr ""
@@ -2004,6 +2092,10 @@ msgstr ""
 msgid "倍数带来了见证"
 msgstr ""
 
+#: Game/Levels/MetricGeometry/L07_FixedPointUniqueness.lean:26
+msgid "倍率严格小于一的 Lipschitz 自映射。"
+msgstr ""
+
 #: Game/Levels/QuotientRings/L06_IntegerModulus.lean:18
 msgid "候选元素属于主理想，当且仅当生成元整除它。"
 msgstr ""
@@ -2014,6 +2106,10 @@ msgstr ""
 
 #: Game/Levels/Bijections/L07_EquivalentRange.lean:10
 msgid "值域成员随身带有原像见证。"
+msgstr ""
+
+#: Game/Levels/Series/L05_TermTest.lean:17
+msgid "假定可求和，通项就必须趋于零。"
 msgstr ""
 
 #: Game/Levels/Quantifiers/L06_Diagonal.lean:7
@@ -2096,12 +2192,20 @@ msgstr ""
 msgid "先写出 y 等于什么，再考虑 x 偏离一半的平方。"
 msgstr ""
 
+#: Game/Levels/Series/L04_CutAfter.lean:17
+msgid "先写出有限前缀加尾和等于总和。"
+msgstr ""
+
 #: Game/Levels/Distance/L07_Waypoint.lean:12
 msgid "先写出经过 y 的折线路程。"
 msgstr ""
 
 #: Game/Levels/Derivatives/L05_SquareRule.lean:16
 msgid "先写成 f x * f x，两个交叉项可用环等式合并。"
+msgstr ""
+
+#: Game/Levels/Series/L03_LinearCombination.lean:17
+msgid "先分别把系数乘入，再相加。"
 msgstr ""
 
 #: Game/Levels/Expectation/L03_MeanAdd.lean:14
@@ -2188,6 +2292,10 @@ msgstr ""
 msgid "先把指数乘积改写成迭代乘方。"
 msgstr ""
 
+#: Game/Levels/Series/L01_PartialSums.lean:17
+msgid "先把无穷和转化为前 N 项之和的极限。"
+msgstr ""
+
 #: Game/Levels/Quantifiers/L02_NoWitness.lean:10
 msgid "先拆 iff。正向要用任意 x 构出一个被禁止的见证。"
 msgstr ""
@@ -2204,6 +2312,10 @@ msgstr ""
 msgid "先按乘积计数，再展开 (m+1)*n。"
 msgstr ""
 
+#: Game/Levels/MetricGeometry/L06_LipschitzComposition.lean:15
+msgid "先控制外层输出，再控制内层距离。"
+msgstr ""
+
 #: Game/Levels/Bases/L03_ScaledBasis.lean:11
 msgid "先提出标量，再使用基向量在自身位置的坐标。"
 msgstr ""
@@ -2218,6 +2330,10 @@ msgstr ""
 
 #: Game/Levels/GroupMaps/L02_ReverseProduct.lean:10
 msgid "先求 f (x * y) 的逆，再展开乘积的逆。"
+msgstr ""
+
+#: Game/Levels/Series/L06_GeometricScale.lean:17
+msgid "先求出首项为一的几何级数，再把首项系数乘入。"
 msgstr ""
 
 #: Game/Levels/Covariance/L04_ConstantCovariance.lean:15
@@ -2573,8 +2689,20 @@ msgstr ""
 msgid "利用整数没有零因子，说明乘积的根来自至少一个因子。"
 msgstr ""
 
+#: Game/Levels/MetricGeometry/L02_DistanceToLandmark.lean:21
+msgid "到同一地标的距离变化不超过两点间的距离。"
+msgstr ""
+
+#: Game/Levels/MetricGeometry/L02_DistanceToLandmark.lean:11
+msgid "到固定地标的距离变化"
+msgstr ""
+
 #: Game/Levels/BigOps/L08_Odds.lean:7
 msgid "前 n 个奇数的和"
+msgstr ""
+
+#: Game/Levels/MetricGeometry/L04_RoomInsideBall.lean:15
+msgid "剩余空间是原半径减去 y 到中心的距离。"
 msgstr ""
 
 #: Game/Levels/Matrices/L06_CoordinateShear.lean:10
@@ -2735,6 +2863,10 @@ msgstr ""
 
 #: Game/Levels/Invariants/L07_Envelope.lean:16
 msgid "即使每步增量不恒定，相同的预算也能给出统一上界。"
+msgstr ""
+
+#: Game/Levels/MetricGeometry/L07_FixedPointUniqueness.lean:11
+msgid "压缩映射的不动点唯一"
 msgstr ""
 
 #: Game/Levels/SetMaps/L02_PreInter.lean:6
@@ -2995,8 +3127,16 @@ msgstr ""
 msgid "可把等式中的 y 或 x 代入后化简。"
 msgstr ""
 
+#: Game/Levels/Series/L05_TermTest.lean:24
+msgid "可求和序列的通项趋于零。"
+msgstr ""
+
 #: Game/Levels/Fibonacci/L01_FirstPlateau.lean:12
 msgid "可用固定自然数上的可判定计算。"
+msgstr ""
+
+#: Game/Levels/MetricGeometry/L04_RoomInsideBall.lean:16
+msgid "可直接取剩余距离，也可取它的一半。"
 msgstr ""
 
 #: Game/Levels/Counting/L06_Disjoint.lean:11
@@ -3025,6 +3165,10 @@ msgstr ""
 
 #: Game/Levels/Limits/L06_SumLimit.lean:40
 msgid "右侧下标不超过两个下标的最大值。"
+msgstr ""
+
+#: Game/Levels/Series/L04_CutAfter.lean:18
+msgid "右侧下标从 n+k 开始，第 k 项属于尾部。"
 msgstr ""
 
 #: Game/Levels/SetMaps/L03_PreComp.lean:11
@@ -3103,8 +3247,20 @@ msgstr ""
 msgid "同一个阈值足以控制右移后的尾部。"
 msgstr ""
 
+#: Game/Levels/MetricGeometry/L03_NestedRadii.lean:12
+msgid "同一中心的球，半径增大后原来的点仍然在球内。"
+msgstr ""
+
 #: Game/Levels/Bijections/L06_SelfInverse.lean:7
 msgid "同一变换做两次回到原点。把它作为自身的正向函数和逆函数。"
+msgstr ""
+
+#: Game/Levels/Series/L02_IdentifySum.lean:14
+msgid "同一实数序列的两个求和值都满足无穷和的定义，证明它们相等。"
+msgstr ""
+
+#: Game/Levels/Series/L05_TermTest.lean:27
+msgid "同一序列在实数中不可能趋向两个不同的点。"
 msgstr ""
 
 #: Game/Levels/PrimeFactors/L06_Multiplicity.lean:22
@@ -3129,6 +3285,18 @@ msgstr ""
 
 #: Game/Levels/Incidence/L06_IncidenceMatrix.lean:16
 msgid "同一矩阵也可以按列求和。"
+msgstr ""
+
+#: Game/Levels/Series/L02_IdentifySum.lean:17
+msgid "同一部分和列在实数上只有一个极限。"
+msgstr ""
+
+#: Game/Levels/MetricGeometry/L03_NestedRadii.lean:27
+msgid "同中心开球随半径增大而扩大。"
+msgstr ""
+
+#: Game/Levels/MetricGeometry/L03_NestedRadii.lean:11
+msgid "同中心球的包含"
 msgstr ""
 
 #: Game/Levels/Congruences/L01_Residues.lean:6
@@ -3269,6 +3437,10 @@ msgstr ""
 
 #: Game/Levels/Bijections/L03_UniquePreimage.lean:16
 msgid "唯一原像比单纯的满射见证多一条唯一性结论。"
+msgstr ""
+
+#: Game/Levels/Series/L02_IdentifySum.lean:21
+msgid "唯一性允许用任何等价的求和证书识别答案。"
 msgstr ""
 
 #: Game/Levels/QuotientRings/L02_ZeroClass.lean:12
@@ -3467,6 +3639,10 @@ msgstr ""
 msgid "在有表头的列表中，一个成员等于表头或出现在表尾。"
 msgstr ""
 
+#: Game/Levels/MetricGeometry/L04_RoomInsideBall.lean:11
+msgid "在球内再放一个球"
+msgstr ""
+
 #: Game/Levels/GroupMaps/L01_PreserveUnit.lean:11
 msgid "在目标上使用 exact f.map_one。"
 msgstr ""
@@ -3521,6 +3697,14 @@ msgstr ""
 
 #: Game/Levels/GroupMaps/L05_KernelConjugate.lean:7
 msgid "在非交换乘积的中间消去核元素的像，得到正规性的具体形式。"
+msgstr ""
+
+#: Game/Levels/MetricGeometry/L09_BanachLimit.lean:12
+msgid "在非空完备度量空间上构造不动点，并说明每个起点的迭代都会收敛到它。"
+msgstr ""
+
+#: Game/Levels/MetricGeometry/L09_BanachLimit.lean:24
+msgid "在非空完备空间中选取压缩映射的不动点。"
 msgstr ""
 
 #: Game/Levels/Covariance/L01_CenteredMean.lean:18
@@ -3587,6 +3771,14 @@ msgstr ""
 msgid "复合映射的值是 g (f x)。在右侧判断 f x 是否属于 g 的核。"
 msgstr ""
 
+#: Game/Levels/MetricGeometry/L06_LipschitzComposition.lean:11
+msgid "复合映射的误差倍率"
+msgstr ""
+
+#: Game/Levels/MetricGeometry/L06_LipschitzComposition.lean:27
+msgid "复合映射的距离倍率可以取各倍率的乘积。"
+msgstr ""
+
 #: Game/Levels/SetMaps/L03_PreComp.lean:6
 msgid "复合的原像"
 msgstr ""
@@ -3605,6 +3797,10 @@ msgstr ""
 
 #: Game/Levels/Finset/L06_Restore.lean:18
 msgid "外延性把集合等式化成逐元素问题；原先的成员假设保证能恢复原集合。"
+msgstr ""
+
+#: Game/Levels/MetricGeometry/L08_IteratedContraction.lean:24
+msgid "多一步迭代就多乘一个压缩系数。"
 msgstr ""
 
 #: Game/Levels/ModelCounts/L05_OneMoreBit.lean:10
@@ -3633,6 +3829,10 @@ msgstr ""
 
 #: Game/Levels/Fibonacci/L07_DoubleIndex.lean:22
 msgid "奇数倍增指标的值是相邻两项的平方和。"
+msgstr ""
+
+#: Game/Levels/Series/L02_IdentifySum.lean:13
+msgid "如何确定一个无穷和"
 msgstr ""
 
 #: Game/Levels/Functions/L07_RightInv.lean:10
@@ -3667,6 +3867,10 @@ msgstr ""
 msgid "字段名字中的 left 与 right 指向被整除的那个输入。"
 msgstr ""
 
+#: Game/Levels/Series/L04_CutAfter.lean:24
+msgid "存在可由部分和逼近的无穷和。"
+msgstr ""
+
 #: Game/Levels/Natural/L08_EvenWitness.lean:13
 msgid "存在性与算术整理可以分别解决。"
 msgstr ""
@@ -3685,6 +3889,10 @@ msgstr ""
 
 #: Game/Levels/Incidence/L02_AllNeighbors.lean:16
 msgid "完全关联给出单个度数的最大可能值。"
+msgstr ""
+
+#: Game/Levels/MetricGeometry/L07_FixedPointUniqueness.lean:24
+msgid "完备性影响存在性，这个唯一性证明仅用到距离界。"
 msgstr ""
 
 #: Game/Levels/Algebra/L01_Square.lean:16
@@ -3713,6 +3921,10 @@ msgstr ""
 
 #: Game/Levels/Continuity/L08_SquareAtZero.lean:47
 msgid "实数的绝对值非负。"
+msgstr ""
+
+#: Game/Levels/Series/L07_AlternatingThirds.lean:30
+msgid "实数的范数就是其绝对值。"
 msgstr ""
 
 #: Game/Levels/Integrals/L04_SplitInterval.lean:23
@@ -3827,6 +4039,10 @@ msgstr ""
 msgid "对任意有限分布证明协方差的平方不超过两个方差的乘积，包括方差为零的情形。"
 msgstr ""
 
+#: Game/Levels/Series/L08_GeometricTail.lean:14
+msgid "对任意非负且严格小于一的公比，给出前 k 项几何和的精确余项。"
+msgstr ""
+
 #: Game/Levels/Sets/L07_InterComm.lean:10
 msgid "对元素使用 ext，然后交换合取的左右两项。"
 msgstr ""
@@ -3899,6 +4115,10 @@ msgstr ""
 msgid "对独立事件进行条件化"
 msgstr ""
 
+#: Game/Levels/MetricGeometry/L03_NestedRadii.lean:19
+msgid "对相同中心比较半径即可决定这种包含。"
+msgstr ""
+
 #: Game/Levels/Relations/L02_CommonEnd.lean:14
 msgid "对称性允许反转其中一段，随后才能用传递性连接。"
 msgstr ""
@@ -3925,6 +4145,10 @@ msgstr ""
 
 #: Game/Levels/Functions/L06_LeftInv.lean:10
 msgid "对输出等式两边都施加 g，再用左逆化简。"
+msgstr ""
+
+#: Game/Levels/MetricGeometry/L08_IteratedContraction.lean:12
+msgid "对迭代次数归纳，给出两条轨道之间的距离界。"
 msgstr ""
 
 #: Game/Levels/Derivatives/L08_ShiftedSquare.lean:31
@@ -4105,6 +4329,10 @@ msgstr ""
 
 #: Game/Levels/Congruences/L04_PolynomialSubstitution.lean:18
 msgid "将同一模数的两条同余式逐项相加。"
+msgstr ""
+
+#: Game/Levels/MetricGeometry/L08_IteratedContraction.lean:26
+msgid "将后继次数的迭代展开为在末尾再作用一次。"
 msgstr ""
 
 #: Game/Levels/Bases/L08_ChangeCoordinates.lean:8
@@ -4440,8 +4668,16 @@ msgstr ""
 msgid "已知 x 落在理想中，使用一个任意环元素左乘它。"
 msgstr ""
 
+#: Game/Levels/Series/L01_PartialSums.lean:14
+msgid "已知一列实数的无穷和为 s，证明可以取足够长的初始段，使部分和到 s 的距离小于任意正误差。"
+msgstr ""
+
 #: Game/Levels/LeastSquares/L05_ThreeResiduals.lean:13
 msgid "已知三个观测值的平均值。精确计算改用另一个位置以后增加的平方损失。"
+msgstr ""
+
+#: Game/Levels/MetricGeometry/L01_TriangleBudget.lean:12
+msgid "已知三点间的距离，从三角不等式为两段距离之差给出上界。"
 msgstr ""
 
 #: Game/Levels/Logic/L03_SwapOr.lean:7
@@ -4474,6 +4710,10 @@ msgstr ""
 
 #: Game/Levels/Bijections/L02_BuildEquivalence.lean:7
 msgid "已给定往返函数及其左右逆证据，把它们打包并验证正向计算。"
+msgstr ""
+
+#: Game/Levels/Series/L07_AlternatingThirds.lean:17
+msgid "带符号的公比需要检查绝对值。"
 msgstr ""
 
 #: Game/Levels/Distance/L05_SwapEnds.lean:16
@@ -4612,6 +4852,14 @@ msgstr ""
 msgid "度数由不同的邻居数决定。"
 msgstr ""
 
+#: Game/Levels/MetricGeometry.lean:12
+msgid "度量空间与压缩映射"
+msgstr ""
+
+#: Game/Levels/Series/L01_PartialSums.lean:18
+msgid "度量空间的极限能对每个正误差给出最终成立的距离界。"
+msgstr ""
+
 #: Game/Levels/Quantifiers/L01_Contra.lean:11
 msgid "引入 hn : ¬ Q 与 hp : P，试着将 f hp 交给 hn。"
 msgstr ""
@@ -4692,8 +4940,16 @@ msgstr ""
 msgid "当两个模数互素时，两条同余共同刻画乘积模数上的同余。"
 msgstr ""
 
+#: Game/Levels/Series/L07_AlternatingThirds.lean:24
+msgid "当公比的范数小于一时获得几何和证书。"
+msgstr ""
+
 #: Game/Levels/Conditioning/L02_ConditionalBounds.lean:27
 msgid "当分母为正，商至多为一可以转为分子不超过分母。"
+msgstr ""
+
+#: Game/Levels/MetricGeometry/L05_SeparatedBalls.lean:12
+msgid "当半径和不超过中心距离时，用三角不等式排除公共点。"
 msgstr ""
 
 #: Game/Levels/ModularPowers/L06_EulerPeriod.lean:17
@@ -4714,6 +4970,10 @@ msgstr ""
 
 #: Game/Levels/Gcd/L03_Characterize.lean:6
 msgid "怎样证明候选数就是 gcd"
+msgstr ""
+
+#: Game/Levels/Series/L04_CutAfter.lean:27
+msgid "总和等于前 k 项加上从第 k 项开始的尾和。"
 msgstr ""
 
 #: Game/Levels/Covariance/L07_VarianceOfSum.lean:21
@@ -4740,6 +5000,10 @@ msgstr ""
 msgid "恰好有标签 a 可以满足这个条件。"
 msgstr ""
 
+#: Game/Levels/MetricGeometry/L03_NestedRadii.lean:15
+msgid "成员关系是一个严格的距离界。"
+msgstr ""
+
 #: Game/Levels/Finset/L01_Member.lean:14
 msgid "成员关系本身是可以传递的证明。"
 msgstr ""
@@ -4750,6 +5014,10 @@ msgstr ""
 
 #: Game/Levels/GroupMaps/L03_ReadKernel.lean:14
 msgid "成员条件把子群题改写为群运算题。"
+msgstr ""
+
+#: Game/Levels/Series/L04_CutAfter.lean:22
+msgid "截断误差是一个新的级数，后面的估计都从这个恒等式开始。"
 msgstr ""
 
 #: Game/Levels/Bases/L05_ZeroCoordinates.lean:7
@@ -4920,6 +5188,10 @@ msgstr ""
 msgid "把与 y 等价的所有点组成集合，证明它确实属于类族。"
 msgstr ""
 
+#: Game/Levels/MetricGeometry/L07_FixedPointUniqueness.lean:16
+msgid "把两个不动点的等式代入 Lipschitz 距离界。"
+msgstr ""
+
 #: Game/Levels/QuotientRings/L03_SameClass.lean:9
 msgid "把两个代表元的商类相等归结为差在理想中。"
 msgstr ""
@@ -4964,6 +5236,10 @@ msgstr ""
 msgid "把两个独立的误差界用于总误差。"
 msgstr ""
 
+#: Game/Levels/Series/L03_LinearCombination.lean:26
+msgid "把两个级数逐项相加。"
+msgstr ""
+
 #: Game/Levels/Binomial/L01_Boundaries.lean:11
 msgid "把两个计数问题拆开，各自只有一种方案。"
 msgstr ""
@@ -4974,6 +5250,10 @@ msgstr ""
 
 #: Game/Levels/Derivatives/L05_SquareRule.lean:26
 msgid "把两倍写成同一项的和。"
+msgstr ""
+
+#: Game/Levels/Series/L03_LinearCombination.lean:14
+msgid "把两条具有无穷和证书的误差流按实数系数组合，为新流给出和的证书。"
 msgstr ""
 
 #: Game/Levels/LeastSquares/L07_LargestBernoulliVariance.lean:13
@@ -5212,6 +5492,10 @@ msgstr ""
 msgid "把度量空间中的点连续写成正半径之间的误差控制。"
 msgstr ""
 
+#: Game/Levels/MetricGeometry/L03_NestedRadii.lean:24
+msgid "把开球成员条件写成距离不等式。"
+msgstr ""
+
 #: Game/Levels/Partitions/L09_QuotientFactor.lean:20
 msgid "把彼此等价的元素识别为同一个元素的类型。"
 msgstr ""
@@ -5278,6 +5562,10 @@ msgstr ""
 
 #: Game/Levels/QuotientRings/L07_DescendMap.lean:8
 msgid "把环同态降到商环"
+msgstr ""
+
+#: Game/Levels/Series/L07_AlternatingThirds.lean:27
+msgid "把现有证书转为目标题面，并分别处理留下的等式。"
 msgstr ""
 
 #: Game/Levels/Incidence.lean:13
@@ -5361,6 +5649,10 @@ msgstr ""
 msgid "把被减数展开为两个非负数之和。"
 msgstr ""
 
+#: Game/Levels/MetricGeometry/L01_TriangleBudget.lean:15
+msgid "把被减项移到不等式右侧。"
+msgstr ""
+
 #: Game/Levels/Natural/L08_EvenWitness.lean:9
 msgid "把见证从 n 调整为下一个自然数。"
 msgstr ""
@@ -5371,6 +5663,10 @@ msgstr ""
 
 #: Game/Levels/Limits/L06_SumLimit.lean:10
 msgid "把误差预算分给两个数列"
+msgstr ""
+
+#: Game/Levels/MetricGeometry/L06_LipschitzComposition.lean:24
+msgid "把距离倍率应用于具体输入。"
 msgstr ""
 
 #: Game/Levels/Relations/L03_SameValue.lean:7
@@ -5581,6 +5877,10 @@ msgstr ""
 msgid "挑战：两次变换不能换序"
 msgstr ""
 
+#: Game/Levels/Series/L09_HalvingBudget.lean:13
+msgid "挑战：二分预算的剩余额度"
+msgstr ""
+
 #: Game/Levels/Conditioning/L08_ReverseCondition.lean:11
 msgid "挑战：交换条件方向"
 msgstr ""
@@ -5673,6 +5973,10 @@ msgstr ""
 msgid "挑战：平移再平方"
 msgstr ""
 
+#: Game/Levels/MetricGeometry/L09_BanachLimit.lean:11
+msgid "挑战：所有初值收敛到同一不动点"
+msgstr ""
+
 #: Game/Levels/Bases/L08_ChangeCoordinates.lean:7
 msgid "挑战：把一组坐标翻译为另一组"
 msgstr ""
@@ -5741,6 +6045,10 @@ msgstr ""
 msgid "挑战：类相同就相等吗"
 msgstr ""
 
+#: Game/Levels/Series/L08_GeometricTail.lean:13
+msgid "挑战：给出任意截断位置的精确误差"
+msgstr ""
+
 #: Game/Levels/Bijections/L08_HilbertHotel.lean:6
 msgid "挑战：给无限旅馆增加一名住客"
 msgstr ""
@@ -5759,6 +6067,10 @@ msgstr ""
 
 #: Game/Levels/PolynomialRoots/L09_TwoDistinctFactors.lean:9
 msgid "挑战：逐个提取两个不同根"
+msgstr ""
+
+#: Game/Levels/MetricGeometry/L08_IteratedContraction.lean:11
+msgid "挑战：量化多次迭代的误差"
 msgstr ""
 
 #: Game/Levels/PrimeFactors/L08_FactorialBarrier.lean:7
@@ -5901,12 +6213,24 @@ msgstr ""
 msgid "无从选择的大小"
 msgstr ""
 
+#: Game/Levels/Series/L01_PartialSums.lean:21
+msgid "无穷和证书可以用于回答具体的误差问题。"
+msgstr ""
+
+#: Game/Levels/Series.lean:12
+msgid "无穷级数与截断误差"
+msgstr ""
+
 #: Game/Levels/Algebra/L02_Expand.lean:13
 msgid "无需为 a 或 b 指定数值，等式对所有系数成立。"
 msgstr ""
 
 #: Game/Levels/Counting/L07_ImageSize.lean:6
 msgid "映射什么时候保留个数"
+msgstr ""
+
+#: Game/Levels/MetricGeometry/L09_BanachLimit.lean:21
+msgid "映射在给定点的值等于该点。"
 msgstr ""
 
 #: Game/Levels/Congruences/L06_CancelCoprime.lean:14
@@ -5979,6 +6303,10 @@ msgstr ""
 
 #: Game/Levels/Limits/L03_EventuallyFixed.lean:10
 msgid "有限个例外不影响极限"
+msgstr ""
+
+#: Game/Levels/Series/L03_LinearCombination.lean:21
+msgid "有限个无穷和可以按固定实系数叠加。"
 msgstr ""
 
 #: Game/Levels/ModelCounts/L04_FiniteWords.lean:20
@@ -6385,6 +6713,10 @@ msgstr ""
 msgid "每个首字段的后续选择数可以不同，所有分支相加。"
 msgstr ""
 
+#: Game/Levels/MetricGeometry/L06_LipschitzComposition.lean:19
+msgid "每次变换的误差倍率会相乘。"
+msgstr ""
+
 #: Game/Levels/ModelCounts/L06_RemoveOneLabel.lean:19
 msgid "每次禁止一个不同的标签，合法选择就少一个。"
 msgstr ""
@@ -6399,6 +6731,18 @@ msgstr ""
 
 #: Game/Levels/Incidence/L08_CapacityBound.lean:25
 msgid "每行的下界和每列的上界给出关联表的总容量限制。"
+msgstr ""
+
+#: Game/Levels/Series/L09_HalvingBudget.lean:14
+msgid "每轮支出依次为 1、1/2、1/4 等。证明任意截断点的剩余量非负，并且再执行一轮后剩余量恰好减半。"
+msgstr ""
+
+#: Game/Levels/Series/L06_GeometricScale.lean:14
+msgid "每轮的量都是上一轮的 r 倍，起始值为 a。利用 0 ≤ r < 1 求所有轮次的总量。"
+msgstr ""
+
+#: Game/Levels/Series/L07_AlternatingThirds.lean:14
+msgid "每项变号且大小变为上一项的三分之一。证明该级数的和为四分之三。"
 msgstr ""
 
 #: Game/Levels/Bases/L04_Reconstruct.lean:11
@@ -6433,6 +6777,10 @@ msgstr ""
 msgid "比较同一个加法递归的两次展开。"
 msgstr ""
 
+#: Game/Levels/Series/L05_TermTest.lean:18
+msgid "比较同一序列的两个极限。"
+msgstr ""
+
 #: Game/Levels/LeastSquares/L04_OrderedPairing.lean:13
 msgid "比较同序配对与逆序配对的乘积和。"
 msgstr ""
@@ -6451,6 +6799,10 @@ msgstr ""
 
 #: Game/Levels/LinearMaps/L03_LinearCombination.lean:8
 msgid "比较线性组合的像"
+msgstr ""
+
+#: Game/Levels/Series/L07_AlternatingThirds.lean:13
+msgid "求一个交错级数"
 msgstr ""
 
 #: Game/Levels/PolynomialRoots/L02_FactorEvaluation.lean:9
@@ -6537,6 +6889,10 @@ msgstr ""
 msgid "注意库引理写的是从 n-k 项到 k 项，目标方向相反。"
 msgstr ""
 
+#: Game/Levels/MetricGeometry/L05_SeparatedBalls.lean:16
+msgid "注意球成员给出的是点到中心的距离。"
+msgstr ""
+
 #: Game/Levels/Decisions/L02_TripleNegation.lean:6
 msgid "消去三重否定"
 msgstr ""
@@ -6571,6 +6927,10 @@ msgstr ""
 
 #: Game/Levels/Incidence/L05_MissingEdges.lean:22
 msgid "满足判定条件与不满足条件的两部分构成全部。"
+msgstr ""
+
+#: Game/Levels/MetricGeometry/L01_TriangleBudget.lean:19
+msgid "点可以来自任意度量空间。"
 msgstr ""
 
 #: Game/Levels/Derivatives/L07_PassLimit.lean:22
@@ -6637,6 +6997,10 @@ msgstr ""
 msgid "现在目标是 P。刚引入的 «{hp}» 具有什么类型？"
 msgstr ""
 
+#: Game/Levels/MetricGeometry/L04_RoomInsideBall.lean:24
+msgid "球内点的任意小扰动仍可留在球内。"
+msgstr ""
+
 #: Game/Levels/QuotientRings.lean:12
 msgid "理想与商环"
 msgstr ""
@@ -6685,11 +7049,15 @@ msgstr ""
 msgid "用 Fintype.card_sum。"
 msgstr ""
 
+#: Game/Levels/Series/L06_GeometricScale.lean:18
+msgid "用 HasSum 得出 tsum 等式前需要有实际的收敛证明。"
+msgstr ""
+
 #: Game/Levels/QuotientRings/L04_AddNoise.lean:13
 msgid "用 Ideal.Quotient.eq_zero_iff_mem.mpr ht 计算 t 的像。"
 msgstr ""
 
-#: Game.lean:49
+#: Game.lean:51
 msgid "用 Lean 学会拆解本科数学证明"
 msgstr ""
 
@@ -6703,6 +7071,10 @@ msgstr ""
 
 #: Game/Levels/Continuity/L03_Translation.lean:15
 msgid "用 Real.dist_eq 展开距离，simp 可消去两个加上的 c。"
+msgstr ""
+
+#: Game/Levels/MetricGeometry/L02_DistanceToLandmark.lean:16
+msgid "用 abs_dist_sub_le，或分开证明两条界。"
 msgstr ""
 
 #: Game/Levels/Limits/L05_PositiveTail.lean:15
@@ -6892,8 +7264,20 @@ msgstr ""
 msgid "用两个方向构造等价"
 msgstr ""
 
+#: Game/Levels/MetricGeometry/L02_DistanceToLandmark.lean:12
+msgid "用两个点之间的距离控制它们距同一地标的距离差。"
+msgstr ""
+
 #: Game/Levels/Fibonacci/L07_DoubleIndex.lean:19
 msgid "用两对相邻值计算两指标相加再加一的项。"
+msgstr ""
+
+#: Game/Levels/MetricGeometry/L01_TriangleBudget.lean:11
+msgid "用两段路控制剩余距离"
+msgstr ""
+
+#: Game/Levels/MetricGeometry/L03_NestedRadii.lean:21
+msgid "用严格距离上界定义以给定点为中心的开球。"
 msgstr ""
 
 #: Game/Levels/Gcd/L07_NoCommon.lean:7
@@ -6902,6 +7286,14 @@ msgstr ""
 
 #: Game/Levels/Modes/L01_Manual.lean:9
 msgid "用代数大陆 A03 的原命题练习手动拆解。先把序关系化为差非负，再证差是平方。可以用 ring 验证多项式恒等式。标准游戏规则会检查本关直接使用的策略。"
+msgstr ""
+
+#: Game/Levels/Series/L01_PartialSums.lean:29
+msgid "用任意正误差刻画趋于给定点。"
+msgstr ""
+
+#: Game/Levels/MetricGeometry/L06_LipschitzComposition.lean:21
+msgid "用全局非负常数约束距离的放大倍率。"
 msgstr ""
 
 #: Game/Levels/Partitions/L04_DisjointBlocks.lean:18
@@ -6932,6 +7324,10 @@ msgstr ""
 msgid "用可交换的实数乘法验证协方差对两个变量对称。"
 msgstr ""
 
+#: Game/Levels/Series.lean:13
+msgid "用可检查的无穷和证书表示求和，从部分和与尾项追踪每次截断带来的误差。"
+msgstr ""
+
 #: Game/Levels/Continuity/L08_SquareAtZero.lean:56
 msgid "用同一个非负数左乘不等式的两端，方向保持。"
 msgstr ""
@@ -6948,8 +7344,16 @@ msgstr ""
 msgid "用商映射的满射性，从代表元上的约束推出商环上两个映射相等。"
 msgstr ""
 
+#: Game/Levels/Series/L03_LinearCombination.lean:23
+msgid "用固定系数缩放无穷和证书。"
+msgstr ""
+
 #: Game/Levels/ModelCounts/L09_EncodingCapacity.lean:24
 msgid "用基数等式构造到指定有限序数的等价。"
+msgstr ""
+
+#: Game/Levels/MetricGeometry/L05_SeparatedBalls.lean:25
+msgid "用开球时，半径和恰好等于中心距离也足以得到不相交。"
 msgstr ""
 
 #: Game/Levels/Invariants/L06_Nondecreasing.lean:9
@@ -6958,6 +7362,10 @@ msgstr ""
 
 #: Game/Levels/LeastSquares/L05_ThreeResiduals.lean:16
 msgid "用总和条件消去一个观测值。"
+msgstr ""
+
+#: Game/Levels/Series/L02_IdentifySum.lean:26
+msgid "用收敛证书识别 tsum 的值。"
 msgstr ""
 
 #: Game/Levels/Divisibility.lean:12
@@ -7052,6 +7460,10 @@ msgstr ""
 
 #: Game/Levels/Bijections/L01_ReadInverse.lean:6
 msgid "用逆映射识别输入"
+msgstr ""
+
+#: Game/Levels/Series/L05_TermTest.lean:13
+msgid "用通项极限证伪"
 msgstr ""
 
 #: Game/Levels/Limits/L07_ReciprocalTail.lean:14
@@ -7343,6 +7755,10 @@ msgstr ""
 msgid "类的集合已包含关系的全部信息。"
 msgstr ""
 
+#: Game/Levels/Series/L04_CutAfter.lean:13
+msgid "精确拆开前缀与尾和"
+msgstr ""
+
 #: Game/Levels/PrimeFactors.lean:12
 msgid "素因数分解与素数无穷性"
 msgstr ""
@@ -7381,6 +7797,10 @@ msgstr ""
 
 #: Game/Levels/Partitions/L06_FunctionFiber.lean:14
 msgid "纤维可以把所有输入按输出分类。"
+msgstr ""
+
+#: Game/Levels/Series/L01_PartialSums.lean:23
+msgid "级数的有限部分和趋于给定值的证书。"
 msgstr ""
 
 #: Game/Levels/LinearMaps.lean:11
@@ -7461,6 +7881,10 @@ msgstr ""
 msgid "给像集成员一个来源"
 msgstr ""
 
+#: Game/Levels/Series/L06_GeometricScale.lean:23
+msgid "给公比非负且严格小于一的几何级数求和。"
+msgstr ""
+
 #: Game/Levels/Limits/L07_ReciprocalTail.lean:11
 msgid "给出一个自然数阈值，使每个后续倒数都落入指定误差内。"
 msgstr ""
@@ -7529,6 +7953,10 @@ msgstr ""
 msgid "给每个样本点分配非负权重，用有限和推导事件的概率。偏币模型用同一零号事件比较不同分布。"
 msgstr ""
 
+#: Game/Levels/MetricGeometry/L04_RoomInsideBall.lean:12
+msgid "给球内的点选择一个严格正的半径，使新球完全位于原球内。"
+msgstr ""
+
 #: Game/Levels/Partitions/L01_RepresentativeClass.lean:16
 msgid "给类型附加具有自反、对称、传递性质的关系。"
 msgstr ""
@@ -7557,6 +7985,10 @@ msgstr ""
 msgid "绝对值函数连续"
 msgstr ""
 
+#: Game/Levels/MetricGeometry/L02_DistanceToLandmark.lean:15
+msgid "绝对值的两个方向对应两条经过另一点的路径。"
+msgstr ""
+
 #: Game/Levels/Continuity/L08_SquareAtZero.lean:50
 msgid "绝对值的平方等于原数的平方。"
 msgstr ""
@@ -7567,6 +7999,10 @@ msgstr ""
 
 #: Game/Levels/Bases/L03_ScaledBasis.lean:7
 msgid "缩放一个基向量"
+msgstr ""
+
+#: Game/Levels/Series/L06_GeometricScale.lean:13
+msgid "缩放几何级数"
 msgstr ""
 
 #: Game/Levels/Incidence/L05_MissingEdges.lean:20
@@ -7657,6 +8093,10 @@ msgstr ""
 msgid "自然数的相互整除把两个数确定为相等，包括零的情形。"
 msgstr ""
 
+#: Game/Levels/Series/L01_PartialSums.lean:26
+msgid "自然数部分和趋于级数给定的和。"
+msgstr ""
+
 #: Game/Levels/Decisions/L06_RejectPair.lean:7
 msgid "至少一个条件不能成立时，证明两个条件不能同时成立。"
 msgstr ""
@@ -7741,6 +8181,10 @@ msgstr ""
 msgid "若两个收益差的符号相反，这两个收益会反向波动。"
 msgstr ""
 
+#: Game/Levels/MetricGeometry/L07_FixedPointUniqueness.lean:15
+msgid "若两点不同，它们的正距离不能小于等于自身的严格缩小。"
+msgstr ""
+
 #: Game/Levels/Limits/L08_UniqueLimit.lean:24
 msgid "若候选极限不同，取它们距离的一半就会产生矛盾。"
 msgstr ""
@@ -7757,8 +8201,16 @@ msgstr ""
 msgid "若奖励只取零和一，平均奖励就是获奖概率。"
 msgstr ""
 
+#: Game/Levels/Series/L05_TermTest.lean:14
+msgid "若实数序列的通项趋于一个非零值，它作为级数不能收敛。"
+msgstr ""
+
 #: Game/Levels/Decisions/L09_ExcludedMiddlePrinciple.lean:7
 msgid "若所有蕴含都能拆成否定前件或肯定后件，推出排中律；再从排中律恢复拆分原则。"
+msgstr ""
+
+#: Game/Levels/MetricGeometry/L05_SeparatedBalls.lean:15
+msgid "若有公共点，绕经它的两段路都严格小于对应半径。"
 msgstr ""
 
 #: Game/Levels/Incidence/L02_AllNeighbors.lean:9
@@ -7775,6 +8227,10 @@ msgstr ""
 
 #: Game/Levels/BigOps.lean:13
 msgid "范围的递推式把有限求和转化为可归纳的命题；同一结构也适用于有限乘积。"
+msgstr ""
+
+#: Game/Levels/Series/L07_AlternatingThirds.lean:18
+msgid "范数小于一时，和仍为 (1-r)⁻¹。"
 msgstr ""
 
 #: Game/Levels/Sets/L05_Trans.lean:15
@@ -7891,6 +8347,10 @@ msgstr ""
 
 #: Game/Levels/Expectation/L06_CoinPayout.lean:10
 msgid "计算两种结果的收益"
+msgstr ""
+
+#: Game/Levels/Series/L06_GeometricScale.lean:26
+msgid "计算公比非负且严格小于一的几何总和。"
 msgstr ""
 
 #: Game/Levels/Fibonacci/L01_FirstPlateau.lean:9
@@ -8078,6 +8538,10 @@ msgstr ""
 msgid "读取单点事件"
 msgstr ""
 
+#: Game/Levels/MetricGeometry/L07_FixedPointUniqueness.lean:29
+msgid "读取压缩映射的距离控制条件。"
+msgstr ""
+
 #: Game/Levels/Bases/L01_UnitCoordinate.lean:7
 msgid "读取第 i 个基向量的第 j 个坐标"
 msgstr ""
@@ -8098,6 +8562,10 @@ msgstr ""
 msgid "谓词集合和有限集合都支持外延证明。"
 msgstr ""
 
+#: Game/Levels/Series/L07_AlternatingThirds.lean:22
+msgid "负公比也可以控制绝对收敛。"
+msgstr ""
+
 #: Game/Levels/Continuity/L09_JumpAtZero.lean:21
 msgid "负半轴上的点可以任意接近零，但函数值始终与零处的值相差一。"
 msgstr ""
@@ -8108,6 +8576,10 @@ msgstr ""
 
 #: Game/Levels/Gcd/L05_Trace.lean:6
 msgid "走完一次辗转相除"
+msgstr ""
+
+#: Game/Levels/MetricGeometry/L02_DistanceToLandmark.lean:19
+msgid "距离函数本身不会放大输入点的位置误差。"
 msgstr ""
 
 #: Game/Levels/GroupMaps/L02_ReverseProduct.lean:7
@@ -8282,6 +8754,10 @@ msgstr ""
 msgid "连续作用两个矩阵等价于先计算它们的乘积。"
 msgstr ""
 
+#: Game/Levels/MetricGeometry/L08_IteratedContraction.lean:29
+msgid "迭代 n 次的倍率可以取原倍率的 n 次幂。"
+msgstr ""
+
 #: Game/Levels/SetMaps/L03_PreComp.lean:7
 msgid "追踪从输出集合返回输入类型的顺序。"
 msgstr ""
@@ -8374,7 +8850,7 @@ msgstr ""
 msgid "逐坐标运输两个等价，得到乘积类型之间的等价。"
 msgstr ""
 
-#: Game.lean:50
+#: Game.lean:52
 msgid "逐步练习逻辑、实数不等式和有限集合。每一步都会得到 Lean 的真实反馈。"
 msgstr ""
 
@@ -8428,6 +8904,10 @@ msgstr ""
 
 #: Game/Levels/Sets/L07_InterComm.lean:7
 msgid "通过逐元素等价证明两个集合相等。"
+msgstr ""
+
+#: Game/Levels/Series/L05_TermTest.lean:22
+msgid "通项不趋零足以证伪，可求和性还需要更多证据。"
 msgstr ""
 
 #: Game/Levels/Logic.lean:9
@@ -8538,6 +9018,14 @@ msgstr ""
 msgid "非互斥的两项相加时要扣除重叠。"
 msgstr ""
 
+#: Game/Levels/Series/L08_GeometricTail.lean:32
+msgid "非负公比严格小于一时几何级数可求和。"
+msgstr ""
+
+#: Game/Levels/Series/L08_GeometricTail.lean:29
+msgid "非负公比严格小于一时，截断 k 项后的精确余项。"
+msgstr ""
+
 #: Game/Levels/Expectation/L05_MeanOrder.lean:18
 msgid "非负权重保证求平均时保留次序。"
 msgstr ""
@@ -8562,8 +9050,12 @@ msgstr ""
 msgid "面积项将成为柯西不等式的余量。"
 msgstr ""
 
-#: Game.lean:46
+#: Game.lean:48
 msgid "题目与提示为本项目原创。项目基于 GameSkeleton 与 lean4game。源码与开发记录见 [GitHub](https://github.com/Anchen0823/lean-odyssey)。"
+msgstr ""
+
+#: Game/Levels/Series/L06_GeometricScale.lean:21
+msgid "首项可以是任意实数，收敛条件限制的是公比。"
 msgstr ""
 
 #: Game/Levels/PolynomialRoots/L06_CandidateRoots.lean:9
@@ -8572,4 +9064,8 @@ msgstr ""
 
 #: Game/Levels/Gcd/L01_Common.lean:7
 msgid "验证最大公约数同时整除两个输入。"
+msgstr ""
+
+#: Game/Levels/MetricGeometry/L09_BanachLimit.lean:27
+msgid "验证选定点是不动点。"
 msgstr ""

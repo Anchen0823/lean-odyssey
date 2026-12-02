@@ -339,3 +339,21 @@ inc.matrix	Incidence	6	L06_IncidenceMatrix	incidenceMatrix	inc.complement	教学
 inc.double	Incidence	7	L07_CountBothSides	countBothSides	inc.matrix	教学		交换求和次序，证明从两端计算总关联数会得到同一自然数。
 inc.bound	Incidence	8	L08_CapacityBound	capacityBound	inc.double	挑战		每个左侧对象至少有 d 项关联，每个右侧对象至多接收 k 项。给出两边对象数必须满足的容量不等式。
 inc.overload	Incidence	9	L09_OverloadedStation	overloadedStation	inc.bound	挑战		十个小组各至少使用九个工位中的四个。证明某个工位至少被五个小组使用。
+metric.budget	MetricGeometry	1	L01_TriangleBudget	triangleBudget	cont.compose dist.waypoint	教学		已知三点间的距离，从三角不等式为两段距离之差给出上界。
+metric.stability	MetricGeometry	2	L02_DistanceToLandmark	distanceToLandmark	metric.budget	教学		用两个点之间的距离控制它们距同一地标的距离差。
+metric.radii	MetricGeometry	3	L03_NestedRadii	nestedRadii	metric.stability	教学		同一中心的球，半径增大后原来的点仍然在球内。
+metric.inside	MetricGeometry	4	L04_RoomInsideBall	roomInsideBall	metric.radii	教学		给球内的点选择一个严格正的半径，使新球完全位于原球内。
+metric.separate	MetricGeometry	5	L05_SeparatedBalls	separatedBalls	metric.inside	教学		当半径和不超过中心距离时，用三角不等式排除公共点。
+metric.compose	MetricGeometry	6	L06_LipschitzComposition	lipschitzComposition	metric.separate	教学		两个 Lipschitz 映射依次作用时，推导输出距离的乘法界。
+metric.unique	MetricGeometry	7	L07_FixedPointUniqueness	fixedPointUniqueness	metric.compose	教学		不用假设空间完备，由严格小于一的误差倍率证明两个给定的不动点相同。
+metric.iterations	MetricGeometry	8	L08_IteratedContraction	iteratedContraction	metric.unique	挑战		对迭代次数归纳，给出两条轨道之间的距离界。
+metric.banach	MetricGeometry	9	L09_BanachLimit	banachLimit	metric.iterations	挑战		在非空完备度量空间上构造不动点，并说明每个起点的迭代都会收敛到它。
+series.partial	Series	1	L01_PartialSums	partialSums	lim.unique big.sum.odds	教学		已知一列实数的无穷和为 s，证明可以取足够长的初始段，使部分和到 s 的距离小于任意正误差。
+series.identify	Series	2	L02_IdentifySum	identifySum	series.partial	教学		同一实数序列的两个求和值都满足无穷和的定义，证明它们相等。
+series.linear	Series	3	L03_LinearCombination	linearCombination	series.identify	教学		把两条具有无穷和证书的误差流按实数系数组合，为新流给出和的证书。
+series.split	Series	4	L04_CutAfter	cutAfter	series.linear	教学		从可求和性推出，截断后的误差恰好等于剩余级数的和。
+series.necessary	Series	5	L05_TermTest	termTest	series.split	教学		若实数序列的通项趋于一个非零值，它作为级数不能收敛。
+series.geometric	Series	6	L06_GeometricScale	geometricScale	series.necessary	教学		每轮的量都是上一轮的 r 倍，起始值为 a。利用 0 ≤ r < 1 求所有轮次的总量。
+series.alternating	Series	7	L07_AlternatingThirds	alternatingThirds	series.geometric	教学		每项变号且大小变为上一项的三分之一。证明该级数的和为四分之三。
+series.tail	Series	8	L08_GeometricTail	geometricTail	series.alternating	挑战		对任意非负且严格小于一的公比，给出前 k 项几何和的精确余项。
+series.budget	Series	9	L09_HalvingBudget	halvingBudget	series.tail	挑战		每轮支出依次为 1、1/2、1/4 等。证明任意截断点的剩余量非负，并且再执行一轮后剩余量恰好减半。

@@ -15,6 +15,9 @@ modules=(
   Mathlib.Data.Fintype.Powerset
   Mathlib.Data.Finset.Prod
   Mathlib.Logic.Equiv.Fin.Basic
+  Mathlib.Topology.MetricSpace.Contracting
+  Mathlib.Analysis.SpecificLimits.Normed
+  Mathlib.Topology.Algebra.InfiniteSum.Real
   Mathlib.Basic.Real.Basic
   Mathlib.Data.Finset.Basic
   Mathlib.Data.Finset.Card
