@@ -22,7 +22,8 @@
 | P4 有限概率与期望 | [PR #21](https://github.com/Anchen0823/lean-odyssey/pull/21) | 共享有限分布模型、事件交集下界、伯努利方差与马尔可夫不等式 |
 | P5 个性化复习 | [PR #22](https://github.com/Anchen0823/lean-odyssey/pull/22) | 有效提交的 Lean 错误、按世界选择、间隔七天与解锁条件；固定时钟单测和真实浏览器回归 |
 | P5 综合课程首批 | [PR #23](https://github.com/Anchen0823/lean-odyssey/pull/23) | 判定性与真假推理、平面柯西、均方误差分解和最优常数预测，累计 268 关 |
-| P5 命题语义与程序正确性 | 本批提交 | 用反模型、结构归纳与精确节点计数验证否定范式编译程序，累计 412 关 |
+| P5 表示、采样与可恢复性 | 本批提交 | 二进制编码、插值唯一性、恢复函数及观测纤维，累计 448 关 |
+| P5 命题语义与程序正确性 | [PR #34](https://github.com/Anchen0823/lean-odyssey/pull/34) | 用反模型、结构归纳与精确节点计数验证否定范式编译程序，累计 412 关 |
 | P5 群作用与子群指数 | [PR #33](https://github.com/Anchen0823/lean-odyssey/pull/33) | 轨道与稳定子、可辨识操作、陪集计数与素数指数子群，累计 394 关 |
 | P5 行列式与秩 | [PR #32](https://github.com/Anchen0823/lean-odyssey/pull/32) | 有向体积、换基和不可逆性，降维观测与解码障碍，累计 376 关 |
 | P5 度量与级数 | [PR #30](https://github.com/Anchen0823/lean-odyssey/pull/30) | 区分不动点存在、唯一和全局吸引，量化几何级数截断误差，累计 358 关 |
@@ -32,4 +33,4 @@
 | P5 数列递推与模幂 | [PR #25](https://github.com/Anchen0823/lean-odyssey/pull/25) | 斐波那契倍增和平方和、降指数、欧拉定理和共同周期，累计 286 关 |
 | P5 课程版本 | [PR #24](https://github.com/Anchen0823/lean-odyssey/pull/24) | 发布坐标和编译题面逐项比对，旧存档通过导入、导出和恢复回归 |
 | P5 教学评估与覆盖 | [评估方法及样本](TEACHING-REVIEW.md) | 自动验证不同学科的覆盖、实际错误和部分解；真人采样待开展 |
-| P5 发布部署 | 待验收 | 完整版本需从公开检出构建并复验可用的导入产物 |
+| P5 发布部署 | [358 关导入验收](https://github.com/Anchen0823/lean-odyssey/actions/runs/46952403787) | 两台独立 Linux 运行器分别构建及复验 868,158,064 字节导入包；完整课程发布时重复执行 |

@@ -130,6 +130,10 @@ lean_lib OdysseyCounting
 
 lean_lib OdysseyLogic
 
+lean_lib OdysseyBits
+
+lean_lib OdysseySets
+
 lean_lib OdysseyProbability
 
 @[test_driver]
