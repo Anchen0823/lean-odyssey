@@ -30,12 +30,29 @@ const levels = lines.map(line => {
 if (levels.length !== Object.values(data.worldSize).reduce((a, b) => a + b, 0)) {
   throw new Error("Rebuild the game and synchronize its catalog before installing the review page.");
 }
+// Only index declarations introduced by levels in the current catalog. The build
+// directory can also contain documents left behind by an older checkout.
+const introduced = new Map();
+for (const level of levels) {
+  const entry = JSON.parse(await read(`.lake/gamedata/level__${level.world}__${level.number}.json`));
+  for (const theorem of entry.theorems.filter(item => item.new && !item.hidden)) {
+    if (!introduced.has(theorem.name)) introduced.set(theorem.name, []);
+    introduced.get(theorem.name).push(level.id);
+  }
+}
+const theorems = await Promise.all([...introduced].map(async ([name, lessons]) => {
+  const doc = JSON.parse(await read(`.lake/gamedata/doc__theorem__${name}.json`));
+  if (doc.name !== name || !doc.statement?.trim()) throw new Error(`Missing theorem signature: ${name}`);
+  return { name, lessons, statement: doc.statement.trim(), description: doc.content,
+    category: doc.category, docs: doc.mathlibDoc };
+}));
+theorems.sort((a, b) => a.name.localeCompare(b.name, "en"));
 await mkdir(dest, { recursive: true });
 for (const filename of ["index.html", "review.js", "review.css"]) {
   await copyFile(path.join(root, "review", filename), path.join(dest, filename));
 }
 const gameId = "g/local/" + folder.toLowerCase();
 const temporary = path.join(dest, `course.${process.pid}.tmp`);
-await writeFile(temporary, JSON.stringify({ gameId, worlds, edges: data.worlds.edges, levels }), "utf8");
+await writeFile(temporary, JSON.stringify({ gameId, worlds, edges: data.worlds.edges, levels, theorems }), "utf8");
 await rename(temporary, path.join(dest, "course.json"));
 console.log(`Installed review page for ${levels.length} levels at /odyssey-review/index.html`);

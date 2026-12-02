@@ -59,6 +59,43 @@ function showSkills(levels) {
   showBranches($("children"), levels.filter(level => level.prerequisites.includes(skill.id)), "本条学习路径已到末关。");
 }
 
+function searchTheorems() {
+  const terms = $("theorem-query").value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+  const matches = terms.length ? game.theorems.filter(theorem => {
+    const text = [theorem.name, theorem.description, theorem.category, theorem.statement].join(" ").toLowerCase();
+    return terms.every(term => text.includes(term));
+  }) : [];
+  $("theorem-count").textContent = terms.length
+    ? (matches.length ? `找到 ${matches.length} 条定理` : "没有匹配的定理，可试试中文概念或 Lean 名称。")
+    : `可检索本课程引入的 ${game.theorems.length} 条定理。`;
+  const items = matches.map(theorem => {
+    const item = document.createElement("li");
+    const name = document.createElement("strong");
+    name.textContent = theorem.name;
+    const signature = document.createElement("code");
+    signature.textContent = theorem.statement;
+    const description = document.createElement("p");
+    description.textContent = theorem.description;
+    item.append(name, signature, description);
+    for (const id of theorem.lessons) {
+      const lesson = game.levels.find(level => level.id === id);
+      const button = document.createElement("button");
+      button.type = "button";
+      button.dataset.level = id;
+      button.textContent = `${lesson.worldTitle} · 第 ${lesson.number} 关`;
+      item.append(button);
+    }
+    if (theorem.docs) {
+      const docs = document.createElement("a");
+      docs.href = theorem.docs;
+      docs.textContent = "Mathlib 在线文档";
+      item.append(docs);
+    }
+    return item;
+  });
+  $("theorem-results").replaceChildren(...items);
+}
+
 function refresh() {
   let history;
   try {
@@ -145,6 +182,16 @@ if (game) {
     $("skill").append(group);
   }
   $("skill").addEventListener("change", refresh);
+  $("theorem-query").addEventListener("input", searchTheorems);
+  $("theorem-results").addEventListener("click", event => {
+    const id = event.target.closest("button[data-level]")?.dataset.level;
+    if (!id) return;
+    $("skill").value = id;
+    $("skills").open = true;
+    refresh();
+    $("skill").focus();
+  });
+  searchTheorems();
   $("skills").addEventListener("click", event => {
     const id = event.target.closest("button[data-level]")?.dataset.level;
     if (!id) return;
@@ -154,6 +201,7 @@ if (game) {
   });
   function openLinkedPanel() {
     if (location.hash === "#skills") $("skills").open = true;
+    if (location.hash === "#library") $("library").open = true;
   }
   window.addEventListener("hashchange", openLinkedPanel);
   openLinkedPanel();

@@ -29,6 +29,14 @@
           <a id="enter-skill">进入所选关卡</a>
         </div>
       </details>
+      <details id="library">
+        <summary>Mathlib 定理检索</summary>
+        <div class="skill-panel">
+          <div class="field"><label for="theorem-query">查找课程定理</label><input id="theorem-query" type="search" placeholder="例如：互素、数列极限、Nat.gcd_rec" autocomplete="off"></div>
+          <p id="theorem-count" role="status"></p>
+          <ul id="theorem-results"></ul>
+        </div>
+      </details>
       <form id="filters" role="search">
         <div class="field"><label for="query">查找关卡</label><input id="query" type="search" placeholder="题目、学习目标或 Lean 命题" autocomplete="off"></div>
         <div class="field"><label for="world">世界</label><select id="world"><option value="">全部世界</option></select></div>
