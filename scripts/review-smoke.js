@@ -13,9 +13,26 @@ async (page) => {
     await review.getByText("已通关 0 关，另有 0 关正在练习。").waitFor();
     const catalogSize = await review.locator("#list li").count();
     if (catalogSize < 50) throw new Error("Missing course entries");
+    await review.locator("#library summary").click();
+    const query = review.getByLabel("查找课程定理");
+    await query.fill("数列极限 dist");
+    await review.locator("#theorem-results").getByText("Real.dist_eq", { exact: true }).waitFor();
+    await query.fill("Nat.gcd_rec");
+    const card = review.locator("#theorem-results li");
+    await card.getByText("Nat.gcd_rec", { exact: true }).waitFor();
+    if (!(await card.locator("code").innerText()).includes("n % m")) throw new Error("Wrong pinned gcd signature");
+    const docs = await card.getByRole("link", { name: "Mathlib 在线文档" }).getAttribute("href");
+    if (!docs?.includes("pattern=Nat.gcd_rec")) throw new Error("Missing Mathlib declaration link");
+    const lesson = card.getByRole("button", { name: /第 4 关/ });
+    await lesson.focus();
+    await review.keyboard.press("Enter");
+    if (await review.getByLabel("选择技能关卡").inputValue() !== "gcd.remainder") throw new Error("Wrong teaching level");
+    await review.locator("#skill-status").filter({ hasText: "尚未解锁" }).waitFor();
+    await query.fill("no_matching_mathlib_declaration");
+    await review.getByText(/没有匹配的定理/).waitFor();
+    await review.locator("#library summary").click();
+    results.push("Chinese and Lean theorem searches, compiled signature, documented teaching level and empty search");
 
-
-    await review.locator("#skills summary").click();
     const skill = review.getByLabel("选择技能关卡");
     await skill.selectOption("logic.and.swap");
     await review.getByText(/尚未解锁.*本世界第 1 关/).waitFor();
@@ -57,7 +74,7 @@ async (page) => {
 
     await review.getByLabel("学习状态").selectOption("all");
     await review.getByLabel("世界", { exact: true }).selectOption("BigOps");
-    await review.getByRole("searchbox").fill("奇数");
+    await review.getByLabel("查找关卡").fill("奇数");
     const challenge = review.getByRole("link", { name: /前 n 个奇数的和/ });
 
     if (await challenge.count()) throw new Error("Regular mode linked a locked final challenge");
