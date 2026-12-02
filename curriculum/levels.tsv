@@ -159,3 +159,21 @@ mat.shear	Matrices	6	L06_CoordinateShear	coordinateShear	mat.action	教学		追�
 mat.linear	Matrices	7	L07_MatrixLinear	matrixLinear	mat.shear	教学		把同一个矩阵同时读作坐标计算和整数模上的线性映射，检验其加法律。
 mat.compose	Matrices	8	L08_ComposeActions	composeActions	mat.linear	挑战		用矩阵作用和线性映射的两种写法验证复合，确定哪个矩阵先作用。
 mat.noncommute	Matrices	9	L09_Noncommuting	noncommuting	mat.compose	挑战		找出一个坐标，区分先做 A 再做 B 与先做 B 再做 A 的结果。
+bin.edges	Binomial	1	L01_Boundaries	boundaries	count.pigeonhole	教学		分别解释从 n 个元素中选零个和全选时的选择数。
+bin.outside	Binomial	2	L02_OutsideRow	outsideRow	bin.edges	教学		区分只有一种选法与完全没有选法，处理超过全集大小的情形。
+bin.pascal	Binomial	3	L03_Pascal	pascal	bin.outside	教学		按是否选中最后一个元素，确定两类方案各要从其余 n 个元素里选几个。
+bin.symmetry	Binomial	4	L04_ComplementSize	complementSize	bin.pascal	教学		由取补集的双射解释同一行中关于中心对称的两个系数。
+bin.subsets	Binomial	5	L05_CountSubsets	countSubsets	bin.symmetry	教学		让二项式系数与实际有限集合的基数对应，读出 powersetCard 的两个参数。
+bin.marked	Binomial	6	L06_MarkedMember	markedMember	bin.subsets	教学		先选 k+1 个再标记其中一人，或先选未标记的 k 人再从余者中选一人。
+bin.pairs	Binomial	7	L07_AdjacentPairs	adjacentPairs	bin.marked	教学		从固定大小的子集数推出无序对公式，解释分母 2 所对应的对称性。
+bin.total	Binomial	8	L08_RowTotal	rowTotal	bin.pairs big.sum.split	挑战		每个子集落入唯一的大小层。把各层基数相加并与整个幂集比较。
+bin.fresh	Binomial	9	L09_FreshLayer	freshLayer	bin.total	挑战		在真实有限集合上检验帕斯卡分类，说明“新增”条件在哪里使用。
+cont.radius	Continuity	1	L01_Radius	radius	lim.unique	教学		给定输出容差，从点连续性的定义取出输入半径，并把距离换成绝对值。
+cont.identity	Continuity	2	L02_IdentityMap	identityMap	cont.radius	教学		从定义构造恒等函数的 δ，确认严格不等号在输入和输出之间如何传递。
+cont.translate	Continuity	3	L03_Translation	translation	cont.identity	教学		把平移前后的两个差化简为同一实数，沿用同一个输入半径。
+cont.abs	Continuity	4	L04_AbsoluteValue	absoluteValue	cont.translate	教学		用绝对值的反三角不等式控制输出变化，包括 a = 0 的情形。
+cont.triple	Continuity	5	L05_Triple	triple	cont.abs	教学		已知输出变化是输入变化的三倍。反推能满足给定误差的输入半径。
+cont.compose	Continuity	6	L06_ComposeMaps	composeMaps	cont.triple	教学		先让外层函数给出所需精度，再让内层函数满足这一精度。
+cont.seq	Continuity	7	L07_SequenceImage	sequenceImage	cont.compose	教学		用一个正半径连接函数的 ε–δ 定义和数列的 ε–N 定义。
+cont.square	Continuity	8	L08_SquareAtZero	squareAtZero	cont.seq	挑战		通过同时控制 |x| 小于 1 和小于 ε，直接从定义证明零点处的连续性。
+cont.jump	Continuity	9	L09_JumpAtZero	jumpAtZero	cont.square	挑战		对零点处的阶跃函数，找一个固定输出误差，再为任意正半径构造违反它的输入。
