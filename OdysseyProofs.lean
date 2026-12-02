@@ -8,4 +8,12 @@ import OdysseyProofs.BigOps
 import OdysseyProofs.Modes
 import OdysseyProofs.Quantifiers
 import OdysseyProofs.SetMaps
+import OdysseyProofs.Distance
+import OdysseyProofs.Invariants
 import OdysseyProofs.Compare
+
+-- Reject direct and indirect imports of game solutions in the independent proof library.
+run_cmd do
+  for imported in (← Lean.getEnv).header.moduleNames do
+    if (`Game).isPrefixOf imported then
+      throwError "Independent proofs import a game solution module: {imported}"

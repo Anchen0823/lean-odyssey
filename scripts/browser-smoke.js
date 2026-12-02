@@ -79,6 +79,14 @@ async (page) => {
     await submit("exact ⟨x, hx, rfl⟩");
     await completed.waitFor({ timeout: 120000 });
     results.push("Image membership accepted an explicit input witness");
+    await open("distance", 7);
+    await submit("exact le_trans (abs_sub_le x y z) (add_le_add hxy hyz)");
+    await completed.waitFor({ timeout: 120000 });
+    results.push("A waypoint bound combined two measured distances");
+    await open("invariants", 4);
+    await submit("induction n with | zero => exact ⟨hp, hq⟩ | succ k ih => exact ⟨sp k ih.2, sq k ih.1⟩");
+    await completed.waitFor({ timeout: 120000 });
+    results.push("Coupled induction maintained both hypotheses");
     return results;
   } catch (error) {
     throw new Error([student.url(), ...results, await student.locator("main").innerText(), error.message].join("\n"));

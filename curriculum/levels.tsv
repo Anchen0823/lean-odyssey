@@ -67,3 +67,19 @@ image.subset.transfer	SetMaps	5	L05_Transfer	transfer	image.member	教学		在�
 image.back.subset	SetMaps	6	L06_BackToTarget	backToTarget	image.subset.transfer	教学		没有关于 f 的额外条件时，推导一个总是成立的包含方向。
 image.surj.restore	SetMaps	7	L07_SurjRestore	surjRestore	image.back.subset	教学		为缺少的反向包含找出输入来源，从而恢复集合等式。
 image.inj.restore	SetMaps	8	L08_InjRestore	injRestore	image.surj.restore	教学		交换往返顺序：要恢复输入集合，找出需要单射的那一行。
+dist.sign.right	Distance	1	L01_PositiveError	positiveError	real.distance	教学		点在中心右侧。先确定差的符号，再去掉绝对值。
+dist.sign.left	Distance	2	L02_LeftError	leftError	dist.sign.right	教学		点移到中心左侧，写出距离的非负表达式。
+dist.bounds	Distance	3	L03_TwoBounds	twoBounds	dist.sign.left	教学		把绝对值上界还原成带方向的两个不等式。
+dist.interval	Distance	4	L04_Interval	interval	dist.bounds	教学		将误差界翻译为以 c 为中心的闭区间条件。
+dist.swap	Distance	5	L05_SwapEnds	swapEnds	dist.interval	教学		解释为什么从哪个端点开始测量都得到同一个距离。
+dist.add	Distance	6	L06_SumError	sumError	dist.swap	教学		把两个独立的误差界用于总误差。
+dist.waypoint	Distance	7	L07_Waypoint	waypoint	dist.add	教学		借助中间点 y 的两个已知误差，控制 x 与 z 的距离。
+dist.magnitude	Distance	8	L08_Magnitude	magnitude	dist.waypoint	教学		将原变量的误差上界传给它们各自的大小。
+inv.fixed	Invariants	1	L01_Constant	constant	nat.even.witness fn.surj.comp	教学		从相邻两项相等，证明任意一项等于初项。
+inv.unit	Invariants	2	L02_UnitStep	unitStep	inv.fixed	教学		每步增加一，推导经过 n 步后与初项的差。
+inv.orbit	Invariants	3	L03_SameOrbit	sameOrbit	inv.unit	教学		证明由同一个更新函数产生、起点相同的两个序列始终一致。
+inv.coupled	Invariants	4	L04_Coupled	coupled	inv.orbit	教学		当下一步的两个性质彼此依赖，选择能同时保存两项信息的归纳命题。
+inv.period	Invariants	5	L05_TwoSteps	twoSteps	inv.coupled	教学		从两步周期推导偶数下标上的共同值。
+inv.lower	Invariants	6	L06_Nondecreasing	nondecreasing	inv.period	教学		用相邻项的次序证明初项是整条轨道的下界。
+inv.envelope	Invariants	7	L07_Envelope	envelope	inv.lower	教学		每步至多增加二，从初值上界推出任意时刻的上界。
+inv.conserve	Invariants	8	L08_Conservation	conservation	inv.envelope real.fixed.sum	教学		一个计数器每步加一，另一个每步减一。找出跨越所有时刻的守恒等式。

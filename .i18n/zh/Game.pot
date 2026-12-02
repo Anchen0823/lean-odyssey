@@ -1,7 +1,7 @@
 msgid ""
 msgstr "Project-Id-Version: Game v4.36.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-02\n"
+"POT-Creation-Date: 2026-12-03\n"
 "Last-Translator: \n"
 "Language-Team: none\n"
 "Language: zh\n"
@@ -18,7 +18,7 @@ msgstr ""
 msgid "Finset.sum_insert 的条件说明这个元素之前没有被计入。"
 msgstr ""
 
-#: Game.lean:12
+#: Game.lean:14
 msgid "Lean Odyssey · 本科数学证明之旅"
 msgstr ""
 
@@ -30,6 +30,10 @@ msgstr ""
 msgid "Nat.add_right_cancel 会从等式 h 中推断公共右项。"
 msgstr ""
 
+#: Game/Levels/Invariants/L06_Nondecreasing.lean:10
+msgid "Nat.le_trans 的中间项取 u k。"
+msgstr ""
+
 #: Game/Levels/Finset/L02_Insert.lean:11
 msgid "Or.inr hb 证明了 b = a ∨ b ∈ s。"
 msgstr ""
@@ -38,12 +42,36 @@ msgstr ""
 msgid "Set α 是由成员谓词描述的集合。"
 msgstr ""
 
+#: Game/Levels/Distance/L06_SumError.lean:13
+msgid "abs_add_le x y 后可接 add_le_add hx hy。"
+msgstr ""
+
+#: Game/Levels/Distance/L04_Interval.lean:12
+msgid "abs_le 给出的是关于 x - c 的两个不等式。"
+msgstr ""
+
+#: Game/Levels/Distance/L03_TwoBounds.lean:13
+msgid "abs_le.mp 从绝对值一侧走向合取一侧。"
+msgstr ""
+
+#: Game/Levels/Distance/L07_Waypoint.lean:13
+msgid "abs_sub_le x y z 把 x 到 z 的距离写成一个可比较的上界。"
+msgstr ""
+
 #: Game/Levels/Modes/L01_Manual.lean:13
 msgid "apply sub_nonneg.mp 后，给目标中的差另写一个平方形式的等式。"
 msgstr ""
 
+#: Game/Levels/Invariants/L02_UnitStep.lean:10
+msgid "congrArg Nat.succ ih 会把两边都增加一。"
+msgstr ""
+
 #: Game/Levels/Finset/L02_Insert.lean:10
 msgid "mem_insert 把新成员关系写成一个析取。这里已知哪一项？"
+msgstr ""
+
+#: Game/Levels/Distance/L05_SwapEnds.lean:13
+msgid "neg_sub 能把 -(y-x) 改写为 x-y。"
 msgstr ""
 
 #: Game/Levels/Natural/L07_DoubleStep.lean:10
@@ -64,6 +92,14 @@ msgstr ""
 
 #: Game/Levels/Algebra/L02_Expand.lean:12
 msgid "ring 可以比较等式两侧的多项式系数。"
+msgstr ""
+
+#: Game/Levels/Invariants/L04_Coupled.lean:14
+msgid "sp 需要旧的 Q，sq 需要旧的 P。先看 ih 的哪一侧可用。"
+msgstr ""
+
+#: Game/Levels/Invariants/L01_Constant.lean:10
+msgid "step k 的右侧是 u k，接上归纳假设 ih。"
 msgstr ""
 
 #: Game/Levels/Algebra/L04_FixedSum.lean:9
@@ -87,8 +123,20 @@ msgstr ""
 msgid "一个反例足以推翻全称"
 msgstr ""
 
+#: Game/Levels/Invariants/L08_Conservation.lean:6
+msgid "一个计数器每步加一，另一个每步减一。找出跨越所有时刻的守恒等式。"
+msgstr ""
+
 #: Game/Levels/Logic/L04_NegateOr.lean:6
 msgid "一侧已被排除"
+msgstr ""
+
+#: Game/Levels/Invariants/L02_UnitStep.lean:5
+msgid "一步一次的累积"
+msgstr ""
+
+#: Game/Levels/Distance/L07_Waypoint.lean:19
+msgid "三点距离的三角不等式，第二个参数是中间点。"
 msgstr ""
 
 #: Game/Levels/Quantifiers/L06_Diagonal.lean:10
@@ -99,16 +147,36 @@ msgstr ""
 msgid "与所有自然数相等的数"
 msgstr ""
 
+#: Game/Levels/Distance/L08_Magnitude.lean:18
+msgid "两个实数大小的变化不超过它们之间的距离。"
+msgstr ""
+
+#: Game/Levels/Invariants/L04_Coupled.lean:5
+msgid "两个性质一起归纳"
+msgstr ""
+
 #: Game/Levels/Quantifiers/L02_NoWitness.lean:19
 msgid "两个方向分别使用了存在量词的构造和消去。"
+msgstr ""
+
+#: Game/Levels/Invariants/L08_Conservation.lean:17
+msgid "两个相反的变化抵消，守恒的是总和。"
 msgstr ""
 
 #: Game/Levels/Natural/L07_DoubleStep.lean:5
 msgid "两个相同的后继"
 msgstr ""
 
+#: Game/Levels/Invariants/L08_Conservation.lean:5
+msgid "两个计数器的守恒量"
+msgstr ""
+
 #: Game/Levels/BigOps/L05_TwoSums.lean:11
 msgid "两侧使用相同的指标集合，所以只需改变加法的分组。"
+msgstr ""
+
+#: Game/Levels/Distance/L05_SwapEnds.lean:20
+msgid "两数之差取反等于交换相减顺序。"
 msgstr ""
 
 #: Game/Levels/Logic/L03_SwapOr.lean:6
@@ -166,6 +234,10 @@ msgstr ""
 
 #: Game/Levels/SetMaps/L08_InjRestore.lean:7
 msgid "交换往返顺序：要恢复输入集合，找出需要单射的那一行。"
+msgstr ""
+
+#: Game/Levels/Distance/L05_SwapEnds.lean:8
+msgid "交换端点"
 msgstr ""
 
 #: Game/Levels/Quantifiers/L07_Order.lean:6
@@ -228,8 +300,20 @@ msgstr ""
 msgid "从一对同时成立的条件构造顺序相反的一对。"
 msgstr ""
 
+#: Game/Levels/Invariants/L06_Nondecreasing.lean:5
+msgid "从一步增长到全程下界"
+msgstr ""
+
+#: Game/Levels/Invariants/L05_TwoSteps.lean:6
+msgid "从两步周期推导偶数下标上的共同值。"
+msgstr ""
+
 #: Game/Levels/Natural/L06_AddCancel.lean:6
 msgid "从两边同时加 k 的等式恢复 a = b。"
+msgstr ""
+
+#: Game/Levels/Distance/L02_LeftError.lean:8
+msgid "从中心向左量距离"
 msgstr ""
 
 #: Game/Levels/Natural/L02_AddZero.lean:6
@@ -276,6 +360,14 @@ msgstr ""
 msgid "从库定理的命名可以迁移到乘法版本，但初始值与运算都发生了变化。"
 msgstr ""
 
+#: Game/Levels/Distance.lean:12
+msgid "从数轴上某点到中心的误差开始，建立区间估计，再用三角不等式比较绕行和直达的距离。"
+msgstr ""
+
+#: Game/Levels/Invariants/L01_Constant.lean:6
+msgid "从相邻两项相等，证明任意一项等于初项。"
+msgstr ""
+
 #: Game/Levels/SetMaps.lean:12
 msgid "从自然数到整数的函数出发，把集合条件从输出端拉回输入端，或给一个输出找到见证。最后比较单射与满射对往返操作的不同作用。"
 msgstr ""
@@ -284,7 +376,7 @@ msgstr ""
 msgid "从输出端读原像"
 msgstr ""
 
-#: Game.lean:13
+#: Game.lean:15
 msgid "从逻辑之森开始。在每关输入一行证明，执行后读出新的目标。完成逻辑基础后，选择自然数、实数不等式或有限集合，再沿着地图进入谓词集合、函数与有限求和。用[课程复习](/odyssey-review/index.html)查找正在练习或看过提示的关卡；打开[技能树](/odyssey-review/index.html#skills)查看每道题的先修和后续应用。"
 msgstr ""
 
@@ -320,6 +412,18 @@ msgstr ""
 msgid "任意实数的平方非负。将底数作为参数。"
 msgstr ""
 
+#: Game/Levels/Invariants/L07_Envelope.lean:5
+msgid "估计线性增长的上界"
+msgstr ""
+
+#: Game/Levels/Distance/L01_PositiveError.lean:16
+msgid "位置给出了符号，因此能选对绝对值的分支。"
+msgstr ""
+
+#: Game/Levels/Distance.lean:13
+msgid "你可以在几何距离、绝对值和两个线性界之间来回转换。估计复合误差时，先选好比较点。"
+msgstr ""
+
 #: Game/Levels/Logic.lean:11
 msgid "你已经可以在假设和结论之间转换视角，继续前往代数大陆或集合群岛。"
 msgstr ""
@@ -328,7 +432,7 @@ msgstr ""
 msgid "你已经把集合等式化为逐元素的归属问题。"
 msgstr ""
 
-#: Game.lean:14
+#: Game.lean:16
 msgid "你已经用 Lean 构造了逻辑证明、建立了平方不等式，也用成员关系证明了集合等式。回到一道变化题，试试另一条证明路线。"
 msgstr ""
 
@@ -354,6 +458,10 @@ msgstr ""
 
 #: Game/Levels/Natural/L08_EvenWitness.lean:5
 msgid "倍数带来了见证"
+msgstr ""
+
+#: Game/Levels/Distance/L07_Waypoint.lean:9
+msgid "借助中间点 y 的两个已知误差，控制 x 与 z 的距离。"
 msgstr ""
 
 #: Game/Levels/Quantifiers/L06_Diagonal.lean:7
@@ -382,6 +490,10 @@ msgstr ""
 
 #: Game/Levels/Algebra/L04_FixedSum.lean:12
 msgid "先写出 y 等于什么，再考虑 x 偏离一半的平方。"
+msgstr ""
+
+#: Game/Levels/Distance/L07_Waypoint.lean:12
+msgid "先写出经过 y 的折线路程。"
 msgstr ""
 
 #: Game/Levels/Natural/L05_Assoc.lean:9
@@ -416,12 +528,20 @@ msgstr ""
 msgid "先用 ext n 把集合等式化为逐点等价；成员假设 h 的 h.1 和 h.2 分别给出两个条件。"
 msgstr ""
 
+#: Game/Levels/Invariants/L08_Conservation.lean:10
+msgid "先用 ha k 与 hb k 改写两项，再用整数算术和 ih。"
+msgstr ""
+
 #: Game/Levels/Algebra/L04_FixedSum.lean:13
 msgid "先用 linarith 得到 y = 1 - x，代换后考虑 (x - 1/2)²。"
 msgstr ""
 
 #: Game/Levels/Modes/L01_Manual.lean:12
 msgid "先用 sub_nonneg 的一个方向，把不等式换成一个非负目标。"
+msgstr ""
+
+#: Game/Levels/Distance/L06_SumError.lean:12
+msgid "先界住 |x + y|，再把 |x| 与 |y| 各自换成上界。"
 msgstr ""
 
 #: Game/Levels/Logic/L02_SwapAnd.lean:10
@@ -485,6 +605,10 @@ msgstr ""
 msgid "删除后的成员既要与被删元素不同，又要原本属于集合。"
 msgstr ""
 
+#: Game/Levels/Invariants/L03_SameOrbit.lean:10
+msgid "利用 hv k 的反向等式，在最后一步从 F (v k) 返回 v (k+1)。"
+msgstr ""
+
 #: Game/Levels/Functions/L06_LeftInv.lean:7
 msgid "利用左逆把等像的两个输入恢复出来。"
 msgstr ""
@@ -513,8 +637,16 @@ msgstr ""
 msgid "单射：像相同的两个输入必相同。"
 msgstr ""
 
+#: Game/Levels/Invariants/L04_Coupled.lean:17
+msgid "单独归纳只保留一半信息，将结论加强成合取就能闭合归纳步。"
+msgstr ""
+
 #: Game/Levels/Algebra/L06_Distance.lean:16
 msgid "即使不等式写法不同，也可以用两边之差寻找平方。"
+msgstr ""
+
+#: Game/Levels/Invariants/L07_Envelope.lean:16
+msgid "即使每步增量不恒定，相同的预算也能给出统一上界。"
 msgstr ""
 
 #: Game/Levels/SetMaps/L02_PreInter.lean:6
@@ -537,6 +669,10 @@ msgstr ""
 msgid "双射同时具有单射性与满射性。"
 msgstr ""
 
+#: Game/Levels/Distance/L08_Magnitude.lean:12
+msgid "反三角不等式将两个绝对值之差与原来的距离相联系。"
+msgstr ""
+
 #: Game/Levels/Quantifiers/L06_Diagonal.lean:17
 msgid "反例可以依赖假设给出的候选见证。"
 msgstr ""
@@ -555,6 +691,10 @@ msgstr ""
 
 #: Game/Levels/Finset/L05_EraseOther.lean:11
 msgid "反向需要把 hne 与成员证明打包为一对。"
+msgstr ""
+
+#: Game/Levels/Distance/L08_Magnitude.lean:16
+msgid "取绝对值是一个不会放大实数距离的变换。"
 msgstr ""
 
 #: Game/Levels/Algebra/L06_Distance.lean:8
@@ -603,6 +743,10 @@ msgstr ""
 msgid "合取的第一项说明 b 存活的原因，第二项说明它原来在哪里。"
 msgstr ""
 
+#: Game/Levels/Distance/L06_SumError.lean:8
+msgid "合并两项误差"
+msgstr ""
+
 #: Game/Levels/Modes/L02_Engineering.lean:8
 msgid "同一个 A03 命题，改用工程路线。选择 Mathlib 中最有信息量的非负事实，再让 nlinarith 处理展开和移项。"
 msgstr ""
@@ -627,12 +771,24 @@ msgstr ""
 msgid "同时属于两个集合"
 msgstr ""
 
+#: Game/Levels/Invariants/L03_SameOrbit.lean:5
+msgid "同样的初值与更新"
+msgstr ""
+
 #: Game/Levels/Natural/L01_Succ.lean:5
 msgid "后继就是再走一步"
 msgstr ""
 
 #: Game/Levels/Natural/L01_Succ.lean:17
 msgid "后继把一个自然数送到下一个自然数。例如 Nat.succ 0 = 1。"
+msgstr ""
+
+#: Game/Levels/Invariants/L04_Coupled.lean:10
+msgid "后继步可以构造 ⟨sp k ih.2, sq k ih.1⟩。"
+msgstr ""
+
+#: Game/Levels/Invariants/L02_UnitStep.lean:9
+msgid "后继步骤中，用 step 后还需将归纳假设同时加一。"
 msgstr ""
 
 #: Game/Levels/BigOps/L04_Range.lean:12
@@ -647,6 +803,10 @@ msgstr ""
 msgid "否定是通向 False 的函数，先引入成员假设。"
 msgstr ""
 
+#: Game/Levels/Distance/L06_SumError.lean:18
+msgid "和的绝对值至多是各项绝对值之和。"
+msgstr ""
+
 #: Game/Levels/Algebra/L04_FixedSum.lean:8
 msgid "固定和时的下界"
 msgstr ""
@@ -659,12 +819,24 @@ msgstr ""
 msgid "在不重复的条件下从和中拆出新增项。"
 msgstr ""
 
+#: Game/Levels/Distance/L04_Interval.lean:13
+msgid "在两个方向分别取出 h.1 与 h.2，移项即可。"
+msgstr ""
+
 #: Game/Levels/BigOps/L06_EmptyProd.lean:12
 msgid "在乘法下起同样作用的单位元是 1。"
 msgstr ""
 
 #: Game/Levels/Natural/L03_ZeroAdd.lean:10
 msgid "在后继分支可将 congrArg Nat.succ 用于归纳假设。"
+msgstr ""
+
+#: Game/Levels/Invariants/L01_Constant.lean:9
+msgid "在后继分支，先退回到第 k 项。"
+msgstr ""
+
+#: Game/Levels/Invariants/L04_Coupled.lean:9
+msgid "在后继分支，归纳假设是一个合取。"
 msgstr ""
 
 #: Game/Levels/Finset/L05_EraseOther.lean:7
@@ -739,8 +911,16 @@ msgstr ""
 msgid "对 n 归纳；后继分支的新增项是 2*n+1。"
 msgstr ""
 
+#: Game/Levels/Invariants/L05_TwoSteps.lean:10
+msgid "对 step 的参数选择 2*k，两次采样的下标之差正好为二。"
+msgstr ""
+
 #: Game/Levels/Finset/L04_EraseSelf.lean:13
 msgid "对 «{h}» 使用 mem_erase.mp。第一项会排除哪个等式？"
+msgstr ""
+
+#: Game/Levels/Invariants/L05_TwoSteps.lean:9
+msgid "对乘二之前的 n 归纳，下一次取样正好经过两步。"
 msgstr ""
 
 #: Game/Levels/Finset/L06_Restore.lean:7
@@ -767,6 +947,10 @@ msgstr ""
 msgid "对输出等式两边都施加 g，再用左逆化简。"
 msgstr ""
 
+#: Game/Levels/Distance/L03_TwoBounds.lean:12
+msgid "寻找形如 |e| ≤ r ↔ … 的等价引理。"
+msgstr ""
+
 #: Game/Levels/BigOps/L07_RangeProd.lean:8
 msgid "寻找求和递推式的乘法版本。"
 msgstr ""
@@ -779,6 +963,10 @@ msgstr ""
 msgid "将 hn 应用于 n + 1，比较 n 与其后继。"
 msgstr ""
 
+#: Game/Levels/Invariants/L07_Envelope.lean:10
+msgid "将 ih 两边同时加二，再与 step k 用传递性相接。"
+msgstr ""
+
 #: Game/Levels/BigOps/L07_RangeProd.lean:11
 msgid "将 sum_range_succ 的 sum 换为 prod，检查运算也是否相应改变。"
 msgstr ""
@@ -787,8 +975,16 @@ msgstr ""
 msgid "将 x = y 与 y = z 串成 x = z。"
 msgstr ""
 
+#: Game/Levels/Distance/L05_SwapEnds.lean:12
+msgid "将一个差写成另一个差的相反数。"
+msgstr ""
+
 #: Game/Levels/BigOps/L05_TwoSums.lean:8
 msgid "将两列在同一集合上的和拆开。"
+msgstr ""
+
+#: Game/Levels/Invariants/L06_Nondecreasing.lean:19
+msgid "将两段自然数的上界连起来。"
 msgstr ""
 
 #: Game/Levels/Quantifiers/L06_Diagonal.lean:19
@@ -801,6 +997,10 @@ msgstr ""
 
 #: Game/Levels/Natural/L06_AddCancel.lean:9
 msgid "将加在右边的公共项消去。"
+msgstr ""
+
+#: Game/Levels/Distance/L08_Magnitude.lean:9
+msgid "将原变量的误差上界传给它们各自的大小。"
 msgstr ""
 
 #: Game/Levels/Natural/L03_ZeroAdd.lean:20
@@ -831,6 +1031,10 @@ msgstr ""
 msgid "将等式的模式写为 rfl，会把输出变量替换为 f x。"
 msgstr ""
 
+#: Game/Levels/Distance/L04_Interval.lean:9
+msgid "将误差界翻译为以 c 为中心的闭区间条件。"
+msgstr ""
+
 #: Game/Levels/Natural/L03_ZeroAdd.lean:9
 msgid "尝试 induction n with；后继分支把两边写成 succ 的形式。"
 msgstr ""
@@ -852,6 +1056,10 @@ msgstr ""
 msgid "尝试用 Or.inr 把右分支包装成析取。"
 msgstr ""
 
+#: Game/Levels/Invariants/L06_Nondecreasing.lean:15
+msgid "局部单调条件沿路径串联起来。"
+msgstr ""
+
 #: Game/Levels/Modes/L03_Challenge.lean:13
 msgid "展开两侧后，它们的差仍是 (a-b)²。你把同一证法迁移到了新的题面。"
 msgstr ""
@@ -862,6 +1070,10 @@ msgstr ""
 
 #: Game/Levels/Modes/L02_Engineering.lean:7
 msgid "工程练习 · 给自动化一个引理"
+msgstr ""
+
+#: Game/Levels/Distance/L02_LeftError.lean:17
+msgid "左右两侧的距离都非负，减法顺序随位置改变。"
 msgstr ""
 
 #: Game/Levels/Functions/L06_LeftInv.lean:6
@@ -896,6 +1108,14 @@ msgstr ""
 msgid "已知至少一点满足 P，在相同的点建立 Q。"
 msgstr ""
 
+#: Game/Levels/Distance/L01_PositiveError.lean:8
+msgid "已知误差方向"
+msgstr ""
+
+#: Game/Levels/Distance/L05_SwapEnds.lean:16
+msgid "带符号的差会变号，距离保持不变。"
+msgstr ""
+
 #: Game/Doc/Theorems.lean:9
 msgid "平方为零恰好意味着底数为零。"
 msgstr ""
@@ -908,12 +1128,20 @@ msgstr ""
 msgid "平方差了多少"
 msgstr ""
 
+#: Game/Levels/Distance/L04_Interval.lean:21
+msgid "平移保留顺序，中心只改变区间端点的位置。"
+msgstr ""
+
 #: Game/Levels/Sets/L03_Union.lean:10
 msgid "并集对应析取。选择与 ht 对应的一侧。"
 msgstr ""
 
 #: Game/Levels/BigOps/L05_TwoSums.lean:12
 msgid "库引理 Finset.sum_add_distrib 可按目标推断全部参数。"
+msgstr ""
+
+#: Game/Levels/Distance/L08_Magnitude.lean:13
+msgid "库引理 abs_abs_sub_abs_le_abs_sub x y 正好给出第一步比较。"
 msgstr ""
 
 #: Game/Levels/Modes/L01_Manual.lean:8
@@ -932,6 +1160,14 @@ msgstr ""
 msgid "引入蕴含的前提，然后从上下文中找到目标 P。"
 msgstr ""
 
+#: Game/Levels/Invariants.lean:11
+msgid "归纳与不变量"
+msgstr ""
+
+#: Game/Levels/Invariants/L07_Envelope.lean:9
+msgid "归纳假设与步长界应在同一个后继分支组合。"
+msgstr ""
+
 #: Game/Levels/Natural/L03_ZeroAdd.lean:16
 msgid "归纳假设描述较小输入，而不是正在证明的后继情形。"
 msgstr ""
@@ -940,12 +1176,32 @@ msgstr ""
 msgid "归纳假设连接相邻的两步。构造性的存在证明还能告诉你需要哪一个数。"
 msgstr ""
 
+#: Game/Levels/Invariants.lean:13
+msgid "归纳命题要保留下一步将要用到的信息。一个量、两个性质的合取，或两个计数器的总和都可以担任不变量。"
+msgstr ""
+
+#: Game/Levels/Invariants/L02_UnitStep.lean:15
+msgid "归纳把固定的每步增量累积成步数。"
+msgstr ""
+
 #: Game/Levels/Finset/L06_Restore.lean:11
 msgid "当 b ≠ a 时，成员条件 b ≠ a ∧ b ∈ s 可简化为 b ∈ s。"
 msgstr ""
 
 #: Game/Levels/Natural/L05_Assoc.lean:10
 msgid "当 c = succ k 时，等式两边都是较小表达式再取一次后继。"
+msgstr ""
+
+#: Game/Levels/Distance/L02_LeftError.lean:19
+msgid "当 t 非正时，把 |t| 改写成 -t。"
+msgstr ""
+
+#: Game/Levels/Distance/L01_PositiveError.lean:18
+msgid "当 t 非负时，把 |t| 改写成 t。"
+msgstr ""
+
+#: Game/Levels/Invariants/L04_Coupled.lean:6
+msgid "当下一步的两个性质彼此依赖，选择能同时保存两项信息的归纳命题。"
 msgstr ""
 
 #: Game/Levels/Finset/L01_Member.lean:14
@@ -980,12 +1236,24 @@ msgstr ""
 msgid "把 sq_nonneg (b - a) 作为 nlinarith 的额外输入。"
 msgstr ""
 
+#: Game/Levels/Distance/L03_TwoBounds.lean:8
+msgid "把一个误差界拆成两个"
+msgstr ""
+
 #: Game/Levels/Quantifiers/L02_NoWitness.lean:7
 msgid "把不存在见证和逐点排除互相转化。"
 msgstr ""
 
+#: Game/Levels/Distance/L06_SumError.lean:20
+msgid "把两个同向不等式逐项相加。"
+msgstr ""
+
 #: Game/Levels/Sets/L02_Intersection.lean:7
 msgid "把两个成员证明装入一个交集成员证明。"
+msgstr ""
+
+#: Game/Levels/Distance/L06_SumError.lean:9
+msgid "把两个独立的误差界用于总误差。"
 msgstr ""
 
 #: Game/Levels/Functions/L08_Biject.lean:6
@@ -1028,12 +1296,20 @@ msgstr ""
 msgid "把同一个函数值所满足的两个条件拆开。"
 msgstr ""
 
+#: Game/Levels/Invariants/L01_Constant.lean:15
+msgid "把局部保持的关系沿自然数索引传到所有项。"
+msgstr ""
+
 #: Game/Levels/Sets/L05_Trans.lean:7
 msgid "把属于 r 的条件沿中间集合 s 传到 t。"
 msgstr ""
 
 #: Game/Levels/Algebra.lean:10
 msgid "把平方非负转化为双变量不等式，在固定和的约束下寻找下界及等号条件。"
+msgstr ""
+
+#: Game/Levels/Invariants.lean:12
+msgid "把序列看作逐步更新的系统。先从相邻项关系得到全程规律，再处理两个递推之间的耦合与守恒。"
 msgstr ""
 
 #: Game/Levels/Sets/L03_Union.lean:6
@@ -1064,6 +1340,10 @@ msgstr ""
 msgid "把给定反例的 x 放进全称命题。"
 msgstr ""
 
+#: Game/Levels/Distance/L03_TwoBounds.lean:9
+msgid "把绝对值上界还原成带方向的两个不等式。"
+msgstr ""
+
 #: Game/Levels/BigOps.lean:12
 msgid "把范围、插入与归纳连在一起。先处理空集和单点，再拆出最后一项，最后证明奇数求和公式。"
 msgstr ""
@@ -1079,6 +1359,10 @@ msgstr ""
 
 #: Game/Levels/Natural/L08_EvenWitness.lean:9
 msgid "把见证从 n 调整为下一个自然数。"
+msgstr ""
+
+#: Game/Levels/Distance/L04_Interval.lean:8
+msgid "把误差区间移到中心"
 msgstr ""
 
 #: Game/Levels/BigOps/L05_TwoSums.lean:7
@@ -1097,6 +1381,10 @@ msgstr ""
 msgid "投影 h.2 就是关于右边集合的否定证明。"
 msgstr ""
 
+#: Game/Levels/Distance/L07_Waypoint.lean:17
+msgid "折线的两段长度可以分别估计，再合并成端点距离的上界。"
+msgstr ""
+
 #: Game/Levels/Natural/L06_AddCancel.lean:13
 msgid "抵消与上一关的结合律是两种不同性质。"
 msgstr ""
@@ -1111,6 +1399,10 @@ msgstr ""
 
 #: Game/Doc/Tactics.lean:24
 msgid "按交换环运算规则整理多项式，自动证明多项式恒等式。"
+msgstr ""
+
+#: Game/Levels/Invariants/L05_TwoSteps.lean:15
+msgid "按周期取样，将两步递推转成一次归纳步。"
 msgstr ""
 
 #. §0: `rcases h with hp | hq`
@@ -1177,8 +1469,16 @@ msgstr ""
 msgid "数字 2 可视为两次取后继。"
 msgstr ""
 
+#: Game/Levels/Distance/L05_SwapEnds.lean:18
+msgid "整体取反不会改变绝对值。"
+msgstr ""
+
 #: Game/Levels/Algebra/L02_Expand.lean:13
 msgid "无需为 a 或 b 指定数值，等式对所有系数成立。"
+msgstr ""
+
+#: Game/Levels/Invariants/L03_SameOrbit.lean:9
+msgid "更新函数同时作用于等式的两边。"
 msgstr ""
 
 #: Game/Levels/BigOps/L05_TwoSums.lean:17
@@ -1241,12 +1541,32 @@ msgstr ""
 msgid "正向负责包装输入，反向负责拆开输出的来源。"
 msgstr ""
 
+#: Game/Levels/Distance/L02_LeftError.lean:12
+msgid "此处 x - c 非正；绝对值会取其相反数。"
+msgstr ""
+
+#: Game/Levels/Invariants/L01_Constant.lean:5
+msgid "每一步都保持原值"
+msgstr ""
+
+#: Game/Levels/Invariants/L05_TwoSteps.lean:5
+msgid "每两步回到原值"
+msgstr ""
+
 #: Game/Levels/Quantifiers/L07_Order.lean:22
 msgid "每个对象等于其自身。Eq.refl x 的类型是 x = x。"
 msgstr ""
 
 #: Game/Levels/Logic/L03_SwapOr.lean:19
 msgid "每个输入分支都给出了构造输出所需的一项。"
+msgstr ""
+
+#: Game/Levels/Invariants/L02_UnitStep.lean:6
+msgid "每步增加一，推导经过 n 步后与初项的差。"
+msgstr ""
+
+#: Game/Levels/Invariants/L07_Envelope.lean:6
+msgid "每步至多增加二，从初值上界推出任意时刻的上界。"
 msgstr ""
 
 #: Game/Levels/Natural/L01_Succ.lean:10
@@ -1313,6 +1633,14 @@ msgstr ""
 msgid "满射：每个输出值都有原像。"
 msgstr ""
 
+#: Game/Levels/Distance/L01_PositiveError.lean:9
+msgid "点在中心右侧。先确定差的符号，再去掉绝对值。"
+msgstr ""
+
+#: Game/Levels/Distance/L02_LeftError.lean:9
+msgid "点移到中心左侧，写出距离的非负表达式。"
+msgstr ""
+
 #: Game/Levels/Modes/L03_Challenge.lean:7
 msgid "独立挑战 · 和的平方"
 msgstr ""
@@ -1325,8 +1653,12 @@ msgstr ""
 msgid "理解求和指标与函数参数的关系。"
 msgstr ""
 
-#: Game.lean:18
+#: Game.lean:20
 msgid "用 Lean 学会拆解本科数学证明"
+msgstr ""
+
+#: Game/Levels/Distance/L02_LeftError.lean:13
+msgid "用 abs_of_nonpos，再验证 -(x-c) 与 c-x 相等。"
 msgstr ""
 
 #: Game/Levels/Functions/L05_SurjComp.lean:11
@@ -1335,6 +1667,10 @@ msgstr ""
 
 #: Game/Levels/Finset/L06_Restore.lean:10
 msgid "用 ext 把集合相等变成成员等价。单独考虑 b 就是 a 的情况。"
+msgstr ""
+
+#: Game/Levels/Distance/L01_PositiveError.lean:13
+msgid "用 h 将 0 ≤ x - c 化为已知的线性不等式。"
 msgstr ""
 
 #: Game/Levels/Functions/L03_InjComp.lean:11
@@ -1380,6 +1716,14 @@ msgstr ""
 msgid "用双向证明刻画平方为零的条件。"
 msgstr ""
 
+#: Game/Levels/Invariants/L06_Nondecreasing.lean:9
+msgid "用归纳假设界住第 k 项，再接上新的一步。"
+msgstr ""
+
+#: Game/Levels/Invariants/L06_Nondecreasing.lean:6
+msgid "用相邻项的次序证明初项是整条轨道的下界。"
+msgstr ""
+
 #. §0: `rw [h]`
 #. §1: `rw [← h]`
 #: Game/Doc/Tactics.lean:33
@@ -1398,8 +1742,16 @@ msgstr ""
 msgid "用自反性证明两侧按定义相同的等式，也可以把 rfl 当作证明项。"
 msgstr ""
 
+#: Game/Levels/Distance/L01_PositiveError.lean:12
+msgid "目标的竖线包住 x - c。需要证明这个差非负。"
+msgstr ""
+
 #: Game/Levels/SetMaps/L01_Preimage.lean:11
 msgid "直接按定义比较 n ∈ f ⁻¹' t 与 f n ∈ t。"
+msgstr ""
+
+#: Game/Levels/Invariants/L03_SameOrbit.lean:15
+msgid "确定的更新规则和初值唯一决定轨道。"
 msgstr ""
 
 #: Game/Levels/BigOps/L01_EmptySum.lean:11
@@ -1439,6 +1791,10 @@ msgstr ""
 msgid "组合多项式等式、不等式与非负事实。把关键事实放在方括号内，例如 §0。"
 msgstr ""
 
+#: Game/Levels/Distance/L07_Waypoint.lean:8
+msgid "经过中间点"
+msgstr ""
+
 #: Game/Levels/Algebra/L01_Square.lean:13
 msgid "给 sq_nonneg 的唯一参数应是 x - 1。"
 msgstr ""
@@ -1460,6 +1816,22 @@ msgstr ""
 msgid "给定逐点蕴含与处处成立的前提，证明结论也处处成立。"
 msgstr ""
 
+#: Game/Levels/Invariants/L07_Envelope.lean:18
+msgid "给自然数不等式两侧加上相同的右项。"
+msgstr ""
+
+#: Game/Levels/Distance/L03_TwoBounds.lean:18
+msgid "绝对值上界等价于正反两个不等式。"
+msgstr ""
+
+#: Game/Levels/Distance.lean:11
+msgid "绝对值与距离"
+msgstr ""
+
+#: Game/Levels/Distance/L08_Magnitude.lean:8
+msgid "绝对值会放大误差吗"
+msgstr ""
+
 #: Game/Levels/Algebra/L06_Distance.lean:13
 msgid "考虑 sq_nonneg (x - m) 给出的不等式。"
 msgstr ""
@@ -1470,6 +1842,10 @@ msgstr ""
 
 #: Game/Levels/Modes/L02_Engineering.lean:11
 msgid "自动化需要知道哪一个平方非负。"
+msgstr ""
+
+#: Game/Levels/Invariants/L06_Nondecreasing.lean:17
+msgid "自然数不大于自身。"
 msgstr ""
 
 #: Game/Levels/Natural/L01_Succ.lean:9
@@ -1536,6 +1912,10 @@ msgstr ""
 msgid "见证来自 s，目标却是当前输入属于 s。两者的像相等。"
 msgstr ""
 
+#: Game/Levels/Distance/L05_SwapEnds.lean:9
+msgid "解释为什么从哪个端点开始测量都得到同一个距离。"
+msgstr ""
+
 #: Game/Levels/Quantifiers/L01_Contra.lean:10
 msgid "证明 ¬ P 时先假设 P，看看 f 能产生什么。"
 msgstr ""
@@ -1564,6 +1944,10 @@ msgstr ""
 msgid "证明某函数是双射时，可以分别寻找左逆和右逆。"
 msgstr ""
 
+#: Game/Levels/Invariants/L03_SameOrbit.lean:6
+msgid "证明由同一个更新函数产生、起点相同的两个序列始终一致。"
+msgstr ""
+
 #: Game/Levels/Quantifiers/L07_Order.lean:7
 msgid "证明逐点选择后继是可行的，但找不到适用于所有输入的同一个输出。"
 msgstr ""
@@ -1589,6 +1973,10 @@ msgstr ""
 msgid "试着按定义展开符号 ∘，再使用 rfl。"
 msgstr ""
 
+#: Game/Levels/Distance/L06_SumError.lean:16
+msgid "误差的和可能抵消；两项上界的和始终有效。"
+msgstr ""
+
 #: Game/Levels/Algebra/L01_Square.lean:8
 msgid "读懂平方非负"
 msgstr ""
@@ -1605,6 +1993,10 @@ msgstr ""
 msgid "输入是自然数，输出是整数。判断原像与目标集合各自包含哪种元素。"
 msgstr ""
 
+#: Game/Levels/Distance/L03_TwoBounds.lean:16
+msgid "这一步同时给出了上误差和下误差的控制。"
+msgstr ""
+
 #: Game/Levels/Algebra/L02_Expand.lean:16
 msgid "这个恒等式把代数整理与下一关的序关系连接起来。"
 msgstr ""
@@ -1619,6 +2011,10 @@ msgstr ""
 
 #: Game/Levels/SetMaps/L08_InjRestore.lean:20
 msgid "这里使用的是从输出相等返回输入相等的能力，正好由单射提供。"
+msgstr ""
+
+#: Game/Levels/Distance/L06_SumError.lean:22
+msgid "连接 a ≤ b 与 b ≤ c。"
 msgstr ""
 
 #: Game/Levels/SetMaps/L03_PreComp.lean:7
@@ -1661,6 +2057,10 @@ msgstr ""
 msgid "选择递归参数作归纳变量，两侧会沿相同的方向展开。"
 msgstr ""
 
+#: Game/Levels/Invariants/L08_Conservation.lean:9
+msgid "逐个计数器都在变化；归纳假设应比较它们的和。"
+msgstr ""
+
 #: Game/Levels/Sets/L08_Absorb.lean:7
 msgid "逐元素分析相交后保留下来的条件。"
 msgstr ""
@@ -1669,7 +2069,7 @@ msgstr ""
 msgid "逐元素证明连接了谓词集合与有限集合，吸收律也可以按逻辑结构逐步构造。"
 msgstr ""
 
-#: Game.lean:19
+#: Game.lean:21
 msgid "逐步练习逻辑、实数不等式和有限集合。每一步都会得到 Lean 的真实反馈。"
 msgstr ""
 
@@ -1721,6 +2121,6 @@ msgstr ""
 msgid "面对新问题，可以先拆出数学事实，再决定将哪些机械步骤交给自动化。"
 msgstr ""
 
-#: Game.lean:15
+#: Game.lean:17
 msgid "题目与提示为本项目原创。项目基于 GameSkeleton 与 lean4game。源码与开发记录见 [GitHub](https://github.com/Anchen0823/lean-odyssey)。"
 msgstr ""

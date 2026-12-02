@@ -53,8 +53,7 @@ def main():
         changes[path] = replace_imports(path, f"Game.Levels.{world}.", [levels[i] for i in indices])
     changes[ROOT / "Game.lean"] = replace_imports(ROOT / "Game.lean", "Game.Levels.", worlds)
     proofs = ROOT / "OdysseyProofs.lean"
-    imports = ["import OdysseyProofs." + world for world in worlds]
-    changes[proofs] = "\n".join([*imports, "import OdysseyProofs.Compare", ""])
+    changes[proofs] = replace_imports(proofs, "OdysseyProofs.", [*worlds, "Compare"])
     for path, content in changes.items():
         if path.read_text(encoding="utf-8") == content:
             continue
