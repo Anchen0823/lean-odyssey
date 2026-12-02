@@ -13,6 +13,8 @@ import OdysseyProofs.Invariants
 import OdysseyProofs.Divisibility
 import OdysseyProofs.Relations
 import OdysseyProofs.LinearMaps
+import OdysseyProofs.Gcd
+import OdysseyProofs.Counting
 import OdysseyProofs.Compare
 
 -- Reject direct and indirect imports of game solutions in the independent proof library.

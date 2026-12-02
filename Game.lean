@@ -13,6 +13,8 @@ import Game.Levels.Invariants
 import Game.Levels.Divisibility
 import Game.Levels.Relations
 import Game.Levels.LinearMaps
+import Game.Levels.Gcd
+import Game.Levels.Counting
 
 Title "Lean Odyssey · 本科数学证明之旅"
 Introduction "从逻辑之森开始。在每关输入一行证明，执行后读出新的目标。完成逻辑基础后，选择自然数、实数不等式或有限集合，再沿着地图进入谓词集合、函数与有限求和。用[课程复习](/odyssey-review/index.html)查找正在练习或看过提示的关卡；打开[技能树](/odyssey-review/index.html#skills)查看每道题的先修和后续应用。"
@@ -34,6 +36,8 @@ Dependency Natural → Divisibility
 Dependency Algebra → Divisibility
 Dependency Functions → Relations
 Dependency Functions → LinearMaps
+Dependency Divisibility → Gcd
+Dependency Finset → Counting
 Dependency Algebra → Distance
 Dependency Natural → Invariants
 Dependency Natural → BigOps

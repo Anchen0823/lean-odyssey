@@ -107,3 +107,19 @@ linear.kernel.sub	LinearMaps	5	L05_SubtractKernel	subtractKernel	linear.kernel	�
 linear.fiber	LinearMaps	6	L06_SameFiber	sameFiber	linear.kernel.sub	教学		把两个输出相同的问题转为一次核成员检验。
 linear.inj	LinearMaps	7	L07_TrivialKernel	trivialKernel	linear.fiber	教学		将平面的思路迁移到由类型类描述的任意实向量空间。
 linear.projection	LinearMaps	8	L08_Projection	projection	linear.inj	挑战		独立求出把两个坐标相加的线性映射的核，给出平面中的直线方程。
+gcd.common	Gcd	1	L01_Common	common	dvd.mutual	教学		验证最大公约数同时整除两个输入。
+gcd.universal	Gcd	2	L02_Universal	universal	gcd.common	教学		用整除次序说明所有公因数如何通过最大公约数比较。
+gcd.characterize	Gcd	3	L03_Characterize	characterize	gcd.universal	教学		用整除的反对称性确认一个候选公因数。
+gcd.remainder	Gcd	4	L04_Remainder	remainder	gcd.characterize	教学		阅读欧几里得递推，按正确顺序选择除数和余数。
+gcd.trace	Gcd	5	L05_Trace	trace	gcd.remainder	教学		在具体数字上逐步检查余数、下一对参数及停止状态。
+gcd.shift	Gcd	6	L06_Shift	shift	gcd.trace	教学		把一次欧几里得变形推广到任意自然数倍。
+gcd.coprime	Gcd	7	L07_NoCommon	noCommon	gcd.shift	教学		用互素条件压缩公因数的可选范围。
+gcd.cancel	Gcd	8	L08_CancelFactor	cancelFactor	gcd.coprime	挑战		在乘积中识别可被互素条件排除的因子。
+count.insert	Counting	1	L01_InsertFresh	insertFresh	finset.restore	教学		确认新增元素以前不在集合中，再计算插入后的大小。
+count.erase	Counting	2	L02_EraseOne	eraseOne	count.insert	教学		用不含自然数截断减法的形式写出删除后的大小。
+count.partition	Counting	3	L03_Remainder	remainder	count.erase	教学		把大集合分成指定子集与它的补足部分。
+count.rigidity	Counting	4	L04_EqualSize	equalSize	count.partition	教学		用包含和基数约束判定有限集合相等。
+count.overlap	Counting	5	L05_Overlap	overlap	count.rigidity	教学		说明为什么两个集合的大小相加时会重复计入交集。
+count.disjoint	Counting	6	L06_Disjoint	disjoint	count.overlap	教学		检查容斥公式在交集为空时如何化简。
+count.image	Counting	7	L07_ImageSize	imageSize	count.disjoint fn.inject.use	教学		区分任意映射造成的计数上界和单射带来的等式。
+count.pigeonhole	Counting	8	L08_Pigeonhole	pigeonhole	count.image	挑战		独立使用基数比较证明从较大集合映入较小集合时函数不可能单射。
