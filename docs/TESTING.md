@@ -62,4 +62,10 @@ lake build --no-build
 lake build --no-build GameServer
 ```
 
-公开工作流的导入文件保留三天，固定提交与标签可用于重新构建。导入包供兼容的 Lean 游戏服务器安装核心游戏。开发容器的启动脚本会额外安装同源复习页面与个性化练习钩子。[本地启动](../README.md)
+工作流临时产物保留三天。对发布标签显式启用打包时，工作流将同一份经过独立复验的 game.zip 及 SHA256SUMS 附到 GitHub Release，供长期下载。包内有复习页、安装脚本和课程目录。在独立运行器里安装静态复习页后，逐项比对其关卡 ID 与课程清单。在自建固定版本客户端的 public 目录安装复习功能后再构建客户端，可记录作答错误。[本地启动](../README.md)
+
+### 发布新课程版本
+
+1. 在发布分支完成课程构建、独立证明、浏览器与兼容性验收。运行 `python scripts/freeze_course.py 1.0.0` 从本次编译的题面生成新快照。命令仅创建新文件。在同一发布版本的检出中，用 `python scripts/freeze_course.py 1.0.0 --check` 复核整个快照。要在后续版本上检验旧关兼容性，运行 `python scripts/check_course.py`。
+2. 将新版本及关数登记在 curriculum/version.json，保留原有版本。旧坐标的存档导入及恢复、当前版本号和兼容关数通过浏览器测试后，将已验证的提交合入主分支。
+3. 为该主分支提交创建并推送版本标签。运行 `gh workflow run build.yml --ref v1.0.0 -f package=true`。独立运行器验收通过后，工作流重新核对哈希、标签与包内版本号，发布 game.zip 和 SHA256SUMS。收到包后执行 `sha256sum -c SHA256SUMS` 可核对下载内容。

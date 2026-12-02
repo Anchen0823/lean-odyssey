@@ -15,4 +15,6 @@ Statement (P : Prop) : P → P := by
 
 Conclusion "同一个证明项可以直接用来关闭相同的目标。"
 
-NewTactic intro exact
+/-- 在已有假设中寻找一个类型正好等于当前目标的证明。 -/
+TacticDoc assumption
+NewTactic intro exact assumption

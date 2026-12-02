@@ -483,3 +483,39 @@ char.fresh	RingCharacteristic	6	L06_FrobeniusSum	frobeniusSum	char.prime	教学	
 char.iterate	RingCharacteristic	7	L07_PowerPipeline	powerPipeline	char.fresh	教学		证明逐次施加两轮素数幂映射，相当于一次按指数 p^(m+n) 取幂。
 char.cancel	RingCharacteristic	8	L08_CancelFrobenius	cancelFrobenius	char.iterate	挑战		域 K 的特征为素数 p。证明两个元素的 p 次幂相等当且仅当这两个元素相等。
 char.classify	RingCharacteristic	9	L09_ClassifyFiniteField	classifyFiniteField	char.cancel	挑战		域中十四和二十一都映射为零。从这两条观测证明域的特征必为七。
+strategy.row	StrategyGames	1	L01_CheckBothReplies	checkBothReplies	truth.countermodel quant.order	教学		对布尔应答上的任意命题 P，证明 P 对每种应答成立等价于它分别对假和真成立。
+strategy.reply	StrategyGames	2	L02_ChooseByObservation	chooseByObservation	strategy.row	教学		先读到一个布尔值，再选取满足 R 的应答。把两行存在证据组成一个可调用的策略，且不使用一般选择公理。
+strategy.uniform	StrategyGames	3	L03_CommitBeforeSeeing	commitBeforeSeeing	strategy.reply	教学		给定一个固定行动，它对所有观测都有效。构造相应的应答策略，并证明该策略对两种观测的回答相同。
+strategy.separate	StrategyGames	4	L04_AdaptiveOnly	adaptiveOnly	strategy.uniform	教学		应答必须等于刚看到的布尔值。构造总能成功的策略，同时证明不存在一个提前固定的应答对所有观测成功。
+strategy.escape	StrategyGames	5	L05_RefuteOneRow	refuteOneRow	strategy.separate	教学		若某一行动无法在所有应答下获胜，从两个可能应答中构造一个使布尔收益为假的具体反应。
+strategy.exclusive	StrategyGames	6	L06_ConflictingCertificates	conflictingCertificates	strategy.escape	教学		若存在一个能应对任意回答的先手行动，证明后手不可能有一个让每个先手行动失败的应答函数。
+strategy.pack	StrategyGames	7	L07_PackCounterstrategy	packCounterstrategy	strategy.exclusive	教学		收益表的每一行都至少有一个使先手失败的回答，构造一份对全部先手行动有效的后手策略。
+strategy.product	StrategyGames	8	L08_ParallelBoards	parallelBoards	strategy.pack	挑战		先手为两张布尔收益表各选一个行动，随后对手分别选择应答。证明两张表能同时总获胜，当且仅当它们各自都能总获胜。
+strategy.determine	StrategyGames	9	L09_FiniteDeterminacy	finiteDeterminacy	strategy.product	挑战		给任意布尔收益表，证明要么先手有保证获胜的行动，要么后手有保证先手失败的应答策略。
+partial.stop	PartialMaps	1	L01_StopAtFailure	stopAtFailure	retr.empty	教学		给定第一阶段在输入 x 处返回 none，证明无论第二阶段怎样实现，组合结果也返回 none。
+partial.pass	PartialMaps	2	L02_TwoSuccesses	twoSuccesses	partial.stop	教学		两段部分函数各有实际成功输出时，证明组合运行得到指定终值。
+partial.trace	PartialMaps	3	L03_RecoverIntermediate	recoverIntermediate	partial.pass	教学		证明部分函数复合返回 z 当且仅当存在一个中间值 y，使两次调用依次成功。
+partial.identity	PartialMaps	4	L04_LiftTotalIdentity	liftTotalIdentity	partial.trace	教学		用 some 把恒等函数视为总能成功的部分函数，验证它在组合的前后两侧都是单位。
+partial.associate	PartialMaps	5	L05_RegroupPipeline	regroupPipeline	partial.identity	教学		三个部分阶段按相同顺序执行，证明改变括号不影响返回值。
+partial.domain	PartialMaps	6	L06_WhereDefined	whereDefined	partial.associate	教学		证明二段计算有某个成功结果当且仅当第一段有一个使第二段也能继续的成功值。
+partial.unique	PartialMaps	7	L07_OneTraceOutput	oneTraceOutput	partial.domain	教学		对同一份部分计算比较两条成功运行证据，证明它们给出的终值相同。
+partial.noncommute	PartialMaps	8	L08_OrderChangesBehavior	orderChangesBehavior	partial.unique	挑战		构造两个从布尔值到可失败布尔值的阶段，二者都可在某个输入成功，但交换执行顺序后，一个组合成功、另一个失败。
+partial.inverse	PartialMaps	9	L09_PartialRoundTrip	partialRoundTrip	partial.noncommute	挑战		编码和解码在每个成功输出上都能反向恢复。证明一个具体编码成功当且仅当相应解码成功，并证明同一编码字符不能来自两个不同输入。
+divide.stop	CertifiedDivision	1	L01_StopBelowDivisor	stopBelowDivisor	bits.width	教学		判断输入已经小于除数时程序返回的商和余数。
+divide.drop	CertifiedDivision	2	L02_DecreasingMeasure	decreasingMeasure	divide.stop	教学		证明执行扣除分支时，新输入严格小于原输入。
+divide.lift	CertifiedDivision	3	L03_LiftCertificate	liftCertificate	divide.drop	教学		已知较小输入能写成除数乘商加余数，恢复原输入的分解。
+divide.range	CertifiedDivision	4	L04_BoundAllRemainders	boundAllRemainders	divide.lift	教学		对除法算法作强归纳，证明递归输出的第二个数始终严格小于除数。
+divide.value	CertifiedDivision	5	L05_ReconstructDividend	reconstructDividend	divide.range	教学		证明除数乘返回的商再加返回的余数，总能还原输入。
+divide.read	CertifiedDivision	6	L06_ExtractQuotient	extractQuotient	divide.value	教学		若余数满足严格上界，证明用标准自然数除法读回的商就是证书中的商。
+divide.edge	CertifiedDivision	7	L07_ThresholdJump	thresholdJump	divide.read	教学		证明正除数的相邻两次输入 d−1、d 的程序输出，从最大可能余数跳到商一余零。
+divide.unique	CertifiedDivision	8	L08_UniqueTranscript	uniqueTranscript	divide.edge	挑战		已知两组商余数都能还原同一输入并满足余数界。证明它们逐项相同。
+divide.spec	CertifiedDivision	9	L09_AgreeWithDivision	agreeWithDivision	divide.unique	挑战		把递归分解、余数上界和商的唯一性合并，证明两个程序部件同时符合标准自然数除法。
+proj.fixed	LinearProjections	1	L01_FixImage	fixImage	rank.decoder retr.split	教学		给定幂等线性观测，证明像中的任意向量再观测一次保持不变。
+proj.remainder	LinearProjections	2	L02_RemainderInvisible	remainderInvisible	proj.fixed	教学		证明从向量减去自己的观测以后，剩余部分落入线性观测的核。
+proj.cross	LinearProjections	3	L03_IntersectionZero	intersectionZero	proj.remainder	教学		一个向量既能由观测产生，又被观测消去，证明它为零。
+proj.split	LinearProjections	4	L04_DecomposeVector	decomposeVector	proj.cross	教学		构造属于像的向量和属于核的向量，并验证两者之和还原输入。
+proj.recover	LinearProjections	5	L05_RecoverVisible	recoverVisible	proj.split	教学		若 v=a+b，其中 a 在像中、b 在核内，证明 a 一定等于 p v。
+proj.complement	LinearProjections	6	L06_ComplementTwice	complementTwice	proj.recover	教学		把原向量减去观测值定义为另一个线性映射，证明该映射幂等。
+proj.exchange	LinearProjections	7	L07_ExchangeKernelImage	exchangeKernelImage	proj.complement	教学		建立双向包含，证明互补映射可以且只可以表示那些被原观测消去的向量。
+proj.unique	LinearProjections	8	L08_UniqueDecomposition	uniqueDecomposition	proj.exchange	挑战		对任意向量，证明满足像和核条件的分解有且仅有一组。
+proj.identify	LinearProjections	9	L09_DetermineProjector	determineProjector	proj.unique	挑战		两个幂等线性观测有完全相同的像和核。证明从这些子空间信息就能确定两个线性映射相等。

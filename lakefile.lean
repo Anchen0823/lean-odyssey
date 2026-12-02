@@ -136,6 +136,8 @@ lean_lib OdysseySets
 
 lean_lib OdysseyPath
 
+lean_lib OdysseyDivision
+
 lean_lib OdysseyProbability
 
 @[test_driver]

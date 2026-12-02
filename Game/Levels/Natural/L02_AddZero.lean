@@ -11,3 +11,7 @@ Statement (n : Nat) : n + 0 = n := by
   rfl
 
 Conclusion "这将是下一关的归纳基例。"
+
+/-- 交换等式的两端，把目标转为反方向的等式。 -/
+TacticDoc symm
+NewTactic symm

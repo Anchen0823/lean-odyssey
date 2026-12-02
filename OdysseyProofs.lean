@@ -55,6 +55,10 @@ import OdysseyProofs.Couplings
 import OdysseyProofs.PathOptimization
 import OdysseyProofs.IntervalFeasibility
 import OdysseyProofs.RingCharacteristic
+import OdysseyProofs.StrategyGames
+import OdysseyProofs.PartialMaps
+import OdysseyProofs.CertifiedDivision
+import OdysseyProofs.LinearProjections
 import OdysseyProofs.Compare
 
 -- Reject direct and indirect imports of game solutions in the independent proof library.
