@@ -436,6 +436,27 @@ async (page) => {
         ],
         result: "Derived nonnegative truncation error and its exact halving after one further term",
       },
+      {
+        world: "determinants", level: 9,
+        tactics: [
+          "rintro ⟨B,prod⟩",
+          "have obstruction := congrArg Matrix.det prod",
+          "rw [Matrix.det_mul,Matrix.det_one,h] at obstruction",
+          "omega",
+        ],
+        result: "Excluded an integer right inverse using the determinant and parity",
+      },
+      {
+        world: "ranknullity", level: 9,
+        tactics: [
+          "rintro ⟨decode,left⟩",
+          "obtain ⟨v,nz,hv⟩ := OdysseyRank.invisible f h",
+          "apply nz",
+          "apply left.injective",
+          "rw [hv,map_zero]",
+        ],
+        result: "Ruled out every decoder of a dimension-reducing linear measurement",
+      },
     ];
     for (const example of examples) {
       await open(example.world, example.level);
