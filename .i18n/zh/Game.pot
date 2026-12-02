@@ -50,6 +50,10 @@ msgstr ""
 msgid "Fin n 表示小于 n 的自然数，可作一个维度的坐标下标。"
 msgstr ""
 
+#: Game/Levels/Expectation/L06_CoinPayout.lean:15
+msgid "Fin.sum_univ_two 把和写成零号、一号的两项。"
+msgstr ""
+
 #: Game/Levels/Counting/L01_InsertFresh.lean:19
 msgid "Finset.card s 是有限集合 s 的元素个数。"
 msgstr ""
@@ -72,6 +76,10 @@ msgstr ""
 
 #: Game/Levels/BigOps/L03_InsertTerm.lean:11
 msgid "Finset.sum_insert 的条件说明这个元素之前没有被计入。"
+msgstr ""
+
+#: Game/Levels/FiniteEvents/L05_DisjointEvents.lean:15
+msgid "Finset.sum_union 需要互斥证明。"
 msgstr ""
 
 #: Game/Levels/Derivatives/L04_ProductSlope.lean:17
@@ -98,7 +106,7 @@ msgstr ""
 msgid "Int.dvd_sub hs ha 给出 d ∣ (a+b)-a。"
 msgstr ""
 
-#: Game.lean:31
+#: Game.lean:33
 msgid "Lean Odyssey · 本科数学证明之旅"
 msgstr ""
 
@@ -410,6 +418,10 @@ msgstr ""
 msgid "mulVecLin 把基于坐标的运算接到抽象线性映射的定理上。"
 msgstr ""
 
+#: Game/Levels/Expectation/L02_IndicatorMean.lean:15
+msgid "mul_ite 分配乘法，Finset.sum_ite_mem 限制下标。"
+msgstr ""
+
 #: Game/Levels/Distance/L05_SwapEnds.lean:13
 msgid "neg_sub 能把 -(y-x) 改写为 x-y。"
 msgstr ""
@@ -456,6 +468,14 @@ msgstr ""
 
 #: Game/Levels/Invariants/L01_Constant.lean:10
 msgid "step k 的右侧是 u k，接上归纳假设 ih。"
+msgstr ""
+
+#: Game/Levels/FiniteEvents/L02_TotalMass.lean:15
+msgid "total 给出权重总和。"
+msgstr ""
+
+#: Game/Levels/FiniteEvents/L02_TotalMass.lean:14
+msgid "univ 包含每个样本点。"
 msgstr ""
 
 #: Game/Levels/LinearMaps/L04_ReadKernel.lean:19
@@ -615,6 +635,14 @@ msgstr ""
 msgid "两个不交有限集的并可按加法计数。"
 msgstr ""
 
+#: Game/Levels/FiniteEvents/L09_IntersectionBound.lean:11
+msgid "两个事件各自达到给定概率。证明它们同时发生的概率至少为两者之和减一。"
+msgstr ""
+
+#: Game/Levels/FiniteEvents/L07_TwoOutcomes.lean:14
+msgid "两个事件的样本编号相同，分布参数不同。"
+msgstr ""
+
 #: Game/Levels/GroupMaps/L04_KernelProduct.lean:15
 msgid "两个像都是单位元时，它们的乘积也等于单位元。"
 msgstr ""
@@ -645,6 +673,10 @@ msgstr ""
 
 #: Game/Levels/Invariants/L04_Coupled.lean:5
 msgid "两个性质一起归纳"
+msgstr ""
+
+#: Game/Levels/Expectation/L03_MeanAdd.lean:10
+msgid "两个收益的期望"
 msgstr ""
 
 #: Game/Levels/Continuity/L05_Triple.lean:28
@@ -697,6 +729,10 @@ msgstr ""
 
 #: Game/Levels/Derivatives/L04_ProductSlope.lean:12
 msgid "两个随点变化的因子"
+msgstr ""
+
+#: Game/Levels/Expectation/L07_VarianceNonnegative.lean:26
+msgid "两个非负实数的积非负。"
 msgstr ""
 
 #: Game/Levels/PrimeFactors/L07_UniqueFactors.lean:8
@@ -763,6 +799,10 @@ msgstr ""
 msgid "两集合计数中的重复项"
 msgstr ""
 
+#: Game/Levels/Expectation/L05_MeanOrder.lean:11
+msgid "两项收益逐点有序，证明非负权重的平均值也有序。"
+msgstr ""
+
 #: Game/Levels/Continuity/L08_SquareAtZero.lean:53
 msgid "严格上界也给出非严格上界。"
 msgstr ""
@@ -777,6 +817,10 @@ msgstr ""
 
 #: Game/Levels/Divisibility/L03_Chain.lean:7
 msgid "串起两个商"
+msgstr ""
+
+#: Game/Levels/FiniteEvents/L05_DisjointEvents.lean:11
+msgid "为两个事件的可加性提供互斥条件。"
 msgstr ""
 
 #: Game/Levels/Integrals/L08_AffineArea.lean:11
@@ -866,6 +910,18 @@ msgstr ""
 
 #: Game/Levels/Integrals/L02_ReverseDirection.lean:20
 msgid "互换定积分两端点会得到相反数。"
+msgstr ""
+
+#: Game/Levels/FiniteEvents/L05_DisjointEvents.lean:10
+msgid "互斥事件相加"
+msgstr ""
+
+#: Game/Levels/FiniteEvents/L05_DisjointEvents.lean:14
+msgid "互斥使并集求和的两项没有重叠。"
+msgstr ""
+
+#: Game/Levels/FiniteEvents/L05_DisjointEvents.lean:20
+msgid "互斥的两部分可分别求和后相加。"
 msgstr ""
 
 #: Game/Levels/Gcd/L07_NoCommon.lean:16
@@ -1040,6 +1096,10 @@ msgstr ""
 msgid "从乘积法则得到平方求导"
 msgstr ""
 
+#: Game/Levels/FiniteEvents/L01_EmptyMass.lean:11
+msgid "从事件的有限和定义读出空事件的概率。"
+msgstr ""
+
 #: Game/Levels/Gcd.lean:12
 msgid "从公因数的整除刻画出发，追踪一次辗转相除，再使用互素条件消去乘积中的因子。"
 msgstr ""
@@ -1050,6 +1110,10 @@ msgstr ""
 
 #: Game/Levels/Natural/L02_AddZero.lean:6
 msgid "从加法的递归基例读出与零相加的结果。"
+msgstr ""
+
+#: Game/Levels/FiniteEvents/L04_EnlargeEvent.lean:11
+msgid "从包含关系与各点权重非负推出概率的单调性。"
 msgstr ""
 
 #: Game/Levels/Quantifiers/L03_Counterexample.lean:7
@@ -1102,6 +1166,10 @@ msgstr ""
 
 #: Game/Levels/Algebra/L05_Equality.lean:12
 msgid "从平方为零得到底数为零，再使用减法与等式的关系。"
+msgstr ""
+
+#: Game/Levels/Expectation/L07_VarianceNonnegative.lean:11
+msgid "从平方偏差定义推出任何有限分布的方差都非负。"
 msgstr ""
 
 #: Game/Levels/Algebra/L03_TwoAB.lean:8
@@ -1180,7 +1248,7 @@ msgstr ""
 msgid "从连续性读出输入半径"
 msgstr ""
 
-#: Game.lean:32
+#: Game.lean:34
 msgid "从逻辑之森开始。在每关输入一行证明，执行后读出新的目标。完成逻辑基础后，选择自然数、实数不等式或有限集合，再沿着地图进入谓词集合、函数与有限求和。用[课程复习](/odyssey-review/index.html)查找正在练习或看过提示的关卡；打开[技能树](/odyssey-review/index.html#skills)查看每道题的先修和后续应用。"
 msgstr ""
 
@@ -1276,6 +1344,10 @@ msgstr ""
 msgid "你可以给出足够小的输入半径，也可以为每个候选半径给出破坏连续性的反例。"
 msgstr ""
 
+#: Game/Levels/Expectation.lean:14
+msgid "你已从有限加权和推导马尔可夫不等式的乘积形式。"
+msgstr ""
+
 #: Game/Levels/Derivatives.lean:14
 msgid "你已从求导证书得到明确的导函数值，并通过代数方程确定临界点。"
 msgstr ""
@@ -1300,6 +1372,10 @@ msgstr ""
 msgid "你已用核说明等像关系，计算复合的核，并把核的大小与单射性联系起来。"
 msgstr ""
 
+#: Game/Levels/FiniteEvents.lean:14
+msgid "你已由可加性和归一化证明两个事件交集的概率下界。"
+msgstr ""
+
 #: Game/Levels/Logic.lean:11
 msgid "你已经可以在假设和结论之间转换视角，继续前往代数大陆或集合群岛。"
 msgstr ""
@@ -1308,7 +1384,7 @@ msgstr ""
 msgid "你已经把集合等式化为逐元素的归属问题。"
 msgstr ""
 
-#: Game.lean:33
+#: Game.lean:35
 msgid "你已经用 Lean 构造了逻辑证明、建立了平方不等式，也用成员关系证明了集合等式。回到一道变化题，试试另一条证明路线。"
 msgstr ""
 
@@ -1336,6 +1412,14 @@ msgstr ""
 msgid "使用 Finset.card_powersetCard k s。"
 msgstr ""
 
+#: Game/Levels/FiniteEvents/L04_EnlargeEvent.lean:15
+msgid "使用 Finset.sum_le_sum_of_subset_of_nonneg。"
+msgstr ""
+
+#: Game/Levels/Expectation/L07_VarianceNonnegative.lean:15
+msgid "使用 Finset.sum_nonneg 与 sq_nonneg。"
+msgstr ""
+
 #: Game/Levels/Limits/L03_EventuallyFixed.lean:14
 msgid "使用 K 作见证，再把 u n 改写成 a。"
 msgstr ""
@@ -1346,6 +1430,10 @@ msgstr ""
 
 #: Game/Levels/Bases/L04_Reconstruct.lean:12
 msgid "使用 b.sum_repr x，注意目标的和在左。"
+msgstr ""
+
+#: Game/Levels/Expectation/L03_MeanAdd.lean:15
+msgid "使用 mul_add 与 Finset.sum_add_distrib。"
 msgstr ""
 
 #: Game/Levels/Logic/L05_Forall.lean:16
@@ -1460,12 +1548,20 @@ msgstr ""
 msgid "先写成 f x * f x，两个交叉项可用环等式合并。"
 msgstr ""
 
+#: Game/Levels/Expectation/L03_MeanAdd.lean:14
+msgid "先分配每一项的权重，再拆有限和。"
+msgstr ""
+
 #: Game/Levels/Bases/L02_CoordinateSum.lean:8
 msgid "先取和向量的表示，再读取其中一个坐标。"
 msgstr ""
 
 #: Game/Levels/PolynomialRoots/L08_DifferenceSquares.lean:23
 msgid "先取幂再求值等于先求值再取幂。"
+msgstr ""
+
+#: Game/Levels/FiniteEvents/L06_ComplementMass.lean:15
+msgid "先取得 Finset.sum_compl_add_sum s P.weight。"
 msgstr ""
 
 #: Game/Levels/Derivatives/L07_PassLimit.lean:16
@@ -1616,6 +1712,10 @@ msgstr ""
 msgid "先通过 g 拉回 s，再通过 f 拉回所得集合。"
 msgstr ""
 
+#: Game/Levels/FiniteEvents/L02_TotalMass.lean:20
+msgid "全样本空间的权重和为一。"
+msgstr ""
+
 #: Game/Levels/Quantifiers/L03_Counterexample.lean:16
 msgid "全称命题必须覆盖每个点，所以只需一个反例。"
 msgstr ""
@@ -1626,6 +1726,10 @@ msgstr ""
 
 #: Game/Levels/Quantifiers/L04_AllAnd.lean:6
 msgid "全称量词与合取"
+msgstr ""
+
+#: Game/Levels/FiniteEvents/L02_TotalMass.lean:10
+msgid "全空间的权重"
 msgstr ""
 
 #: Game/Levels/Congruences/L08_ChineseRemainder.lean:13
@@ -1829,6 +1933,10 @@ msgstr ""
 msgid "区分任意映射造成的计数上界和单射带来的等式。"
 msgstr ""
 
+#: Game/Levels/FiniteEvents/L03_SingleOutcome.lean:11
+msgid "区分单点的权重与多个样本点组成的事件。"
+msgstr ""
+
 #: Game/Levels/Binomial/L02_OutsideRow.lean:8
 msgid "区分只有一种选法与完全没有选法，处理超过全集大小的情形。"
 msgstr ""
@@ -1871,6 +1979,14 @@ msgstr ""
 
 #: Game/Levels/Functions/L02_Inject.lean:16
 msgid "单射：像相同的两个输入必相同。"
+msgstr ""
+
+#: Game/Levels/FiniteEvents/L03_SingleOutcome.lean:14
+msgid "单点有限和只留下一个值。"
+msgstr ""
+
+#: Game/Levels/FiniteEvents/L03_SingleOutcome.lean:23
+msgid "单点集上的和化为那个点的值。"
 msgstr ""
 
 #: Game/Levels/Invariants/L04_Coupled.lean:17
@@ -1961,6 +2077,10 @@ msgstr ""
 msgid "反向需要把 hne 与成员证明打包为一对。"
 msgstr ""
 
+#: Game/Levels/Expectation/L09_MarkovBound.lean:19
+msgid "取 s 为超过正阈值的样本并除以该阈值，就得到马尔可夫不等式。"
+msgstr ""
+
 #: Game/Levels/Continuity/L08_SquareAtZero.lean:29
 msgid "取两个半径中较小的一个，同时满足两个上界。"
 msgstr ""
@@ -2005,6 +2125,10 @@ msgstr ""
 msgid "另一个成员的去留"
 msgstr ""
 
+#: Game/Levels/Expectation/L02_IndicatorMean.lean:14
+msgid "只保留属于 s 的样本点。"
+msgstr ""
+
 #: Game/Levels/BigOps/L02_Single.lean:7
 msgid "只有一项"
 msgstr ""
@@ -2043,6 +2167,10 @@ msgstr ""
 msgid "可以先对每个加数取余，再对和取余。"
 msgstr ""
 
+#: Game/Levels/Expectation/L01_MeanConstant.lean:15
+msgid "可以反向使用 Finset.sum_mul。"
+msgstr ""
+
 #: Game/Levels/Congruences/L01_Residues.lean:11
 msgid "可以直接用 rfl。"
 msgstr ""
@@ -2053,6 +2181,10 @@ msgstr ""
 
 #: Game/Levels/BigOps/L02_Single.lean:12
 msgid "可以让 simp 按单点集合的求和规则计算。"
+msgstr ""
+
+#: Game/Levels/Expectation/L04_MeanScale.lean:15
+msgid "可以逐项使用乘法交换律。"
 msgstr ""
 
 #: Game/Levels/Continuity/L02_IdentityMap.lean:15
@@ -2125,6 +2257,10 @@ msgstr ""
 
 #: Game/Levels/Quantifiers/L04_AllAnd.lean:22
 msgid "同一个 x 的两项证明可分别投影，也可重新配对。"
+msgstr ""
+
+#: Game/Levels/FiniteEvents/L07_TwoOutcomes.lean:18
+msgid "同一个事件在不同分布下有不同概率。"
 msgstr ""
 
 #: Game/Levels/Finset/L05_EraseOther.lean:18
@@ -2263,6 +2399,10 @@ msgstr ""
 msgid "吸收性让我们能在商环中替换乘法的代表元。"
 msgstr ""
 
+#: Game/Levels/Expectation/L08_BernoulliVariance.lean:17
+msgid "命中必然或不可能时方差为零；两种结果都有机会时出现波动。"
+msgstr ""
+
 #: Game/Levels/Distance/L06_SumError.lean:18
 msgid "和的绝对值至多是各项绝对值之和。"
 msgstr ""
@@ -2379,6 +2519,10 @@ msgstr ""
 msgid "在加法群中，x+y=0 当且仅当 x=-y。"
 msgstr ""
 
+#: Game/Levels/Expectation.lean:13
+msgid "在同一有限概率模型上定义随机收益的均值，计算伯努利方差，并估计大收益事件的概率。"
+msgstr ""
+
 #: Game/Levels/Natural/L03_ZeroAdd.lean:10
 msgid "在后继分支可将 congrArg Nat.succ 用于归纳假设。"
 msgstr ""
@@ -2433,6 +2577,10 @@ msgstr ""
 
 #: Game/Levels/SetMaps/L05_Transfer.lean:7
 msgid "在直接像和逆像之间转移子集问题。"
+msgstr ""
+
+#: Game/Levels/Expectation/L04_MeanScale.lean:26
+msgid "在相同的下标集上用逐项相等证明求和相等。"
 msgstr ""
 
 #: Game/Levels/Binomial/L09_FreshLayer.lean:8
@@ -2499,6 +2647,10 @@ msgstr ""
 msgid "基向量只有自己的位置为一。"
 msgstr ""
 
+#: Game/Levels/FiniteEvents/L04_EnlargeEvent.lean:20
+msgid "增加非负项的有限和不会减少。"
+msgstr ""
+
 #: Game/Levels/Functions/L03_InjComp.lean:15
 msgid "处理等式时的消去顺序与求值顺序相反。"
 msgstr ""
@@ -2559,6 +2711,10 @@ msgstr ""
 msgid "大小互补的两个子集层具有相同基数。"
 msgstr ""
 
+#: Game/Levels/FiniteEvents/L06_ComplementMass.lean:10
+msgid "失效与成功的概率"
+msgstr ""
+
 #: Game/Levels/Functions/L07_RightInv.lean:10
 msgid "如果先对 y 应用 g，再应用 f，假设给出了什么？"
 msgstr ""
@@ -2597,6 +2753,10 @@ msgstr ""
 
 #: Game/Levels/Logic/L06_Witness.lean:17
 msgid "存在量词包含一个对象，以及关于该对象的证明。"
+msgstr ""
+
+#: Game/Levels/FiniteEvents/L01_EmptyMass.lean:18
+msgid "它也允许样本空间中的个别结果权重为零。"
 msgstr ""
 
 #: Game/Levels/Algebra/L01_Square.lean:16
@@ -2687,12 +2847,20 @@ msgstr ""
 msgid "对两个线性因子分别使用它们的根判据。"
 msgstr ""
 
+#: Game/Levels/Expectation/L08_BernoulliVariance.lean:11
+msgid "对两点空间的一次命中收益，推导方差随命中概率变化的公式。"
+msgstr ""
+
 #: Game/Levels/Invariants/L05_TwoSteps.lean:9
 msgid "对乘二之前的 n 归纳，下一次取样正好经过两步。"
 msgstr ""
 
 #: Game/Levels/PolynomialRoots/L02_FactorEvaluation.lean:19
 msgid "对乘积求值等于两个值的乘积。"
+msgstr ""
+
+#: Game/Levels/FiniteEvents/L01_EmptyMass.lean:23
+msgid "对事件中的样本点求权重之和。"
 msgstr ""
 
 #: Game/Levels/Counting/L03_Remainder.lean:16
@@ -2899,6 +3067,10 @@ msgstr ""
 msgid "将原变量的误差上界传给它们各自的大小。"
 msgstr ""
 
+#: Game/Levels/Expectation/L04_MeanScale.lean:11
+msgid "将同一个倍率从所有样本的收益移到期望外。"
+msgstr ""
+
 #: Game/Levels/Natural/L03_ZeroAdd.lean:20
 msgid "将同一函数作用于等式的两侧。"
 msgstr ""
@@ -3003,6 +3175,10 @@ msgstr ""
 msgid "尝试 rw [Finset.sum_insert ha]。"
 msgstr ""
 
+#: Game/Levels/FiniteEvents/L03_SingleOutcome.lean:15
+msgid "尝试 simp [FiniteLaw.mass]。"
+msgstr ""
+
 #: Game/Levels/BigOps/L01_EmptySum.lean:12
 msgid "尝试 simp，检查有限集合为空的情形如何消去。"
 msgstr ""
@@ -3024,6 +3200,10 @@ msgstr ""
 msgid "展开 Nat.ModEq 后，两边是同一个命题。"
 msgstr ""
 
+#: Game/Levels/FiniteEvents/L01_EmptyMass.lean:14
+msgid "展开 mass，检查求和下标。"
+msgstr ""
+
 #: Game/Levels/Modes/L03_Challenge.lean:13
 msgid "展开两侧后，它们的差仍是 (a-b)²。你把同一证法迁移到了新的题面。"
 msgstr ""
@@ -3042,6 +3222,14 @@ msgstr ""
 
 #: Game/Levels/Matrices/L02_SumEntry.lean:13
 msgid "展开加法，左右两侧就给出同一个整数。"
+msgstr ""
+
+#: Game/Levels/FiniteEvents/L07_TwoOutcomes.lean:15
+msgid "展开单点有限和和 twoPoint。"
+msgstr ""
+
+#: Game/Levels/Expectation/L04_MeanScale.lean:14
+msgid "展开右侧的常数乘和。"
 msgstr ""
 
 #: Game/Levels/Sets/L01_Membership.lean:10
@@ -3156,6 +3344,10 @@ msgstr ""
 msgid "常函数在任何点的导数为零。"
 msgstr ""
 
+#: Game/Levels/Expectation/L01_MeanConstant.lean:14
+msgid "常数 c 对每个样本点相同。"
+msgstr ""
+
 #: Game/Levels/Integrals/L03_ConstantArea.lean:20
 msgid "常数函数的区间积分由有向长度与该常数给出。"
 msgstr ""
@@ -3170,6 +3362,10 @@ msgstr ""
 
 #: Game/Levels/PolynomialRoots/L01_EvaluateAffine.lean:31
 msgid "常数多项式的求值仍是该常数。"
+msgstr ""
+
+#: Game/Levels/Expectation/L01_MeanConstant.lean:10
+msgid "常量的期望"
 msgstr ""
 
 #: Game/Levels/Derivatives/L08_ShiftedSquare.lean:22
@@ -3212,8 +3408,16 @@ msgstr ""
 msgid "平移改变平方的取值点，内层导数依旧是一。"
 msgstr ""
 
+#: Game/Levels/FiniteEvents/L08_InclusionExclusion.lean:19
+msgid "并集与交集的和恰好修正重复计数。"
+msgstr ""
+
 #: Game/Levels/Counting/L05_Overlap.lean:16
 msgid "并集与交集的基数之和等于两个集合基数之和。"
+msgstr ""
+
+#: Game/Levels/FiniteEvents/L08_InclusionExclusion.lean:17
+msgid "并集公式能精确处理属于两个事件的点。"
 msgstr ""
 
 #: Game/Levels/Sets/L03_Union.lean:10
@@ -3250,6 +3454,10 @@ msgstr ""
 
 #: Game/Levels/Logic/L01_Identity.lean:7
 msgid "引入蕴含的前提，然后从上下文中找到目标 P。"
+msgstr ""
+
+#: Game/Levels/FiniteEvents/L02_TotalMass.lean:18
+msgid "归一化把权重的单位固定为一。"
 msgstr ""
 
 #: Game/Levels/Invariants.lean:11
@@ -3376,12 +3584,24 @@ msgstr ""
 msgid "打开像集见证后，它在原像中的成员资格正好提供目标。"
 msgstr ""
 
+#: Game/Levels/FiniteEvents/L04_EnlargeEvent.lean:10
+msgid "扩大事件"
+msgstr ""
+
+#: Game/Levels/FiniteEvents/L04_EnlargeEvent.lean:14
+msgid "扩大事件新增的每个权重都非负。"
+msgstr ""
+
 #: Game/Levels/QuotientRings/L09_MapBetweenQuotients.lean:17
 msgid "扩大理想后，更多代表元被识别；映射沿着理想包含的方向前进。"
 msgstr ""
 
 #: Game/Levels/Matrices/L09_Noncommuting.lean:10
 msgid "找出一个坐标，区分先做 A 再做 B 与先做 B 再做 A 的结果。"
+msgstr ""
+
+#: Game/Levels/FiniteEvents/L02_TotalMass.lean:11
+msgid "找出概率分布定义中记录归一化的位置。"
 msgstr ""
 
 #: Game/Levels/PolynomialRoots/L05_FactorTheorem.lean:17
@@ -3524,6 +3744,10 @@ msgstr ""
 msgid "把严格小于和小于等于连接成一个严格上界。"
 msgstr ""
 
+#: Game/Levels/FiniteEvents/L06_ComplementMass.lean:11
+msgid "把事件与它的补集拼回整个空间。"
+msgstr ""
+
 #: Game/Levels/Algebra/L02_Expand.lean:9
 msgid "把二次式整理成完全平方。"
 msgstr ""
@@ -3560,6 +3784,10 @@ msgstr ""
 msgid "把删除后的成员假设还原为排除条件与原集合中的成员条件。"
 msgstr ""
 
+#: Game/Levels/FiniteEvents/L06_ComplementMass.lean:25
+msgid "把加法等式改写成一个差。"
+msgstr ""
+
 #: Game/Levels/Algebra/L06_Distance.lean:12
 msgid "把包含 m 的两项移到右侧，看看可以组成哪一个平方。"
 msgstr ""
@@ -3588,6 +3816,10 @@ msgstr ""
 msgid "把可导证书转成连续性，再复用数列极限的传递规则。"
 msgstr ""
 
+#: Game/Levels/Expectation/L01_MeanConstant.lean:23
+msgid "把右侧的同一因子移入或移出有限和。"
+msgstr ""
+
 #: Game/Doc/Tactics.lean:9
 msgid "把合取或双向蕴含拆成两个目标，按顺序分别完成。"
 msgstr ""
@@ -3598,6 +3830,10 @@ msgstr ""
 
 #: Game/Levels/Matrices/L07_MatrixLinear.lean:11
 msgid "把同一个矩阵同时读作坐标计算和整数模上的线性映射，检验其加法律。"
+msgstr ""
+
+#: Game/Levels/Expectation/L03_MeanAdd.lean:11
+msgid "把同一结果上的两笔收益相加，观察总期望如何变化。"
 msgstr ""
 
 #: Game/Levels/Relations/L07_ResidueMap.lean:16
@@ -3638,6 +3874,22 @@ msgstr ""
 
 #: Game/Levels/Sets/L05_Trans.lean:7
 msgid "把属于 r 的条件沿中间集合 s 传到 t。"
+msgstr ""
+
+#: Game/Levels/Expectation/L02_IndicatorMean.lean:11
+msgid "把属于事件时为一、其余为零的随机变量与事件概率联系起来。"
+msgstr ""
+
+#: Game/Levels/Expectation/L02_IndicatorMean.lean:20
+msgid "把左乘分配到两种条件分支。"
+msgstr ""
+
+#: Game/Levels/Expectation/L04_MeanScale.lean:23
+msgid "把左侧的同一因子移入有限和。"
+msgstr ""
+
+#: Game/Levels/Expectation/L01_MeanConstant.lean:11
+msgid "把常数提到有限和外，用总权重为一化简。"
 msgstr ""
 
 #: Game/Levels/Algebra.lean:10
@@ -3684,12 +3936,20 @@ msgstr ""
 msgid "把有限坐标的线性组合重新合成为原向量。"
 msgstr ""
 
+#: Game/Levels/Expectation/L03_MeanAdd.lean:20
+msgid "把权重乘法分配到两个加数。"
+msgstr ""
+
 #: Game/Levels/Sets/L01_Membership.lean:7
 msgid "把条件写成集合，再用已知的不等式证明成员关系。"
 msgstr ""
 
 #: Game/Levels/Binomial.lean:13
 msgid "把杨辉三角的每个数对应到有限集合的一层子集，再用选人、标记、取补集解释恒等式。"
+msgstr ""
+
+#: Game/Levels/FiniteEvents/L03_SingleOutcome.lean:18
+msgid "把概率分配给单点就决定了整个有限分布。"
 msgstr ""
 
 #: Game/Levels/Quantifiers/L04_AllAnd.lean:7
@@ -3829,6 +4089,10 @@ msgstr ""
 msgid "拆成两个相邻区间"
 msgstr ""
 
+#: Game/Levels/Expectation/L02_IndicatorMean.lean:10
+msgid "指示函数的期望"
+msgstr ""
+
 #: Game/Levels/Congruences/L02_DiscardMultiple.lean:10
 msgid "按 Nat.ModEq 看余数，或取用 Nat.ModEq.modulus_mul_add。"
 msgstr ""
@@ -3860,6 +4124,10 @@ msgstr ""
 msgid "按已知化简引理改写目标。用 §0 同时利用局部假设。"
 msgstr ""
 
+#: Game/Levels/Expectation/L02_IndicatorMean.lean:23
+msgid "按成员条件置零的有限和等于在交集上求和。"
+msgstr ""
+
 #: Game/Levels/Binomial/L03_Pascal.lean:8
 msgid "按是否选中最后一个元素，确定两类方案各要从其余 n 个元素里选几个。"
 msgstr ""
@@ -3867,6 +4135,10 @@ msgstr ""
 #. §0: `by_cases h : b = a`
 #: Game/Doc/Tactics.lean:45
 msgid "按某命题的真假分成两个目标，例如 §0。"
+msgstr ""
+
+#: Game/Levels/Expectation/L01_MeanConstant.lean:20
+msgid "按样本概率对实数值收益求加权和。"
 msgstr ""
 
 #: Game/Levels/Binomial/L05_CountSubsets.lean:21
@@ -3913,12 +4185,24 @@ msgstr ""
 msgid "挑战：从小理想换到大理想"
 msgstr ""
 
+#: Game/Levels/Expectation/L08_BernoulliVariance.lean:10
+msgid "挑战：伯努利变量的方差"
+msgstr ""
+
 #: Game/Levels/Matrices/L08_ComposeActions.lean:10
 msgid "挑战：先后作用与矩阵积"
 msgstr ""
 
 #: Game/Levels/Binomial/L09_FreshLayer.lean:7
 msgid "挑战：加入新元素后的大小层"
+msgstr ""
+
+#: Game/Levels/FiniteEvents/L09_IntersectionBound.lean:10
+msgid "挑战：只知道边缘概率"
+msgstr ""
+
+#: Game/Levels/FiniteEvents/L08_InclusionExclusion.lean:10
+msgid "挑战：含重叠的事件"
 msgstr ""
 
 #: Game/Levels/QuotientRings/L08_UniqueDescent.lean:8
@@ -3971,6 +4255,10 @@ msgstr ""
 
 #: Game/Levels/Integrals/L09_RecoverIncrement.lean:10
 msgid "挑战：用区间积分恢复中点函数值"
+msgstr ""
+
+#: Game/Levels/Expectation/L09_MarkovBound.lean:10
+msgid "挑战：用均值约束尾部概率"
 msgstr ""
 
 #: Game/Levels/Binomial/L08_RowTotal.lean:7
@@ -4109,6 +4397,14 @@ msgstr ""
 msgid "新元素保证集合基数增加一，有无这个元素再决定落入哪一层。"
 msgstr ""
 
+#: Game/Levels/Expectation/L07_VarianceNonnegative.lean:18
+msgid "方差测量的是相对均值的平方偏差。"
+msgstr ""
+
+#: Game/Levels/Expectation/L07_VarianceNonnegative.lean:10
+msgid "方差的符号"
+msgstr ""
+
 #: Game/Levels/Binomial/L02_OutsideRow.lean:7
 msgid "无从选择的大小"
 msgstr ""
@@ -4127,6 +4423,10 @@ msgstr ""
 
 #: Game/Levels/QuotientRings/L06_IntegerModulus.lean:16
 msgid "普通整数同余是主理想商环中的相等。"
+msgstr ""
+
+#: Game/Levels/Expectation/L04_MeanScale.lean:21
+msgid "更换收益单位会按同一倍率改变期望。"
 msgstr ""
 
 #: Game/Levels/Invariants/L03_SameOrbit.lean:9
@@ -4169,6 +4469,10 @@ msgstr ""
 msgid "有向区间积分与原函数"
 msgstr ""
 
+#: Game/Levels/FiniteEvents/L07_TwoOutcomes.lean:20
+msgid "有限两点分布，零号结果取权重 p，一号结果取权重 1-p。"
+msgstr ""
+
 #: Game/Levels/Limits/L03_EventuallyFixed.lean:10
 msgid "有限个例外不影响极限"
 msgstr ""
@@ -4193,6 +4497,10 @@ msgstr ""
 msgid "有限基的指标基数等于空间的有限维数。"
 msgstr ""
 
+#: Game/Levels/FiniteEvents.lean:12
+msgid "有限概率与事件"
+msgstr ""
+
 #: Game/Levels/BigOps.lean:11
 msgid "有限求和与乘积"
 msgstr ""
@@ -4203,6 +4511,18 @@ msgstr ""
 
 #: Game/Doc/Definitions.lean:3
 msgid "有限集合。例：s : Finset ℕ 表示 s 是自然数的有限集合。"
+msgstr ""
+
+#: Game/Levels/Expectation.lean:12
+msgid "期望、方差与尾部概率"
+msgstr ""
+
+#: Game/Levels/Expectation/L01_MeanConstant.lean:18
+msgid "期望保持常数。"
+msgstr ""
+
+#: Game/Levels/Expectation/L05_MeanOrder.lean:14
+msgid "权重位于不等号两边的左侧。"
 msgstr ""
 
 #: Game/Levels/Divisibility/L05_Linear.lean:15
@@ -4243,6 +4563,10 @@ msgstr ""
 
 #: Game/Levels/PrimeFactors/L01_PrimeDivisors.lean:7
 msgid "枚举一个素数的正因数"
+msgstr ""
+
+#: Game/Levels/Expectation/L06_CoinPayout.lean:14
+msgid "枚举两个样本点。"
 msgstr ""
 
 #: Game/Levels/LinearMaps/L02_Scale.lean:8
@@ -4303,6 +4627,10 @@ msgstr ""
 
 #: Game/Levels/Bases/L06_DetermineMap.lean:15
 msgid "检验两个线性映射相等时，只需比较它们在基上的值。"
+msgstr ""
+
+#: Game/Levels/FiniteEvents/L07_TwoOutcomes.lean:11
+msgid "模型将概率参数分给零号结果。比较两个模型投中零号的概率。"
 msgstr ""
 
 #: Game/Levels/Congruences/L03_ReduceModulus.lean:14
@@ -4369,6 +4697,10 @@ msgstr ""
 msgid "每一步都保持原值"
 msgstr ""
 
+#: Game/Levels/Expectation/L07_VarianceNonnegative.lean:14
+msgid "每一项是非负权重与平方的积。"
+msgstr ""
+
 #: Game/Levels/Invariants/L05_TwoSteps.lean:5
 msgid "每两步回到原值"
 msgstr ""
@@ -4405,6 +4737,14 @@ msgstr ""
 msgid "每个无序对可以按两种次序列出。"
 msgstr ""
 
+#: Game/Levels/FiniteEvents/L09_IntersectionBound.lean:20
+msgid "每个有限事件都包含在整个样本空间内。"
+msgstr ""
+
+#: Game/Levels/FiniteEvents/L04_EnlargeEvent.lean:23
+msgid "每个样本点的权重非负。"
+msgstr ""
+
 #: Game/Levels/PrimeFactors/L09_BeyondBound.lean:23
 msgid "每个自然数的阶乘都是正数。"
 msgstr ""
@@ -4435,6 +4775,14 @@ msgstr ""
 
 #: Game/Levels/PrimeFactors/L07_UniqueFactors.lean:7
 msgid "比较两份候选分解"
+msgstr ""
+
+#: Game/Levels/FiniteEvents/L07_TwoOutcomes.lean:10
+msgid "比较两枚偏币"
+msgstr ""
+
+#: Game/Levels/FiniteEvents/L04_EnlargeEvent.lean:18
+msgid "比较事件时无需列出所有结果。"
 msgstr ""
 
 #: Game/Levels/Natural/L04_AddSucc.lean:6
@@ -4637,11 +4985,15 @@ msgstr ""
 msgid "用 Fin.sum_univ_two 将有限和展开为两项。"
 msgstr ""
 
+#: Game/Levels/Expectation/L05_MeanOrder.lean:15
+msgid "用 Finset.sum_le_sum 把平均值比较化为每项比较。"
+msgstr ""
+
 #: Game/Levels/QuotientRings/L04_AddNoise.lean:13
 msgid "用 Ideal.Quotient.eq_zero_iff_mem.mpr ht 计算 t 的像。"
 msgstr ""
 
-#: Game.lean:37
+#: Game.lean:39
 msgid "用 Lean 学会拆解本科数学证明"
 msgstr ""
 
@@ -4820,6 +5172,10 @@ msgstr ""
 msgid "用代数大陆 A03 的原命题练习手动拆解。先把序关系化为差非负，再证差是平方。可以用 ring 验证多项式恒等式。标准游戏规则会检查本关直接使用的策略。"
 msgstr ""
 
+#: Game/Levels/FiniteEvents/L08_InclusionExclusion.lean:11
+msgid "用公共部分修正把两个事件直接相加得到的数值。"
+msgstr ""
+
 #: Game/Levels/Counting/L04_EqualSize.lean:7
 msgid "用包含和基数约束判定有限集合相等。"
 msgstr ""
@@ -4918,6 +5274,10 @@ msgstr ""
 msgid "用绝对值的反三角不等式控制输出变化，包括 a = 0 的情形。"
 msgstr ""
 
+#: Game/Levels/Expectation/L04_MeanScale.lean:10
+msgid "用统一倍率计价"
+msgstr ""
+
 #: Game/Doc/Tactics.lean:39
 msgid "用自反性证明两侧按定义相同的等式，也可以把 rfl 当作证明项。"
 msgstr ""
@@ -4942,6 +5302,10 @@ msgstr ""
 msgid "由取补集的双射解释同一行中关于中心对称的两个系数。"
 msgstr ""
 
+#: Game/Levels/Expectation/L07_VarianceNonnegative.lean:23
+msgid "由各项非负推出和非负。"
+msgstr ""
+
 #: Game/Levels/Bases/L04_Reconstruct.lean:7
 msgid "由有限坐标恢复向量"
 msgstr ""
@@ -4964,6 +5328,14 @@ msgstr ""
 
 #: Game/Levels/Divisibility/L07_Sign.lean:7
 msgid "相反数带来的反例"
+msgstr ""
+
+#: Game/Levels/Expectation/L06_CoinPayout.lean:18
+msgid "相同收益可以在不同概率下作加权比较。"
+msgstr ""
+
+#: Game/Levels/Expectation/L07_VarianceNonnegative.lean:20
+msgid "相对均值的平方偏差的期望。"
 msgstr ""
 
 #: Game/Levels/Integrals/L09_RecoverIncrement.lean:11
@@ -5018,12 +5390,24 @@ msgstr ""
 msgid "积分的线性法则需要分别检查 hf 与 hg。"
 msgstr ""
 
+#: Game/Levels/FiniteEvents/L01_EmptyMass.lean:10
+msgid "空事件的权重"
+msgstr ""
+
 #: Game/Levels/PrimeFactors/L06_Multiplicity.lean:28
 msgid "空列表不含任何元素。"
 msgstr ""
 
+#: Game/Levels/FiniteEvents/L01_EmptyMass.lean:15
+msgid "空和的值为零。"
+msgstr ""
+
 #: Game/Levels/BigOps/L01_EmptySum.lean:11
 msgid "空和等于加法单位元。"
+msgstr ""
+
+#: Game/Levels/FiniteEvents/L01_EmptyMass.lean:26
+msgid "空有限集上的和为零。"
 msgstr ""
 
 #: Game/Levels/BigOps/L06_EmptyProd.lean:15
@@ -5208,6 +5592,14 @@ msgstr ""
 msgid "给定逐点蕴含与处处成立的前提，证明结论也处处成立。"
 msgstr ""
 
+#: Game/Levels/FiniteEvents/L01_EmptyMass.lean:20
+msgid "给有限样本点赋予非负权重，所有权重的和为一。"
+msgstr ""
+
+#: Game/Levels/FiniteEvents.lean:13
+msgid "给每个样本点分配非负权重，用有限和推导事件的概率。偏币模型用同一零号事件比较不同分布。"
+msgstr ""
+
 #: Game/Levels/Invariants/L07_Envelope.lean:18
 msgid "给自然数不等式两侧加上相同的右项。"
 msgstr ""
@@ -5372,6 +5764,10 @@ msgstr ""
 msgid "若大集合多出一个元素，它的基数必须严格更大。"
 msgstr ""
 
+#: Game/Levels/Expectation/L02_IndicatorMean.lean:18
+msgid "若奖励只取零和一，平均奖励就是获奖概率。"
+msgstr ""
+
 #: Game/Levels/BigOps/L04_Range.lean:15
 msgid "范围上界是开端点，最后一项的下标比上界小一。"
 msgstr ""
@@ -5386,6 +5782,14 @@ msgstr ""
 
 #: Game/Levels/Sets/L05_Trans.lean:15
 msgid "蕴含的组合给出子集关系的传递性。"
+msgstr ""
+
+#: Game/Levels/FiniteEvents/L06_ComplementMass.lean:14
+msgid "补集与原事件的两个和相加等于总和。"
+msgstr ""
+
+#: Game/Levels/FiniteEvents/L06_ComplementMass.lean:22
+msgid "补集与原事件的和等于全体上的和。"
 msgstr ""
 
 #: Game/Levels/PrimeFactors/L04_ReadFactorList.lean:31
@@ -5456,12 +5860,20 @@ msgstr ""
 msgid "计算两个余类是否相等"
 msgstr ""
 
+#: Game/Levels/Expectation/L06_CoinPayout.lean:10
+msgid "计算两种结果的收益"
+msgstr ""
+
 #: Game/Levels/Counting/L01_InsertFresh.lean:16
 msgid "计算插入一个新成员后的有限集合基数。"
 msgstr ""
 
 #: Game/Levels/Binomial/L07_AdjacentPairs.lean:7
 msgid "计算无序二元组数"
+msgstr ""
+
+#: Game/Levels/FiniteEvents/L06_ComplementMass.lean:20
+msgid "计算至少一次成功时常先计算全都失败的概率。"
 msgstr ""
 
 #: Game/Levels/Matrices/L02_SumEntry.lean:10
@@ -5593,6 +6005,14 @@ msgstr ""
 msgid "读取 hf.deriv 即可得到标准导函数在 a 处的值。"
 msgstr ""
 
+#: Game/Levels/FiniteEvents/L03_SingleOutcome.lean:20
+msgid "读取一个样本点的概率权重。"
+msgstr ""
+
+#: Game/Levels/FiniteEvents/L03_SingleOutcome.lean:10
+msgid "读取单点事件"
+msgstr ""
+
 #: Game/Levels/Bases/L01_UnitCoordinate.lean:7
 msgid "读取第 i 个基向量的第 j 个坐标"
 msgstr ""
@@ -5661,8 +6081,16 @@ msgstr ""
 msgid "这一步同时给出了上误差和下误差的控制。"
 msgstr ""
 
+#: Game/Levels/Expectation/L03_MeanAdd.lean:18
+msgid "这一线性恒等式无需两个收益独立。"
+msgstr ""
+
 #: Game/Levels/Integrals/L01_ZeroLength.lean:14
 msgid "这一结论对任意实函数都成立。"
+msgstr ""
+
+#: Game/Levels/FiniteEvents/L09_IntersectionBound.lean:18
+msgid "这个下界对任意两个事件成立，无须假定独立。"
 msgstr ""
 
 #: Game/Levels/Derivatives/L09_CriticalPoint.lean:21
@@ -5813,8 +6241,12 @@ msgstr ""
 msgid "逐坐标相加"
 msgstr ""
 
-#: Game.lean:38
+#: Game.lean:40
 msgid "逐步练习逻辑、实数不等式和有限集合。每一步都会得到 Lean 的真实反馈。"
+msgstr ""
+
+#: Game/Levels/Expectation/L05_MeanOrder.lean:10
+msgid "逐点优势与平均优势"
 msgstr ""
 
 #: Game/Levels/BigOps/L05_TwoSums.lean:15
@@ -5827,6 +6259,10 @@ msgstr ""
 
 #: Game/Levels/Derivatives/L03_AffineSlope.lean:28
 msgid "逐点相加的两个函数可以逐项求导。"
+msgstr ""
+
+#: Game/Levels/Expectation/L05_MeanOrder.lean:20
+msgid "逐项不等式可以在同一有限集上求和。"
 msgstr ""
 
 #: Game/Levels/Congruences/L07_Compatibility.lean:20
@@ -5881,6 +6317,10 @@ msgstr ""
 msgid "降到商环的映射在代表元上与原映射一致。"
 msgstr ""
 
+#: Game/Levels/Expectation/L09_MarkovBound.lean:11
+msgid "随机变量处处非负，并且在事件 s 上至少为 t。证明 t 乘以该事件概率至多等于总体均值。"
+msgstr ""
+
 #: Game/Levels/Sets.lean:11
 msgid "集合与谓词"
 msgstr ""
@@ -5901,6 +6341,10 @@ msgstr ""
 msgid "集合里的一个数"
 msgstr ""
 
+#: Game/Levels/Expectation/L06_CoinPayout.lean:11
+msgid "零号结果收益 u，另一结果收益 v。把抽象期望写成参数公式。"
+msgstr ""
+
 #: Game/Levels/Relations/L08_NotIdentity.lean:14
 msgid "零和二拥有相同余数。分类可以保留运算结构，同时丢失输入信息。"
 msgstr ""
@@ -5917,6 +6361,14 @@ msgstr ""
 msgid "零类包含的所有代表元正好构成这个理想。"
 msgstr ""
 
+#: Game/Levels/FiniteEvents/L05_DisjointEvents.lean:18
+msgid "非互斥的两项相加时要扣除重叠。"
+msgstr ""
+
+#: Game/Levels/Expectation/L05_MeanOrder.lean:18
+msgid "非负权重保证求平均时保留次序。"
+msgstr ""
+
 #: Game/Levels/PrimeFactors/L05_RebuildNumber.lean:18
 msgid "非零自然数的素因数表乘积恢复原数。"
 msgstr ""
@@ -5929,7 +6381,7 @@ msgstr ""
 msgid "面对新问题，可以先拆出数学事实，再决定将哪些机械步骤交给自动化。"
 msgstr ""
 
-#: Game.lean:34
+#: Game.lean:36
 msgid "题目与提示为本项目原创。项目基于 GameSkeleton 与 lean4game。源码与开发记录见 [GitHub](https://github.com/Anchen0823/lean-odyssey)。"
 msgstr ""
 

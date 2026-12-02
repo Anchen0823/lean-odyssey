@@ -126,6 +126,8 @@ lean_lib Game where
     `@GameServer/GameServer, -- built the GameServer library, too
     `@/makeGameInputs] -- ensure non-Lean inputs are up to date
 
+lean_lib OdysseyProbability
+
 @[test_driver]
 lean_lib OdysseyProofs where
   roots := #[`OdysseyProofs]

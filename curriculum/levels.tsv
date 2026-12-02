@@ -231,3 +231,21 @@ intg.id	Integrals	6	L06_IntegrateIdentity	integrateIdentity	intg.linear	教学		
 intg.ftc	Integrals	7	L07_FundamentalTheorem	fundamentalTheorem	intg.id	教学		把逐点导数证书和被积函数的连续性传给微积分基本定理。
 intg.affine	Integrals	8	L08_AffineArea	affineArea	intg.ftc	挑战		为两个加数提供可积性证明，然后合并一次函数积分与矩形面积。
 intg.increment	Integrals	9	L09_RecoverIncrement	recoverIncrement	intg.affine	挑战		相邻两段积累了相同的量，独立把积分条件转成三个原函数值之间的等式。
+prob.empty	FiniteEvents	1	L01_EmptyMass	emptyMass	count.pigeonhole	教学		从事件的有限和定义读出空事件的概率。
+prob.whole	FiniteEvents	2	L02_TotalMass	totalMass	prob.empty	教学		找出概率分布定义中记录归一化的位置。
+prob.atom	FiniteEvents	3	L03_SingleOutcome	singleOutcome	prob.whole	教学		区分单点的权重与多个样本点组成的事件。
+prob.monotone	FiniteEvents	4	L04_EnlargeEvent	enlargeEvent	prob.atom	教学		从包含关系与各点权重非负推出概率的单调性。
+prob.disjoint	FiniteEvents	5	L05_DisjointEvents	disjointEvents	prob.monotone	教学		为两个事件的可加性提供互斥条件。
+prob.complement	FiniteEvents	6	L06_ComplementMass	complementMass	prob.disjoint	教学		把事件与它的补集拼回整个空间。
+prob.coins	FiniteEvents	7	L07_TwoOutcomes	twoOutcomes	prob.complement	教学		模型将概率参数分给零号结果。比较两个模型投中零号的概率。
+prob.overlap	FiniteEvents	8	L08_InclusionExclusion	inclusionExclusion	prob.coins	挑战		用公共部分修正把两个事件直接相加得到的数值。
+prob.lower	FiniteEvents	9	L09_IntersectionBound	intersectionBound	prob.overlap	挑战		两个事件各自达到给定概率。证明它们同时发生的概率至少为两者之和减一。
+mean.constant	Expectation	1	L01_MeanConstant	meanConstant	prob.lower	教学		把常数提到有限和外，用总权重为一化简。
+mean.indicator	Expectation	2	L02_IndicatorMean	indicatorMean	mean.constant	教学		把属于事件时为一、其余为零的随机变量与事件概率联系起来。
+mean.add	Expectation	3	L03_MeanAdd	meanAdd	mean.indicator	教学		把同一结果上的两笔收益相加，观察总期望如何变化。
+mean.scale	Expectation	4	L04_MeanScale	meanScale	mean.add	教学		将同一个倍率从所有样本的收益移到期望外。
+mean.order	Expectation	5	L05_MeanOrder	meanOrder	mean.scale	教学		两项收益逐点有序，证明非负权重的平均值也有序。
+mean.payout	Expectation	6	L06_CoinPayout	coinPayout	mean.order	教学		零号结果收益 u，另一结果收益 v。把抽象期望写成参数公式。
+mean.variance	Expectation	7	L07_VarianceNonnegative	varianceNonnegative	mean.payout	教学		从平方偏差定义推出任何有限分布的方差都非负。
+mean.bernoulli	Expectation	8	L08_BernoulliVariance	bernoulliVariance	mean.variance	挑战		对两点空间的一次命中收益，推导方差随命中概率变化的公式。
+mean.tail	Expectation	9	L09_MarkovBound	markovBound	mean.bernoulli	挑战		随机变量处处非负，并且在事件 s 上至少为 t。证明 t 乘以该事件概率至多等于总体均值。
