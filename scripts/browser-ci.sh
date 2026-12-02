@@ -28,9 +28,16 @@ for attempt in {1..60}; do
 done
 curl -fsS http://127.0.0.1:18740/odyssey-review/course.json >/dev/null
 "$cli" -s=odyssey-ci open http://127.0.0.1:18740/g/local/lean-odyssey --browser chrome
-"$cli" -s=odyssey-ci run-code --filename "$root/scripts/browser-smoke.js"
-"$cli" -s=odyssey-ci run-code --filename "$root/scripts/review-smoke.js"
-"$cli" -s=odyssey-ci run-code --filename "$root/scripts/progress-smoke.js"
-"$cli" -s=odyssey-ci run-code --filename "$root/scripts/modes-smoke.js"
-"$cli" -s=odyssey-ci run-code --filename "$root/scripts/goals-smoke.js"
-"$cli" -s=odyssey-ci run-code --filename "$root/scripts/practice-smoke.js"
+check_browser() {
+  local name="$1"
+  local output="$work/$name.log"
+  "$cli" -s=odyssey-ci run-code --filename "$root/scripts/$name.js" | tee "$output"
+  python3 "$root/scripts/check_browser_result.py" "$output"
+}
+python3 "$root/tests/test_browser_result.py"
+check_browser browser-smoke
+check_browser review-smoke
+check_browser progress-smoke
+check_browser modes-smoke
+check_browser goals-smoke
+check_browser practice-smoke
