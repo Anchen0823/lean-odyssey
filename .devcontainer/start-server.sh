@@ -19,4 +19,5 @@ fi
 echo "Starting the game server, the game will be at $URL"
 echo "After changing the game, run \`lake build\` and reload the page."
 cd /workspaces/leangame
+export VITE_CLIENT_DEFAULT_LANGUAGE="${VITE_CLIENT_DEFAULT_LANGUAGE:-zh}"
 exec npm start

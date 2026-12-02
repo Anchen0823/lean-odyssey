@@ -12,6 +12,7 @@ modules=(
   Mathlib.Tactic.Positivity
   Mathlib.Data.Set.Basic
   Mathlib.Data.Set.Image
+  Mathlib.Algebra.Group.Int.Defs
   Mathlib.Logic.Function.Basic
   Mathlib.Algebra.BigOperators.Group.Finset.Basic
 )

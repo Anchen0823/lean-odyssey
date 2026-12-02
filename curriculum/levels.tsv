@@ -83,3 +83,19 @@ inv.period	Invariants	5	L05_TwoSteps	twoSteps	inv.coupled	教学		从两步周�
 inv.lower	Invariants	6	L06_Nondecreasing	nondecreasing	inv.period	教学		用相邻项的次序证明初项是整条轨道的下界。
 inv.envelope	Invariants	7	L07_Envelope	envelope	inv.lower	教学		每步至多增加二，从初值上界推出任意时刻的上界。
 inv.conserve	Invariants	8	L08_Conservation	conservation	inv.envelope real.fixed.sum	教学		一个计数器每步加一，另一个每步减一。找出跨越所有时刻的守恒等式。
+dvd.multiple	Divisibility	1	L01_Multiple	multiple	nat.even.witness real.square.expand	教学		从整除符号还原出一个整数商和一个乘法等式。
+dvd.add	Divisibility	2	L02_Add	add	dvd.multiple	教学		把两个整数商相加，构造总和的商。
+dvd.chain	Divisibility	3	L03_Chain	chain	dvd.add	教学		从两个相继的整除关系得到首尾的整除关系。
+dvd.subtract	Divisibility	4	L04_Subtract	subtract	dvd.chain	教学		已知和与一个加数都是 d 的倍数，恢复另一个加数。
+dvd.linear	Divisibility	5	L05_Linear	linear	dvd.subtract	教学		允许对两个倍数分别加权，再把结果相加。
+dvd.mutual	Divisibility	6	L06_Mutual	mutualNat	dvd.linear	教学		在自然数中，用两个方向的整除关系判定相等。
+dvd.sign	Divisibility	7	L07_Sign	sign	dvd.mutual	教学		把相互整除的判等方法放到整数上，构造一族反例。
+dvd.consecutive	Divisibility	8	L08_Consecutive	consecutive	dvd.sign	挑战		独立刻画任意两个相邻整数的公因数必须整除什么。
+rel.refl	Relations	1	L01_Reflexive	reflexive	fn.bijective	教学		将等价关系的三个字段与相应的数学性质对应起来。
+rel.join	Relations	2	L02_CommonEnd	commonEnd	rel.refl	教学		先确定每条关系的方向，再从共同端点连接两个元素。
+rel.kernel	Relations	3	L03_SameValue	sameValue	rel.join	教学		把输出相等看作输入之间的关系，逐项验证等价性。
+rel.inter	Relations	4	L04_Both	both	rel.kernel	教学		将两套分类标准取交集，检验得到的关系是否仍是等价关系。
+rel.pull	Relations	5	L05_Pullback	pullback	rel.inter	教学		将输出空间的等价关系拉回输入空间。
+rel.class	Relations	6	L06_SameClass	sameClass	rel.pull	教学		证明两个元素等价，当且仅当它们拥有相同的相关元素。
+rel.residue	Relations	7	L07_ResidueMap	residueMap	rel.class real.fixed.sum	教学		检查同类输入经过同一运算后，输出是否仍属同类。
+rel.counter	Relations	8	L08_NotIdentity	notIdentity	rel.residue	挑战		独立构造反例，检验按奇偶分类能否恢复原来的自然数。
