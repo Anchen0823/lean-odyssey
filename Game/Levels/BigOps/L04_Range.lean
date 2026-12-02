@@ -1,0 +1,19 @@
+import Game.Metadata
+import Mathlib.Algebra.BigOperators.Group.Finset.Basic
+import Mathlib.Tactic.Ring
+
+World "BigOps"
+Level 4
+Title "范围上界的下一项"
+Introduction "将前 n+1 项的和拆成前 n 项与最后一项。"
+
+Statement (f : Nat → Nat) (n : Nat) : (∑ i ∈ Finset.range (n + 1), f i) = (∑ i ∈ Finset.range n, f i) + f n := by
+  Hint "range n 只含小于 n 的自然数。新出现的指标是 n。"
+  Hint (hidden := true) "向 Finset.sum_range_succ 依次提供 f 和 n。"
+  exact Finset.sum_range_succ f n
+
+Conclusion "范围上界是开端点，最后一项的下标比上界小一。"
+
+/-- 把半开范围末尾的新项拆出来。 -/
+TheoremDoc Finset.sum_range_succ as "Finset.sum_range_succ" in "有限运算"
+NewTheorem Finset.sum_range_succ

@@ -2,7 +2,17 @@
 set -euo pipefail
 cd "$(dirname "${BASH_SOURCE[0]}")/.."
 
-# The versioned manifest is shared with CI. Fetch the closure of the course imports.
-lake exe cache get Mathlib.Basic.Real.Basic Mathlib.Data.Finset.Basic \
-  Mathlib.Tactic.Use Mathlib.Tactic.Linarith Mathlib.Tactic.Ring Mathlib.Tactic.Positivity
+# Fetch just the transitive closure of the modules used in this course.
+modules=(
+  Mathlib.Basic.Real.Basic
+  Mathlib.Data.Finset.Basic
+  Mathlib.Tactic.Use
+  Mathlib.Tactic.Linarith
+  Mathlib.Tactic.Ring
+  Mathlib.Tactic.Positivity
+  Mathlib.Data.Set.Basic
+  Mathlib.Logic.Function.Basic
+  Mathlib.Algebra.BigOperators.Group.Finset.Basic
+)
+lake exe cache get "${modules[@]}"
 lake build

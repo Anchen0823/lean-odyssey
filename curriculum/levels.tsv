@@ -25,3 +25,27 @@ nat.add.assoc	Natural	5	L05_Assoc	assoc	nat.add.two	对最右侧的 c 归纳，�
 nat.cancel	Natural	6	L06_AddCancel	addCancel	nat.add.assoc	从两边同时加 k 的等式恢复 a = b。
 nat.double.step	Natural	7	L07_DoubleStep	doubleStep	nat.cancel	用线性自然数算术整理后继。
 nat.even.witness	Natural	8	L08_EvenWitness	evenWitness	nat.double.step	从一个偶数走两步，明确写出所得偶数的一半。
+set.predicate	Sets	1	L01_Membership	membership	finset.restore	把条件写成集合，再用已知的不等式证明成员关系。
+set.inter.intro	Sets	2	L02_Intersection	intersection	set.predicate	把两个成员证明装入一个交集成员证明。
+set.union.right	Sets	3	L03_Union	union	set.inter.intro	从右边集合的成员证明出发，构造并集成员。
+set.inter.subset	Sets	4	L04_Subset	subset	set.union.right	子集包含要求对每个元素传递成员关系。
+set.subset.trans	Sets	5	L05_Trans	trans	set.inter.subset	把属于 r 的条件沿中间集合 s 传到 t。
+set.diff.not	Sets	6	L06_Difference	difference	set.subset.trans	从差集成员中取出不属于右侧集合的条件。
+set.inter.comm	Sets	7	L07_InterComm	interComm	set.diff.not	通过逐元素等价证明两个集合相等。
+set.absorb	Sets	8	L08_Absorb	absorb	set.inter.comm	逐元素分析相交后保留下来的条件。
+fn.comp.apply	Functions	1	L01_Compose	compose	set.absorb	按顺序计算复合函数的值。
+fn.inject.use	Functions	2	L02_Inject	inject	fn.comp.apply	用单射性把输出相等带回输入相等。
+fn.inject.comp	Functions	3	L03_InjComp	injComp	fn.inject.use	证明两个单射复合后仍为单射。
+fn.surj.use	Functions	4	L04_Surj	surj	fn.inject.comp	将满射条件应用到指定值 y。
+fn.surj.comp	Functions	5	L05_SurjComp	surjComp	fn.surj.use	沿着目标值逆向寻找两次原像。
+fn.left.inverse	Functions	6	L06_LeftInv	leftInv	fn.surj.comp	利用左逆把等像的两个输入恢复出来。
+fn.right.inverse	Functions	7	L07_RightInv	rightInv	fn.left.inverse	为每个 y 写出一个明确的原像。
+fn.bijective	Functions	8	L08_Biject	biject	fn.right.inverse	组合上一组关卡中独立的两个性质。
+big.sum.empty	BigOps	1	L01_EmptySum	emptySum	nat.even.witness	从零个加数的情形认识有限求和符号。
+big.sum.single	BigOps	2	L02_Single	single	big.sum.empty	理解求和指标与函数参数的关系。
+big.sum.insert	BigOps	3	L03_InsertTerm	insertTerm	big.sum.single	在不重复的条件下从和中拆出新增项。
+big.sum.range	BigOps	4	L04_Range	range	big.sum.insert	将前 n+1 项的和拆成前 n 项与最后一项。
+big.sum.split	BigOps	5	L05_TwoSums	twoSums	big.sum.range	将两列在同一集合上的和拆开。
+big.prod.empty	BigOps	6	L06_EmptyProd	emptyProd	big.sum.split	将空和的思想迁移到乘法。
+big.prod.range	BigOps	7	L07_RangeProd	rangeProd	big.prod.empty	寻找求和递推式的乘法版本。
+big.sum.odds	BigOps	8	L08_Odds	odds	big.prod.range	证明从 1 开始的前 n 个奇数之和是平方数。

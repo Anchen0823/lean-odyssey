@@ -57,6 +57,20 @@ async (page) => {
     await completed.waitFor({ timeout: 120000 });
     results.push("N03 induction on zero and successor completed");
 
+    await open("sets", 2);
+    await submit("exact ⟨hs, ht⟩");
+    await completed.waitFor({ timeout: 120000 });
+    results.push("Intersection membership completed");
+
+    await open("functions", 7);
+    await submit("exact fun y => ⟨g y, h y⟩");
+    await completed.waitFor({ timeout: 120000 });
+    results.push("Right inverse supplied a surjectivity witness");
+
+    await open("bigops", 8);
+    await submit("induction n with | zero => simp | succ k ih => rw [Finset.sum_range_succ, ih]; ring");
+    await completed.waitFor({ timeout: 120000 });
+    results.push("Sum of odd numbers completed by induction");
     return results;
   } catch (error) {
     throw new Error([student.url(), ...results, await student.locator("main").innerText(), error.message].join("\n"));
