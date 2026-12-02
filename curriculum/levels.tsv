@@ -177,3 +177,21 @@ cont.compose	Continuity	6	L06_ComposeMaps	composeMaps	cont.triple	教学		先让
 cont.seq	Continuity	7	L07_SequenceImage	sequenceImage	cont.compose	教学		用一个正半径连接函数的 ε–δ 定义和数列的 ε–N 定义。
 cont.square	Continuity	8	L08_SquareAtZero	squareAtZero	cont.seq	挑战		通过同时控制 |x| 小于 1 和小于 ε，直接从定义证明零点处的连续性。
 cont.jump	Continuity	9	L09_JumpAtZero	jumpAtZero	cont.square	挑战		对零点处的阶跃函数，找一个固定输出误差，再为任意正半径构造违反它的输入。
+prime.divisors	PrimeFactors	1	L01_PrimeDivisors	primeDivisors	gcd.cancel	教学		从 d 整除素数 p 的条件中分出两种可能，并留意 1 的特殊地位。
+prime.product	PrimeFactors	2	L02_ProductChoice	productChoice	prime.divisors	教学		用素数整除乘积所得的析取与排除条件锁定一个因子。
+prime.distinct	PrimeFactors	3	L03_DistinctPrimes	distinctPrimes	prime.product	教学		将互素性改写为不整除，再用素数之间的整除判据排除相等。
+prime.list	PrimeFactors	4	L04_ReadFactorList	readFactorList	prime.distinct	教学		把一张含重复元素的素因数表翻译成关于单个素数的两个命题。
+prime.recover	PrimeFactors	5	L05_RebuildNumber	rebuildNumber	prime.list	教学		把相等的列表映到它们的乘积，解释为何要排除零。
+prime.multiplicity	PrimeFactors	6	L06_Multiplicity	multiplicity	prime.recover	教学		比较 84 的素因数表与不保留重复项的版本，检查丢失的倍数。
+prime.unique	PrimeFactors	7	L07_UniqueFactors	uniqueFactors	prime.multiplicity	教学		两份列表顺序可以不同。证明积相等且每项都是素数时，两表只差一个排列。
+prime.factorial	PrimeFactors	8	L08_FactorialBarrier	factorialBarrier	prime.unique	挑战		一个素数整除 n!+1。证明它不可能出现在从 1 到 n 的因子中。
+prime.euclid	PrimeFactors	9	L09_BeyondBound	beyondBound	prime.factorial	挑战		为任意自然数界构造更大的素数，连接因数存在性与阶乘加一的障碍。
+poly.affine	PolynomialRoots	1	L01_EvaluateAffine	evaluateAffine	real.square.expand	教学		辨认多项式里的常数嵌入 C 和不定元 X，再把 x 代入。
+poly.eval	PolynomialRoots	2	L02_FactorEvaluation	factorEvaluation	poly.affine	教学		用求值把多项式环里的乘积转到整数乘积。
+poly.linear	PolynomialRoots	3	L03_ReadRoot	readRoot	poly.eval	教学		将根的定义改写成一次减法为零，并核对等式的方向。
+poly.product	PolynomialRoots	4	L04_ProductRoots	productRoots	poly.linear	教学		利用整数没有零因子，说明乘积的根来自至少一个因子。
+poly.factor	PolynomialRoots	5	L05_FactorTheorem	factorTheorem	poly.product dvd.add	教学		把因式定理的整除结论还原为一个未知商多项式的存在性。
+poly.candidates	PolynomialRoots	6	L06_CandidateRoots	candidateRoots	poly.factor	教学		先从乘积找候选因子，再把每个线性因子译回坐标相等。
+poly.degree	PolynomialRoots	7	L07_MultiplicityCount	multiplicityCount	poly.candidates	教学		使用带重数的根表，把已知次数上界传给根的个数。
+poly.squares	PolynomialRoots	8	L08_DifferenceSquares	differenceSquares	poly.degree	挑战		将平方差在 x 处求值，分解成两个一次因子并恢复符号。
+poly.two	PolynomialRoots	9	L09_TwoDistinctFactors	twoDistinctFactors	poly.squares	挑战		已知 a 与 b 是不同的根。提取第一个因子之后，证明第二个根仍落在商上。

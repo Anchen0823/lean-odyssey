@@ -202,6 +202,26 @@ async (page) => {
         hintAfter: { step: 3, text: /现在外层要求输入距离小于.*budget/ },
         result: "Chose nested radii for function composition and matched the hint to the student's name",
       },
+      {
+        world: "primefactors", level: 8,
+        tactics: [
+          "by_contra h",
+          "have small : p ≤ n := by omega",
+          "have old := Nat.dvd_factorial hp.pos small",
+          "exact hp.not_dvd_one ((Nat.dvd_add_iff_right old).mpr hd)",
+        ],
+        result: "A prime dividing the factorial successor exceeded the proposed bound",
+      },
+      {
+        world: "polynomialroots", level: 9,
+        tactics: [
+          "obtain ⟨q, hq⟩ := Polynomial.dvd_iff_isRoot.mpr ha",
+          "rw [hq] at hb ⊢",
+          "have excluded : ¬(X-C a).IsRoot b := fun h => different (Eq.symm (root_X_sub_C.mp h))",
+          "exact mul_dvd_mul_left _ (Polynomial.dvd_iff_isRoot.mpr ((Polynomial.root_mul.mp hb).resolve_left excluded))",
+        ],
+        result: "Two distinct polynomial roots gave a product of two linear factors",
+      },
     ];
     for (const example of examples) {
       await open(example.world, example.level);

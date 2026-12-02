@@ -21,6 +21,8 @@ import OdysseyProofs.Congruences
 import OdysseyProofs.Matrices
 import OdysseyProofs.Binomial
 import OdysseyProofs.Continuity
+import OdysseyProofs.PrimeFactors
+import OdysseyProofs.PolynomialRoots
 import OdysseyProofs.Compare
 
 -- Reject direct and indirect imports of game solutions in the independent proof library.
