@@ -20,6 +20,10 @@ modules=(
   Mathlib.Topology.Algebra.InfiniteSum.Real
   Mathlib.LinearAlgebra.Matrix.Determinant.Basic
   Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
+  Mathlib.SetTheory.Cardinal.Finite
+  Mathlib.GroupTheory.GroupAction.Quotient
+  Mathlib.Data.Nat.Prime.Basic
+  Mathlib.GroupTheory.Index
   Mathlib.Basic.Real.Basic
   Mathlib.Data.Finset.Basic
   Mathlib.Data.Finset.Card

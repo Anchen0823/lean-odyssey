@@ -457,6 +457,35 @@ async (page) => {
         ],
         result: "Ruled out every decoder of a dimension-reducing linear measurement",
       },
+      {
+        world: "groupactions", level: 9,
+        tactics: [
+          "constructor",
+          "intro unique a fixed",
+          "apply unique",
+          "change a • x=(1:G) • x",
+          "rw [one_smul]",
+          "exact fixed",
+          "intro onlyOne a b same",
+          "have relative := (OdysseyAction.collision a b x).mp same",
+          "exact inv_mul_eq_one.mp (onlyOne _ relative)",
+        ],
+        result: "Characterized identifiable operations by the stabilizer of the observed state",
+      },
+      {
+        world: "cosetindex", level: 9,
+        tactics: [
+          "have divides := Subgroup.index_dvd_of_le nest",
+          "rw [idx] at divides",
+          "rcases (Nat.dvd_prime prime).mp divides with one | same",
+          "exact Or.inl (Subgroup.index_eq_one.mp one)",
+          "have count := Subgroup.relIndex_mul_index nest",
+          "rw [idx,same] at count",
+          "have relative : H.relIndex K=1 := (Nat.eq_of_mul_eq_mul_right prime.pos) (by simpa using count)",
+          "exact Or.inr (le_antisymm (Subgroup.relIndex_eq_one.mp relative) nest)",
+        ],
+        result: "Proved that a subgroup of prime index admits no strict intermediate subgroup",
+      },
     ];
     for (const example of examples) {
       await open(example.world, example.level);
