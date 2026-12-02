@@ -5,4 +5,6 @@ import OdysseyProofs.Natural
 import OdysseyProofs.Sets
 import OdysseyProofs.Functions
 import OdysseyProofs.BigOps
+import OdysseyProofs.Modes
+import OdysseyProofs.Quantifiers
 import OdysseyProofs.Compare

@@ -1,51 +1,61 @@
-id	world	level	module	proof	prerequisites	objective
-logic.identity	Logic	1	L01_Identity	identity		引入蕴含的前提，然后从上下文中找到目标 P。
-logic.and.swap	Logic	2	L02_SwapAnd	swapAnd	logic.identity	从一对同时成立的条件构造顺序相反的一对。
-logic.or.swap	Logic	3	L03_SwapOr	swapOr	logic.and.swap	已知两种可能之一成立，证明顺序调换后的析取。
-logic.negation	Logic	4	L04_NegateOr	negateOr	logic.or.swap	排除 P 后，P 或 Q 的真值完全取决于 Q。
-logic.forall.apply	Logic	5	L05_Forall	atPoint	logic.negation	给定逐点蕴含与处处成立的前提，证明结论也处处成立。
-logic.exists.map	Logic	6	L06_Witness	witness	logic.forall.apply	已知至少一点满足 P，在相同的点建立 Q。
-real.square.nonneg	Algebra	1	L01_Square	square	logic.identity	将库定理 sq_nonneg 用于一个完整的表达式。
-real.square.expand	Algebra	2	L02_Expand	expand	real.square.nonneg	把二次式整理成完全平方。
-real.two.mul	Algebra	3	L03_TwoAB	twoAB	real.square.expand	找到一个非负平方，控制乘积和平方和的大小。
-real.fixed.sum	Algebra	4	L04_FixedSum	fixedSum	real.two.mul	x 与 y 的和为 1。通过代换把二元问题化成一元问题。
-real.equality	Algebra	5	L05_Equality	equality	real.fixed.sum	用双向证明刻画平方为零的条件。
-real.distance	Algebra	6	L06_Distance	distance	real.equality	识别平移后的同一个非负平方。
-finset.member	Finset	1	L01_Member	member	logic.identity	读懂成员关系：a 是自然数，s 是由自然数组成的有限集合。
-finset.insert.membership	Finset	2	L02_Insert	afterInsert	finset.member	证明插入新元素时原有成员仍在集合中。
-finset.erase.membership	Finset	3	L03_EraseMember	eraseMember	finset.insert.membership	把删除后的成员假设还原为排除条件与原集合中的成员条件。
-finset.erase.self	Finset	4	L04_EraseSelf	eraseSelf	finset.erase.membership	证明从 s 删除 a 后，a 已经不在其中。
-finset.erase.other	Finset	5	L05_EraseOther	eraseOther	finset.erase.self	在已知 b 与 a 不同的条件下比较删除前后的成员关系。
-finset.restore	Finset	6	L06_Restore	restore	finset.erase.other	对任意 b 比较两侧的成员资格，证明恢复原集合。
-nat.succ	Natural	1	L01_Succ	succ	logic.identity	比较后继和加一的定义。
-nat.add.zero	Natural	2	L02_AddZero	addZero	nat.succ	从加法的递归基例读出与零相加的结果。
-nat.zero.add	Natural	3	L03_ZeroAdd	zeroAdd	nat.add.zero	把目标拆成零与后继两种情况，使用归纳假设。
-nat.add.two	Natural	4	L04_AddSucc	addSucc	nat.zero.add	比较同一个加法递归的两次展开。
-nat.add.assoc	Natural	5	L05_Assoc	assoc	nat.add.two	对最右侧的 c 归纳，证明加法结合律。
-nat.cancel	Natural	6	L06_AddCancel	addCancel	nat.add.assoc	从两边同时加 k 的等式恢复 a = b。
-nat.double.step	Natural	7	L07_DoubleStep	doubleStep	nat.cancel	用线性自然数算术整理后继。
-nat.even.witness	Natural	8	L08_EvenWitness	evenWitness	nat.double.step	从一个偶数走两步，明确写出所得偶数的一半。
-set.predicate	Sets	1	L01_Membership	membership	finset.restore	把条件写成集合，再用已知的不等式证明成员关系。
-set.inter.intro	Sets	2	L02_Intersection	intersection	set.predicate	把两个成员证明装入一个交集成员证明。
-set.union.right	Sets	3	L03_Union	union	set.inter.intro	从右边集合的成员证明出发，构造并集成员。
-set.inter.subset	Sets	4	L04_Subset	subset	set.union.right	子集包含要求对每个元素传递成员关系。
-set.subset.trans	Sets	5	L05_Trans	trans	set.inter.subset	把属于 r 的条件沿中间集合 s 传到 t。
-set.diff.not	Sets	6	L06_Difference	difference	set.subset.trans	从差集成员中取出不属于右侧集合的条件。
-set.inter.comm	Sets	7	L07_InterComm	interComm	set.diff.not	通过逐元素等价证明两个集合相等。
-set.absorb	Sets	8	L08_Absorb	absorb	set.inter.comm	逐元素分析相交后保留下来的条件。
-fn.comp.apply	Functions	1	L01_Compose	compose	set.absorb	按顺序计算复合函数的值。
-fn.inject.use	Functions	2	L02_Inject	inject	fn.comp.apply	用单射性把输出相等带回输入相等。
-fn.inject.comp	Functions	3	L03_InjComp	injComp	fn.inject.use	证明两个单射复合后仍为单射。
-fn.surj.use	Functions	4	L04_Surj	surj	fn.inject.comp	将满射条件应用到指定值 y。
-fn.surj.comp	Functions	5	L05_SurjComp	surjComp	fn.surj.use	沿着目标值逆向寻找两次原像。
-fn.left.inverse	Functions	6	L06_LeftInv	leftInv	fn.surj.comp	利用左逆把等像的两个输入恢复出来。
-fn.right.inverse	Functions	7	L07_RightInv	rightInv	fn.left.inverse	为每个 y 写出一个明确的原像。
-fn.bijective	Functions	8	L08_Biject	biject	fn.right.inverse	组合上一组关卡中独立的两个性质。
-big.sum.empty	BigOps	1	L01_EmptySum	emptySum	nat.even.witness	从零个加数的情形认识有限求和符号。
-big.sum.single	BigOps	2	L02_Single	single	big.sum.empty	理解求和指标与函数参数的关系。
-big.sum.insert	BigOps	3	L03_InsertTerm	insertTerm	big.sum.single	在不重复的条件下从和中拆出新增项。
-big.sum.range	BigOps	4	L04_Range	range	big.sum.insert	将前 n+1 项的和拆成前 n 项与最后一项。
-big.sum.split	BigOps	5	L05_TwoSums	twoSums	big.sum.range	将两列在同一集合上的和拆开。
-big.prod.empty	BigOps	6	L06_EmptyProd	emptyProd	big.sum.split	将空和的思想迁移到乘法。
-big.prod.range	BigOps	7	L07_RangeProd	rangeProd	big.prod.empty	寻找求和递推式的乘法版本。
-big.sum.odds	BigOps	8	L08_Odds	odds	big.prod.range	证明从 1 开始的前 n 个奇数之和是平方数。
+id	world	level	module	proof	prerequisites	mode	variant_of	objective
+logic.identity	Logic	1	L01_Identity	identity		教学		引入蕴含的前提，然后从上下文中找到目标 P。
+logic.and.swap	Logic	2	L02_SwapAnd	swapAnd	logic.identity	教学		从一对同时成立的条件构造顺序相反的一对。
+logic.or.swap	Logic	3	L03_SwapOr	swapOr	logic.and.swap	教学		已知两种可能之一成立，证明顺序调换后的析取。
+logic.negation	Logic	4	L04_NegateOr	negateOr	logic.or.swap	教学		排除 P 后，P 或 Q 的真值完全取决于 Q。
+logic.forall.apply	Logic	5	L05_Forall	atPoint	logic.negation	教学		给定逐点蕴含与处处成立的前提，证明结论也处处成立。
+logic.exists.map	Logic	6	L06_Witness	witness	logic.forall.apply	教学		已知至少一点满足 P，在相同的点建立 Q。
+real.square.nonneg	Algebra	1	L01_Square	square	logic.identity	教学		将库定理 sq_nonneg 用于一个完整的表达式。
+real.square.expand	Algebra	2	L02_Expand	expand	real.square.nonneg	教学		把二次式整理成完全平方。
+real.two.mul	Algebra	3	L03_TwoAB	twoAB	real.square.expand	教学		找到一个非负平方，控制乘积和平方和的大小。
+real.fixed.sum	Algebra	4	L04_FixedSum	fixedSum	real.two.mul	教学		x 与 y 的和为 1。通过代换把二元问题化成一元问题。
+real.equality	Algebra	5	L05_Equality	equality	real.fixed.sum	教学		用双向证明刻画平方为零的条件。
+real.distance	Algebra	6	L06_Distance	distance	real.equality	教学		识别平移后的同一个非负平方。
+finset.member	Finset	1	L01_Member	member	logic.identity	教学		读懂成员关系：a 是自然数，s 是由自然数组成的有限集合。
+finset.insert.membership	Finset	2	L02_Insert	afterInsert	finset.member	教学		证明插入新元素时原有成员仍在集合中。
+finset.erase.membership	Finset	3	L03_EraseMember	eraseMember	finset.insert.membership	教学		把删除后的成员假设还原为排除条件与原集合中的成员条件。
+finset.erase.self	Finset	4	L04_EraseSelf	eraseSelf	finset.erase.membership	教学		证明从 s 删除 a 后，a 已经不在其中。
+finset.erase.other	Finset	5	L05_EraseOther	eraseOther	finset.erase.self	教学		在已知 b 与 a 不同的条件下比较删除前后的成员关系。
+finset.restore	Finset	6	L06_Restore	restore	finset.erase.other	教学		对任意 b 比较两侧的成员资格，证明恢复原集合。
+nat.succ	Natural	1	L01_Succ	succ	logic.identity	教学		比较后继和加一的定义。
+nat.add.zero	Natural	2	L02_AddZero	addZero	nat.succ	教学		从加法的递归基例读出与零相加的结果。
+nat.zero.add	Natural	3	L03_ZeroAdd	zeroAdd	nat.add.zero	教学		把目标拆成零与后继两种情况，使用归纳假设。
+nat.add.two	Natural	4	L04_AddSucc	addSucc	nat.zero.add	教学		比较同一个加法递归的两次展开。
+nat.add.assoc	Natural	5	L05_Assoc	assoc	nat.add.two	教学		对最右侧的 c 归纳，证明加法结合律。
+nat.cancel	Natural	6	L06_AddCancel	addCancel	nat.add.assoc	教学		从两边同时加 k 的等式恢复 a = b。
+nat.double.step	Natural	7	L07_DoubleStep	doubleStep	nat.cancel	教学		用线性自然数算术整理后继。
+nat.even.witness	Natural	8	L08_EvenWitness	evenWitness	nat.double.step	教学		从一个偶数走两步，明确写出所得偶数的一半。
+set.predicate	Sets	1	L01_Membership	membership	finset.restore	教学		把条件写成集合，再用已知的不等式证明成员关系。
+set.inter.intro	Sets	2	L02_Intersection	intersection	set.predicate	教学		把两个成员证明装入一个交集成员证明。
+set.union.right	Sets	3	L03_Union	union	set.inter.intro	教学		从右边集合的成员证明出发，构造并集成员。
+set.inter.subset	Sets	4	L04_Subset	subset	set.union.right	教学		子集包含要求对每个元素传递成员关系。
+set.subset.trans	Sets	5	L05_Trans	trans	set.inter.subset	教学		把属于 r 的条件沿中间集合 s 传到 t。
+set.diff.not	Sets	6	L06_Difference	difference	set.subset.trans	教学		从差集成员中取出不属于右侧集合的条件。
+set.inter.comm	Sets	7	L07_InterComm	interComm	set.diff.not	教学		通过逐元素等价证明两个集合相等。
+set.absorb	Sets	8	L08_Absorb	absorb	set.inter.comm	教学		逐元素分析相交后保留下来的条件。
+fn.comp.apply	Functions	1	L01_Compose	compose	set.absorb	教学		按顺序计算复合函数的值。
+fn.inject.use	Functions	2	L02_Inject	inject	fn.comp.apply	教学		用单射性把输出相等带回输入相等。
+fn.inject.comp	Functions	3	L03_InjComp	injComp	fn.inject.use	教学		证明两个单射复合后仍为单射。
+fn.surj.use	Functions	4	L04_Surj	surj	fn.inject.comp	教学		将满射条件应用到指定值 y。
+fn.surj.comp	Functions	5	L05_SurjComp	surjComp	fn.surj.use	教学		沿着目标值逆向寻找两次原像。
+fn.left.inverse	Functions	6	L06_LeftInv	leftInv	fn.surj.comp	教学		利用左逆把等像的两个输入恢复出来。
+fn.right.inverse	Functions	7	L07_RightInv	rightInv	fn.left.inverse	教学		为每个 y 写出一个明确的原像。
+fn.bijective	Functions	8	L08_Biject	biject	fn.right.inverse	教学		组合上一组关卡中独立的两个性质。
+big.sum.empty	BigOps	1	L01_EmptySum	emptySum	nat.even.witness	教学		从零个加数的情形认识有限求和符号。
+big.sum.single	BigOps	2	L02_Single	single	big.sum.empty	教学		理解求和指标与函数参数的关系。
+big.sum.insert	BigOps	3	L03_InsertTerm	insertTerm	big.sum.single	教学		在不重复的条件下从和中拆出新增项。
+big.sum.range	BigOps	4	L04_Range	range	big.sum.insert	教学		将前 n+1 项的和拆成前 n 项与最后一项。
+big.sum.split	BigOps	5	L05_TwoSums	twoSums	big.sum.range	教学		将两列在同一集合上的和拆开。
+big.prod.empty	BigOps	6	L06_EmptyProd	emptyProd	big.sum.split	教学		将空和的思想迁移到乘法。
+big.prod.range	BigOps	7	L07_RangeProd	rangeProd	big.prod.empty	教学		寻找求和递推式的乘法版本。
+big.sum.odds	BigOps	8	L08_Odds	odds	big.prod.range	教学		证明从 1 开始的前 n 个奇数之和是平方数。
+method.square.manual	Modes	1	L01_Manual	manual	real.two.mul	底层	real.two.mul	用差非负与平方恒等式手动建立上界。
+method.square.engineering	Modes	2	L02_Engineering	engineering	real.two.mul	工程	real.two.mul	选择关键库引理，再交由非线性算术整理。
+method.square.challenge	Modes	3	L03_Challenge	challenge	method.square.engineering	挑战		独立将平方非负迁移到和的平方上界。
+quant.contra	Quantifiers	1	L01_Contra	contra	logic.exists.map	教学		从一个正向蕴含得到反向的否定蕴含。
+quant.not.exists	Quantifiers	2	L02_NoWitness	noWitness	quant.contra	教学		把不存在见证和逐点排除互相转化。
+quant.counterexample	Quantifiers	3	L03_Counterexample	counterexample	quant.not.exists	教学		从反例构造全称命题的否定。
+quant.all.and	Quantifiers	4	L04_AllAnd	allAnd	quant.counterexample	教学		把每一点满足的两项条件拆成两条全称命题。
+quant.exists.or	Quantifiers	5	L05_ExistsOr	existsOr	quant.all.and	教学		追踪析取分支中的见证，建立两个存在命题的析取。
+quant.diagonal	Quantifiers	6	L06_Diagonal	diagonal	quant.exists.or nat.double.step	教学		假设存在一个与所有自然数都相等的 n。选择一个由 n 决定的反例。
+quant.order	Quantifiers	7	L07_Order	order	quant.diagonal	教学		证明逐点选择后继是可行的，但找不到适用于所有输入的同一个输出。

@@ -30,3 +30,5 @@ playwright-cli -s=odyssey run-code --filename scripts/browser-smoke.js
 复习页安装后，使用同一个 Playwright 会话运行 scripts/review-smoke.js。它通过真实游戏界面显示一个隐藏提示、提交并完成证明，然后切到同源复习页，检查跨标签页进度更新、提示筛选、刷新、窄屏和键盘进入挑战题。Linux CI 在锁定的上游客户端上运行这两份浏览器测试；本地手工运行时，先用 install-review.mjs 安装静态资源。
 
 进度迁移与备份回归使用 scripts/progress-smoke.js。旧格式夹具在 tests/fixtures/legacy-progress.json，命令会在测试自己的浏览器会话中下载一份真实 JSON，并将它导入另一个新会话后比对证明步骤。
+
+清单的 mode 字段控制复习筛选，variant_of 只用于同一命题的不同证明路线。编译审计要求变体与原题具有相同 Lean 类型。挑战关省略提示，其他路线保留教学提示。scripts/modes-smoke.js 实际检查默认难度下底层路线拒绝直接使用 nlinarith，工程路线接受它，并以 Lean 返回的 completed 判断未完成证明。

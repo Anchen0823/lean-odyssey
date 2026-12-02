@@ -31,3 +31,4 @@ curl -fsS http://127.0.0.1:18740/odyssey-review/course.json >/dev/null
 "$cli" -s=odyssey-ci run-code --filename "$root/scripts/browser-smoke.js"
 "$cli" -s=odyssey-ci run-code --filename "$root/scripts/review-smoke.js"
 "$cli" -s=odyssey-ci run-code --filename "$root/scripts/progress-smoke.js"
+"$cli" -s=odyssey-ci run-code --filename "$root/scripts/modes-smoke.js"
