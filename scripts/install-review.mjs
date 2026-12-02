@@ -2,6 +2,8 @@ import { copyFile, mkdir, readFile, rename, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
+import { installPracticeHook } from "./install-practice-hook.mjs";
+
 const root = fileURLToPath(new URL("../", import.meta.url));
 const publicDir = process.argv[2];
 if (!publicDir) throw new Error("Usage: node scripts/install-review.mjs <client-public-dir> [local-folder-name]");
@@ -48,10 +50,11 @@ const theorems = await Promise.all([...introduced].map(async ([name, lessons]) =
 }));
 theorems.sort((a, b) => a.name.localeCompare(b.name, "en"));
 await mkdir(dest, { recursive: true });
-for (const filename of ["index.html", "review.js", "review.css"]) {
+for (const filename of ["index.html", "review.js", "review.css", "practice.mjs"]) {
   await copyFile(path.join(root, "review", filename), path.join(dest, filename));
 }
 const gameId = "g/local/" + folder.toLowerCase();
+await installPracticeHook(path.resolve(publicDir, ".."), gameId);
 const temporary = path.join(dest, `course.${process.pid}.tmp`);
 await writeFile(temporary, JSON.stringify({ gameId, worlds, edges: data.worlds.edges, levels, theorems }), "utf8");
 await rename(temporary, path.join(dest, "course.json"));
