@@ -32,3 +32,5 @@ playwright-cli -s=odyssey run-code --filename scripts/browser-smoke.js
 进度迁移与备份回归使用 scripts/progress-smoke.js。旧格式夹具在 tests/fixtures/legacy-progress.json，命令会在测试自己的浏览器会话中下载一份真实 JSON，并将它导入另一个新会话后比对证明步骤。
 
 清单的 mode 字段控制复习筛选，variant_of 只用于同一命题的不同证明路线。编译审计要求变体与原题具有相同 Lean 类型。挑战关省略提示，其他路线保留教学提示。scripts/modes-smoke.js 实际检查默认难度下底层路线拒绝直接使用 nlinarith，工程路线接受它，并以 Lean 返回的 completed 判断未完成证明。
+
+技能树复验也在 scripts/review-smoke.js 中。它在常规难度核对技能前置与解锁，使用上游 Game Rules 切换到 relaxed，然后从复习页进入原本锁住的题目。证明工坊测试导入 tests/fixtures/workshop-prerequisites.json 以模拟已完成逻辑和代数的学生。scripts/progress-smoke.js 在独立上下文测试取消重置、清除单关与清除整份游戏，再用实际导出的文件恢复。

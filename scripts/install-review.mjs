@@ -23,6 +23,7 @@ const levels = lines.map(line => {
   worlds[row.world] = world.title;
   return {
     id: row.id, mode: row.mode, world: row.world, worldTitle: world.title, number,
+    prerequisites: row.prerequisites.split(/\s+/).filter(Boolean),
     title: entry.title, statement: entry.statement, objective: row.objective,
   };
 });
@@ -35,6 +36,6 @@ for (const filename of ["index.html", "review.js", "review.css"]) {
 }
 const gameId = "g/local/" + folder.toLowerCase();
 const temporary = path.join(dest, `course.${process.pid}.tmp`);
-await writeFile(temporary, JSON.stringify({ gameId, worlds, levels }), "utf8");
+await writeFile(temporary, JSON.stringify({ gameId, worlds, edges: data.worlds.edges, levels }), "utf8");
 await rename(temporary, path.join(dest, "course.json"));
 console.log(`Installed review page for ${levels.length} levels at /odyssey-review/index.html`);

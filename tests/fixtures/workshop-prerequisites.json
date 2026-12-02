@@ -1,0 +1,87 @@
+{
+  "difficulty": 2,
+  "data": {
+    "Logic": {
+      "1": {
+        "proof": [
+          "intro h",
+          "exact h"
+        ],
+        "completed": true
+      },
+      "2": {
+        "proof": [
+          "intro h",
+          "exact ⟨h.2, h.1⟩"
+        ],
+        "completed": true
+      },
+      "3": {
+        "proof": [
+          "exact Or.symm"
+        ],
+        "completed": true
+      },
+      "4": {
+        "proof": [
+          "exact ⟨fun h => h.elim (fun hp => (hn hp).elim) id, Or.inr⟩"
+        ],
+        "completed": true
+      },
+      "5": {
+        "proof": [
+          "exact fun x => step x (allP x)"
+        ],
+        "completed": true
+      },
+      "6": {
+        "proof": [
+          "intro he",
+          "rcases he with ⟨x, hx⟩",
+          "exact ⟨x, step x hx⟩"
+        ],
+        "completed": true
+      }
+    },
+    "Algebra": {
+      "1": {
+        "proof": [
+          "exact sq_nonneg (x - 1)"
+        ],
+        "completed": true
+      },
+      "2": {
+        "proof": [
+          "ring"
+        ],
+        "completed": true
+      },
+      "3": {
+        "proof": [
+          "nlinarith [sq_nonneg (a - b)]"
+        ],
+        "completed": true
+      },
+      "4": {
+        "proof": [
+          "have hy : y = 1 - x := by linarith",
+          "rw [hy]",
+          "nlinarith [sq_nonneg (x - 1 / 2)]"
+        ],
+        "completed": true
+      },
+      "5": {
+        "proof": [
+          "exact sq_eq_zero_iff.trans sub_eq_zero"
+        ],
+        "completed": true
+      },
+      "6": {
+        "proof": [
+          "nlinarith [sq_nonneg (x - m)]"
+        ],
+        "completed": true
+      }
+    }
+  }
+}

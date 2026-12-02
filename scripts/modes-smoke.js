@@ -19,6 +19,10 @@ async (page) => {
 
   try {
     await student.goto(root);
+    await student.getByRole("button", { name: "Open menu" }).click();
+    await student.getByRole("button", { name: "Upload", exact: true }).click();
+    await student.getByLabel("Progress file").setInputFiles("tests/fixtures/workshop-prerequisites.json");
+    await student.getByRole("button", { name: /Load selected file/ }).click();
     await student.getByRole("link", { name: "课程复习" }).click();
     await student.getByLabel("练习方式").selectOption("底层");
     await student.getByRole("link", { name: /底层练习/ }).click();

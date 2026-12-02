@@ -54,6 +54,27 @@ async (page) => {
       throw new Error("Restored proof differs: " + JSON.stringify(saved));
     }
     results.push("Real JSON export restored in a clean session, including unfinished proof steps");
+
+    const review = await fresh.newPage();
+    await review.goto(root.split("/g/")[0] + "/odyssey-review/index.html");
+    await review.getByText("已通关 1 关，另有 1 关正在练习。").waitFor();
+    async function erase(action) {
+      await target.getByRole("button", { name: "Open menu" }).click();
+      await target.getByRole("button", { name: "Erase", exact: true }).click();
+      await target.getByRole("button", { name: action, exact: true }).click();
+    }
+    await erase("Cancel");
+    await target.getByRole("button", { name: "h", exact: true }).first().waitFor();
+    await erase("Delete this Level");
+    await review.getByText("已通关 1 关，另有 0 关正在练习。").waitFor();
+    await target.goto(root);
+    await erase("Delete Everything");
+    await review.getByText("已通关 0 关，另有 0 关正在练习。").waitFor();
+    await openUpload(target);
+    await target.getByLabel("Progress file").setInputFiles(backup);
+    await target.getByRole("button", { name: /Load selected file/ }).click();
+    await review.getByText("已通关 1 关，另有 1 关正在练习。").waitFor();
+    results.push("Cancelled reset, cleared one level, cleared game and restored the backup");
     return results;
   } finally {
     await fresh.close();
