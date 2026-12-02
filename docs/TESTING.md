@@ -52,3 +52,14 @@ OdysseyProofs.lean 同时检查独立证明模块的传递导入，不允许依�
 ## 浏览器脚本的返回结果
 
 固定版 Playwright CLI 有时会在终端写出 `### Error` 并以零状态退出。Linux CI 逐份保存 run-code 输出，检查唯一的结果段、非空的成功断言列表，以及整份输出中的错误段。本机可用 `python scripts/check_browser_result.py <日志文件>` 复验。CI 会同时传播 CLI 自身的非零退出状态。
+
+## 验收服务器导入包
+
+在 GitHub 的 Course verification 工作流选择目标分支或标签，勾选 package。课程和浏览器验收成功后，工作流将源码、固定依赖的编译产物及游戏元数据打成 game.zip。构建包为每个 Git 依赖生成包含锁定提交、文件索引和公开来源地址的浅检出记录，使 Lake 能在干净机器上核实版本。第二台全新 Linux 机器下载同一产物、核对 SHA-256、解压，运行上游导入器使用的两条命令，并用包中的库检查一份学生证明。
+
+```sh
+lake build --no-build
+lake build --no-build GameServer
+```
+
+公开工作流的导入文件保留三天，固定提交与标签可用于重新构建。导入包供兼容的 Lean 游戏服务器安装核心游戏。开发容器的启动脚本会额外安装同源复习页面与个性化练习钩子。[本地启动](../README.md)

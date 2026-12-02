@@ -14,6 +14,8 @@ permissions:
 jobs:
   course:
     runs-on: ubuntu-latest
+    outputs:
+      packaged_sha: ${{ steps.bundle.outputs.sha256 }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
       - name: Install elan
@@ -34,13 +36,42 @@ jobs:
       - name: Play the course and review real progress in Chrome
         run: bash scripts/browser-ci.sh
       - name: Package for server import
+        id: bundle
         if: ${{ github.event_name == 'workflow_dispatch' && inputs.package }}
         run: |
-          find -L .lake -name '*.ilean' -exec truncate -s 0 {} +
-          zip -qr game.zip Game Game.lean OdysseyLogic.lean OdysseyCounting.lean OdysseyProbability.lean OdysseyProbability lean-toolchain lakefile.lean lake-manifest.json .lake .i18n images -x '*/.git/*'
+          bash scripts/package-import.sh "$RUNNER_TEMP/game.zip"
+          echo "sha256=$(sha256sum "$RUNNER_TEMP/game.zip" | cut -d ' ' -f 1)" >> "$GITHUB_OUTPUT"
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
         if: ${{ github.event_name == 'workflow_dispatch' && inputs.package }}
         with:
           name: build-for-server-import
-          path: game.zip
+          path: ${{ runner.temp }}/game.zip
           retention-days: 3
+  verify_import:
+    if: ${{ github.event_name == 'workflow_dispatch' && inputs.package }}
+    needs: course
+    runs-on: ubuntu-latest
+    permissions:
+      actions: read
+      contents: read
+    steps:
+      - name: Download and verify the archive on a fresh runner
+        env:
+          GH_TOKEN: ${{ github.token }}
+          EXPECTED_SHA: ${{ needs.course.outputs.packaged_sha }}
+        run: |
+          gh run download "$GITHUB_RUN_ID" --repo "$GITHUB_REPOSITORY" --name build-for-server-import --dir "$RUNNER_TEMP/artifact"
+          cd "$RUNNER_TEMP/artifact"
+          printf '%s  game.zip\n' "$EXPECTED_SHA" | sha256sum --check
+          mkdir "$RUNNER_TEMP/imported"
+          unzip -q game.zip -d "$RUNNER_TEMP/imported"
+      - name: Check the imported game and server without rebuilding either
+        run: |
+          curl -sSfL https://elan.lean-lang.org/elan-init.sh | sh -s -- -y --default-toolchain none
+          export PATH="$HOME/.elan/bin:$PATH"
+          cd "$RUNNER_TEMP/imported"
+          lean --version
+          lake build --no-build
+          lake build --no-build GameServer
+          python3 -c 'import json; from pathlib import Path; d=json.loads(Path(".lake/gamedata/game.json").read_text()); print(sum(d["worldSize"].values()), "playable coordinates"); assert d["worldSize"]["Logic"] >= 1'
+          printf 'import Game\n#check MyGame.Logic.level1\nexample (P : Prop) : P → P := by intro h; exact h\n' | lake env lean --stdin
