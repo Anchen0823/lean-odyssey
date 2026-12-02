@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>课程复习 · Lean Odyssey</title>
+  <link rel="stylesheet" href="review.css">
+  <script type="module" src="review.js"></script>
+</head>
+<body>
+  <header><div class="bar"><strong lang="en">Lean Odyssey</strong><a id="back" hidden>返回世界地图 ↗</a></div></header>
+  <main>
+    <section class="summary">
+      <div><h1>课程复习</h1><p id="summary" role="status">正在读取本机学习记录…</p></div>
+      <div class="meter"><span id="fraction"></span><progress id="progress" aria-label="课程完成度" value="0" max="1"></progress></div>
+    </section>
+    <section id="course" hidden aria-label="关卡目录">
+      <form id="filters" role="search">
+        <div class="field"><label for="query">查找关卡</label><input id="query" type="search" placeholder="题目、学习目标或 Lean 命题" autocomplete="off"></div>
+        <div class="field"><label for="world">世界</label><select id="world"><option value="">全部世界</option></select></div>
+        <div class="field"><label for="state">学习状态</label><select id="state">
+          <option value="all">全部关卡</option><option value="unfinished">继续练习</option>
+          <option value="hinted">看过提示</option><option value="done">已通关</option><option value="new">未开始</option>
+        </select></div>
+      </form>
+      <p id="matches" role="status" aria-live="polite"></p>
+      <div id="list"></div>
+    </section>
+  </main>
+</body>
+</html>

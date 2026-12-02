@@ -1,6 +1,7 @@
 name: Course verification
 on:
   push:
+    branches: [main]
   pull_request:
   workflow_dispatch:
     inputs:
@@ -26,6 +27,11 @@ jobs:
           lake test
           python3 scripts/check_course.py
           git diff --exit-code -- lake-manifest.json
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1
+        with:
+          node-version: 26
+      - name: Play the course and review real progress in Chrome
+        run: bash scripts/browser-ci.sh
       - name: Package for server import
         if: ${{ github.event_name == 'workflow_dispatch' && inputs.package }}
         run: |

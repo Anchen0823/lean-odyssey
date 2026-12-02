@@ -26,3 +26,5 @@ playwright-cli -s=odyssey run-code --filename scripts/browser-smoke.js
 ## 扩展一个世界
 
 先将数学题面、状态提示与作者解写在新的关卡文件中，再在 OdysseyProofs 的对应世界模块中独立解题。新建世界时，将世界介绍写入 Game/Levels/<World>.lean，并在 Game.lean 中声明额外的教学前置。在 curriculum/levels.tsv 登记稳定 ID、关号、模块、独立定理、前置 ID 与学习目标。运行 python scripts/sync_course.py 自动更新世界、总入口和测试导入；用 --check 可只检查差异。构建后执行类型、公理与浏览器验收，整批通过后合入公开主分支。库定义与定理同名时由编译器决定类型，最终清单以 Lean 审计结果为准。
+
+复习页安装后，使用同一个 Playwright 会话运行 scripts/review-smoke.js。它通过真实游戏界面显示一个隐藏提示、提交并完成证明，然后切到同源复习页，检查跨标签页进度更新、提示筛选、刷新、窄屏和键盘进入挑战题。Linux CI 在锁定的上游客户端上运行这两份浏览器测试；本地手工运行时，先用 install-review.mjs 安装静态资源。

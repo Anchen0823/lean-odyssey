@@ -20,6 +20,12 @@
 
 修改课程后，在容器内执行 `lake build` 并刷新浏览器。执行 `lake test` 运行独立证明回归。手动安装的步骤见 [上游运行说明](https://github.com/leanprover-community/lean4game/blob/v4.36.0/doc/game/running_locally.md)。
 
+## 复习与进度
+
+在游戏地图的介绍中点击 **课程复习**。可按世界、学习目标、Lean 命题或本机学习状态筛选，直接返回关卡；看过提示的已通关题也能单独列出。进度沿用同一浏览器、同一地址下的游戏记录。
+
+Dev Container 连接时自动安装复习页。使用上游手动运行方式时，完成构建后执行 `node scripts/install-review.mjs ../leangame/client/public`，再启动客户端。新增关卡后重跑此命令以更新复习目录。自建服务分发复习页时须将生成的 odyssey-review 目录放在客户端公共资源目录。
+
 ## 开发
 
 [路线图](ROADMAP.md) · [任务看板](docs/BOARD.md) · [验证与交接](docs/STATUS.md) · [开发约定](AGENTS.md)
