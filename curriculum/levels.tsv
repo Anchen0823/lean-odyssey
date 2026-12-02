@@ -249,3 +249,21 @@ mean.payout	Expectation	6	L06_CoinPayout	coinPayout	mean.order	教学		零号结
 mean.variance	Expectation	7	L07_VarianceNonnegative	varianceNonnegative	mean.payout	教学		从平方偏差定义推出任何有限分布的方差都非负。
 mean.bernoulli	Expectation	8	L08_BernoulliVariance	bernoulliVariance	mean.variance	挑战		对两点空间的一次命中收益，推导方差随命中概率变化的公式。
 mean.tail	Expectation	9	L09_MarkovBound	markovBound	mean.bernoulli	挑战		随机变量处处非负，并且在事件 s 上至少为 t。证明 t 乘以该事件概率至多等于总体均值。
+dec.double	Decisions	1	L01_DoubleNegation	doubleNegation	quant.order	教学		持有 P 的一个证明时，说明为何任何否定 P 的假设都会产生矛盾。
+dec.triple	Decisions	2	L02_TripleNegation	tripleNegation	dec.double	教学		处理三层否定时判断每个假设需要哪种输入。
+dec.decide	Decisions	3	L03_DecidableNegation	decidableNegation	dec.triple	教学		给定 P 的判定实例，从排除 ¬P 得到 P。
+dec.split	Decisions	4	L04_DisjunctionElimination	disjunctionElimination	dec.decide	教学		将处理 P 或 Q 的函数拆成两个处理单独输入的函数，并反向组合。
+dec.curry	Decisions	5	L05_CurriedPremises	curriedPremises	dec.split	教学		比较依次接收两个证据与一次接收一对证据的规则。
+dec.reject	Decisions	6	L06_RejectPair	rejectPair	dec.curry	教学		至少一个条件不能成立时，证明两个条件不能同时成立。
+dec.demorgan	Decisions	7	L07_DecidableDeMorgan	decidableDeMorgan	dec.reject	教学		不能同时满足 P 与 Q，并且可以判定 P。给出一个确定的失败分支。
+dec.witness	Decisions	8	L08_TruthPuzzle	truthPuzzle	dec.demorgan	挑战		甲的陈述等价于乙为假，乙的陈述等价于甲和丙都为真。确定三人的真假。
+dec.principle	Decisions	9	L09_ExcludedMiddlePrinciple	excludedMiddlePrinciple	dec.witness	挑战		若所有蕴含都能拆成否定前件或肯定后件，推出排中律；再从排中律恢复拆分原则。
+fit.lagrange	LeastSquares	1	L01_LagrangeIdentity	lagrangeIdentity	mean.tail	教学		计算两个平面向量的点积与有向面积，用恒等式联结它们的平方。
+fit.cauchy	LeastSquares	2	L02_PlanarCauchy	planarCauchy	fit.lagrange	教学		从一个非负平方中读出两个向量点积的上界。
+fit.equal	LeastSquares	3	L03_CauchyEquality	cauchyEquality	fit.cauchy	教学		从面积项判定平面柯西不等式的等号，并处理零坐标。
+fit.order	LeastSquares	4	L04_OrderedPairing	orderedPairing	fit.equal	教学		比较同序配对与逆序配对的乘积和。
+fit.center	LeastSquares	5	L05_ThreeResiduals	threeResiduals	fit.order	教学		已知三个观测值的平均值。精确计算改用另一个位置以后增加的平方损失。
+fit.twopoint	LeastSquares	6	L06_WeightedLoss	weightedLoss	fit.center	教学		在偏币模型上比较任意预测与平均收益作为预测时的损失。
+fit.max	LeastSquares	7	L07_LargestBernoulliVariance	largestBernoulliVariance	fit.twopoint	教学		把两点命中收益的方差限制在四分之一，并给出取等时的概率参数。
+fit.bias	LeastSquares	8	L08_BiasVariance	biasVariance	fit.max	挑战		从有限加权和证明，任意常数预测的平方损失等于方差加上其相对均值的平方偏差。
+fit.unique	LeastSquares	9	L09_UniqueBestPredictor	uniqueBestPredictor	fit.bias	挑战		对任意有限分布与实值收益，证明常数 m 使平方损失达到全局最小，当且仅当它恰为均值。

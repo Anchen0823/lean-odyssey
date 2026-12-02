@@ -280,6 +280,34 @@ async (page) => {
         ],
         result: "Derived the Markov bound by comparing the event sum with the total mean",
       },
+      {
+        world: "decisions", level: 8,
+        tactics: [
+          "have impossible (b : B) : False := (hA.mp (hB.mp b).1) b",
+          "constructor",
+          "exact hA.mpr impossible",
+          "constructor",
+          "exact impossible",
+          "intro c",
+          "exact impossible (hB.mpr ⟨hA.mpr impossible,c⟩)",
+        ],
+        result: "Deduced all three truth values from the two linked claims",
+      },
+      {
+        world: "leastsquares", level: 9,
+        tactics: [
+          "constructor",
+          "intro best",
+          "have h := best (P.mean X)",
+          "rw [FiniteLaw.squared_loss P X m, FiniteLaw.squared_loss P X (P.mean X)] at h",
+          "have zero : (P.mean X-m)^2 = 0 := by nlinarith [sq_nonneg (P.mean X-m)]",
+          "exact Eq.symm (sub_eq_zero.mp (sq_eq_zero_iff.mp zero))",
+          "rintro rfl t",
+          "rw [FiniteLaw.squared_loss P X (P.mean X), FiniteLaw.squared_loss P X t]",
+          "nlinarith [sq_nonneg (P.mean X-t)]",
+        ],
+        result: "Proved that only the mean minimizes the expected squared loss",
+      },
     ];
     for (const example of examples) {
       await open(example.world, example.level);
