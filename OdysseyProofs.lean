@@ -33,6 +33,8 @@ import OdysseyProofs.Decisions
 import OdysseyProofs.LeastSquares
 import OdysseyProofs.Fibonacci
 import OdysseyProofs.ModularPowers
+import OdysseyProofs.Partitions
+import OdysseyProofs.Bijections
 import OdysseyProofs.Compare
 
 -- Reject direct and indirect imports of game solutions in the independent proof library.

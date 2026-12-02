@@ -285,3 +285,21 @@ mpow.euler	ModularPowers	6	L06_EulerPeriod	eulerPeriod	mpow.digits	教学		输�
 mpow.fermat	ModularPowers	7	L07_PrimePeriod	primePeriod	mpow.euler	教学		对不被素数 p 整除的底数，把欧拉周期写成 p-1。
 mpow.exponents	ModularPowers	8	L08_CongruentExponents	congruentExponents	mpow.fermat	挑战		两个指数模 k 同余，且 k 是给定底数的一个周期。证明两个幂的余数相等。
 mpow.combine	ModularPowers	9	L09_JointPeriod	jointPeriod	mpow.exponents	挑战		底数与两个模数各自互素，两个模数也互素。证明两个欧拉周期的最小公倍数给出乘积模数上的周期。
+part.class	Partitions	1	L01_RepresentativeClass	representativeClass	rel.counter	教学		把与 y 等价的所有点组成集合，证明它确实属于类族。
+part.cover	Partitions	2	L02_PartitionCover	partitionCover	part.class	教学		从一个点出发，构造划分中包含它的块。
+part.unique	Partitions	3	L03_UniqueBlock	uniqueBlock	part.cover	教学		若两个块共享一个点，用唯一性证明它们相等。
+part.disjoint	Partitions	4	L04_DisjointBlocks	disjointBlocks	part.unique	教学		将两个不同的等价类转化成集合不交的结论。
+part.shared	Partitions	5	L05_SharingABlock	sharingABlock	part.disjoint	教学		把代表元给出的二元关系解释为两个点落入了同一个块。
+part.fiber	Partitions	6	L06_FunctionFiber	functionFiber	part.shared	教学		只记录函数的输出时，判断两个输入何时落入同一纤维。
+part.coarse	Partitions	7	L07_CoarsenObservation	coarsenObservation	part.fiber	教学		原本同一输出的两个输入经过后处理仍然相同。用关系的包含写出这个结论。
+part.recover	Partitions	8	L08_RecoverRelation	recoverRelation	part.coarse	挑战		给定两个划分的块族相同，证明每对元素在两种关系中是否等价也相同。
+part.factor	Partitions	9	L09_QuotientFactor	quotientFactor	part.recover	挑战		函数在等价输入上给出相等输出。构造商集上的函数，并证明它是具有指定代表元取值的唯一函数。
+bij.inverse	Bijections	1	L01_ReadInverse	readInverse	fn.bijective part.factor	教学		从 e x = y 恢复输入 x，再从恢复的输入推出原等式。
+bij.build	Bijections	2	L02_BuildEquivalence	buildEquivalence	bij.inverse	教学		已给定往返函数及其左右逆证据，把它们打包并验证正向计算。
+bij.fiber	Bijections	3	L03_UniquePreimage	uniquePreimage	bij.build	教学		为指定输出给出原像，并证明它是所有候选中唯一的一个。
+bij.product	Bijections	4	L04_ProductBijection	productBijection	bij.fiber	教学		将两个等价逐坐标作用到有序对，证明整个变换仍然双射。
+bij.domain	Bijections	5	L05_ChangeDomain	changeDomain	bij.product	教学		把每个 α 上的函数变成 β 上的函数，要求在 e x 处仍给出原来在 x 处的值。
+bij.involution	Bijections	6	L06_SelfInverse	selfInverse	bij.domain	教学		同一变换做两次回到原点。把它作为自身的正向函数和逆函数。
+bij.range	Bijections	7	L07_EquivalentRange	equivalentRange	bij.involution	教学		把单射的目标限制到它实际到达的值，使正向计算保持原样。
+bij.hotel	Bijections	8	L08_HilbertHotel	hilbertHotel	bij.range	挑战		构造新增一个元素后的自然数类型与自然数之间的双射，新元素住零号，旧住客依次后移。
+bij.diagonal	Bijections	9	L09_CantorDiagonal	cantorDiagonal	bij.hotel	挑战		若 f 声称给底集的每个元素分配一个集合并列出所有集合，构造一个必定漏掉的集合。

@@ -8,6 +8,8 @@ modules=(
   Mathlib.Algebra.BigOperators.Ring.Finset
   Mathlib.Data.Fintype.BigOperators
   Mathlib.Algebra.BigOperators.Fin
+  Mathlib.Order.Setoid.Partition
+  Mathlib.Logic.Equiv.Set
   Mathlib.Basic.Real.Basic
   Mathlib.Data.Finset.Basic
   Mathlib.Data.Finset.Card
