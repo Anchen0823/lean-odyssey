@@ -35,6 +35,8 @@ import OdysseyProofs.Fibonacci
 import OdysseyProofs.ModularPowers
 import OdysseyProofs.Partitions
 import OdysseyProofs.Bijections
+import OdysseyProofs.Conditioning
+import OdysseyProofs.Covariance
 import OdysseyProofs.Compare
 
 -- Reject direct and indirect imports of game solutions in the independent proof library.

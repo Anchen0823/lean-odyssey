@@ -16,3 +16,7 @@ Conclusion "实际计数前，需要检查分类之间是否重叠。"
 /-- 两个不交有限集的并可按加法计数。 -/
 TheoremDoc Finset.card_union_of_disjoint as "Finset.card_union_of_disjoint" in "组合计数"
 NewTheorem Finset.card_union_of_disjoint
+
+/-- 两部分在相应格中的交为底元，在有限集合上表示没有公共点。 -/
+DefinitionDoc Disjoint as "Disjoint" in "有限计数"
+NewDefinition Disjoint
