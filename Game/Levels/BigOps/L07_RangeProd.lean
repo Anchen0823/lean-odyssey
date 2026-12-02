@@ -16,4 +16,7 @@ Conclusion "从库定理的命名可以迁移到乘法版本，但初始值与�
 
 /-- 把范围末尾的最后一个因子拆出来。 -/
 TheoremDoc Finset.prod_range_succ as "Finset.prod_range_succ" in "有限运算"
-NewTheorem Finset.prod_range_succ
+
+/-- 把后继次幂拆成原来的幂乘一个因子。 -/
+TheoremDoc pow_succ as "pow_succ" in "有限乘积"
+NewTheorem Finset.prod_range_succ pow_succ

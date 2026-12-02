@@ -1,0 +1,22 @@
+import Game.Metadata
+import Mathlib.Data.Fintype.BigOperators
+import Mathlib.Data.Fintype.Powerset
+import Mathlib.Data.Finset.Prod
+import Mathlib.Logic.Equiv.Fin.Basic
+import Mathlib.Tactic.Ring
+
+World "ModelCounts"
+Level 5
+Title "多加入一个二进制位"
+Introduction "不直接枚举比特串，证明每加一个位置，可编码的消息数就翻倍。"
+
+Statement (k : ℕ) : Fintype.card (Fin (k+1) → Bool) = 2*Fintype.card (Fin k → Bool) := by
+  Hint "将两边的类型基数转化为自然数的幂。"
+  Hint (hidden := true) "从 pow_succ 得到新增位置的贡献。"
+  simp [pow_succ,Nat.mul_comm]
+
+Conclusion "每个已有消息都产生两个后继。"
+
+/-- 交换自然数乘积的两个因子。 -/
+TheoremDoc Nat.mul_comm as "Nat.mul_comm" in "有限计数"
+NewTheorem Nat.mul_comm

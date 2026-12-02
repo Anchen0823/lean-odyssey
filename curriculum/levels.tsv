@@ -321,3 +321,21 @@ cov.add	Covariance	6	L06_CovarianceAdd	covarianceAdd	cov.product	教学		证明�
 cov.sum	Covariance	7	L07_VarianceOfSum	varianceOfSum	cov.add	教学		算出总方差中两个变量共同变化带来的校正项。
 cov.coin	Covariance	8	L08_TwoPointCovariance	twoPointCovariance	cov.sum	挑战		两个收益都依赖同一枚偏币。推导它们的协方差与两个收益差、以及 p 和 1-p 的关系。
 cov.cauchy	Covariance	9	L09_CovarianceBound	covarianceBound	cov.coin	挑战		对任意有限分布证明协方差的平方不超过两个方差的乘积，包括方差为零的情形。
+model.pairs	ModelCounts	1	L01_IndependentLabels	independentLabels	bij.range count.pigeonhole	教学		每个对象由两个独立标签组成。将完整记录的种数写成两个标签数的乘积。
+model.branches	ModelCounts	2	L02_TaggedAlternatives	taggedAlternatives	model.pairs	教学		记录要么来自左边表，要么来自右边表。即使两个表有相同的编号，也保留来源标签。
+model.optional	ModelCounts	3	L03_OptionalField	optionalField	model.branches	教学		一个字段可以缺失，另一个字段必须填写。计算所有记录数。
+model.words	ModelCounts	4	L04_FiniteWords	finiteWords	model.optional	教学		长度为 k 的字由一个给各位置分配字符的函数表示。计算 q 个字符能形成的字数。
+model.bit	ModelCounts	5	L05_OneMoreBit	oneMoreBit	model.words	教学		不直接枚举比特串，证明每加一个位置，可编码的消息数就翻倍。
+model.omit	ModelCounts	6	L06_RemoveOneLabel	removeOneLabel	model.bit	教学		从 n+1 个编号中禁止一个任意指定编号，计算剩余合法元素数。
+model.dependent	ModelCounts	7	L07_DependentChoices	dependentChoices	model.omit	教学		每个类别有自己的标签数。对所有带类别的标签计数。
+model.offdiag	ModelCounts	8	L08_DifferentLabels	differentLabels	model.dependent	挑战		一个有限候选表中取两个不同标签，保留先后顺序。推导不用逐一枚举的计数式。
+model.capacity	ModelCounts	9	L09_EncodingCapacity	encodingCapacity	model.offdiag	挑战		给长度 k 的二进制消息提供有限整数编号，证明恰好有一种容量界，任何更小的编号表都无法单射编码。
+inc.empty	Incidence	1	L01_NoIncidence	noIncidence	model.capacity count.pigeonhole	教学		把右侧与指定对象有关联的对象数记作度数，先检查空关系。
+inc.complete	Incidence	2	L02_AllNeighbors	allNeighbors	inc.empty	教学		若每个右侧对象都关联，计算一个左侧对象的度数。
+inc.diagonal	Incidence	3	L03_ExactlyOneNeighbor	exactlyOneNeighbor	inc.complete	教学		两侧使用同一标签集，只允许两个标签相同的配对。
+inc.more	Incidence	4	L04_MoreEdges	moreEdges	inc.diagonal	教学		给定两个右侧候选集相同的关系，第一种关系中的每条边也存在于第二种关系中。
+inc.complement	Incidence	5	L05_MissingEdges	missingEdges	inc.more	教学		对固定左侧点统计已有和缺失的所有关联。
+inc.matrix	Incidence	6	L06_IncidenceMatrix	incidenceMatrix	inc.complement	教学		把每条关联记成一个一，无关联记成零，用两个有限和计算左侧的总度数。
+inc.double	Incidence	7	L07_CountBothSides	countBothSides	inc.matrix	教学		交换求和次序，证明从两端计算总关联数会得到同一自然数。
+inc.bound	Incidence	8	L08_CapacityBound	capacityBound	inc.double	挑战		每个左侧对象至少有 d 项关联，每个右侧对象至多接收 k 项。给出两边对象数必须满足的容量不等式。
+inc.overload	Incidence	9	L09_OverloadedStation	overloadedStation	inc.bound	挑战		十个小组各至少使用九个工位中的四个。证明某个工位至少被五个小组使用。

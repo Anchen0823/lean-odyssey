@@ -98,6 +98,14 @@ msgstr ""
 msgid "Finset.sum_union 需要互斥证明。"
 msgstr ""
 
+#: Game/Levels/ModelCounts/L01_IndependentLabels.lean:15
+msgid "Fintype.card_prod 计算乘积类型。"
+msgstr ""
+
+#: Game/Levels/ModelCounts/L07_DependentChoices.lean:15
+msgid "Fintype.card_sigma 会给出各纤维基数的和。"
+msgstr ""
+
 #: Game/Levels/Derivatives/L04_ProductSlope.lean:17
 msgid "HasDerivAt.mul 的结论中，第一个斜率与第二个函数值相乘。"
 msgstr ""
@@ -122,7 +130,7 @@ msgstr ""
 msgid "Int.dvd_sub hs ha 给出 d ∣ (a+b)-a。"
 msgstr ""
 
-#: Game.lean:41
+#: Game.lean:43
 msgid "Lean Odyssey · 本科数学证明之旅"
 msgstr ""
 
@@ -567,6 +575,10 @@ msgstr ""
 msgid "一个基向量在自身编号的坐标为一，在其他位置为零。"
 msgstr ""
 
+#: Game/Levels/ModelCounts/L03_OptionalField.lean:11
+msgid "一个字段可以缺失，另一个字段必须填写。计算所有记录数。"
+msgstr ""
+
 #: Game/Levels/Limits/L07_ReciprocalTail.lean:41
 msgid "一个数减零等于它自身。"
 msgstr ""
@@ -581,6 +593,10 @@ msgstr ""
 
 #: Game/Levels/Integrals/L02_ReverseDirection.lean:23
 msgid "一个数的相反数与它相加为零。"
+msgstr ""
+
+#: Game/Levels/ModelCounts/L08_DifferentLabels.lean:11
+msgid "一个有限候选表中取两个不同标签，保留先后顺序。推导不用逐一枚举的计数式。"
 msgstr ""
 
 #: Game/Levels/Covariance/L04_ConstantCovariance.lean:18
@@ -617,6 +633,10 @@ msgstr ""
 
 #: Game/Levels/PolynomialRoots/L07_MultiplicityCount.lean:17
 msgid "一个非零多项式的次数为其根数提供预算。"
+msgstr ""
+
+#: Game/Levels/Incidence/L01_NoIncidence.lean:18
+msgid "一个顶点所关联的另一侧顶点数。"
 msgstr ""
 
 #: Game/Levels/Logic/L04_NegateOr.lean:6
@@ -691,6 +711,10 @@ msgstr ""
 msgid "不同块互不相交"
 msgstr ""
 
+#: Game/Levels/ModelCounts/L07_DependentChoices.lean:14
+msgid "不同类别对应不同大小的纤维。"
+msgstr ""
+
 #: Game/Levels/PrimeFactors/L03_DistinctPrimes.lean:7
 msgid "不同素数没有非平凡公因子"
 msgstr ""
@@ -701,6 +725,10 @@ msgstr ""
 
 #: Game/Levels/PolynomialRoots/L01_EvaluateAffine.lean:28
 msgid "不定元的求值给出代入的数。"
+msgstr ""
+
+#: Game/Levels/ModelCounts/L05_OneMoreBit.lean:11
+msgid "不直接枚举比特串，证明每加一个位置，可编码的消息数就翻倍。"
 msgstr ""
 
 #: Game/Levels/PrimeFactors/L09_BeyondBound.lean:20
@@ -903,6 +931,10 @@ msgstr ""
 msgid "两份列表顺序可以不同。证明积相等且每项都是素数时，两表只差一个排列。"
 msgstr ""
 
+#: Game/Levels/Incidence/L03_ExactlyOneNeighbor.lean:9
+msgid "两侧使用同一标签集，只允许两个标签相同的配对。"
+msgstr ""
+
 #: Game/Levels/BigOps/L05_TwoSums.lean:11
 msgid "两侧使用相同的指标集合，所以只需改变加法的分组。"
 msgstr ""
@@ -1060,6 +1092,10 @@ msgstr ""
 msgid "主理想上的整数余类"
 msgstr ""
 
+#: Game/Levels/ModelCounts/L08_DifferentLabels.lean:24
+msgid "乘以一保持原自然数。"
+msgstr ""
+
 #: Game/Levels/QuotientRings/L05_MultiplyClasses.lean:8
 msgid "乘法与代表元的选择"
 msgstr ""
@@ -1140,6 +1176,10 @@ msgstr ""
 msgid "互斥的两部分可分别求和后相加。"
 msgstr ""
 
+#: Game/Levels/ModelCounts/L02_TaggedAlternatives.lean:20
+msgid "互斥的带标签分支按加法计数。"
+msgstr ""
+
 #: Game/Levels/Gcd/L07_NoCommon.lean:16
 msgid "互素使每个公共整除约束都退化为整除一。"
 msgstr ""
@@ -1180,6 +1220,10 @@ msgstr ""
 msgid "交换两个数的位置保留互素条件。"
 msgstr ""
 
+#: Game/Levels/Incidence/L07_CountBothSides.lean:26
+msgid "交换两个有限求和的顺序。"
+msgstr ""
+
 #: Game/Levels/Logic/L02_SwapAnd.lean:6
 msgid "交换两个条件"
 msgstr ""
@@ -1212,12 +1256,20 @@ msgstr ""
 msgid "交换有限交的两个事件。"
 msgstr ""
 
+#: Game/Levels/Incidence/L07_CountBothSides.lean:9
+msgid "交换求和次序，证明从两端计算总关联数会得到同一自然数。"
+msgstr ""
+
 #: Game/Levels/Distance/L05_SwapEnds.lean:8
 msgid "交换端点"
 msgstr ""
 
 #: Game/Levels/Integrals/L02_ReverseDirection.lean:10
 msgid "交换端点改变符号"
+msgstr ""
+
+#: Game/Levels/ModelCounts/L05_OneMoreBit.lean:20
+msgid "交换自然数乘积的两个因子。"
 msgstr ""
 
 #: Game/Levels/Quantifiers/L07_Order.lean:6
@@ -1286,6 +1338,18 @@ msgstr ""
 
 #: Game/Levels/Bijections/L01_ReadInverse.lean:7
 msgid "从 e x = y 恢复输入 x，再从恢复的输入推出原等式。"
+msgstr ""
+
+#: Game/Levels/Incidence/L04_MoreEdges.lean:13
+msgid "从 hb 中提取关系本身，再套用 h。"
+msgstr ""
+
+#: Game/Levels/ModelCounts/L06_RemoveOneLabel.lean:11
+msgid "从 n+1 个编号中禁止一个任意指定编号，计算剩余合法元素数。"
+msgstr ""
+
+#: Game/Levels/ModelCounts/L05_OneMoreBit.lean:15
+msgid "从 pow_succ 得到新增位置的贡献。"
 msgstr ""
 
 #: Game/Levels/Bases/L01_UnitCoordinate.lean:8
@@ -1382,6 +1446,10 @@ msgstr ""
 
 #: Game/Levels/FiniteEvents/L01_EmptyMass.lean:11
 msgid "从事件的有限和定义读出空事件的概率。"
+msgstr ""
+
+#: Game/Levels/ModelCounts/L06_RemoveOneLabel.lean:21
+msgid "从全集的基数减去被删子类型的基数。"
 msgstr ""
 
 #: Game/Levels/Gcd.lean:12
@@ -1520,6 +1588,10 @@ msgstr ""
 msgid "从有限基读出维数"
 msgstr ""
 
+#: Game/Levels/ModelCounts.lean:13
+msgid "从标签、独立字段和变长记录计数，逐步计算无损编码需要多少可区分的码字。"
+msgstr ""
+
 #: Game/Levels/PolynomialRoots/L05_FactorTheorem.lean:9
 msgid "从根提取一次因子"
 msgstr ""
@@ -1576,7 +1648,7 @@ msgstr ""
 msgid "从逐点平方界与非负界得到两个有限和乘积的柯西上界。"
 msgstr ""
 
-#: Game.lean:42
+#: Game.lean:44
 msgid "从逻辑之森开始。在每关输入一行证明，执行后读出新的目标。完成逻辑基础后，选择自然数、实数不等式或有限集合，再沿着地图进入谓词集合、函数与有限求和。打开[个性化复习](/odyssey-review/index.html#practice)按本机记录选择下一次练习。用[课程复习](/odyssey-review/index.html)查找正在练习或看过提示的关卡；打开[技能树](/odyssey-review/index.html#skills)查看每道题的先修和后续应用。"
 msgstr ""
 
@@ -1732,6 +1804,10 @@ msgstr ""
 msgid "你已区分故障导致报警的概率和报警后确有故障的概率，并用基准发生率连接两者。"
 msgstr ""
 
+#: Game/Levels/Incidence.lean:14
+msgid "你已将一个任意有限关联表的两种计数方法用于证明超载必然发生。"
+msgstr ""
+
 #: Game/Levels/Integrals.lean:14
 msgid "你已把可积性写进证明，计算仿射函数的有向面积，并从相等积分恢复原函数的中点关系。"
 msgstr ""
@@ -1764,7 +1840,7 @@ msgstr ""
 msgid "你已经把集合等式化为逐元素的归属问题。"
 msgstr ""
 
-#: Game.lean:43
+#: Game.lean:45
 msgid "你已经用 Lean 构造了逻辑证明、建立了平方不等式，也用成员关系证明了集合等式。回到一道变化题，试试另一条证明路线。"
 msgstr ""
 
@@ -1786,6 +1862,10 @@ msgstr ""
 
 #: Game/Levels/Congruences.lean:14
 msgid "你已给出约分的反例与正确条件，并证明两条相容余数约束有公共解。"
+msgstr ""
+
+#: Game/Levels/ModelCounts.lean:14
+msgid "你已能从记录的数据类型得到计数公式，也能证明低于容量的编码必然碰撞。"
 msgstr ""
 
 #: Game/Levels/Partitions.lean:14
@@ -1816,6 +1896,10 @@ msgstr ""
 msgid "使用 ExistsUnique.unique 同时提供两个块的证明。"
 msgstr ""
 
+#: Game/Levels/Incidence/L06_IncidenceMatrix.lean:13
+msgid "使用 Finset.card_filter。"
+msgstr ""
+
 #: Game/Levels/Binomial/L05_CountSubsets.lean:12
 msgid "使用 Finset.card_powersetCard k s。"
 msgstr ""
@@ -1826,6 +1910,10 @@ msgstr ""
 
 #: Game/Levels/Expectation/L07_VarianceNonnegative.lean:15
 msgid "使用 Finset.sum_nonneg 与 sq_nonneg。"
+msgstr ""
+
+#: Game/Levels/ModelCounts/L06_RemoveOneLabel.lean:15
+msgid "使用 Fintype.card_subtype_compl。"
 msgstr ""
 
 #: Game/Levels/Limits/L03_EventuallyFixed.lean:14
@@ -1896,6 +1984,10 @@ msgstr ""
 msgid "保持加法的群同态也保持减法。"
 msgstr ""
 
+#: Game/Levels/Incidence/L02_AllNeighbors.lean:13
+msgid "保留 Finset.univ 中的所有点。"
+msgstr ""
+
 #: Game/Levels/ModularPowers/L01_PowerOfCongruence.lean:7
 msgid "保留模数和指数，同时替换幂运算的底数。"
 msgstr ""
@@ -1962,6 +2054,10 @@ msgstr ""
 
 #: Game/Levels/Divisibility/L05_Linear.lean:8
 msgid "允许对两个倍数分别加权，再把结果相加。"
+msgstr ""
+
+#: Game/Levels/ModelCounts/L03_OptionalField.lean:10
+msgid "允许某一字段为空"
 msgstr ""
 
 #: Game/Levels/Counting/L01_InsertFresh.lean:14
@@ -2104,6 +2200,10 @@ msgstr ""
 msgid "先拉回再送出"
 msgstr ""
 
+#: Game/Levels/ModelCounts/L03_OptionalField.lean:15
+msgid "先按乘积计数，再展开 (m+1)*n。"
+msgstr ""
+
 #: Game/Levels/Bases/L03_ScaledBasis.lean:11
 msgid "先提出标量，再使用基向量在自身位置的坐标。"
 msgstr ""
@@ -2192,6 +2292,10 @@ msgstr ""
 msgid "先证两块互斥，再证明并集等于 a。"
 msgstr ""
 
+#: Game/Levels/Incidence/L04_MoreEdges.lean:12
+msgid "先证明邻居集合包含关系。"
+msgstr ""
+
 #: Game/Levels/Logic/L05_Forall.lean:13
 msgid "先读 «{step}» 在当前点的类型。它还需要什么？"
 msgstr ""
@@ -2218,6 +2322,10 @@ msgstr ""
 
 #: Game/Levels/SetMaps/L03_PreComp.lean:10
 msgid "先通过 g 拉回 s，再通过 f 拉回所得集合。"
+msgstr ""
+
+#: Game/Levels/Incidence/L02_AllNeighbors.lean:8
+msgid "全关联时的度数"
 msgstr ""
 
 #: Game/Levels/FiniteEvents/L02_TotalMass.lean:20
@@ -2270,6 +2378,10 @@ msgstr ""
 
 #: Game/Levels/Partitions/L07_CoarsenObservation.lean:10
 msgid "关系包含意味着任取原关系中的一对点。"
+msgstr ""
+
+#: Game/Levels/Incidence.lean:12
+msgid "关联关系与双计数"
 msgstr ""
 
 #: Game/Levels/PrimeFactors/L06_Multiplicity.lean:7
@@ -2333,6 +2445,10 @@ msgstr ""
 msgid "函数在等价输入上给出相等输出。构造商集上的函数，并证明它是具有指定代表元取值的唯一函数。"
 msgstr ""
 
+#: Game/Levels/ModelCounts/L04_FiniteWords.lean:15
+msgid "函数类型的基数公式是 Fintype.card_fun。"
+msgstr ""
+
 #: Game/Levels/Decisions/L04_DisjunctionElimination.lean:20
 msgid "分别处理左右两个分支，从析取中得到同一结论。"
 msgstr ""
@@ -2381,6 +2497,10 @@ msgstr ""
 msgid "分支 P 成立时已有目标，另一个分支与输入冲突。"
 msgstr ""
 
+#: Game/Levels/ModelCounts/L01_IndependentLabels.lean:10
+msgid "分步选择两个标签"
+msgstr ""
+
 #: Game/Levels/Limits/L07_ReciprocalTail.lean:47
 msgid "分母为正时，可以将严格上界改写为乘法不等式。"
 msgstr ""
@@ -2419,6 +2539,10 @@ msgstr ""
 
 #: Game/Levels/Sets/L06_Difference.lean:14
 msgid "删除一个元素可以推广为排除整个集合。"
+msgstr ""
+
+#: Game/Levels/ModelCounts/L06_RemoveOneLabel.lean:10
+msgid "删除一个指定编号"
 msgstr ""
 
 #: Game/Levels/Finset/L06_Restore.lean:6
@@ -2473,6 +2597,10 @@ msgstr ""
 msgid "加法如何分组"
 msgstr ""
 
+#: Game/Levels/ModelCounts/L02_TaggedAlternatives.lean:18
+msgid "加法计数要求在记录中保留互斥的类别。"
+msgstr ""
+
 #: Game/Levels/Counting/L04_EqualSize.lean:6
 msgid "包含且同样大"
 msgstr ""
@@ -2487,6 +2615,10 @@ msgstr ""
 
 #: Game/Levels/Limits/L01_Threshold.lean:27
 msgid "化简目标与给出的证明，检查二者是否一致。"
+msgstr ""
+
+#: Game/Levels/ModelCounts/L02_TaggedAlternatives.lean:10
+msgid "区分两类互斥的标签"
 msgstr ""
 
 #: Game/Levels/Counting/L07_ImageSize.lean:7
@@ -2511,6 +2643,10 @@ msgstr ""
 
 #: Game/Levels/Integrals/L01_ZeroLength.lean:24
 msgid "区间积分默认使用的实数勒贝格测度。"
+msgstr ""
+
+#: Game/Levels/Incidence/L09_OverloadedStation.lean:9
+msgid "十个小组各至少使用九个工位中的四个。证明某个工位至少被五个小组使用。"
 msgstr ""
 
 #: Game/Levels/Covariance.lean:12
@@ -2539,6 +2675,10 @@ msgstr ""
 
 #: Game/Levels/SetMaps/L08_InjRestore.lean:6
 msgid "单射恢复输入集合"
+msgstr ""
+
+#: Game/Levels/ModelCounts/L09_EncodingCapacity.lean:27
+msgid "单射把源类型的基数限制在目标基数以内。"
 msgstr ""
 
 #: Game/Levels/Functions/L03_InjComp.lean:6
@@ -2629,6 +2769,10 @@ msgstr ""
 msgid "去掉倍数后，r 仍可能比 m 大；同余式仍然成立。"
 msgstr ""
 
+#: Game/Levels/ModelCounts/L08_DifferentLabels.lean:16
+msgid "去掉对角线等于给第二个位置排除第一个已选标签。"
+msgstr ""
+
 #: Game/Levels/Congruences/L02_DiscardMultiple.lean:6
 msgid "去掉模数的整倍数"
 msgstr ""
@@ -2647,6 +2791,10 @@ msgstr ""
 
 #: Game/Levels/Binomial/L06_MarkedMember.lean:7
 msgid "双计数一个带标记的成员"
+msgstr ""
+
+#: Game/Levels/Incidence/L07_CountBothSides.lean:17
+msgid "双计数把两侧的局部统计连接起来。"
 msgstr ""
 
 #: Game/Levels/Decisions/L01_DoubleNegation.lean:15
@@ -2769,6 +2917,10 @@ msgstr ""
 msgid "只知道核中元素都等于单位元。独立恢复任意一对等像输入的相等性。"
 msgstr ""
 
+#: Game/Levels/Incidence/L08_CapacityBound.lean:19
+msgid "只知道每个度数的界，也足以排除某些安排。"
+msgstr ""
+
 #: Game/Levels/LinearMaps/L07_TrivialKernel.lean:19
 msgid "只要核不含非零向量，两个输入就不能拥有同一输出。"
 msgstr ""
@@ -2853,6 +3005,10 @@ msgstr ""
 
 #: Game/Levels/Bijections/L04_ProductBijection.lean:14
 msgid "可逆的坐标变换能够逐项组合。"
+msgstr ""
+
+#: Game/Levels/ModelCounts/L03_OptionalField.lean:14
+msgid "可选字段的选项比原表多一个。"
 msgstr ""
 
 #: Game/Levels/Bijections/L08_HilbertHotel.lean:23
@@ -2969,6 +3125,10 @@ msgstr ""
 
 #: Game/Levels/Derivatives/L02_UniqueSlope.lean:22
 msgid "同一点的点导数唯一。"
+msgstr ""
+
+#: Game/Levels/Incidence/L06_IncidenceMatrix.lean:16
+msgid "同一矩阵也可以按列求和。"
 msgstr ""
 
 #: Game/Levels/Congruences/L01_Residues.lean:6
@@ -3391,6 +3551,10 @@ msgstr ""
 msgid "基向量只有自己的位置为一。"
 msgstr ""
 
+#: Game/Levels/Incidence/L04_MoreEdges.lean:8
+msgid "增加关联只会增加度数"
+msgstr ""
+
 #: Game/Levels/FiniteEvents/L04_EnlargeEvent.lean:20
 msgid "增加非负项的有限和不会减少。"
 msgstr ""
@@ -3441,6 +3605,10 @@ msgstr ""
 
 #: Game/Levels/Finset/L06_Restore.lean:18
 msgid "外延性把集合等式化成逐元素问题；原先的成员假设保证能恢复原集合。"
+msgstr ""
+
+#: Game/Levels/ModelCounts/L05_OneMoreBit.lean:10
+msgid "多加入一个二进制位"
 msgstr ""
 
 #: Game/Levels/PolynomialRoots/L01_EvaluateAffine.lean:17
@@ -3513,6 +3681,10 @@ msgstr ""
 
 #: Game/Levels/FiniteEvents/L01_EmptyMass.lean:18
 msgid "它也允许样本空间中的个别结果权重为零。"
+msgstr ""
+
+#: Game/Levels/Incidence/L02_AllNeighbors.lean:16
+msgid "完全关联给出单个度数的最大可能值。"
 msgstr ""
 
 #: Game/Levels/Algebra/L01_Square.lean:16
@@ -3695,6 +3867,14 @@ msgstr ""
 msgid "对否定的析取进行分类讨论。"
 msgstr ""
 
+#: Game/Levels/Incidence/L05_MissingEdges.lean:9
+msgid "对固定左侧点统计已有和缺失的所有关联。"
+msgstr ""
+
+#: Game/Levels/Incidence/L06_IncidenceMatrix.lean:12
+msgid "对固定的一行，过滤后的基数就是指示函数的和。"
+msgstr ""
+
 #: Game/Levels/Limits/L02_ConstantSeq.lean:20
 msgid "对常数列，起始下标可以与误差无关。"
 msgstr ""
@@ -3729,6 +3909,14 @@ msgstr ""
 
 #: Game/Levels/Bijections/L08_HilbertHotel.lean:29
 msgid "对自然数或可选类型的构造子逐个分情况。"
+msgstr ""
+
+#: Game/Levels/Incidence/L03_ExactlyOneNeighbor.lean:8
+msgid "对角关系的度数"
+msgstr ""
+
+#: Game/Levels/Incidence/L03_ExactlyOneNeighbor.lean:21
+msgid "对角关系给出了左右标签之间的一一配对。"
 msgstr ""
 
 #: Game/Levels/Bijections/L09_CantorDiagonal.lean:20
@@ -3863,6 +4051,10 @@ msgstr ""
 msgid "将两段自然数的上界连起来。"
 msgstr ""
 
+#: Game/Levels/ModelCounts/L05_OneMoreBit.lean:14
+msgid "将两边的类型基数转化为自然数的幂。"
+msgstr ""
+
 #: Game/Levels/Integrals/L05_AddFunctions.lean:20
 msgid "将两项可积函数的和的积分拆开。"
 msgstr ""
@@ -3929,6 +4121,10 @@ msgstr ""
 
 #: Game/Levels/LinearMaps/L04_ReadKernel.lean:9
 msgid "将子空间中的成员关系翻译为一个具体方程。"
+msgstr ""
+
+#: Game/Levels/ModelCounts/L04_FiniteWords.lean:10
+msgid "将字符串视作位置函数"
 msgstr ""
 
 #: Game/Levels/Derivatives/L05_SquareRule.lean:29
@@ -4035,6 +4231,10 @@ msgstr ""
 msgid "将输出空间的等价关系拉回输入空间。"
 msgstr ""
 
+#: Game/Levels/Incidence/L03_ExactlyOneNeighbor.lean:13
+msgid "将过滤结果识别为单点集。"
+msgstr ""
+
 #: Game/Levels/Natural/L03_ZeroAdd.lean:9
 msgid "尝试 induction n with；后继分支把两边写成 succ 的形式。"
 msgstr ""
@@ -4070,6 +4270,10 @@ msgstr ""
 
 #: Game/Levels/Congruences/L01_Residues.lean:10
 msgid "展开 Nat.ModEq 后，两边是同一个命题。"
+msgstr ""
+
+#: Game/Levels/Incidence/L01_NoIncidence.lean:13
+msgid "展开 degree 后化简。"
 msgstr ""
 
 #: Game/Levels/FiniteEvents/L01_EmptyMass.lean:14
@@ -4172,6 +4376,10 @@ msgstr ""
 msgid "左右两侧的距离都非负，减法顺序随位置改变。"
 msgstr ""
 
+#: Game/Levels/Incidence/L07_CountBothSides.lean:12
+msgid "左右两式分别是矩阵的行和与列和。"
+msgstr ""
+
 #: Game/Levels/Fibonacci/L02_PairUpdate.lean:12
 msgid "左坐标已经相同，只需计算右坐标。"
 msgstr ""
@@ -4210,6 +4418,10 @@ msgstr ""
 
 #: Game/Levels/Sets/L06_Difference.lean:10
 msgid "差集成员是原集合成员和排除条件的合取。"
+msgstr ""
+
+#: Game/Levels/Incidence/L05_MissingEdges.lean:8
+msgid "已有与缺失的关联"
 msgstr ""
 
 #: Game/Levels/Continuity/L05_Triple.lean:20
@@ -4396,6 +4608,10 @@ msgstr ""
 msgid "底数与两个模数各自互素，两个模数也互素。证明两个欧拉周期的最小公倍数给出乘积模数上的周期。"
 msgstr ""
 
+#: Game/Levels/Incidence/L01_NoIncidence.lean:16
+msgid "度数由不同的邻居数决定。"
+msgstr ""
+
 #: Game/Levels/Quantifiers/L01_Contra.lean:11
 msgid "引入 hn : ¬ Q 与 hp : P，试着将 f hp 交给 hn。"
 msgstr ""
@@ -4520,6 +4736,10 @@ msgstr ""
 msgid "恒等函数的导数为一。"
 msgstr ""
 
+#: Game/Levels/Incidence/L03_ExactlyOneNeighbor.lean:12
+msgid "恰好有标签 a 可以满足这个条件。"
+msgstr ""
+
 #: Game/Levels/Finset/L01_Member.lean:14
 msgid "成员关系本身是可以传递的证明。"
 msgstr ""
@@ -4542,6 +4762,10 @@ msgstr ""
 
 #: Game/Levels/Integrals/L07_FundamentalTheorem.lean:14
 msgid "所需的导数只在两端点之间使用，hF 给得更强。"
+msgstr ""
+
+#: Game/Levels/Incidence/L09_OverloadedStation.lean:19
+msgid "所需至少四十条关联，九个工位若都至多四项就只能容纳三十六条。"
 msgstr ""
 
 #: Game/Levels/Modes/L01_Manual.lean:20
@@ -4716,6 +4940,10 @@ msgstr ""
 msgid "把两个指数的和展开为幂的乘积。"
 msgstr ""
 
+#: Game/Levels/Incidence/L05_MissingEdges.lean:13
+msgid "把两个指示项相加，再分 R a b 的真假。"
+msgstr ""
+
 #: Game/Levels/Derivatives/L05_SquareRule.lean:32
 msgid "把两个数之和乘以第三个数展开。"
 msgstr ""
@@ -4872,6 +5100,10 @@ msgstr ""
 msgid "把可导证书转成连续性，再复用数列极限的传递规则。"
 msgstr ""
 
+#: Game/Levels/Incidence/L01_NoIncidence.lean:9
+msgid "把右侧与指定对象有关联的对象数记作度数，先检查空关系。"
+msgstr ""
+
 #: Game/Levels/Expectation/L01_MeanConstant.lean:23
 msgid "把右侧的同一因子移入或移出有限和。"
 msgstr ""
@@ -4890,6 +5122,10 @@ msgstr ""
 
 #: Game/Levels/Expectation/L03_MeanAdd.lean:11
 msgid "把同一结果上的两笔收益相加，观察总期望如何变化。"
+msgstr ""
+
+#: Game/Levels/BigOps/L07_RangeProd.lean:20
+msgid "把后继次幂拆成原来的幂乘一个因子。"
 msgstr ""
 
 #: Game/Levels/Relations/L07_ResidueMap.lean:16
@@ -4964,6 +5200,14 @@ msgstr ""
 msgid "把序列看作逐步更新的系统。先从相邻项关系得到全程规律，再处理两个递推之间的耦合与守恒。"
 msgstr ""
 
+#: Game/Levels/Incidence/L06_IncidenceMatrix.lean:8
+msgid "把度数之和写成零一矩阵的和"
+msgstr ""
+
+#: Game/Levels/Incidence/L07_CountBothSides.lean:13
+msgid "把度数变为有限求和，再用 Finset.sum_comm。"
+msgstr ""
+
 #: Game/Levels/Continuity/L01_Radius.lean:21
 msgid "把度量空间中的点连续写成正半径之间的误差控制。"
 msgstr ""
@@ -5028,8 +5272,16 @@ msgstr ""
 msgid "把每个 α 上的函数变成 β 上的函数，要求在 e x 处仍给出原来在 x 处的值。"
 msgstr ""
 
+#: Game/Levels/Incidence/L06_IncidenceMatrix.lean:9
+msgid "把每条关联记成一个一，无关联记成零，用两个有限和计算左侧的总度数。"
+msgstr ""
+
 #: Game/Levels/QuotientRings/L07_DescendMap.lean:8
 msgid "把环同态降到商环"
+msgstr ""
+
+#: Game/Levels/Incidence.lean:13
+msgid "把登记表看成一个二部关系。分别从行和列数同一批记录，再把总量约束转成局部负载结论。"
 msgstr ""
 
 #: Game/Levels/Logic/L05_Forall.lean:10
@@ -5062,6 +5314,10 @@ msgstr ""
 
 #: Game/Levels/GroupMaps/L06_SameImage.lean:7
 msgid "把等像关系编码成单个元素的核成员条件。"
+msgstr ""
+
+#: Game/Levels/Incidence/L05_MissingEdges.lean:25
+msgid "把筛选得到的元素数表示成指示值的有限和。"
 msgstr ""
 
 #: Game/Levels/Fibonacci/L05_PrefixTotal.lean:12
@@ -5273,6 +5529,10 @@ msgstr ""
 msgid "按给定大小枚举一个有限集合的子集。"
 msgstr ""
 
+#: Game/Levels/Incidence/L07_CountBothSides.lean:23
+msgid "按行求总度数等于按列求总度数。"
+msgstr ""
+
 #: Game/Levels/Limits/L07_ReciprocalTail.lean:37
 msgid "按表达式的结构证明正性或非负性。"
 msgstr ""
@@ -5385,6 +5645,10 @@ msgstr ""
 msgid "挑战：夹住一个未知数列"
 msgstr ""
 
+#: Game/Levels/Incidence/L09_OverloadedStation.lean:8
+msgid "挑战：寻找至少五项任务的工位"
+msgstr ""
+
 #: Game/Levels/GroupMaps/L08_DetectInjective.lean:6
 msgid "挑战：平凡核推出单射"
 msgstr ""
@@ -5419,6 +5683,18 @@ msgstr ""
 
 #: Game/Levels/Bases/L09_IncompatibleSize.lean:7
 msgid "挑战：排除多出一个方向的基"
+msgstr ""
+
+#: Game/Levels/ModelCounts/L09_EncodingCapacity.lean:10
+msgid "挑战：最小无损编码容量"
+msgstr ""
+
+#: Game/Levels/ModelCounts/L08_DifferentLabels.lean:10
+msgid "挑战：有序且不重复的两个选择"
+msgstr ""
+
+#: Game/Levels/Incidence/L08_CapacityBound.lean:8
+msgid "挑战：有限容量的关联上界"
 msgstr ""
 
 #: Game/Levels/GroupMaps/L09_ProjectionKernel.lean:7
@@ -5689,12 +5965,24 @@ msgstr ""
 msgid "有向区间积分与原函数"
 msgstr ""
 
+#: Game/Levels/ModelCounts/L01_IndependentLabels.lean:20
+msgid "有序对的总数是两坐标选择数的乘积。"
+msgstr ""
+
+#: Game/Levels/ModelCounts/L08_DifferentLabels.lean:18
+msgid "有序选取两个不同元素的数量。"
+msgstr ""
+
 #: Game/Levels/FiniteEvents/L07_TwoOutcomes.lean:20
 msgid "有限两点分布，零号结果取权重 p，一号结果取权重 1-p。"
 msgstr ""
 
 #: Game/Levels/Limits/L03_EventuallyFixed.lean:10
 msgid "有限个例外不影响极限"
+msgstr ""
+
+#: Game/Levels/ModelCounts/L04_FiniteWords.lean:20
+msgid "有限函数的数目来自各输入位置的独立选择。"
 msgstr ""
 
 #: Game/Levels/Conditioning/L07_IndependentCondition.lean:21
@@ -5727,6 +6015,18 @@ msgstr ""
 
 #: Game/Levels/BigOps.lean:11
 msgid "有限求和与乘积"
+msgstr ""
+
+#: Game/Levels/ModelCounts/L01_IndependentLabels.lean:24
+msgid "有限类型中所有元素的数目。"
+msgstr ""
+
+#: Game/Levels/Incidence/L04_MoreEdges.lean:20
+msgid "有限类型中的每个对象都属于有限全集。"
+msgstr ""
+
+#: Game/Levels/ModelCounts.lean:12
+msgid "有限编码与容量"
 msgstr ""
 
 #: Game/Levels/Counting.lean:11
@@ -5819,6 +6119,10 @@ msgstr ""
 
 #: Game/Levels/Expectation/L06_CoinPayout.lean:14
 msgid "枚举两个样本点。"
+msgstr ""
+
+#: Game/Levels/ModelCounts/L01_IndependentLabels.lean:18
+msgid "标签数为零时，乘积中没有可选记录。"
 msgstr ""
 
 #: Game/Levels/LinearMaps/L02_Scale.lean:8
@@ -5977,8 +6281,16 @@ msgstr ""
 msgid "此处两个输入相同，应取自反性字段。"
 msgstr ""
 
+#: Game/Levels/Incidence/L02_AllNeighbors.lean:12
+msgid "此处任何右侧对象都不会被过滤。"
+msgstr ""
+
 #: Game/Levels/Covariance/L03_CovarianceDiagonal.lean:14
 msgid "此时两个中心化因子完全相同。"
+msgstr ""
+
+#: Game/Levels/Incidence/L05_MissingEdges.lean:12
+msgid "每一枚右侧标签恰好贡献一。"
 msgstr ""
 
 #: Game/Levels/Invariants/L01_Constant.lean:5
@@ -6021,8 +6333,20 @@ msgstr ""
 msgid "每个字段的目标是两项事实，用相应的原关系分别证明。"
 msgstr ""
 
+#: Game/Levels/ModelCounts/L01_IndependentLabels.lean:11
+msgid "每个对象由两个独立标签组成。将完整记录的种数写成两个标签数的乘积。"
+msgstr ""
+
 #: Game/Levels/Quantifiers/L07_Order.lean:22
 msgid "每个对象等于其自身。Eq.refl x 的类型是 x = x。"
+msgstr ""
+
+#: Game/Levels/Incidence/L08_CapacityBound.lean:9
+msgid "每个左侧对象至少有 d 项关联，每个右侧对象至多接收 k 项。给出两边对象数必须满足的容量不等式。"
+msgstr ""
+
+#: Game/Levels/ModelCounts/L05_OneMoreBit.lean:18
+msgid "每个已有消息都产生两个后继。"
 msgstr ""
 
 #: Game/Levels/Binomial/L07_AdjacentPairs.lean:15
@@ -6041,6 +6365,14 @@ msgstr ""
 msgid "每个点恰好属于一个等价类。"
 msgstr ""
 
+#: Game/Levels/ModelCounts/L01_IndependentLabels.lean:14
+msgid "每个第一坐标可以跟任意第二坐标配对。"
+msgstr ""
+
+#: Game/Levels/ModelCounts/L07_DependentChoices.lean:11
+msgid "每个类别有自己的标签数。对所有带类别的标签计数。"
+msgstr ""
+
 #: Game/Levels/PrimeFactors/L09_BeyondBound.lean:23
 msgid "每个自然数的阶乘都是正数。"
 msgstr ""
@@ -6049,12 +6381,24 @@ msgstr ""
 msgid "每个输入分支都给出了构造输出所需的一项。"
 msgstr ""
 
+#: Game/Levels/ModelCounts/L07_DependentChoices.lean:20
+msgid "每个首字段的后续选择数可以不同，所有分支相加。"
+msgstr ""
+
+#: Game/Levels/ModelCounts/L06_RemoveOneLabel.lean:19
+msgid "每次禁止一个不同的标签，合法选择就少一个。"
+msgstr ""
+
 #: Game/Levels/Invariants/L02_UnitStep.lean:6
 msgid "每步增加一，推导经过 n 步后与初项的差。"
 msgstr ""
 
 #: Game/Levels/Invariants/L07_Envelope.lean:6
 msgid "每步至多增加二，从初值上界推出任意时刻的上界。"
+msgstr ""
+
+#: Game/Levels/Incidence/L08_CapacityBound.lean:25
+msgid "每行的下界和每列的上界给出关联表的总容量限制。"
 msgstr ""
 
 #: Game/Levels/Bases/L04_Reconstruct.lean:11
@@ -6127,6 +6471,10 @@ msgstr ""
 
 #: Game/Levels/SetMaps/L06_BackToTarget.lean:7
 msgid "没有关于 f 的额外条件时，推导一个总是成立的包含方向。"
+msgstr ""
+
+#: Game/Levels/Incidence/L01_NoIncidence.lean:8
+msgid "没有关联时的度数"
 msgstr ""
 
 #: Game/Levels/SetMaps/L06_BackToTarget.lean:16
@@ -6219,6 +6567,10 @@ msgstr ""
 
 #: Game/Levels/Functions/L04_Surj.lean:16
 msgid "满射：每个输出值都有原像。"
+msgstr ""
+
+#: Game/Levels/Incidence/L05_MissingEdges.lean:22
+msgid "满足判定条件与不满足条件的两部分构成全部。"
 msgstr ""
 
 #: Game/Levels/Derivatives/L07_PassLimit.lean:22
@@ -6329,11 +6681,15 @@ msgstr ""
 msgid "用 Finset.sum_le_sum 把平均值比较化为每项比较。"
 msgstr ""
 
+#: Game/Levels/ModelCounts/L02_TaggedAlternatives.lean:15
+msgid "用 Fintype.card_sum。"
+msgstr ""
+
 #: Game/Levels/QuotientRings/L04_AddNoise.lean:13
 msgid "用 Ideal.Quotient.eq_zero_iff_mem.mpr ht 计算 t 的像。"
 msgstr ""
 
-#: Game.lean:47
+#: Game.lean:49
 msgid "用 Lean 学会拆解本科数学证明"
 msgstr ""
 
@@ -6592,6 +6948,10 @@ msgstr ""
 msgid "用商映射的满射性，从代表元上的约束推出商环上两个映射相等。"
 msgstr ""
 
+#: Game/Levels/ModelCounts/L09_EncodingCapacity.lean:24
+msgid "用基数等式构造到指定有限序数的等价。"
+msgstr ""
+
 #: Game/Levels/Invariants/L06_Nondecreasing.lean:9
 msgid "用归纳假设界住第 k 项，再接上新的一步。"
 msgstr ""
@@ -6770,6 +7130,10 @@ msgstr ""
 msgid "目标的竖线包住 x - c。需要证明这个差非负。"
 msgstr ""
 
+#: Game/Levels/ModelCounts/L02_TaggedAlternatives.lean:14
+msgid "直和类型的两个构造子区分来源。"
+msgstr ""
+
 #: Game/Levels/Fibonacci/L01_FirstPlateau.lean:13
 msgid "直接 decide，或逐次展开递推。"
 msgstr ""
@@ -6921,6 +7285,10 @@ msgstr ""
 
 #: Game/Levels/Relations/L02_CommonEnd.lean:10
 msgid "第二条关系的方向与要拼接的路径相反。"
+msgstr ""
+
+#: Game/Levels/ModelCounts/L07_DependentChoices.lean:10
+msgid "第二步选择数依赖第一步"
 msgstr ""
 
 #: Game/Levels/Relations.lean:11
@@ -7125,6 +7493,10 @@ msgstr ""
 msgid "给定两个划分的块族相同，证明每对元素在两种关系中是否等价也相同。"
 msgstr ""
 
+#: Game/Levels/Incidence/L04_MoreEdges.lean:9
+msgid "给定两个右侧候选集相同的关系，第一种关系中的每条边也存在于第二种关系中。"
+msgstr ""
+
 #: Game/Levels/Matrices/L05_RowAction.lean:10
 msgid "给定矩阵的一行，计算它作用在未知二维向量上的对应坐标。"
 msgstr ""
@@ -7149,6 +7521,10 @@ msgstr ""
 msgid "给正概率事件重新归一化，用交集的两种写法推导条件乘法和贝叶斯公式，再分析一次有误报的故障报警。"
 msgstr ""
 
+#: Game/Levels/ModelCounts/L04_FiniteWords.lean:14
+msgid "给每个位置独立选择一种字符。"
+msgstr ""
+
 #: Game/Levels/FiniteEvents.lean:13
 msgid "给每个样本点分配非负权重，用有限和推导事件的概率。偏币模型用同一零号事件比较不同分布。"
 msgstr ""
@@ -7159,6 +7535,10 @@ msgstr ""
 
 #: Game/Levels/Invariants/L07_Envelope.lean:18
 msgid "给自然数不等式两侧加上相同的右项。"
+msgstr ""
+
+#: Game/Levels/ModelCounts/L09_EncodingCapacity.lean:11
+msgid "给长度 k 的二进制消息提供有限整数编号，证明恰好有一种容量界，任何更小的编号表都无法单射编码。"
 msgstr ""
 
 #: Game/Levels/Distance/L03_TwoBounds.lean:18
@@ -7181,8 +7561,20 @@ msgstr ""
 msgid "绝对值的平方等于原数的平方。"
 msgstr ""
 
+#: Game/Levels/ModelCounts/L07_DependentChoices.lean:18
+msgid "统一乘法公式由各纤维同样大这一特殊情况得到。"
+msgstr ""
+
 #: Game/Levels/Bases/L03_ScaledBasis.lean:7
 msgid "缩放一个基向量"
+msgstr ""
+
+#: Game/Levels/Incidence/L05_MissingEdges.lean:20
+msgid "缺失度数等于总候选数减去现有度数。"
+msgstr ""
+
+#: Game/Levels/ModelCounts/L03_OptionalField.lean:18
+msgid "缺失是一个可观测的独立选项。"
 msgstr ""
 
 #: Game/Levels/GroupMaps.lean:12
@@ -7255,6 +7647,10 @@ msgstr ""
 
 #: Game/Levels/Natural.lean:11
 msgid "自然数王国"
+msgstr ""
+
+#: Game/Levels/ModelCounts/L08_DifferentLabels.lean:21
+msgid "自然数的左乘对截断减法分配。"
 msgstr ""
 
 #: Game/Levels/Divisibility/L06_Mutual.lean:15
@@ -7365,6 +7761,10 @@ msgstr ""
 msgid "若所有蕴含都能拆成否定前件或肯定后件，推出排中律；再从排中律恢复拆分原则。"
 msgstr ""
 
+#: Game/Levels/Incidence/L02_AllNeighbors.lean:9
+msgid "若每个右侧对象都关联，计算一个左侧对象的度数。"
+msgstr ""
+
 #: Game/Levels/BigOps/L04_Range.lean:15
 msgid "范围上界是开端点，最后一项的下标比上界小一。"
 msgstr ""
@@ -7379,6 +7779,10 @@ msgstr ""
 
 #: Game/Levels/Sets/L05_Trans.lean:15
 msgid "蕴含的组合给出子集关系的传递性。"
+msgstr ""
+
+#: Game/Levels/Incidence/L07_CountBothSides.lean:8
+msgid "行求和与列求和"
 msgstr ""
 
 #: Game/Levels/FiniteEvents/L06_ComplementMass.lean:14
@@ -7407,6 +7811,10 @@ msgstr ""
 
 #: Game/Levels/Finset/L04_EraseSelf.lean:6
 msgid "被删除的元素"
+msgstr ""
+
+#: Game/Levels/ModelCounts/L06_RemoveOneLabel.lean:14
+msgid "被删除的子类型只有一个元素。"
 msgstr ""
 
 #: Game/Levels/Integrals/L06_IntegrateIdentity.lean:18
@@ -7519,6 +7927,10 @@ msgstr ""
 
 #: Game/Levels/QuotientRings.lean:13
 msgid "让理想中的元素成为零。沿着零类、代表元、整数模数和环同态，验证商环的构造及其泛性质。"
+msgstr ""
+
+#: Game/Levels/ModelCounts/L02_TaggedAlternatives.lean:11
+msgid "记录要么来自左边表，要么来自右边表。即使两个表有相同的编号，也保留来源标签。"
 msgstr ""
 
 #: Game/Levels/Quantifiers/L01_Contra.lean:10
@@ -7734,6 +8146,10 @@ msgstr ""
 msgid "辨认多项式里的常数嵌入 C 和不定元 X，再把 x 代入。"
 msgstr ""
 
+#: Game/Levels/Incidence/L01_NoIncidence.lean:12
+msgid "过滤一个永不成立的条件会留下空集。"
+msgstr ""
+
 #: Game/Levels/Relations/L07_ResidueMap.lean:14
 msgid "运算保持代表元之间的等价关系，才可在余数类上良好定义。"
 msgstr ""
@@ -7790,6 +8206,10 @@ msgstr ""
 msgid "这个定义也适用于零与负整数。"
 msgstr ""
 
+#: Game/Levels/Incidence/L04_MoreEdges.lean:18
+msgid "这个局部结论同样控制总关联数的变化。"
+msgstr ""
+
 #: Game/Levels/PolynomialRoots/L02_FactorEvaluation.lean:17
 msgid "这个性质会把关于根的命题转成整数上的零积问题。"
 msgstr ""
@@ -7844,6 +8264,10 @@ msgstr ""
 
 #: Game/Levels/Counting/L04_EqualSize.lean:14
 msgid "这里用到了有限性；对于无限集合，真子集也可能等势。"
+msgstr ""
+
+#: Game/Levels/ModelCounts/L09_EncodingCapacity.lean:22
+msgid "这里的下界适用于任何编码函数，而合适大小的编号表确实能实现。"
 msgstr ""
 
 #: Game/Levels/Distance/L06_SumError.lean:22
@@ -7950,7 +8374,7 @@ msgstr ""
 msgid "逐坐标运输两个等价，得到乘积类型之间的等价。"
 msgstr ""
 
-#: Game.lean:48
+#: Game.lean:50
 msgid "逐步练习逻辑、实数不等式和有限集合。每一步都会得到 Lean 的真实反馈。"
 msgstr ""
 
@@ -8024,6 +8448,10 @@ msgstr ""
 
 #: Game/Levels/Quantifiers.lean:10
 msgid "量词与反例"
+msgstr ""
+
+#: Game/Levels/ModelCounts/L04_FiniteWords.lean:11
+msgid "长度为 k 的字由一个给各位置分配字符的函数表示。计算 q 个字符能形成的字数。"
 msgstr ""
 
 #: Game/Levels/Gcd/L04_Remainder.lean:7
@@ -8102,6 +8530,10 @@ msgstr ""
 msgid "零类包含的所有代表元正好构成这个理想。"
 msgstr ""
 
+#: Game/Levels/ModelCounts/L04_FiniteWords.lean:18
+msgid "零长度的字只有一个。"
+msgstr ""
+
 #: Game/Levels/FiniteEvents/L05_DisjointEvents.lean:18
 msgid "非互斥的两项相加时要扣除重叠。"
 msgstr ""
@@ -8130,7 +8562,7 @@ msgstr ""
 msgid "面积项将成为柯西不等式的余量。"
 msgstr ""
 
-#: Game.lean:44
+#: Game.lean:46
 msgid "题目与提示为本项目原创。项目基于 GameSkeleton 与 lean4game。源码与开发记录见 [GitHub](https://github.com/Anchen0823/lean-odyssey)。"
 msgstr ""
 

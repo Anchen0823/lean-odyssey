@@ -37,7 +37,7 @@ jobs:
         if: ${{ github.event_name == 'workflow_dispatch' && inputs.package }}
         run: |
           find -L .lake -name '*.ilean' -exec truncate -s 0 {} +
-          zip -qr game.zip Game Game.lean OdysseyProbability.lean OdysseyProbability lean-toolchain lakefile.lean lake-manifest.json .lake .i18n images -x '*/.git/*'
+          zip -qr game.zip Game Game.lean OdysseyCounting.lean OdysseyProbability.lean OdysseyProbability lean-toolchain lakefile.lean lake-manifest.json .lake .i18n images -x '*/.git/*'
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
         if: ${{ github.event_name == 'workflow_dispatch' && inputs.package }}
         with:
