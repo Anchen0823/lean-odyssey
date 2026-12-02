@@ -128,6 +128,8 @@ lean_lib Game where
 
 lean_lib OdysseyCounting
 
+lean_lib OdysseyLogic
+
 lean_lib OdysseyProbability
 
 @[test_driver]

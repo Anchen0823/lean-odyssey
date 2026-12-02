@@ -486,6 +486,29 @@ async (page) => {
         ],
         result: "Proved that a subgroup of prime index admits no strict intermediate subgroup",
       },
+      {
+        world: "formulasemantics", level: 9,
+        tactics: [
+          "intro claim",
+          "have impossible : false=true := claim (fun n => decide (n ≠ 0)) (by decide)",
+          "cases impossible",
+        ],
+        result: "Refuted an invalid entailment using an explicit Boolean valuation",
+      },
+      {
+        world: "normalization", level: 9,
+        tactics: [
+          "constructor",
+          "intro implication v",
+          "cases hp : p.eval v",
+          "simp [Normal.eval,OdysseyNorm.correct,hp]",
+          "simp [Normal.eval,OdysseyNorm.correct,hp,implication v hp]",
+          "intro rejects v hp",
+          "have invalid := rejects v",
+          "simpa [Normal.eval,OdysseyNorm.correct,hp] using invalid",
+        ],
+        result: "Transferred entailment in both directions through the verified normalizer",
+      },
     ];
     for (const example of examples) {
       await open(example.world, example.level);
