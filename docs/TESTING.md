@@ -38,3 +38,5 @@ playwright-cli -s=odyssey run-code --filename scripts/browser-smoke.js
 OdysseyProofs.lean 同时检查独立证明模块的传递导入，不允许依赖 Game 或 Game 的任何子模块。若需要复现负例，可将该文件复制到临时目录，在开头额外加入 import Game.Levels.Logic，然后执行 lake env lean 指向该副本；应返回非零并指出被引入的游戏模块。
 
 中文目标视图由 scripts/goals-smoke.js 复验。在桌面用 ?lang=zh 打开 L02，检查 P 与 Q 各占一行、目标标签可见。输入 constructor 后，通过键盘进入第二个子目标，再返回当前目标并依次完成证明。check_course.py 同时检查编译世界图的依赖方向，避免新增世界变成早期已发布世界的前置。
+
+开发容器和浏览器 CI 使用同一份 .devcontainer/lean4game-revision 及 fetch-runtime.sh，直接检出指定上游提交。Lean 工具链由 lean-toolchain 锁定，Mathlib 与 GameServer 由 lake-manifest.json 锁定。升级客户端时更新提交号，重跑现有存档和学生端回归。涉及镜像或版本锁的 PR 还将构建实际 Docker 镜像，并在断网条件下检查学生账户、客户端工具和 Lean 版本。

@@ -1,0 +1,7 @@
+**
+!lean-toolchain
+!.devcontainer/
+.devcontainer/*
+!.devcontainer/Dockerfile
+!.devcontainer/fetch-runtime.sh
+!.devcontainer/lean4game-revision
