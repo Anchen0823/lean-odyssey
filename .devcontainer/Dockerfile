@@ -12,7 +12,8 @@ USER node
 # the browser for the tests of the game server is not needed
 RUN cd /workspaces/leangame && CYPRESS_INSTALL_BINARY=0 npm ci && npm cache clean --force
 
-# install elan and the Lean toolchain of the game
+# Install the pinned Lean toolchain in the image before the student workspace is mounted.
 RUN curl https://elan.lean-lang.org/elan-init.sh -sSf \
   | sh -s -- -y --default-toolchain "$(cat /tmp/lean-toolchain)"
 ENV PATH="/home/node/.elan/bin:${PATH}"
+RUN elan toolchain install "$(cat /tmp/lean-toolchain)" && lake --version

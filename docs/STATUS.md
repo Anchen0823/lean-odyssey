@@ -97,3 +97,5 @@ Chromium 首次跑到通关等待时超时；增加失败页面诊断，重新�
 数论与有限计数已在 [PR #12](https://github.com/Anchen0823/lean-odyssey/pull/12) 合入公开 main（c17775c），[Linux 全量检查](https://github.com/Anchen0823/lean-odyssey/actions/runs/46917743715)通过。本机中文地图和复习页均读取到 17 个世界、124 关。当前 122 个不同题面，另有两个同题模式，作者解与独立解总计 248 个。下一批从分析或抽象代数的验收示例接续。
 
 开发容器与 CI 共用同一个客户端提交锁和下载脚本，新的临时检出实际得到 8e19f0f298cf34654a5c7d68482987b44296e010。缩小了 Docker 构建上下文，使缓存、个人文件和证明产物不进入镜像构建。增加了变更容器配置时运行的镜像验收。本机 Docker Desktop 的两个命名管道在这次复查对版本查询均返回 HTTP 500，当前本机学生验证使用 Windows 上的上游服务，容器复查另见该 PR 的 Dev Container verification。
+
+首次 Linux 镜像构建成功，断网执行 lake --version 时发现 elan 仅保存了默认版本名，尚未下载工具链。Dockerfile 已改为在镜像构建期明确安装锁定的 Lean，并执行一次 lake --version；离线步骤会再次以 node 用户验证。这项镜像检查独立于课程检出后需要网络下载的 Mathlib 缓存。
