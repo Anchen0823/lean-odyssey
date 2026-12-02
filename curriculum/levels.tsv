@@ -375,3 +375,21 @@ rank.rigid	RankNullity	6	L06_EqualDimension	equalDimension	rank.deficit	教学		
 rank.invisible	RankNullity	7	L07_InvisibleVector	invisibleVector	rank.rigid	教学		若目标空间比源空间维数低，构造一个非零输入，使它的像等于零。
 rank.ambiguity	RankNullity	8	L08_EveryInputAmbiguous	everyInputAmbiguous	rank.invisible	挑战		对任意指定输入，构造另一输入，使两个输入具有完全相同的观测值。
 rank.decoder	RankNullity	9	L09_DecoderObstruction	decoderObstruction	rank.ambiguity	挑战		证明降维的线性编码不可能有恢复每个输入的解码器，允许解码器是任意函数。
+action.reach	GroupActions	1	L01_ReachWitness	reachWitness	grp.comp part.recover	教学		知道某个操作 g 把 x 变成 y，为 y 可以从 x 到达给出显式见证。
+action.undo	GroupActions	2	L02_ReverseReach	reverseReach	action.reach	教学		若 y 可从 x 到达，给出从 y 回到 x 的群元素。
+action.chain	GroupActions	3	L03_ComposeRoute	composeRoute	action.undo	教学		从 x 到 y 再从 y 到 z，构造一个群元素把 x 送到 z。
+action.fix	GroupActions	4	L04_StabilizerClosure	stabilizerClosure	action.chain	教学		若 a 与 b 都保持 x 不动，证明先做 b 再撤销 a 也保持 x 不动。
+action.collision	GroupActions	5	L05_SameObservation	sameObservation	action.fix	教学		把 a 与 b 在 x 上的观测相同转化成相对操作属于 x 的稳定子。
+action.overlap	GroupActions	6	L06_OrbitOverlap	orbitOverlap	action.collision	教学		若 z 同时可从 x 与 y 到达，证明 x 和 y 的整条轨道相同。
+action.count	GroupActions	7	L07_OrbitMultiplicity	orbitMultiplicity	action.overlap	教学		有限群中，将可达状态数乘保持起点不动的操作数，证明恰等于群的阶。
+action.prime	GroupActions	8	L08_PrimeOrbit	primeOrbit	action.count	挑战		群的阶是素数 p。证明任一点的轨道大小只有一和 p 两种可能。
+action.identify	GroupActions	9	L09_IdentifyOperation	identifyOperation	action.prime	挑战		证明从一次观测可辨认出操作，当且仅当固定起点的每个群元素都是单位元。
+coset.same	CosetIndex	1	L01_ReadCoset	readCoset	action.count grp.projection	教学		给定 H 和两个元素 x、y，将它们代表相同左陪集的条件写成一次子群成员检验。
+coset.representative	CosetIndex	2	L02_ChangeRepresentative	changeRepresentative	coset.same	教学		将 x 在右边乘以 H 中的元素 h，验证所得元素仍代表原陪集。
+coset.transport	CosetIndex	3	L03_TranslateBoth	translateBoth	coset.representative	教学		把两个代表元在左侧同时乘 g，证明不会改变它们是否属于同一陪集。
+coset.index	CosetIndex	4	L04_CountQuotient	countQuotient	coset.transport	教学		已知三十六阶群有一个九阶子群，求它的左陪集数。
+coset.tower	CosetIndex	5	L05_TowerIndex	towerIndex	coset.index	教学		已知 K 在 G 中指数为三且 H 在 K 中相对指数为四，求 H 在 G 中的指数。
+coset.order	CosetIndex	6	L06_SubgroupDivides	subgroupDivides	coset.tower	教学		H 是 K 的子群且 K 的阶为二十。证明 H 的阶整除二十。
+coset.single	CosetIndex	7	L07_OneCoset	oneCoset	coset.order	教学		如果每个陪集都等于单位元的陪集，证明 H 包含整个群。
+coset.forbidden	CosetIndex	8	L08_NoIndexBetween	noIndexBetween	coset.single	挑战		若 H 的指数为十二，证明不存在一个包含 H 且在环境群中指数为五的中间子群。
+coset.prime	CosetIndex	9	L09_PrimeIndexMaximal	primeIndexMaximal	coset.forbidden	挑战		H 在 G 中的指数是素数，且 H ≤ K。证明中间子群 K 只能等于 H 或整个群。

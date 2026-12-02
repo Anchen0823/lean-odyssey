@@ -114,6 +114,14 @@ msgstr ""
 msgid "Fintype.card_sigma 会给出各纤维基数的和。"
 msgstr ""
 
+#: Game/Levels/CosetIndex/L09_PrimeIndexMaximal.lean:8
+msgid "H 在 G 中的指数是素数，且 H ≤ K。证明中间子群 K 只能等于 H 或整个群。"
+msgstr ""
+
+#: Game/Levels/CosetIndex/L06_SubgroupDivides.lean:8
+msgid "H 是 K 的子群且 K 的阶为二十。证明 H 的阶整除二十。"
+msgstr ""
+
 #: Game/Levels/Derivatives/L04_ProductSlope.lean:17
 msgid "HasDerivAt.mul 的结论中，第一个斜率与第二个函数值相乘。"
 msgstr ""
@@ -142,7 +150,7 @@ msgstr ""
 msgid "Int.dvd_sub hs ha 给出 d ∣ (a+b)-a。"
 msgstr ""
 
-#: Game.lean:47
+#: Game.lean:49
 msgid "Lean Odyssey · 本科数学证明之旅"
 msgstr ""
 
@@ -546,6 +554,10 @@ msgstr ""
 msgid "x 与 y 的和为 1。通过代换把二元问题化成一元问题。"
 msgstr ""
 
+#: Game/Levels/CosetIndex/L02_ChangeRepresentative.lean:12
+msgid "x⁻¹*(x*h) 可消成 h。"
+msgstr ""
+
 #. §0: `exact`
 #: Game/Levels/Finset/L01_Member.lean:11
 msgid "§0 后可以写与目标同类型的局部假设名称。"
@@ -655,6 +667,10 @@ msgstr ""
 msgid "一个素数整除 n!+1。证明它不可能出现在从 1 到 n 的因子中。"
 msgstr ""
 
+#: Game/Levels/GroupActions/L05_SameObservation.lean:26
+msgid "一个观测的所有操作由稳定子控制。"
+msgstr ""
+
 #: Game/Levels/Invariants/L08_Conservation.lean:6
 msgid "一个计数器每步加一，另一个每步减一。找出跨越所有时刻的守恒等式。"
 msgstr ""
@@ -685,6 +701,10 @@ msgstr ""
 
 #: Game/Levels/ModularPowers/L05_LastDigit.lean:16
 msgid "一次小指数计算确定整个无穷子序列的末位。"
+msgstr ""
+
+#: Game/Levels/GroupActions/L01_ReachWitness.lean:10
+msgid "一次操作进入轨道"
 msgstr ""
 
 #: Game/Levels/Invariants/L02_UnitStep.lean:5
@@ -733,6 +753,10 @@ msgstr ""
 
 #: Game/Levels/Relations/L03_SameValue.lean:10
 msgid "三项任务变成等式的自反、对称和传递。"
+msgstr ""
+
+#: Game/Levels/CosetIndex/L08_NoIndexBetween.lean:18
+msgid "上层子群的环境指数整除下层子群的指数。"
 msgstr ""
 
 #: Game/Levels/Partitions/L01_RepresentativeClass.lean:14
@@ -859,6 +883,10 @@ msgstr ""
 msgid "两个实数的距离等于它们的差的绝对值。"
 msgstr ""
 
+#: Game/Levels/CosetIndex/L01_ReadCoset.lean:17
+msgid "两个左陪集相等当且仅当相对位移落在子群中。"
+msgstr ""
+
 #: Game/Levels/LeastSquares/L04_OrderedPairing.lean:17
 msgid "两个差均非负。"
 msgstr ""
@@ -873,6 +901,10 @@ msgstr ""
 
 #: Game/Levels/ModularPowers/L08_CongruentExponents.lean:7
 msgid "两个指数模 k 同余，且 k 是给定底数的一个周期。证明两个幂的余数相等。"
+msgstr ""
+
+#: Game/Levels/GroupActions/L05_SameObservation.lean:10
+msgid "两个操作何时无法分辨"
 msgstr ""
 
 #: Game/Levels/Expectation/L03_MeanAdd.lean:10
@@ -937,6 +969,10 @@ msgstr ""
 
 #: Game/Levels/Partitions/L08_RecoverRelation.lean:14
 msgid "两个等价关系相等当且仅当它们的块族相同。"
+msgstr ""
+
+#: Game/Levels/GroupActions/L05_SameObservation.lean:32
+msgid "两个群元素在一点上作用相同，当且仅当相对位移属于该点稳定子。"
 msgstr ""
 
 #: Game/Levels/Divisibility/L06_Mutual.lean:17
@@ -1180,6 +1216,10 @@ msgstr ""
 msgid "乘法分配后，把共同的均值移出第二个和。"
 msgstr ""
 
+#: Game/Levels/GroupActions/L03_ComposeRoute.lean:22
+msgid "乘积元素的作用等于依次施加两个操作。"
+msgstr ""
+
 #: Game/Levels/GroupMaps/L02_ReverseProduct.lean:6
 msgid "乘积取逆的次序"
 msgstr ""
@@ -1298,6 +1338,10 @@ msgstr ""
 
 #: Game/Levels/Bijections/L06_SelfInverse.lean:14
 msgid "交换两个位置是一个常见的自逆置换。"
+msgstr ""
+
+#: Game/Levels/CosetIndex/L04_CountQuotient.lean:29
+msgid "交换两个因子的子群阶公式。"
 msgstr ""
 
 #: Game/Levels/Covariance/L02_CovarianceSymmetry.lean:10
@@ -1460,6 +1504,10 @@ msgstr ""
 msgid "从 x = g (f x) 出发，经由 g (f y) 到 y。"
 msgstr ""
 
+#: Game/Levels/GroupActions/L03_ComposeRoute.lean:11
+msgid "从 x 到 y 再从 y 到 z，构造一个群元素把 x 送到 z。"
+msgstr ""
+
 #: Game/Levels/SetMaps/L02_PreInter.lean:10
 msgid "从一个任意输入 n 出发，两侧都要求 f n 同时属于 s 和 t。"
 msgstr ""
@@ -1592,8 +1640,16 @@ msgstr ""
 msgid "从反例构造全称命题的否定。"
 msgstr ""
 
+#: Game/Levels/GroupActions.lean:13
+msgid "从可撤销的操作追踪状态的可达性。观察单个起点时，不同操作能产生相同结果，它们由稳定子联系起来。"
+msgstr ""
+
 #: Game/Levels/Series/L04_CutAfter.lean:14
 msgid "从可求和性推出，截断后的误差恰好等于剩余级数的和。"
+msgstr ""
+
+#: Game/Levels/GroupActions/L02_ReverseReach.lean:10
+msgid "从可达操作恢复起点"
 msgstr ""
 
 #: Game/Levels/Sets/L03_Union.lean:7
@@ -1630,6 +1686,10 @@ msgstr ""
 
 #: Game/Levels/Conditioning/L03_MultiplyCondition.lean:12
 msgid "从定义消去归一化的分母，得到条件概率的乘法公式。"
+msgstr ""
+
+#: Game/Levels/CosetIndex/L06_SubgroupDivides.lean:7
+msgid "从嵌套关系推出阶的整除"
 msgstr ""
 
 #: Game/Levels/Gcd/L02_Universal.lean:10
@@ -1780,12 +1840,20 @@ msgstr ""
 msgid "从逐点平方界与非负界得到两个有限和乘积的柯西上界。"
 msgstr ""
 
-#: Game.lean:48
+#: Game.lean:50
 msgid "从逻辑之森开始。在每关输入一行证明，执行后读出新的目标。完成逻辑基础后，选择自然数、实数不等式或有限集合，再沿着地图进入谓词集合、函数与有限求和。打开[个性化复习](/odyssey-review/index.html#practice)按本机记录选择下一次练习。用[课程复习](/odyssey-review/index.html)查找正在练习或看过提示的关卡；打开[技能树](/odyssey-review/index.html#skills)查看每道题的先修和后续应用。"
 msgstr ""
 
 #: Game/Levels/Integrals.lean:13
 msgid "从重合和反向区间开始，区别函数可加与区间可加，再用微积分基本定理比较端点值。"
+msgstr ""
+
+#: Game/Levels/GroupActions/L03_ComposeRoute.lean:20
+msgid "从长路径提取一个操作要保持乘法方向。"
+msgstr ""
+
+#: Game/Levels/CosetIndex/L01_ReadCoset.lean:7
+msgid "从陪集读取成员检验"
 msgstr ""
 
 #: Game/Levels/Fibonacci/L01_FirstPlateau.lean:18
@@ -1856,6 +1924,10 @@ msgstr ""
 msgid "以自然数表示的模的有限秩，在有限维向量空间中就是维数。"
 msgstr ""
 
+#: Game/Levels/GroupActions/L07_OrbitMultiplicity.lean:39
+msgid "以自然数表示类型的大小，在有限群中用于数元素和状态。"
+msgstr ""
+
 #: Game/Levels/Bases/L06_DetermineMap.lean:11
 msgid "任一向量都可以按基展开，线性性把映射推过有限和。"
 msgstr ""
@@ -1914,6 +1986,10 @@ msgstr ""
 
 #: Game/Levels/ModularPowers/L04_ReduceExponent.lean:30
 msgid "余数加上除数与商的乘积等于原数。"
+msgstr ""
+
+#: Game/Levels/GroupActions/L04_StabilizerClosure.lean:20
+msgid "作用后保持给定点不动的群元素组成的子群。"
 msgstr ""
 
 #: Game/Levels/Distance.lean:13
@@ -1988,7 +2064,7 @@ msgstr ""
 msgid "你已经把集合等式化为逐元素的归属问题。"
 msgstr ""
 
-#: Game.lean:49
+#: Game.lean:51
 msgid "你已经用 Lean 构造了逻辑证明、建立了平方不等式，也用成员关系证明了集合等式。回到一道变化题，试试另一条证明路线。"
 msgstr ""
 
@@ -2016,12 +2092,20 @@ msgstr ""
 msgid "你已能从记录的数据类型得到计数公式，也能证明低于容量的编码必然碰撞。"
 msgstr ""
 
+#: Game/Levels/CosetIndex.lean:14
+msgid "你已能借助相对指数排除不可能的中间子群，证明素数指数子群的极大性。"
+msgstr ""
+
 #: Game/Levels/MetricGeometry.lean:14
 msgid "你已能区分不动点唯一性、收敛速率和完备空间中的存在性。"
 msgstr ""
 
 #: Game/Levels/Series.lean:14
 msgid "你已能用收敛条件判断无穷和的合法性，并为有限轮次的计算给出精确误差。"
+msgstr ""
+
+#: Game/Levels/GroupActions.lean:14
+msgid "你已能证明轨道划分、计算轨道大小，并辨别何时可从一次观测恢复操作。"
 msgstr ""
 
 #: Game/Levels/Partitions.lean:14
@@ -2114,6 +2198,10 @@ msgstr ""
 
 #: Game/Levels/Functions/L07_RightInv.lean:11
 msgid "使用见证 g y，剩下的等式由 h y 提供。"
+msgstr ""
+
+#: Game/Levels/GroupActions/L07_OrbitMultiplicity.lean:14
+msgid "使用轨道与稳定子的积到群元素的等价。"
 msgstr ""
 
 #: Game/Levels/Bases/L05_ZeroCoordinates.lean:8
@@ -2380,6 +2468,10 @@ msgstr ""
 msgid "先打开见证，再对该点所属的分支分类。"
 msgstr ""
 
+#: Game/Levels/GroupActions/L06_OrbitOverlap.lean:14
+msgid "先把 z 的轨道与 x 的轨道比较。"
+msgstr ""
+
 #: Game/Levels/QuotientRings/L05_MultiplyClasses.lean:12
 msgid "先把两个差条件译成商环等式，再分别改写乘积的两项。"
 msgstr ""
@@ -2392,12 +2484,20 @@ msgstr ""
 msgid "先把无穷和转化为前 N 项之和的极限。"
 msgstr ""
 
+#: Game/Levels/GroupActions/L05_SameObservation.lean:14
+msgid "先把稳定子成员关系改写成不动点等式。"
+msgstr ""
+
 #: Game/Levels/Quantifiers/L02_NoWitness.lean:10
 msgid "先拆 iff。正向要用任意 x 构出一个被禁止的见证。"
 msgstr ""
 
 #: Game/Levels/LinearMaps/L03_LinearCombination.lean:9
 msgid "先拆加法，再逐项提出系数，比较两个向量的线性组合。"
+msgstr ""
+
+#: Game/Levels/GroupActions/L02_ReverseReach.lean:14
+msgid "先拆开 y 的可达证据。"
 msgstr ""
 
 #: Game/Levels/SetMaps/L06_BackToTarget.lean:6
@@ -2420,6 +2520,14 @@ msgstr ""
 msgid "先数一数两侧的 n 与常数分别有几个。"
 msgstr ""
 
+#: Game/Levels/GroupActions/L02_ReverseReach.lean:21
+msgid "先施加操作再施加其逆会回到原点。"
+msgstr ""
+
+#: Game/Levels/GroupActions/L05_SameObservation.lean:35
+msgid "先施加逆操作再施加原操作会回到原点。"
+msgstr ""
+
 #: Game/Levels/Bijections/L05_ChangeDomain.lean:22
 msgid "先正向应用再取逆像会返回输入。"
 msgstr ""
@@ -2430,6 +2538,10 @@ msgstr ""
 
 #: Game/Levels/Series/L06_GeometricScale.lean:17
 msgid "先求出首项为一的几何级数，再把首项系数乘入。"
+msgstr ""
+
+#: Game/Levels/CosetIndex/L05_TowerIndex.lean:11
+msgid "先沿 H 到 K，再沿 K 到 G。"
 msgstr ""
 
 #: Game/Levels/Covariance/L04_ConstantCovariance.lean:15
@@ -2665,6 +2777,10 @@ msgstr ""
 msgid "函数类型的基数公式是 Fintype.card_fun。"
 msgstr ""
 
+#: Game/Levels/GroupActions/L04_StabilizerClosure.lean:15
+msgid "分别使用对子群逆和乘法的封闭性。"
+msgstr ""
+
 #: Game/Levels/Decisions/L04_DisjunctionElimination.lean:20
 msgid "分别处理左右两个分支，从析取中得到同一结论。"
 msgstr ""
@@ -2791,6 +2907,10 @@ msgstr ""
 
 #: Game/Levels/Invariants/L03_SameOrbit.lean:10
 msgid "利用 hv k 的反向等式，在最后一步从 F (v k) 返回 v (k+1)。"
+msgstr ""
+
+#: Game/Levels/GroupActions/L03_ComposeRoute.lean:15
+msgid "利用 mul_smul 展开乘积的作用。"
 msgstr ""
 
 #: Game/Levels/Functions/L06_LeftInv.lean:7
@@ -2921,6 +3041,10 @@ msgstr ""
 msgid "单位元的像"
 msgstr ""
 
+#: Game/Levels/GroupActions/L09_IdentifyOperation.lean:29
+msgid "单位操作保持任意状态。"
+msgstr ""
+
 #: Game/Levels/Determinants/L08_ConjugationInvariant.lean:25
 msgid "单位矩阵的行列式为一。"
 msgstr ""
@@ -2993,6 +3117,10 @@ msgstr ""
 msgid "即使每步增量不恒定，相同的预算也能给出统一上界。"
 msgstr ""
 
+#: Game/Levels/GroupActions/L07_OrbitMultiplicity.lean:19
+msgid "即使轨道没有自然编号，也可以利用等价来计数。"
+msgstr ""
+
 #: Game/Levels/RankNullity/L07_InvisibleVector.lean:9
 msgid "压缩产生不可见方向"
 msgstr ""
@@ -3043,6 +3171,10 @@ msgstr ""
 
 #: Game/Levels/Congruences/L02_DiscardMultiple.lean:16
 msgid "去掉模数的整倍数保持同余。"
+msgstr ""
+
+#: Game/Levels/CosetIndex/L09_PrimeIndexMaximal.lean:31
+msgid "双向包含或双向小于等于给出相等。"
 msgstr ""
 
 #: Game/Levels/Bijections.lean:12
@@ -3161,6 +3293,10 @@ msgstr ""
 msgid "只保留属于 s 的样本点。"
 msgstr ""
 
+#: Game/Levels/CosetIndex/L07_OneCoset.lean:7
+msgid "只有一个陪集会发生什么"
+msgstr ""
+
 #: Game/Levels/BigOps/L02_Single.lean:7
 msgid "只有一项"
 msgstr ""
@@ -3171,6 +3307,10 @@ msgstr ""
 
 #: Game/Levels/Bases/L05_ZeroCoordinates.lean:16
 msgid "只有零向量在所有基方向的系数都为零。"
+msgstr ""
+
+#: Game/Levels/CosetIndex.lean:13
+msgid "只用子群和左陪集建立计数，不要求子群正规。从等大分组逐层比较嵌套子群。"
 msgstr ""
 
 #: Game/Levels/Limits/L09_SqueezeZero.lean:9
@@ -3227,6 +3367,10 @@ msgstr ""
 msgid "可以按顺序给出四个字段。"
 msgstr ""
 
+#: Game/Levels/GroupActions/L01_ReachWitness.lean:23
+msgid "可以用一个群元素作为可达性的证据。"
+msgstr ""
+
 #: Game/Levels/Congruences/L01_Residues.lean:11
 msgid "可以直接用 rfl。"
 msgstr ""
@@ -3249,6 +3393,10 @@ msgstr ""
 
 #: Game/Levels/Decisions.lean:12
 msgid "可判定性与逻辑谜题"
+msgstr ""
+
+#: Game/Levels/GroupActions/L05_SameObservation.lean:15
+msgid "可在等式两边同时作用 a 或它的逆。"
 msgstr ""
 
 #: Game/Levels/Derivatives/L07_PassLimit.lean:12
@@ -3277,6 +3425,10 @@ msgstr ""
 
 #: Game/Levels/Counting/L06_Disjoint.lean:11
 msgid "可直接用 Finset.card_union_of_disjoint，并将 h 作为参数。"
+msgstr ""
+
+#: Game/Levels/GroupActions/L09_IdentifyOperation.lean:24
+msgid "可辨识性由起点处的稳定子决定，即使同一群在别的点上产生不同的观测。"
 msgstr ""
 
 #: Game/Levels/Bijections/L04_ProductBijection.lean:14
@@ -3475,6 +3627,14 @@ msgstr ""
 msgid "同时属于两个集合"
 msgstr ""
 
+#: Game/Levels/CosetIndex/L03_TranslateBoth.lean:17
+msgid "同时左乘一个固定元素不会改变两个陪集是否相等。"
+msgstr ""
+
+#: Game/Levels/CosetIndex/L03_TranslateBoth.lean:7
+msgid "同时平移两个代表元"
+msgstr ""
+
 #: Game/Levels/Continuity/L03_Translation.lean:22
 msgid "同时平移两个点不会改变它们的距离。"
 msgstr ""
@@ -3495,8 +3655,16 @@ msgstr ""
 msgid "同样的初值与更新"
 msgstr ""
 
+#: Game/Levels/GroupActions/L06_OrbitOverlap.lean:15
+msgid "同理比较 z 与 y 的轨道。"
+msgstr ""
+
 #: Game/Levels/Partitions/L07_CoarsenObservation.lean:6
 msgid "后处理使划分变粗"
+msgstr ""
+
+#: Game/Levels/GroupActions/L03_ComposeRoute.lean:14
+msgid "后执行的操作在乘积左边。"
 msgstr ""
 
 #: Game/Levels/Natural/L01_Succ.lean:5
@@ -3791,6 +3959,10 @@ msgstr ""
 msgid "在有限维条件下，子空间维数为零当且仅当子空间为底。"
 msgstr ""
 
+#: Game/Levels/CosetIndex/L04_CountQuotient.lean:18
+msgid "在有限群里，陪集计数将元素总数分成等大的块。"
+msgstr ""
+
 #: Game/Levels/MetricGeometry/L04_RoomInsideBall.lean:11
 msgid "在球内再放一个球"
 msgstr ""
@@ -3851,6 +4023,10 @@ msgstr ""
 msgid "在这里 x 属于集合的目标，按定义就是 x < 4。"
 msgstr ""
 
+#: Game/Levels/CosetIndex/L05_TowerIndex.lean:15
+msgid "在链式分组中必须保留每个指数对应的环境群。"
+msgstr ""
+
 #: Game/Levels/GroupMaps/L05_KernelConjugate.lean:7
 msgid "在非交换乘积的中间消去核元素的像，得到正规性的具体形式。"
 msgstr ""
@@ -3889,6 +4065,10 @@ msgstr ""
 
 #: Game/Levels/Bases/L01_UnitCoordinate.lean:11
 msgid "基向量只有自己的位置为一。"
+msgstr ""
+
+#: Game/Levels/GroupActions/L07_OrbitMultiplicity.lean:15
+msgid "基数乘法把积类型上的等价转化为等式。"
 msgstr ""
 
 #: Game/Levels/Incidence/L04_MoreEdges.lean:8
@@ -4007,12 +4187,32 @@ msgstr ""
 msgid "如果其中一个随机变量的收益恒定，求它与任意收益的协方差。"
 msgstr ""
 
+#: Game/Levels/CosetIndex/L07_OneCoset.lean:8
+msgid "如果每个陪集都等于单位元的陪集，证明 H 包含整个群。"
+msgstr ""
+
 #: Game/Levels/LinearMaps/L05_SubtractKernel.lean:17
 msgid "子空间封闭性可以从线性方程直接读出。"
 msgstr ""
 
 #: Game/Levels/RankNullity/L05_RankDeficit.lean:21
 msgid "子空间维数不超过整个空间的维数。"
+msgstr ""
+
+#: Game/Levels/CosetIndex/L06_SubgroupDivides.lean:11
+msgid "子群包含关系给出连接两个群大小的整除证据。"
+msgstr ""
+
+#: Game/Levels/GroupActions/L04_StabilizerClosure.lean:30
+msgid "子群对乘法封闭。"
+msgstr ""
+
+#: Game/Levels/GroupActions/L04_StabilizerClosure.lean:27
+msgid "子群对逆操作封闭。"
+msgstr ""
+
+#: Game/Levels/CosetIndex/L04_CountQuotient.lean:23
+msgid "子群阶乘以指数得到环境群的阶。"
 msgstr ""
 
 #: Game/Levels/Counting/L03_Remainder.lean:6
@@ -4049,6 +4249,10 @@ msgstr ""
 
 #: Game/Levels/Logic/L06_Witness.lean:17
 msgid "存在量词包含一个对象，以及关于该对象的证明。"
+msgstr ""
+
+#: Game/Levels/GroupActions/L01_ReachWitness.lean:15
+msgid "存在量词的见证可以直接取题中的 g。"
 msgstr ""
 
 #: Game/Levels/FiniteEvents/L01_EmptyMass.lean:18
@@ -4231,6 +4435,10 @@ msgstr ""
 msgid "对写成逐点乘积的函数使用乘法求导法则。"
 msgstr ""
 
+#: Game/Levels/GroupActions/L02_ReverseReach.lean:15
+msgid "对原操作使用逆元素。"
+msgstr ""
+
 #: Game/Levels/LinearMaps/L01_AddVectors.lean:18
 msgid "对可加映射，map_add f u v 将 f (u+v) 拆成两项。"
 msgstr ""
@@ -4407,6 +4615,10 @@ msgstr ""
 msgid "将 x = y 与 y = z 串成 x = z。"
 msgstr ""
 
+#: Game/Levels/CosetIndex/L02_ChangeRepresentative.lean:8
+msgid "将 x 在右边乘以 H 中的元素 h，验证所得元素仍代表原陪集。"
+msgstr ""
+
 #: Game/Levels/Bases/L05_ZeroCoordinates.lean:12
 msgid "将 x 用 b.sum_repr 反向展开，然后 simp [hx]。"
 msgstr ""
@@ -4575,6 +4787,10 @@ msgstr ""
 msgid "将指数的乘积分解为迭代求幂。"
 msgstr ""
 
+#: Game/Levels/CosetIndex/L04_CountQuotient.lean:26
+msgid "将指数解释为陪集类型的基数。"
+msgstr ""
+
 #: Game/Levels/Conditioning/L03_MultiplyCondition.lean:25
 msgid "将条件概率乘回条件事件的概率，得到原空间里交事件的概率。"
 msgstr ""
@@ -4740,6 +4956,10 @@ msgstr ""
 msgid "展开核关系或使用 Setoid.ker_iff_mem_preimage。"
 msgstr ""
 
+#: Game/Levels/CosetIndex/L03_TranslateBoth.lean:12
+msgid "展开相对位移后，g 的逆与 g 抵消。"
+msgstr ""
+
 #: Game/Levels/Sets/L01_Membership.lean:10
 msgid "展开花括号的含义，得到哪条已知不等式？"
 msgstr ""
@@ -4758,6 +4978,18 @@ msgstr ""
 
 #: Game/Levels/Conditioning/L05_SplitEvent.lean:40
 msgid "属于补事件等价于没有落入原事件。"
+msgstr ""
+
+#: Game/Levels/CosetIndex/L05_TowerIndex.lean:12
+msgid "嵌套关系使两个不同层次的指数能够相乘。"
+msgstr ""
+
+#: Game/Levels/CosetIndex/L05_TowerIndex.lean:20
+msgid "嵌套子群沿链的相对指数相乘。"
+msgstr ""
+
+#: Game/Levels/CosetIndex/L05_TowerIndex.lean:7
+msgid "嵌套子群的指数相乘"
 msgstr ""
 
 #: Game/Levels/Modes/L02_Engineering.lean:7
@@ -4796,6 +5028,14 @@ msgstr ""
 msgid "左坐标已经相同，只需计算右坐标。"
 msgstr ""
 
+#: Game/Levels/CosetIndex/L03_TranslateBoth.lean:15
+msgid "左平移作用在陪集上，独立于代表元的选择。"
+msgstr ""
+
+#: Game/Levels/CosetIndex/L03_TranslateBoth.lean:11
+msgid "左平移可以用它的逆撤销。"
+msgstr ""
+
 #: Game/Levels/ModularPowers/L09_JointPeriod.lean:19
 msgid "左输入整除最小公倍数。"
 msgstr ""
@@ -4806,6 +5046,14 @@ msgstr ""
 
 #: Game/Levels/Functions/L06_LeftInv.lean:15
 msgid "左逆让每个输入都可以通过其输出恢复。"
+msgstr ""
+
+#: Game/Levels/CosetIndex/L04_CountQuotient.lean:20
+msgid "左陪集的个数。"
+msgstr ""
+
+#: Game/Levels/CosetIndex/L01_ReadCoset.lean:11
+msgid "左陪集的代表元允许在右侧乘 H 中的元素。"
 msgstr ""
 
 #: Game/Levels/Modes/L01_Manual.lean:25
@@ -4840,6 +5088,10 @@ msgstr ""
 msgid "已有输入界 «{hx}»。把输出差改写为 3 与输入差的乘积，就可以使用它。"
 msgstr ""
 
+#: Game/Levels/CosetIndex/L05_TowerIndex.lean:8
+msgid "已知 K 在 G 中指数为三且 H 在 K 中相对指数为四，求 H 在 G 中的指数。"
+msgstr ""
+
 #: Game/Levels/PolynomialRoots/L09_TwoDistinctFactors.lean:10
 msgid "已知 a 与 b 是不同的根。提取第一个因子之后，证明第二个根仍落在商上。"
 msgstr ""
@@ -4858,6 +5110,10 @@ msgstr ""
 
 #: Game/Levels/LeastSquares/L05_ThreeResiduals.lean:13
 msgid "已知三个观测值的平均值。精确计算改用另一个位置以后增加的平方损失。"
+msgstr ""
+
+#: Game/Levels/CosetIndex/L04_CountQuotient.lean:8
+msgid "已知三十六阶群有一个九阶子群，求它的左陪集数。"
 msgstr ""
 
 #: Game/Levels/MetricGeometry/L01_TriangleBudget.lean:12
@@ -5304,6 +5560,10 @@ msgstr ""
 msgid "把 X-C a 在 b 处的值写成 b-a。"
 msgstr ""
 
+#: Game/Levels/GroupActions/L05_SameObservation.lean:11
+msgid "把 a 与 b 在 x 上的观测相同转化成相对操作属于 x 的稳定子。"
+msgstr ""
+
 #: Game/Levels/PolynomialRoots/L02_FactorEvaluation.lean:13
 msgid "把 a 固定后，求值是一个保持环运算的映射。"
 msgstr ""
@@ -5394,6 +5654,10 @@ msgstr ""
 
 #: Game/Levels/MetricGeometry/L07_FixedPointUniqueness.lean:16
 msgid "把两个不动点的等式代入 Lipschitz 距离界。"
+msgstr ""
+
+#: Game/Levels/CosetIndex/L03_TranslateBoth.lean:8
+msgid "把两个代表元在左侧同时乘 g，证明不会改变它们是否属于同一陪集。"
 msgstr ""
 
 #: Game/Levels/QuotientRings/L03_SameClass.lean:9
@@ -5921,6 +6185,10 @@ msgstr ""
 msgid "把除法形式改写为乘法关系，就无需单独处理整除。"
 msgstr ""
 
+#: Game/Levels/CosetIndex/L02_ChangeRepresentative.lean:11
+msgid "把陪集等式化为相对位移落在子群中。"
+msgstr ""
+
 #: Game/Levels/Sets/L08_Absorb.lean:19
 msgid "把集合代数还原成逻辑可以解释吸收律。"
 msgstr ""
@@ -5957,16 +6225,36 @@ msgstr ""
 msgid "拆成两个相邻区间"
 msgstr ""
 
+#: Game/Levels/GroupActions/L03_ComposeRoute.lean:10
+msgid "拼接两段可达路径"
+msgstr ""
+
 #: Game/Levels/Decisions/L01_DoubleNegation.lean:7
 msgid "持有 P 的一个证明时，说明为何任何否定 P 的假设都会产生矛盾。"
+msgstr ""
+
+#: Game/Levels/GroupActions/L01_ReachWitness.lean:20
+msgid "指定状态在所有群元素作用下可到达的点。"
+msgstr ""
+
+#: Game/Levels/CosetIndex/L09_PrimeIndexMaximal.lean:20
+msgid "指数为素数的子群是极大真子群。相对指数为一的证据把指数比较提升为实际的子群相等。"
 msgstr ""
 
 #: Game/Levels/ModularPowers/L01_PowerOfCongruence.lean:14
 msgid "指数为零时两个值都为一。"
 msgstr ""
 
+#: Game/Levels/CosetIndex/L08_NoIndexBetween.lean:16
+msgid "指数五无法整除十二，因而无论群如何具体表示，这条子群链都不能出现。"
+msgstr ""
+
 #: Game/Levels/ModularPowers/L03_ShiftExponent.lean:10
 msgid "指数加法对应乘法。"
+msgstr ""
+
+#: Game/Levels/CosetIndex/L09_PrimeIndexMaximal.lean:22
+msgid "指数等于一当且仅当子群等于整个群。"
 msgstr ""
 
 #: Game/Levels/Fibonacci/L03_PositiveIncrement.lean:20
@@ -6129,6 +6417,10 @@ msgstr ""
 msgid "挑战：伯努利变量的方差"
 msgstr ""
 
+#: Game/Levels/GroupActions/L09_IdentifyOperation.lean:10
+msgid "挑战：何时能从状态辨认操作"
+msgstr ""
+
 #: Game/Levels/Matrices/L08_ComposeActions.lean:10
 msgid "挑战：先后作用与矩阵积"
 msgstr ""
@@ -6213,6 +6505,10 @@ msgstr ""
 msgid "挑战：指标互素传到数值，但逆向呢"
 msgstr ""
 
+#: Game/Levels/CosetIndex/L08_NoIndexBetween.lean:7
+msgid "挑战：排除不相容的中间子群"
+msgstr ""
+
 #: Game/Levels/RankNullity/L09_DecoderObstruction.lean:10
 msgid "挑战：排除任意无损解码器"
 msgstr ""
@@ -6283,6 +6579,14 @@ msgstr ""
 
 #: Game/Levels/Relations/L08_NotIdentity.lean:6
 msgid "挑战：类相同就相等吗"
+msgstr ""
+
+#: Game/Levels/CosetIndex/L09_PrimeIndexMaximal.lean:7
+msgid "挑战：素数指数之间没有中间层"
+msgstr ""
+
+#: Game/Levels/GroupActions/L08_PrimeOrbit.lean:10
+msgid "挑战：素数阶群的轨道长度"
 msgstr ""
 
 #: Game/Levels/Series/L08_GeometricTail.lean:13
@@ -6369,6 +6673,10 @@ msgstr ""
 msgid "搬运一个见证"
 msgstr ""
 
+#: Game/Levels/CosetIndex/L02_ChangeRepresentative.lean:7
+msgid "改变代表元而保持左陪集"
+msgstr ""
+
 #: Game/Levels/Decisions/L05_CurriedPremises.lean:18
 msgid "改变输入分组不影响最终能证明的命题。"
 msgstr ""
@@ -6427,6 +6735,10 @@ msgstr ""
 
 #: Game/Levels/Divisibility.lean:13
 msgid "整除可以由商验证，也可以沿线性组合传递。使用相互整除判断相等时，必须先明确数所在的范围。"
+msgstr ""
+
+#: Game/Levels/CosetIndex/L06_SubgroupDivides.lean:16
+msgid "整除比单独比较大小更能排除不可能的子群规格。"
 msgstr ""
 
 #: Game/Levels/Divisibility/L03_Chain.lean:17
@@ -6511,6 +6823,10 @@ msgstr ""
 
 #: Game/Levels/Determinants/L05_GramDeterminant.lean:17
 msgid "最后得到的是相同实数的乘积。"
+msgstr ""
+
+#: Game/Levels/CosetIndex/L06_SubgroupDivides.lean:12
+msgid "最后把 K 的基数换回具体数值。"
 msgstr ""
 
 #: Game/Levels/Gcd.lean:13
@@ -6631,6 +6947,10 @@ msgstr ""
 
 #: Game/Levels/ModelCounts.lean:12
 msgid "有限编码与容量"
+msgstr ""
+
+#: Game/Levels/GroupActions/L07_OrbitMultiplicity.lean:11
+msgid "有限群中，将可达状态数乘保持起点不动的操作数，证明恰等于群的阶。"
 msgstr ""
 
 #: Game/Levels/Counting.lean:11
@@ -6797,6 +7117,10 @@ msgstr ""
 msgid "检查模 6 的一个具体反例，找出约去因子 2 时丢掉的信息。"
 msgstr ""
 
+#: Game/Levels/CosetIndex/L01_ReadCoset.lean:12
+msgid "检查相对位移 x⁻¹*y。"
+msgstr ""
+
 #: Game/Levels/Bases/L06_DetermineMap.lean:15
 msgid "检验两个线性映射相等时，只需比较它们在基上的值。"
 msgstr ""
@@ -6901,6 +7225,10 @@ msgstr ""
 msgid "此处任何右侧对象都不会被过滤。"
 msgstr ""
 
+#: Game/Levels/CosetIndex/L01_ReadCoset.lean:15
+msgid "此处只需子群，陪集集合本身即可使用。"
+msgstr ""
+
 #: Game/Levels/Covariance/L03_CovarianceDiagonal.lean:14
 msgid "此时两个中心化因子完全相同。"
 msgstr ""
@@ -7001,6 +7329,10 @@ msgstr ""
 msgid "每个输入分支都给出了构造输出所需的一项。"
 msgstr ""
 
+#: Game/Levels/CosetIndex/L04_CountQuotient.lean:11
+msgid "每个陪集包含相同数量的元素。"
+msgstr ""
+
 #: Game/Levels/ModelCounts/L07_DependentChoices.lean:20
 msgid "每个首字段的后续选择数可以不同，所有分支相加。"
 msgstr ""
@@ -7047,6 +7379,14 @@ msgstr ""
 
 #: Game/Levels/Natural/L01_Succ.lean:10
 msgid "比较 Nat.succ n 与 n + 1，尝试只做定义化简。"
+msgstr ""
+
+#: Game/Levels/CosetIndex/L07_OneCoset.lean:12
+msgid "比较一和 x 的左陪集。"
+msgstr ""
+
+#: Game/Levels/GroupActions/L06_OrbitOverlap.lean:20
+msgid "比较两个轨道是否相同可以只检查一次可达性。"
 msgstr ""
 
 #: Game/Levels/PrimeFactors/L07_UniqueFactors.lean:7
@@ -7369,7 +7709,7 @@ msgstr ""
 msgid "用 Ideal.Quotient.eq_zero_iff_mem.mpr ht 计算 t 的像。"
 msgstr ""
 
-#: Game.lean:53
+#: Game.lean:55
 msgid "用 Lean 学会拆解本科数学证明"
 msgstr ""
 
@@ -7684,6 +8024,10 @@ msgstr ""
 msgid "用总和条件消去一个观测值。"
 msgstr ""
 
+#: Game/Levels/CosetIndex/L04_CountQuotient.lean:12
+msgid "用指数乘子群阶等于群阶，并将指数读作陪集数。"
+msgstr ""
+
 #: Game/Levels/Series/L02_IdentifySum.lean:26
 msgid "用收敛证书识别 tsum 的值。"
 msgstr ""
@@ -7798,6 +8142,10 @@ msgstr ""
 msgid "用阿基米德性质找一个大于 1 / ε 的自然数。"
 msgstr ""
 
+#: Game/Levels/CosetIndex/L04_CountQuotient.lean:7
+msgid "用陪集数读指数"
+msgstr ""
+
 #: Game/Levels/PrimeFactors/L06_Multiplicity.lean:20
 msgid "用集合代替带重复项的列表，不能从乘积恢复原数。"
 msgstr ""
@@ -7894,6 +8242,10 @@ msgstr ""
 msgid "直接提供代表元 y。"
 msgstr ""
 
+#: Game/Levels/GroupActions/L06_OrbitOverlap.lean:10
+msgid "相交的轨道相同"
+msgstr ""
+
 #: Game/Levels/Divisibility/L07_Sign.lean:7
 msgid "相反数带来的反例"
 msgstr ""
@@ -7902,8 +8254,20 @@ msgstr ""
 msgid "相同收益可以在不同概率下作加权比较。"
 msgstr ""
 
+#: Game/Levels/CosetIndex/L05_TowerIndex.lean:17
+msgid "相对于另一子群计算指数。"
+msgstr ""
+
+#: Game/Levels/GroupActions/L09_IdentifyOperation.lean:26
+msgid "相对元素的乘积为一当且仅当原元素相等。"
+msgstr ""
+
 #: Game/Levels/Expectation/L07_VarianceNonnegative.lean:20
 msgid "相对均值的平方偏差的期望。"
+msgstr ""
+
+#: Game/Levels/CosetIndex/L09_PrimeIndexMaximal.lean:25
+msgid "相对指数为一当且仅当上层子群包含于下层子群。"
 msgstr ""
 
 #: Game/Levels/Integrals/L09_RecoverIncrement.lean:11
@@ -7933,6 +8297,10 @@ msgstr ""
 
 #: Game/Levels/Fibonacci/L06_CoprimeNeighbors.lean:8
 msgid "相邻项的共同因子"
+msgstr ""
+
+#: Game/Levels/GroupActions/L01_ReachWitness.lean:11
+msgid "知道某个操作 g 把 x 变成 y，为 y 可以从 x 到达给出显式见证。"
 msgstr ""
 
 #: Game/Levels/Fibonacci/L02_PairUpdate.lean:9
@@ -8005,6 +8373,26 @@ msgstr ""
 
 #: Game/Levels/Integrals/L05_AddFunctions.lean:14
 msgid "积分的线性法则需要分别检查 hf 与 hg。"
+msgstr ""
+
+#: Game/Levels/GroupActions/L07_OrbitMultiplicity.lean:31
+msgid "积类型的自然数基数按乘法计算。"
+msgstr ""
+
+#: Game/Levels/GroupActions/L04_StabilizerClosure.lean:18
+msgid "稳定子内部的相对位移仍不可观测。"
+msgstr ""
+
+#: Game/Levels/GroupActions/L04_StabilizerClosure.lean:23
+msgid "稳定子成员关系可以写成状态不变的等式。"
+msgstr ""
+
+#: Game/Levels/GroupActions/L04_StabilizerClosure.lean:14
+msgid "稳定子是群的子群。"
+msgstr ""
+
+#: Game/Levels/GroupActions/L04_StabilizerClosure.lean:10
+msgid "稳定状态的相对操作"
 msgstr ""
 
 #: Game/Levels/FiniteEvents/L01_EmptyMass.lean:10
@@ -8107,6 +8495,10 @@ msgstr ""
 msgid "箭头右边是你最终要交出的命题。"
 msgstr ""
 
+#: Game/Levels/GroupActions/L07_OrbitMultiplicity.lean:34
+msgid "类型等价保持自然数基数。"
+msgstr ""
+
 #: Game/Levels/Partitions/L01_RepresentativeClass.lean:10
 msgid "类族收录每一个代表元定义的等价类。"
 msgstr ""
@@ -8153,6 +8545,10 @@ msgstr ""
 
 #: Game/Levels/PrimeFactors/L01_PrimeDivisors.lean:17
 msgid "素数的自然数因数只有 1 和自身。"
+msgstr ""
+
+#: Game/Levels/GroupActions/L08_PrimeOrbit.lean:18
+msgid "素数阶把一般的整除关系收紧到恰好两个候选长度。"
 msgstr ""
 
 #: Game/Levels/Fibonacci/L03_PositiveIncrement.lean:18
@@ -8281,6 +8677,10 @@ msgstr ""
 msgid "给出核维数为零的证据，证明不同输入不会产生同一输出。"
 msgstr ""
 
+#: Game/Levels/CosetIndex/L01_ReadCoset.lean:8
+msgid "给定 H 和两个元素 x、y，将它们代表相同左陪集的条件写成一次子群成员检验。"
+msgstr ""
+
 #: Game/Levels/Decisions/L03_DecidableNegation.lean:7
 msgid "给定 P 的判定实例，从排除 ¬P 得到 P。"
 msgstr ""
@@ -8401,6 +8801,14 @@ msgstr ""
 msgid "缺失是一个可观测的独立选项。"
 msgstr ""
 
+#: Game/Levels/GroupActions.lean:12
+msgid "群作用与可辨识性"
+msgstr ""
+
+#: Game/Levels/GroupActions/L02_ReverseReach.lean:19
+msgid "群作用的每条路径都能撤销。"
+msgstr ""
+
 #: Game/Levels/GroupMaps.lean:12
 msgid "群同态与核"
 msgstr ""
@@ -8415,6 +8823,10 @@ msgstr ""
 
 #: Game/Levels/GroupMaps/L03_ReadKernel.lean:16
 msgid "群同态的核由像为单位元的元素组成。"
+msgstr ""
+
+#: Game/Levels/GroupActions/L08_PrimeOrbit.lean:11
+msgid "群的阶是素数 p。证明任一点的轨道大小只有一和 p 两种可能。"
 msgstr ""
 
 #: Game/Levels/Fibonacci/L07_DoubleIndex.lean:13
@@ -8481,6 +8893,10 @@ msgstr ""
 msgid "自然数的相互整除把两个数确定为相等，包括零的情形。"
 msgstr ""
 
+#: Game/Levels/CosetIndex/L09_PrimeIndexMaximal.lean:28
+msgid "自然数等式可消去共同的正右因子。"
+msgstr ""
+
 #: Game/Levels/Series/L01_PartialSums.lean:26
 msgid "自然数部分和趋于级数给定的和。"
 msgstr ""
@@ -8489,12 +8905,20 @@ msgstr ""
 msgid "至少一个条件不能成立时，证明两个条件不能同时成立。"
 msgstr ""
 
+#: Game/Levels/CosetIndex/L08_NoIndexBetween.lean:8
+msgid "若 H 的指数为十二，证明不存在一个包含 H 且在环境群中指数为五的中间子群。"
+msgstr ""
+
 #: Game/Levels/Divisibility/L07_Sign.lean:12
 msgid "若 a = -a，线性算术将推出 a=0，与 h 矛盾。"
 msgstr ""
 
 #: Game/Levels/Gcd/L08_CancelFactor.lean:14
 msgid "若 a 与 b 互素且 a 整除 b*c，则 a 整除 c。"
+msgstr ""
+
+#: Game/Levels/GroupActions/L04_StabilizerClosure.lean:11
+msgid "若 a 与 b 都保持 x 不动，证明先做 b 再撤销 a 也保持 x 不动。"
 msgstr ""
 
 #: Game/Levels/Relations/L06_SameClass.lean:11
@@ -8557,6 +8981,14 @@ msgstr ""
 msgid "若 u 整除 v，则同时左乘同一因子后仍然整除。"
 msgstr ""
 
+#: Game/Levels/GroupActions/L02_ReverseReach.lean:11
+msgid "若 y 可从 x 到达，给出从 y 回到 x 的群元素。"
+msgstr ""
+
+#: Game/Levels/GroupActions/L06_OrbitOverlap.lean:11
+msgid "若 z 同时可从 x 与 y 到达，证明 x 和 y 的整条轨道相同。"
+msgstr ""
+
 #: Game/Levels/Partitions/L09_QuotientFactor.lean:33
 msgid "若两个函数在任意输入点的值相同，它们作为函数就相等。"
 msgstr ""
@@ -8615,6 +9047,10 @@ msgstr ""
 
 #: Game/Levels/RankNullity/L03_FullImage.lean:10
 msgid "若线性映射能到达每个输出，计算其像相对于整个输出空间的维数。"
+msgstr ""
+
+#: Game/Levels/CosetIndex/L07_OneCoset.lean:20
+msgid "若顶元素也小于等于给定元素，则后者等于顶元素。"
 msgstr ""
 
 #: Game/Levels/BigOps/L04_Range.lean:15
@@ -8709,6 +9145,10 @@ msgstr ""
 msgid "要证明每个商元素的性质，可以考察任一代表元。"
 msgstr ""
 
+#: Game/Levels/CosetIndex/L07_OneCoset.lean:11
+msgid "要证等于顶子群，只需证明每个 x 属于 H。"
+msgstr ""
+
 #: Game/Levels/SetMaps/L08_InjRestore.lean:10
 msgid "见证来自 s，目标却是当前输入属于 s。两者的像相等。"
 msgstr ""
@@ -8739,6 +9179,10 @@ msgstr ""
 
 #: Game/Levels/Counting/L03_Remainder.lean:14
 msgid "计数加法对应一个不相交且覆盖全体的划分。"
+msgstr ""
+
+#: Game/Levels/GroupActions/L07_OrbitMultiplicity.lean:10
+msgid "计数状态与稳定操作"
 msgstr ""
 
 #: Game/Levels/QuotientRings/L03_SameClass.lean:8
@@ -8819,6 +9263,10 @@ msgstr ""
 
 #: Game/Levels/Finset/L04_EraseSelf.lean:7
 msgid "证明从 s 删除 a 后，a 已经不在其中。"
+msgstr ""
+
+#: Game/Levels/GroupActions/L09_IdentifyOperation.lean:11
+msgid "证明从一次观测可辨认出操作，当且仅当固定起点的每个群元素都是单位元。"
 msgstr ""
 
 #: Game/Levels/Covariance/L06_CovarianceAdd.lean:11
@@ -8998,12 +9446,36 @@ msgstr ""
 msgid "跨越零点时同一个距离估计仍然有效。"
 msgstr ""
 
+#: Game/Levels/GroupActions/L07_OrbitMultiplicity.lean:25
+msgid "轨道与稳定子的大小相乘得到有限群的阶。"
+msgstr ""
+
+#: Game/Levels/GroupActions/L07_OrbitMultiplicity.lean:28
+msgid "轨道与稳定子的积同群元素之间的等价。"
+msgstr ""
+
+#: Game/Levels/GroupActions/L01_ReachWitness.lean:18
+msgid "轨道成员关系记录的是可达性。"
+msgstr ""
+
+#: Game/Levels/GroupActions/L01_ReachWitness.lean:14
+msgid "轨道收集群中所有操作所得的状态。"
+msgstr ""
+
+#: Game/Levels/GroupActions/L06_OrbitOverlap.lean:18
+msgid "轨道构成状态空间的一个划分。"
+msgstr ""
+
 #: Game/Levels/Determinants/L05_GramDeterminant.lean:12
 msgid "转置乘原矩阵"
 msgstr ""
 
 #: Game/Levels/Determinants/L05_GramDeterminant.lean:23
 msgid "转置保持行列式。"
+msgstr ""
+
+#: Game/Levels/CosetIndex/L06_SubgroupDivides.lean:18
+msgid "较小子群的阶整除较大子群的阶。"
 msgstr ""
 
 #: Game/Levels/Fibonacci/L05_PrefixTotal.lean:19
@@ -9154,6 +9626,10 @@ msgstr ""
 msgid "这给出了条件概率的分子上界。"
 msgstr ""
 
+#: Game/Levels/CosetIndex/L02_ChangeRepresentative.lean:16
+msgid "这解释了为什么许多代表元可以描述同一状态。"
+msgstr ""
+
 #: Game/Levels/SetMaps/L08_InjRestore.lean:20
 msgid "这里使用的是从输出相等返回输入相等的能力，正好由单射提供。"
 msgstr ""
@@ -9274,7 +9750,7 @@ msgstr ""
 msgid "逐坐标运输两个等价，得到乘积类型之间的等价。"
 msgstr ""
 
-#: Game.lean:54
+#: Game.lean:56
 msgid "逐步练习逻辑、实数不等式和有限集合。每一步都会得到 Lean 的真实反馈。"
 msgstr ""
 
@@ -9394,6 +9870,14 @@ msgstr ""
 msgid "除以严格正数保持比较方向。"
 msgstr ""
 
+#: Game/Levels/CosetIndex.lean:12
+msgid "陪集与子群指数"
+msgstr ""
+
+#: Game/Levels/CosetIndex/L07_OneCoset.lean:18
+msgid "陪集划分坍缩为一块时，子群就是整个环境群。"
+msgstr ""
+
 #: Game/Levels/Expectation/L09_MarkovBound.lean:11
 msgid "随机变量处处非负，并且在事件 s 上至少为 t。证明 t 乘以该事件概率至多等于总体均值。"
 msgstr ""
@@ -9499,7 +9983,7 @@ msgstr ""
 msgid "顶子空间和环境空间的维数相等。"
 msgstr ""
 
-#: Game.lean:50
+#: Game.lean:52
 msgid "题目与提示为本项目原创。项目基于 GameSkeleton 与 lean4game。源码与开发记录见 [GitHub](https://github.com/Anchen0823/lean-odyssey)。"
 msgstr ""
 
