@@ -250,6 +250,13 @@ if (game) {
     refresh();
     $("skill").focus();
   });
+  if (game.version?.schemaVersion === 1) {
+    const releases = game.version.compatibleWith.map(item => item.version + "（" + item.levels + " 关）");
+    $("release-info").textContent = "当前课程 " + game.version.courseVersion + "。已验证旧版 "
+      + releases.join("、") + " 的关卡坐标和原题面。相同游戏地址可继续使用已有存档。";
+  } else {
+    $("version").hidden = true;
+  }
   initPractice();
   searchTheorems();
   $("skills").addEventListener("click", event => {

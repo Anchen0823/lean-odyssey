@@ -18,6 +18,8 @@ async (page) => {
     await review.getByText("已通关 1 关，另有 1 关正在练习。").waitFor();
     await review.getByLabel("学习状态").selectOption("hinted");
     await review.getByRole("link", { name: /把假设交还给目标/ }).waitFor();
+    await review.locator("#version summary").click();
+    await review.locator("#release-info").getByText(/0\.4\.0（250 关）/).waitFor();
     await review.close();
   }
 

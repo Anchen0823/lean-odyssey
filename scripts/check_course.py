@@ -10,6 +10,8 @@ from collections import Counter
 from graphlib import TopologicalSorter
 from pathlib import Path
 
+from course_compatibility import check_compatibility
+
 ROOT = Path(__file__).resolve().parents[1]
 
 
@@ -33,6 +35,7 @@ def main():
     world_order = {world: i for i, world in enumerate(dict.fromkeys(row["world"] for row in rows))}
     for parent, child in data["worlds"]["edges"]:
         check(world_order[parent] < world_order[child], f"backward world dependency: {parent} → {child}")
+    check_compatibility(ROOT, rows, data)
     modules = set()
     coordinates = set()
     proof_names = set()

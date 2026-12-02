@@ -12,6 +12,7 @@ if (!folder || /[/\\?#]/.test(folder)) throw new Error("Expected a local game fo
 const dest = path.resolve(publicDir, "odyssey-review");
 const read = relative => readFile(path.join(root, relative), "utf8");
 const data = JSON.parse(await read(".lake/gamedata/game.json"));
+const version = JSON.parse(await read("curriculum/version.json"));
 const [header, ...lines] = (await read("curriculum/levels.tsv")).trim().split(/\r?\n/);
 const fields = header.split("\t");
 const worlds = {};
@@ -56,6 +57,6 @@ for (const filename of ["index.html", "review.js", "review.css", "practice.mjs"]
 const gameId = "g/local/" + folder.toLowerCase();
 await installPracticeHook(path.resolve(publicDir, ".."), gameId);
 const temporary = path.join(dest, `course.${process.pid}.tmp`);
-await writeFile(temporary, JSON.stringify({ gameId, worlds, edges: data.worlds.edges, levels, theorems }), "utf8");
+await writeFile(temporary, JSON.stringify({ gameId, version, worlds, edges: data.worlds.edges, levels, theorems }), "utf8");
 await rename(temporary, path.join(dest, "course.json"));
 console.log(`Installed review page for ${levels.length} levels at /odyssey-review/index.html`);

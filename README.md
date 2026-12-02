@@ -46,6 +46,10 @@
 
 修改课程后，在容器内执行 `lake build` 并刷新浏览器。执行 `lake test` 运行独立证明回归。开发容器和浏览器 CI 使用同一个上游客户端提交，锁定文件见 [.devcontainer/lean4game-revision](.devcontainer/lean4game-revision)。手动安装的步骤见 [上游运行说明](https://github.com/leanprover-community/lean4game/blob/v4.36.0/doc/game/running_locally.md)。
 
+## 课程版本
+
+当前课程版本与可兼容的历史发布列在 [版本清单](curriculum/version.json)。0.4.0 发布的 250 个关卡保留稳定 ID、世界、关号和 Lean 编译出的题面摘要。检查程序会指明被删除、移动或更换题面的练习。复习页可查看本次安装的版本。同一地址上的学习进度继续沿用。[0.4.0 课程坐标](curriculum/releases/0.4.0.tsv)
+
 ## 复习与进度
 
 在游戏地图的介绍中点击 **课程复习**。可按世界、学习目标、Lean 命题或本机学习状态筛选，直接返回关卡；看过提示的已通关题也能单独列出。进度沿用同一浏览器、同一地址下的游戏记录。

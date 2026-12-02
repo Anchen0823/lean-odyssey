@@ -44,3 +44,7 @@ OdysseyProofs.lean 同时检查独立证明模块的传递导入，不允许依�
 ## 个性化复习
 
 用 `node tests/practice-queue.mjs` 检查优先级、旧存档、损坏的时间值、世界解锁、新错误和七天边界。安装复习页后，运行 `playwright-cli run-code --filename scripts/practice-smoke.js`。测试会重新打开含报错的真实证明，核对报错时间保持相同，再完成该关并确认“已复习”使它离开当前队列。测试使用独立浏览器上下文。
+
+## 课程发布兼容性
+
+`python tests/test_course_compatibility.py` 用四个小案例检验兼容规则。`python scripts/check_course.py` 会将整个构建与历史清单逐项比对。旧题面的摘要来自 Lean 输出，包含绑定变量和目标。已发布设计若要调整题意，可增加一个新 ID 和坐标。现有存档回归把旧格式的证明步骤导入、导出并在空白上下文恢复，同时检查当前安装版本声明的兼容范围。
