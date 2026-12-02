@@ -48,3 +48,7 @@ OdysseyProofs.lean 同时检查独立证明模块的传递导入，不允许依�
 ## 课程发布兼容性
 
 `python tests/test_course_compatibility.py` 用四个小案例检验兼容规则。`python scripts/check_course.py` 会将整个构建与历史清单逐项比对。旧题面的摘要来自 Lean 输出，包含绑定变量和目标。已发布设计若要调整题意，可增加一个新 ID 和坐标。现有存档回归把旧格式的证明步骤导入、导出并在空白上下文恢复，同时检查当前安装版本声明的兼容范围。
+
+## 浏览器脚本的返回结果
+
+固定版 Playwright CLI 有时会在终端写出 `### Error` 并以零状态退出。Linux CI 逐份保存 run-code 输出，检查唯一的结果段、非空的成功断言列表，以及整份输出中的错误段。本机可用 `python scripts/check_browser_result.py <日志文件>` 复验。CI 会同时传播 CLI 自身的非零退出状态。
