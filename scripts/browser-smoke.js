@@ -52,6 +52,11 @@ async (page) => {
     await completed.waitFor({ timeout: 120000 });
     results.push("S04 erase proof completed with renamed hypothesis");
 
+    await open("natural", 3);
+    await submit("induction n with | zero => rfl | succ k ih => exact congrArg Nat.succ ih");
+    await completed.waitFor({ timeout: 120000 });
+    results.push("N03 induction on zero and successor completed");
+
     return results;
   } catch (error) {
     throw new Error([student.url(), ...results, await student.locator("main").innerText(), error.message].join("\n"));
