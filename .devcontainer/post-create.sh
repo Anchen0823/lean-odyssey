@@ -23,6 +23,12 @@ modules=(
   Mathlib.LinearAlgebra.Matrix.ToLin
   Mathlib.Tactic.FinCases
   Mathlib.Topology.Instances.Real.Lemmas
+  Mathlib.Analysis.Calculus.Deriv.Pow
+  Mathlib.Analysis.Calculus.Deriv.Comp
+  Mathlib.Analysis.Calculus.Deriv.Mul
+  Mathlib.Analysis.Calculus.Deriv.Add
+  Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
+  Mathlib.Analysis.SpecialFunctions.Integrals.Basic
   Mathlib.Analysis.SpecificLimits.Basic
   Mathlib.Algebra.Group.Subgroup.Ker
   Mathlib.Algebra.Group.Prod

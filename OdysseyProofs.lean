@@ -25,6 +25,8 @@ import OdysseyProofs.PrimeFactors
 import OdysseyProofs.PolynomialRoots
 import OdysseyProofs.Bases
 import OdysseyProofs.QuotientRings
+import OdysseyProofs.Derivatives
+import OdysseyProofs.Integrals
 import OdysseyProofs.Compare
 
 -- Reject direct and indirect imports of game solutions in the independent proof library.

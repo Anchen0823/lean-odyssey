@@ -1,0 +1,25 @@
+import Game.Metadata
+import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
+import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
+import Mathlib.Tactic.Linarith
+
+open MeasureTheory
+
+World "Integrals"
+Level 7
+Title "由原函数计算定积分"
+Introduction "把逐点导数证书和被积函数的连续性传给微积分基本定理。"
+
+Statement (F f : ℝ → ℝ) (a b : ℝ) (hF : ∀ x, HasDerivAt F (f x) x) (hf : Continuous f) : (∫ x in a..b, f x) = F b-F a := by
+  Hint "所需的导数只在两端点之间使用，hF 给得更强。"
+  Hint (hidden := true) "应用 intervalIntegral.integral_eq_sub_of_hasDerivAt，分别填入导数与积分性。"
+  apply intervalIntegral.integral_eq_sub_of_hasDerivAt
+  · intro x _
+    exact hF x
+  · exact hf.intervalIntegrable _ _
+
+Conclusion "微分与积分通过原函数的端点差相连接。"
+
+/-- 在导数条件与可积性成立时，定积分等于原函数端点差。 -/
+TheoremDoc intervalIntegral.integral_eq_sub_of_hasDerivAt as "intervalIntegral.integral_eq_sub_of_hasDerivAt" in "区间积分"
+NewTheorem intervalIntegral.integral_eq_sub_of_hasDerivAt

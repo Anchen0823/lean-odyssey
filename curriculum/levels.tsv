@@ -213,3 +213,21 @@ ideal.integer	QuotientRings	6	L06_IntegerModulus	integerModulus	ideal.mul	教学
 ideal.lift	QuotientRings	7	L07_DescendMap	descendMap	ideal.integer	教学		解释同态在 I 上为零如何让它沿商映射分解，再在代表元上计算。
 ideal.unique	QuotientRings	8	L08_UniqueDescent	uniqueDescent	ideal.lift	挑战		用商映射的满射性，从代表元上的约束推出商环上两个映射相等。
 ideal.factor	QuotientRings	9	L09_MapBetweenQuotients	mapBetweenQuotients	ideal.unique	挑战		构造一个从第一个商到第二个商的环同态，证明它无需改变代表元。
+deriv.read	Derivatives	1	L01_ReadSlope	readSlope	cont.compose	教学		分辨 HasDerivAt 的函数、导数候选和取导点，把证书转成导函数的取值。
+deriv.unique	Derivatives	2	L02_UniqueSlope	uniqueSlope	deriv.read	教学		解释两个正确的一阶近似为何在同一点给出相同斜率。
+deriv.affine	Derivatives	3	L03_AffineSlope	affineSlope	deriv.unique	教学		将直线拆成伸缩与平移，证明截距 d 不影响斜率。
+deriv.product	Derivatives	4	L04_ProductSlope	productSlope	deriv.affine	教学		给乘积的导数配对，读出每一项里哪一个因子被求导。
+deriv.square	Derivatives	5	L05_SquareRule	squareRule	deriv.product	教学		让乘积法则的两个因子相同，化简斜率中的两个重复贡献。
+deriv.chain	Derivatives	6	L06_ChainRule	chainRule	deriv.square	教学		在 f a 处取外函数的导数，在 a 处取内函数的导数，再组合一阶变化。
+deriv.limit	Derivatives	7	L07_PassLimit	passLimit	deriv.chain	教学		把可导证书转成连续性，再复用数列极限的传递规则。
+deriv.shift	Derivatives	8	L08_ShiftedSquare	shiftedSquare	deriv.limit	挑战		组合平移、平方与导数取值，在符号点 a 计算斜率。
+deriv.critical	Derivatives	9	L09_CriticalPoint	criticalPoint	deriv.shift	挑战		构造整个二次函数的导数证书，再判断斜率何时为零。
+intg.empty	Integrals	1	L01_ZeroLength	zeroLength	deriv.critical	教学		从有向区间积分出发，判断两个端点相同时的结果。
+intg.reverse	Integrals	2	L02_ReverseDirection	reverseDirection	intg.empty	教学		沿同一段区间往返，算出总积累量。
+intg.constant	Integrals	3	L03_ConstantArea	constantArea	intg.reverse	教学		把区间长度与常数值组合起来，保留长度的符号。
+intg.split	Integrals	4	L04_SplitInterval	splitInterval	intg.constant	教学		从连续性给出两段各自的可积性，再用相邻区间可加性合并。
+intg.linear	Integrals	5	L05_AddFunctions	addFunctions	intg.split	教学		区分拆区间与拆函数，确认两个函数的可积性在哪一步需要。
+intg.id	Integrals	6	L06_IntegrateIdentity	integrateIdentity	intg.linear	教学		从幂函数积分公式取指数 1，化简新指数和分母。
+intg.ftc	Integrals	7	L07_FundamentalTheorem	fundamentalTheorem	intg.id	教学		把逐点导数证书和被积函数的连续性传给微积分基本定理。
+intg.affine	Integrals	8	L08_AffineArea	affineArea	intg.ftc	挑战		为两个加数提供可积性证明，然后合并一次函数积分与矩形面积。
+intg.increment	Integrals	9	L09_RecoverIncrement	recoverIncrement	intg.affine	挑战		相邻两段积累了相同的量，独立把积分条件转成三个原函数值之间的等式。
