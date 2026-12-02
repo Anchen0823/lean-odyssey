@@ -11,6 +11,12 @@
 
 课程设计、数量弹性与详细验收见 [项目开发计划](Lean_Odyssey_项目开发计划.md)。当前任务和证据见 [任务看板](docs/BOARD.md) 与 [开发记录](docs/STATUS.md)。
 
+## 稳定版与下一项工作
+
+[v1.0.0](https://github.com/Anchen0823/lean-odyssey/tree/v1.0.0) 固定 61 个世界、520 个关卡坐标。阶段 0–5 的课程实现、独立证明、存档迁移与真实浏览器回归均已通过。正式部署使用同标签的 game.zip 与 SHA256SUMS，发行流程包含第二台 Linux 机器的独立导入检查。[课程验收](https://github.com/Anchen0823/lean-odyssey/actions/runs/46964455457) · [发行验收](https://github.com/Anchen0823/lean-odyssey/actions/runs/46966960346)
+
+下一项教学工作是招募自愿学习者，记录教学关的提示使用和陌生迁移题的独立完成情况，再决定哪些先修、提示或题面需要调整。采样表字段与评估方法见[教学评估](docs/TEACHING-REVIEW.md)。
+
 ## 已验证里程碑
 
 - Phase 0、1、2 已分别通过模板、18 关和 50 关的验收。七世界 50 关版本已合入公开主分支，课程清单与自动导入可用于后续批次。

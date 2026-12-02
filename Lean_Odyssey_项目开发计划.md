@@ -6,6 +6,8 @@
 >
 > 核心技术：Lean 4、Mathlib、lean4game、TypeScript/React（按需扩展）。
 >
+> [1.0.0 源码标签](https://github.com/Anchen0823/lean-odyssey/tree/v1.0.0) · [课程与浏览器验收](https://github.com/Anchen0823/lean-odyssey/actions/runs/46964455457) · [发行包与校验文件](https://github.com/Anchen0823/lean-odyssey/releases/tag/v1.0.0)
+>
 > 项目固定 GameSkeleton 提交 `b4a0a675`。阶段 0–3 的验收从原样 HelloWorld 延伸到 100 关、技能树和中文多目标交互。阶段 4 的 250 关已标记为 v0.4.0。阶段 5 在同一技术基线上加入个性化复习与综合挑战，本期定为 520 个可存档关卡，其中 518 个不同题面、94 个无提示挑战，合计 61 个世界。十二个方向的逐项分布、各批次的验收证据和后续真人试学方法见[任务看板](docs/BOARD.md)、[教学评估](docs/TEACHING-REVIEW.md)和[开发记录](docs/STATUS.md)。
 
 ## 1. 项目定位
