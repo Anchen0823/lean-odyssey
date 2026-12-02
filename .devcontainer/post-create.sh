@@ -6,6 +6,8 @@ cd "$(dirname "${BASH_SOURCE[0]}")/.."
 modules=(
   Mathlib.Basic.Real.Basic
   Mathlib.Data.Finset.Basic
+  Mathlib.Data.Finset.Card
+  Mathlib.Data.Nat.GCD.Basic
   Mathlib.Tactic.Use
   Mathlib.Tactic.Linarith
   Mathlib.Tactic.Ring

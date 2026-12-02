@@ -58,54 +58,87 @@ async (page) => {
     await completed.waitFor({ timeout: 120000 });
     results.push("S04 erase proof completed with renamed hypothesis");
 
-    await open("natural", 3);
-    await submit("induction n with | zero => rfl | succ k ih => exact congrArg Nat.succ ih");
-    await completed.waitFor({ timeout: 120000 });
-    results.push("N03 induction on zero and successor completed");
-
-    await open("sets", 2);
-    await submit("exact ⟨hs, ht⟩");
-    await completed.waitFor({ timeout: 120000 });
-    results.push("Intersection membership completed");
-
-    await open("functions", 7);
-    await submit("exact fun y => ⟨g y, h y⟩");
-    await completed.waitFor({ timeout: 120000 });
-    results.push("Right inverse supplied a surjectivity witness");
-
-    await open("bigops", 8);
-    await submit("induction n with | zero => simp | succ k ih => rw [Finset.sum_range_succ, ih]; ring");
-    await completed.waitFor({ timeout: 120000 });
-    results.push("Sum of odd numbers completed by induction");
-    await open("quantifiers", 3);
-    await submit("intro he hall; rcases he with ⟨x, hn⟩; exact hn (hall x)");
-    await completed.waitFor({ timeout: 120000 });
-    results.push("A concrete counterexample refuted a universal claim");
-    await open("setmaps", 4);
-    await submit("exact ⟨x, hx, rfl⟩");
-    await completed.waitFor({ timeout: 120000 });
-    results.push("Image membership accepted an explicit input witness");
-    await open("distance", 7);
-    await submit("exact le_trans (abs_sub_le x y z) (add_le_add hxy hyz)");
-    await completed.waitFor({ timeout: 120000 });
-    results.push("A waypoint bound combined two measured distances");
-    await open("invariants", 4);
-    await submit("induction n with | zero => exact ⟨hp, hq⟩ | succ k ih => exact ⟨sp k ih.2, sq k ih.1⟩");
-    await completed.waitFor({ timeout: 120000 });
-    results.push("Coupled induction maintained both hypotheses");
-    await open("divisibility", 1);
-    await submit("exact ⟨k, rfl⟩");
-    await completed.waitFor({ timeout: 120000 });
-    results.push("An integer quotient witnessed divisibility");
-    await open("relations", 8);
-    await submit("intro claim; have bad := claim 0 2 rfl; omega");
-    await completed.waitFor({ timeout: 120000 });
-    results.push("A counterexample separated congruence from equality");
-    await open("linearmaps", 8);
-    await submit("change p.1 + p.2 = 0 ↔ p.1 = -p.2");
-    await submit("exact add_eq_zero_iff_eq_neg");
-    await completed.waitFor({ timeout: 120000 });
-    results.push("Identified the kernel of the coordinate-sum linear map");
+    const examples = [
+      {
+        world: "natural", level: 3,
+        tactics: ["induction n with | zero => rfl | succ k ih => exact congrArg Nat.succ ih"],
+        result: "N03 induction on zero and successor completed",
+      },
+      {
+        world: "sets", level: 2,
+        tactics: ["exact ⟨hs, ht⟩"],
+        result: "Intersection membership completed",
+      },
+      {
+        world: "functions", level: 7,
+        tactics: ["exact fun y => ⟨g y, h y⟩"],
+        result: "Right inverse supplied a surjectivity witness",
+      },
+      {
+        world: "bigops", level: 8,
+        tactics: ["induction n with | zero => simp | succ k ih => rw [Finset.sum_range_succ, ih]; ring"],
+        result: "Sum of odd numbers completed by induction",
+      },
+      {
+        world: "quantifiers", level: 3,
+        tactics: ["intro he hall; rcases he with ⟨x, hn⟩; exact hn (hall x)"],
+        result: "A concrete counterexample refuted a universal claim",
+      },
+      {
+        world: "setmaps", level: 4,
+        tactics: ["exact ⟨x, hx, rfl⟩"],
+        result: "Image membership accepted an explicit input witness",
+      },
+      {
+        world: "distance", level: 7,
+        tactics: ["exact le_trans (abs_sub_le x y z) (add_le_add hxy hyz)"],
+        result: "A waypoint bound combined two measured distances",
+      },
+      {
+        world: "invariants", level: 4,
+        tactics: ["induction n with | zero => exact ⟨hp, hq⟩ | succ k ih => exact ⟨sp k ih.2, sq k ih.1⟩"],
+        result: "Coupled induction maintained both hypotheses",
+      },
+      {
+        world: "divisibility", level: 1,
+        tactics: ["exact ⟨k, rfl⟩"],
+        result: "An integer quotient witnessed divisibility",
+      },
+      {
+        world: "relations", level: 8,
+        tactics: ["intro claim; have bad := claim 0 2 rfl; omega"],
+        result: "A counterexample separated congruence from equality",
+      },
+      {
+        world: "linearmaps", level: 8,
+        tactics: [
+          "change p.1 + p.2 = 0 ↔ p.1 = -p.2",
+          "exact add_eq_zero_iff_eq_neg",
+        ],
+        result: "Identified the kernel of the coordinate-sum linear map",
+      },
+      {
+        world: "gcd", level: 4,
+        tactics: ["exact Eq.symm (Nat.gcd_rec a b)"],
+        result: "A Euclidean remainder step preserved the greatest common divisor",
+      },
+      {
+        world: "counting", level: 8,
+        tactics: [
+          "intro hf",
+          "have bound := Finset.card_le_card inside",
+          "rw [Finset.card_image_of_injective s hf] at bound",
+          "omega",
+        ],
+        result: "The pigeonhole principle ruled out an injective function",
+      },
+    ];
+    for (const example of examples) {
+      await open(example.world, example.level);
+      for (const tactic of example.tactics) await submit(tactic);
+      await completed.waitFor({ timeout: 120000 });
+      results.push(example.result);
+    }
     return results;
   } catch (error) {
     throw new Error([student.url(), ...results, await student.locator("main").innerText(), error.message].join("\n"));
