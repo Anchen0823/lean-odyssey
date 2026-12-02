@@ -164,6 +164,24 @@ async (page) => {
         tactics: ["rcases p with ⟨x, y⟩", "change x = 1 ↔ ∃ h : H, (x, y) = (1, h)", "simp"],
         result: "Computed the kernel of the first projection in a product group",
       },
+      {
+        world: "congruences", level: 8,
+        tactics: [
+          "let witness := Nat.chineseRemainder' ok",
+          "exact ⟨witness.val, witness.property⟩",
+        ],
+        result: "Constructed one number satisfying two compatible residue conditions",
+      },
+      {
+        world: "matrices", level: 4,
+        tactics: ["rw [Matrix.mul_apply]", "rw [Fin.sum_univ_two]"],
+        result: "Expanded the upper-right entry of a matrix product into two scalar terms",
+      },
+      {
+        world: "matrices", level: 8,
+        tactics: ["change (A * B) *ᵥ v = A *ᵥ (B *ᵥ v)", "exact Eq.symm (Matrix.mulVec_mulVec v A B)"],
+        result: "Verified the order of composition for matrix linear maps",
+      },
     ];
     for (const example of examples) {
       await open(example.world, example.level);

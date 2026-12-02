@@ -141,3 +141,21 @@ grp.fiber	GroupMaps	6	L06_SameImage	sameImage	grp.conjugate	教学		把等像关
 grp.comp	GroupMaps	7	L07_CompositeKernel	compositeKernel	grp.fiber	教学		沿着两段同态追踪 x，判断复合之后是否到达单位元。
 grp.injective	GroupMaps	8	L08_DetectInjective	detectInjective	grp.comp	挑战		只知道核中元素都等于单位元。独立恢复任意一对等像输入的相等性。
 grp.projection	GroupMaps	9	L09_ProjectionKernel	projectionKernel	grp.injective	挑战		投影忘记第二个坐标。求它的核，证明核恰好由第一坐标为单位元的所有点组成。
+mod.read	Congruences	1	L01_Residues	residues	gcd.cancel rel.residue	教学		在 Lean 中读出模数的位置，把同余记号还原成两个余数的等式。
+mod.multiple	Congruences	2	L02_DiscardMultiple	discardMultiple	mod.read	教学		把分解式中的商和余数分开，说明为什么整倍数可以省略。
+mod.weaken	Congruences	3	L03_ReduceModulus	reduceModulus	mod.multiple	教学		从整除模数的条件出发，说明同余关系如何变弱。
+mod.polynomial	Congruences	4	L04_PolynomialSubstitution	polynomialSubstitution	mod.weaken	教学		分别处理平方、常数倍、加法三个组成部分，证明替换代表元后多项式值同余。
+mod.nonunit	Congruences	5	L05_NonunitFactor	nonunitFactor	mod.polynomial	教学		检查模 6 的一个具体反例，找出约去因子 2 时丢掉的信息。
+mod.cancel	Congruences	6	L06_CancelCoprime	cancelCoprime	mod.nonunit	教学		把失败的约分命题补上互素条件，使用最大公约数判据完成证明。
+mod.compatible	Congruences	7	L07_Compatibility	compatibility	mod.cancel	教学		把两个条件分别投影到共同模数，并用同一个 x 连接 a 和 b。
+mod.crt	Congruences	8	L08_ChineseRemainder	chineseRemainder	mod.compatible	挑战		从中国剩余定理返回的带性质对象中取出一个自然数，满足两个同余式。
+mod.unique	Congruences	9	L09_CanonicalResidue	canonicalResidue	mod.crt	挑战		说明在互素模数的乘积范围内，两条余数信息足以唯一识别一个自然数。
+mat.transpose	Matrices	1	L01_ReadEntry	readEntry	linear.projection	教学		读出一个二行三列矩阵转置以后第 j 行第 i 列的值。
+mat.add	Matrices	2	L02_SumEntry	sumEntry	mat.transpose	教学		让两个矩阵在同一对下标处相加，读出矩阵加法的含义。
+mat.rowcol	Matrices	3	L03_RowTimesColumn	rowTimesColumn	mat.add big.sum.split	教学		确定矩形矩阵相乘后外部指标的类型，以及有限和中内部指标的类型。
+mat.entry	Matrices	4	L04_OffDiagonal	offDiagonal	mat.rowcol	教学		展开二阶矩阵乘积右上角的有限和，核对每项的行列顺序。
+mat.action	Matrices	5	L05_RowAction	rowAction	mat.entry	教学		给定矩阵的一行，计算它作用在未知二维向量上的对应坐标。
+mat.shear	Matrices	6	L06_CoordinateShear	coordinateShear	mat.action	教学		追踪具体剪切矩阵对两个任意整数坐标的作用。
+mat.linear	Matrices	7	L07_MatrixLinear	matrixLinear	mat.shear	教学		把同一个矩阵同时读作坐标计算和整数模上的线性映射，检验其加法律。
+mat.compose	Matrices	8	L08_ComposeActions	composeActions	mat.linear	挑战		用矩阵作用和线性映射的两种写法验证复合，确定哪个矩阵先作用。
+mat.noncommute	Matrices	9	L09_Noncommuting	noncommuting	mat.compose	挑战		找出一个坐标，区分先做 A 再做 B 与先做 B 再做 A 的结果。
