@@ -71,6 +71,10 @@ async (page) => {
     await submit("induction n with | zero => simp | succ k ih => rw [Finset.sum_range_succ, ih]; ring");
     await completed.waitFor({ timeout: 120000 });
     results.push("Sum of odd numbers completed by induction");
+    await open("quantifiers", 3);
+    await submit("intro he hall; rcases he with ⟨x, hn⟩; exact hn (hall x)");
+    await completed.waitFor({ timeout: 120000 });
+    results.push("A concrete counterexample refuted a universal claim");
     return results;
   } catch (error) {
     throw new Error([student.url(), ...results, await student.locator("main").innerText(), error.message].join("\n"));

@@ -17,7 +17,3 @@ Statement (s t : Set ℕ) : s ∩ (s ∪ t) = s := by
     exact ⟨h, Or.inl h⟩
 
 Conclusion "把集合代数还原成逻辑可以解释吸收律。"
-
-/-- 从 P 的证明构造 P ∨ Q。 -/
-TheoremDoc Or.inl as "Or.inl" in "逻辑"
-NewTheorem Or.inl

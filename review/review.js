@@ -39,6 +39,7 @@ function refresh() {
   const selected = $("state").value;
   const matches = enriched.filter(level =>
     (!$("world").value || level.world === $("world").value) &&
+    (!$("mode").value || level.mode === $("mode").value) &&
     (selected === "all" || (selected === "hinted" ? level.hinted : level.state === selected)) &&
     [level.title, level.objective, level.statement, level.id, level.worldTitle].some(s => s.toLowerCase().includes(query))
   );

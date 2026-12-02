@@ -22,7 +22,7 @@ const levels = lines.map(line => {
   if (!entry) throw new Error(`Missing compiled level: ${row.id}`);
   worlds[row.world] = world.title;
   return {
-    id: row.id, world: row.world, worldTitle: world.title, number,
+    id: row.id, mode: row.mode, world: row.world, worldTitle: world.title, number,
     title: entry.title, statement: entry.statement, objective: row.objective,
   };
 });

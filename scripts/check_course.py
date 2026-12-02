@@ -32,7 +32,8 @@ def main():
     modules = set()
     coordinates = set()
     proof_names = set()
-    prompts = set()
+    prompts = {}
+    rows_by_id = {row["id"]: row for row in rows}
     audit = ["import Game", "import OdysseyProofs", "import OdysseyProofs.Compare"]
     for row in rows:
         world, module, proof = (row[k] for k in ("world", "module", "proof"))
@@ -46,12 +47,25 @@ def main():
         coordinates.add((world, level))
         proof_names.add((world, proof))
         check(f'World "{world}"' in src.splitlines() and f'Level {level}' in src.splitlines(), row)
-        check(row["objective"].strip() and "Hint " in src and "Conclusion " in src, row)
+        mode = row["mode"]
+        check(mode in {"教学", "底层", "工程", "挑战"}, row)
+        check(row["objective"].strip() and "Conclusion " in src, row)
+        has_hint = any(line.lstrip().startswith("Hint ") for line in src.splitlines())
+        check(has_hint == (mode != "挑战"), f"hint policy differs for {row['id']}")
         check(1 <= level <= data["worldSize"][world], row)
         entry = data["worlds"]["nodes"][world]["levels"][level - 1]
         check(f'Title "{entry["title"]}"' in src.splitlines(), row)
-        check(entry["statement"] not in prompts, f"duplicate statement: {row['id']}")
-        prompts.add(entry["statement"])
+        variant = row["variant_of"]
+        if variant:
+            check(variant in rows_by_id and variant != row["id"], row)
+            base = rows_by_id[variant]
+            check(not base["variant_of"] and base["mode"] != mode, row)
+            base_entry = data["worlds"]["nodes"][base["world"]]["levels"][int(base["level"]) - 1]
+            check(base_entry["statement"] == entry["statement"], f"variant statement mismatch: {row['id']}")
+            audit.append(f"audit_level MyGame.{world}.level{level} against MyGame.{base['world']}.level{base['level']}")
+        else:
+            check(entry["statement"] not in prompts, f"duplicate statement: {row['id']}")
+            prompts[entry["statement"]] = row["id"]
         audit.append(f"audit_level MyGame.{world}.level{level} against OdysseyTest.{world}.{proof}")
     check(modules == set((ROOT / "Game/Levels").glob("*/*.lean")), "unregistered level file")
     with tempfile.TemporaryDirectory() as folder:
