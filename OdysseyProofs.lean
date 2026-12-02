@@ -51,6 +51,10 @@ import OdysseyProofs.BinaryCoding
 import OdysseyProofs.Interpolation
 import OdysseyProofs.Retractions
 import OdysseyProofs.FiberClosure
+import OdysseyProofs.Couplings
+import OdysseyProofs.PathOptimization
+import OdysseyProofs.IntervalFeasibility
+import OdysseyProofs.RingCharacteristic
 import OdysseyProofs.Compare
 
 -- Reject direct and indirect imports of game solutions in the independent proof library.

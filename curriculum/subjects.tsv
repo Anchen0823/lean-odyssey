@@ -1,13 +1,13 @@
 subject	name	planned	worlds
 W01	逻辑之森	40	Logic Quantifiers Decisions FormulaSemantics
 W02	自然数王国	40	Natural Invariants Fibonacci BinaryCoding
-W03	代数大陆	45	Algebra Distance PolynomialRoots Interpolation
+W03	代数大陆	45	Algebra Distance PolynomialRoots Interpolation IntervalFeasibility
 W04	集合群岛	45	Finset Sets SetMaps Relations Partitions FiberClosure
 W05	函数之城	35	Functions Bijections Retractions
 W06	数论矿洞	45	Divisibility Gcd Congruences PrimeFactors ModularPowers
 W07	组合迷宫	45	BigOps Counting Binomial ModelCounts Incidence
 W08	线性代数高塔	50	LinearMaps Matrices Bases Determinants RankNullity
 W09	分析之海	60	Limits Continuity Derivatives Integrals MetricGeometry Series
-W10	抽象代数神殿	50	GroupMaps QuotientRings GroupActions CosetIndex
-W11	概率之境	45	FiniteEvents Expectation Conditioning Covariance
-W12	科研竞技场	30	Modes LeastSquares Normalization
+W10	抽象代数神殿	50	GroupMaps QuotientRings GroupActions CosetIndex RingCharacteristic
+W11	概率之境	45	FiniteEvents Expectation Conditioning Covariance Couplings
+W12	科研竞技场	30	Modes LeastSquares Normalization PathOptimization

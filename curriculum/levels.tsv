@@ -447,3 +447,39 @@ hull.preimage	FiberClosure	6	L06_PreimagesAreClosed	preimagesAreClosed	hull.unio
 hull.fixed	FiberClosure	7	L07_RecognizeClosed	recognizeClosed	hull.preimage	教学		证明集合经补全后保持当且仅当它正好是某个输出条件的原像。
 hull.meet	FiberClosure	8	L08_IntersectionGap	intersectionGap	hull.fixed	挑战		在两个不同的布尔输入上构造观测和两批输入，使先求交再补全与先补全再求交的结果不同。
 hull.collapse	FiberClosure	9	L09_SingletonDetection	singletonDetection	hull.meet	挑战		若每个单点集在观测下补全后仍是它自身，证明观测函数单射；再证明逆命题。
+couple.constant	Couplings	1	L01_ConstantObservation	constantObservation	cond.alarm cov.cauchy	教学		若每个样本都输出同一个 a，计算事件 s 的观测概率，区分 a 是否属于 s。
+couple.support	Couplings	2	L02_ZeroWeights	zeroWeights	couple.constant	教学		两个观测在每个非零权重样本上相同。证明对任意输出事件，两份观测概率都相同。
+couple.self	Couplings	3	L03_DiagonalCoupling	diagonalCoupling	couple.support	教学		给定共享输入的观测 X，证明同一观测的两份输出从不会失配。
+couple.symmetric	Couplings	4	L04_SwapCoupling	swapCoupling	couple.self	教学		证明同步输入下的失配概率对交换两个输出不敏感。
+couple.oneway	Couplings	5	L05_EventUpperBound	eventUpperBound	couple.symmetric	教学		证明 X 进入 s 的概率至多为 Y 进入 s 的概率加两者的失配概率。
+couple.chain	Couplings	6	L06_MismatchTriangle	mismatchTriangle	couple.oneway	教学		共享一个样本的三个观测 X、Y、Z 中，证明首尾的失配概率不超过相邻两次失配概率之和。
+couple.absolute	Couplings	7	L07_CouplingBound	couplingBound	couple.chain	教学		为任意输出事件证明两个观测概率之差的绝对值受失配概率控制。
+couple.minimum	Couplings	8	L08_CouplingObstruction	couplingObstruction	couple.absolute	挑战		同一事件在两种读数中的概率分别至少为九成、至多为一成。证明任何这样的联合观测至少有八成样本失配。
+couple.tight	Couplings	9	L09_SharpBinaryLaw	sharpBinaryLaw	couple.minimum	挑战		在参数为 p 的两点概率分布上，构造一对布尔观测和一个事件，使失配概率恰为 p，且事件概率差也达到 p。
+path.empty	PathOptimization	1	L01_SkipAll	skipAll	norm.refute inv.conserve	教学		对任意长度的路径，证明一个位置也不选始终是合法方案。
+path.conflict	PathOptimization	2	L02_AdjacentConflict	adjacentConflict	path.empty	教学		证明在只有权重三和四的一段路径中，选择三和四的方案不合法。
+path.instance	PathOptimization	3	L03_NumericalOptimum	numericalOptimum	path.conflict	教学		给出权重八、九、八的小路径的最优值，并验证只选两个端点合法。
+path.skip	PathOptimization	4	L04_SkippingBound	skippingBound	path.instance	教学		证明旧路径前面多一个候选位置后，最优值不会变小。
+path.upper	PathOptimization	5	L05_EveryScoreBounded	everyScoreBounded	path.skip	教学		给定合法选择记录，证明其权重之和不超过规格给出的值。
+path.attain	PathOptimization	6	L06_AttainOptimum	attainOptimum	path.upper	教学		证明每条路径都有一个合法选择，其权重之和恰好达到规格值。
+path.pair	PathOptimization	7	L07_TwoScoreInvariant	twoScoreInvariant	path.attain	教学		证明一次递归返回的第一项是完整路径的最优值，第二项是去掉首位置后的最优值。
+path.greedy	PathOptimization	8	L08_GreedyCounterfamily	greedyCounterfamily	path.pair	挑战		构造由 x、x+1、x 组成的路径。当 x 至少为二时，证明最优值为 2x，且选择唯一最大的中间位置严格较差。
+path.cert	PathOptimization	9	L09_CertifiedScore	certifiedScore	path.greedy	挑战		证明快速算法返回的得分由某个实际合法方案达到，且任何合法方案都不能取得更高分。
+feas.lower	IntervalFeasibility	1	L01_LowerEnvelope	lowerEnvelope	dist.magnitude	教学		数 x 同时满足两个给定下界。把这组约束压缩成一个不等式，并证明双向等价。
+feas.upper	IntervalFeasibility	2	L02_UpperEnvelope	upperEnvelope	feas.lower	教学		用一个上端点刻画 x 同时小于两个给定实数的严格约束。
+feas.closed	IntervalFeasibility	3	L03_ClosedIntervalFeasible	closedIntervalFeasible	feas.upper	教学		消去变量 x，精确刻画闭区间包含至少一个实数的条件。
+feas.strict	IntervalFeasibility	4	L04_InteriorWitness	interiorWitness	feas.closed	教学		给定 a<b，构造满足 a<x<b 的见证，并证明这个见证到两端距离相同。
+feas.translate	IntervalFeasibility	5	L05_CompensateShift	compensateShift	feas.strict	教学		在总预算 T 下，两项的下界分别是 a、b。消去第一项支出，求可行的充要条件。
+feas.four	IntervalFeasibility	6	L06_FourBounds	fourBounds	feas.translate	教学		x 有两个下界和两个上界。证明可行性与每个下界都不超过每个上界完全等价。
+feas.margin	IntervalFeasibility	7	L07_RobustMargin	robustMargin	feas.four	教学		在区间 [a,b] 中选择一个中心，使左右两边都至少保留 r 的余量。消去中心变量。
+feas.plane	IntervalFeasibility	8	L08_EliminatePair	eliminatePair	feas.margin	挑战		寻找同时满足成本和误差边界的实数坐标。将存在解的条件精确写成仅含参数的不等式。
+feas.optimal	IntervalFeasibility	9	L09_UniqueCenter	uniqueCenter	feas.plane	挑战		当 a≤b 时，证明恰有一个中心能同时在两侧留下半个区间长度的余量，并确定其值。
+char.vanish	RingCharacteristic	1	L01_VanishingCoefficient	vanishingCoefficient	ideal.factor prime.euclid	教学		在特征 p 的环中，若自然数 n 是 p 的倍数，证明它在环中的像为零。
+char.reduce	RingCharacteristic	2	L02_ResiduesInRing	residuesInRing	char.vanish	教学		说明两个自然数在特征 p 的环中有相同像当且仅当它们除以 p 的余数相同。
+char.recover	RingCharacteristic	3	L03_ReadCharacteristic	readCharacteristic	char.reduce	教学		若在特征 p 的环中自然数 35 表示零，证明 p 只能为 1、5、7、35 中的一个。
+char.composite	RingCharacteristic	4	L04_CompositeWithZeroDivisors	compositeWithZeroDivisors	char.recover	教学		在模六的环中找出两个都非零、乘积却等于零的元素。
+char.prime	RingCharacteristic	5	L05_PrimeOrZero	primeOrZero	char.composite	教学		域的特征 p 已知非零。证明它是一个素数。
+char.fresh	RingCharacteristic	6	L06_FrobeniusSum	frobeniusSum	char.prime	教学		在特征为素数 p 的交换环中，展开三个元素之和的 p 次幂。
+char.iterate	RingCharacteristic	7	L07_PowerPipeline	powerPipeline	char.fresh	教学		证明逐次施加两轮素数幂映射，相当于一次按指数 p^(m+n) 取幂。
+char.cancel	RingCharacteristic	8	L08_CancelFrobenius	cancelFrobenius	char.iterate	挑战		域 K 的特征为素数 p。证明两个元素的 p 次幂相等当且仅当这两个元素相等。
+char.classify	RingCharacteristic	9	L09_ClassifyFiniteField	classifyFiniteField	char.cancel	挑战		域中十四和二十一都映射为零。从这两条观测证明域的特征必为七。

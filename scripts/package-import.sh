@@ -8,7 +8,7 @@ stage="$(mktemp -d "$(dirname "$output")/.odyssey-package.XXXXXX")"
 trap 'rm -rf -- "$stage"' EXIT
 archive="$stage/game.zip"
 cd "$root"
-git -c core.quotepath=false ls-files -- '*.lean' '.i18n/**' 'images/**' lean-toolchain lake-manifest.json |
+git -c core.quotepath=false ls-files -- '*.lean' '.i18n/**' 'images/**' 'review/**' 'curriculum/**' scripts/install-review.mjs scripts/install-practice-hook.mjs LICENSE lean-toolchain lake-manifest.json |
   zip -q "$archive" -@
 zip -qr "$archive" .lake/config .lake/build .lake/gamedata .lake/packages \
   -x '*/.git' '*/.git/*'

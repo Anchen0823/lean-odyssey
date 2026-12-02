@@ -548,6 +548,52 @@ async (page) => {
         ],
         result: "Detected global injectivity by checking every singleton fiber closure",
       },
+      {
+        world: "couplings", level: 9,
+        tactics: [
+          "refine ⟨fun i => decide (i=0),fun _ => false,{true},?_,?_⟩",
+          "simp [FiniteLaw.mismatch,FiniteLaw.twoPoint]",
+          "simp [FiniteLaw.observe,FiniteLaw.twoPoint,abs_of_nonneg hp]",
+        ],
+        result: "Constructed a coupling attaining the event discrepancy bound for every parameter",
+      },
+      {
+        world: "pathoptimization", level: 9,
+        tactics: [
+          "obtain ⟨ys,ok,h⟩ := OdysseyDP.attain xs",
+          "refine ⟨ys,ok,?_,?_⟩",
+          "rw [OdysseyDP.pair xs]",
+          "exact h",
+          "intro zs possible",
+          "rw [h]",
+          "exact OdysseyDP.upper xs zs possible",
+        ],
+        result: "Certified that the computed path score is attained and dominates every legal plan",
+      },
+      {
+        world: "intervalfeasibility", level: 8,
+        tactics: [
+          "constructor",
+          "rintro ⟨x,y,ha,hb,hc,hd⟩",
+          "constructor <;> linarith",
+          "rintro ⟨budget,shift⟩",
+          "exact ⟨a,c-a,le_rfl,by linarith,by linarith,by linarith⟩",
+        ],
+        result: "Eliminated two real variables and reconstructed a feasible witness",
+      },
+      {
+        world: "ringcharacteristic", level: 9,
+        tactics: [
+          "have da := (CharP.cast_eq_zero_iff K p 14).mp a",
+          "have db := (CharP.cast_eq_zero_iff K p 21).mp b",
+          "have common := Nat.dvd_gcd da db",
+          "have d : p ∣ 7 := common",
+          "rcases (Nat.dvd_prime (by decide : Nat.Prime 7)).mp d with one | seven",
+          "exact False.elim ((CharP.char_ne_one K p) one)",
+          "exact seven",
+        ],
+        result: "Determined the characteristic of a field from two vanishing integers",
+      },
     ];
     for (const example of examples) {
       await open(example.world, example.level);

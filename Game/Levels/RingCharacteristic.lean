@@ -1,0 +1,14 @@
+import Game.Levels.RingCharacteristic.L01_VanishingCoefficient
+import Game.Levels.RingCharacteristic.L02_ResiduesInRing
+import Game.Levels.RingCharacteristic.L03_ReadCharacteristic
+import Game.Levels.RingCharacteristic.L04_CompositeWithZeroDivisors
+import Game.Levels.RingCharacteristic.L05_PrimeOrZero
+import Game.Levels.RingCharacteristic.L06_FrobeniusSum
+import Game.Levels.RingCharacteristic.L07_PowerPipeline
+import Game.Levels.RingCharacteristic.L08_CancelFrobenius
+import Game.Levels.RingCharacteristic.L09_ClassifyFiniteField
+
+World "RingCharacteristic"
+Title "环的特征与幂映射"
+Introduction "从哪些整数在环中变成零出发，借助素特征的幂映射研究加法和相等性。"
+Conclusion "你已能由两个消失系数确定域的特征，并说明何时可以消去 Frobenius 幂。"
