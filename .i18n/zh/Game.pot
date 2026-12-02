@@ -106,7 +106,7 @@ msgstr ""
 msgid "Int.dvd_sub hs ha 给出 d ∣ (a+b)-a。"
 msgstr ""
 
-#: Game.lean:35
+#: Game.lean:37
 msgid "Lean Odyssey · 本科数学证明之旅"
 msgstr ""
 
@@ -220,6 +220,10 @@ msgstr ""
 
 #: Game/Levels/Invariants/L06_Nondecreasing.lean:10
 msgid "Nat.le_trans 的中间项取 u k。"
+msgstr ""
+
+#: Game/Levels/ModularPowers/L04_ReduceExponent.lean:10
+msgid "Nat.mod_add_div 给出余数加整周期的等式。"
 msgstr ""
 
 #: Game/Levels/Decisions/L04_DisjunctionElimination.lean:11
@@ -535,6 +539,10 @@ msgstr ""
 msgid "一个数减零等于它自身。"
 msgstr ""
 
+#: Game/Levels/Fibonacci/L05_PrefixTotal.lean:17
+msgid "一个数列项记录了整个前缀和。"
+msgstr ""
+
 #: Game/Levels/Continuity/L08_SquareAtZero.lean:32
 msgid "一个数小于两个数的最小值，当且仅当它分别小于这两个数。"
 msgstr ""
@@ -567,12 +575,24 @@ msgstr ""
 msgid "一元导数与链式法则"
 msgstr ""
 
+#: Game/Levels/Fibonacci/L09_CoprimeIndices.lean:23
+msgid "一号项的值是一。"
+msgstr ""
+
 #: Game/Levels/PolynomialRoots/L03_ReadRoot.lean:17
 msgid "一次因子记录了唯一使它为零的代入值。"
 msgstr ""
 
+#: Game/Levels/ModularPowers/L05_LastDigit.lean:16
+msgid "一次小指数计算确定整个无穷子序列的末位。"
+msgstr ""
+
 #: Game/Levels/Invariants/L02_UnitStep.lean:5
 msgid "一步一次的累积"
+msgstr ""
+
+#: Game/Levels/ModularPowers/L02_RepeatedPeriod.lean:20
+msgid "一的自然数次幂等于一。"
 msgstr ""
 
 #: Game/Levels/Bases/L01_UnitCoordinate.lean:21
@@ -597,6 +617,10 @@ msgstr ""
 
 #: Game/Levels/Distance/L07_Waypoint.lean:19
 msgid "三点距离的三角不等式，第二个参数是中间点。"
+msgstr ""
+
+#: Game/Levels/ModularPowers/L05_LastDigit.lean:6
+msgid "三的幂的末位"
 msgstr ""
 
 #: Game/Levels/Binomial/L02_OutsideRow.lean:15
@@ -699,6 +723,10 @@ msgstr ""
 msgid "两个性质一起归纳"
 msgstr ""
 
+#: Game/Levels/ModularPowers/L08_CongruentExponents.lean:7
+msgid "两个指数模 k 同余，且 k 是给定底数的一个周期。证明两个幂的余数相等。"
+msgstr ""
+
 #: Game/Levels/Expectation/L03_MeanAdd.lean:10
 msgid "两个收益的期望"
 msgstr ""
@@ -729,6 +757,10 @@ msgstr ""
 
 #: Game/Levels/Natural/L07_DoubleStep.lean:5
 msgid "两个相同的后继"
+msgstr ""
+
+#: Game/Levels/Fibonacci/L04_ReverseStep.lean:19
+msgid "两个相邻项的差可恢复其前一项。"
 msgstr ""
 
 #: Game/Levels/Divisibility/L06_Mutual.lean:17
@@ -835,6 +867,10 @@ msgstr ""
 msgid "两项收益逐点有序，证明非负权重的平均值也有序。"
 msgstr ""
 
+#: Game/Levels/Fibonacci/L02_PairUpdate.lean:16
+msgid "两项状态足以决定其后的全部项。"
+msgstr ""
+
 #: Game/Levels/Continuity/L08_SquareAtZero.lean:53
 msgid "严格上界也给出非严格上界。"
 msgstr ""
@@ -902,6 +938,10 @@ msgstr ""
 
 #: Game/Levels/QuotientRings/L05_MultiplyClasses.lean:8
 msgid "乘法与代表元的选择"
+msgstr ""
+
+#: Game/Levels/ModularPowers/L01_PowerOfCongruence.lean:10
+msgid "乘法保持同余，幂是重复乘法。"
 msgstr ""
 
 #: Game/Levels/GroupMaps/L02_ReverseProduct.lean:6
@@ -984,6 +1024,10 @@ msgstr ""
 msgid "交换一对逆序项能分析更长的排序配对。"
 msgstr ""
 
+#: Game/Levels/Gcd/L07_NoCommon.lean:27
+msgid "交换两个数的位置保留互素条件。"
+msgstr ""
+
 #: Game/Levels/Logic/L02_SwapAnd.lean:6
 msgid "交换两个条件"
 msgstr ""
@@ -1042,6 +1086,10 @@ msgstr ""
 
 #: Game/Levels/Algebra/L05_Equality.lean:8
 msgid "什么时候刚好相等"
+msgstr ""
+
+#: Game/Levels/ModularPowers/L06_EulerPeriod.lean:11
+msgid "从 Nat.ModEq.pow_totient ha 取得一轮同余。"
 msgstr ""
 
 #: Game/Levels/Logic/L03_SwapOr.lean:24
@@ -1112,6 +1160,10 @@ msgstr ""
 msgid "从一般群中的乘法顺序出发，追踪像、核和共轭，再从平凡核判别单射。"
 msgstr ""
 
+#: Game/Levels/Fibonacci/L03_PositiveIncrement.lean:23
+msgid "从下标二开始，每项严格小于后一项。"
+msgstr ""
+
 #: Game/Levels/GroupMaps/L04_KernelProduct.lean:7
 msgid "从两个已知成员的像出发，证明它们的乘积仍属于核。"
 msgstr ""
@@ -1136,6 +1188,10 @@ msgstr ""
 msgid "从中心向左量距离"
 msgstr ""
 
+#: Game/Levels/ModularPowers.lean:13
+msgid "从乘方保持同余出发，区分底数的模数与指数的周期，用欧拉定理和中国剩余原理处理大指数。"
+msgstr ""
+
 #: Game/Levels/Derivatives/L05_SquareRule.lean:12
 msgid "从乘积法则得到平方求导"
 msgstr ""
@@ -1150,6 +1206,10 @@ msgstr ""
 
 #: Game/Levels/Counting/L02_EraseOne.lean:10
 msgid "从删去 a 的集合重新插入 a，原大小应可恢复。"
+msgstr ""
+
+#: Game/Levels/Fibonacci/L07_DoubleIndex.lean:9
+msgid "从加法公式得到奇数下标的倍增公式。"
 msgstr ""
 
 #: Game/Levels/Natural/L02_AddZero.lean:6
@@ -1268,6 +1328,10 @@ msgstr ""
 msgid "从概率课程的伯努利方差公式开始。"
 msgstr ""
 
+#: Game/Levels/Fibonacci/L03_PositiveIncrement.lean:8
+msgid "从正增量得到严格增长"
+msgstr ""
+
 #: Game/Levels/Derivatives/L01_ReadSlope.lean:22
 msgid "从点导数证书读出标准导函数的数值。"
 msgstr ""
@@ -1308,12 +1372,16 @@ msgstr ""
 msgid "从连续性读出输入半径"
 msgstr ""
 
-#: Game.lean:36
+#: Game.lean:38
 msgid "从逻辑之森开始。在每关输入一行证明，执行后读出新的目标。完成逻辑基础后，选择自然数、实数不等式或有限集合，再沿着地图进入谓词集合、函数与有限求和。打开[个性化复习](/odyssey-review/index.html#practice)按本机记录选择下一次练习。用[课程复习](/odyssey-review/index.html)查找正在练习或看过提示的关卡；打开[技能树](/odyssey-review/index.html#skills)查看每道题的先修和后续应用。"
 msgstr ""
 
 #: Game/Levels/Integrals.lean:13
 msgid "从重合和反向区间开始，区别函数可加与区间可加，再用微积分基本定理比较端点值。"
+msgstr ""
+
+#: Game/Levels/Fibonacci/L01_FirstPlateau.lean:18
+msgid "从零与一开始，后两项按相邻和递推的自然数列。"
 msgstr ""
 
 #: Game/Levels/Natural.lean:12
@@ -1322,6 +1390,10 @@ msgstr ""
 
 #: Game/Levels/BigOps/L01_EmptySum.lean:8
 msgid "从零个加数的情形认识有限求和符号。"
+msgstr ""
+
+#: Game/Levels/BigOps/L04_Range.lean:21
+msgid "从零开始、小于 n 的所有自然数组成的有限集。"
 msgstr ""
 
 #: Game/Levels/LinearMaps/L07_TrivialKernel.lean:8
@@ -1348,6 +1420,10 @@ msgstr ""
 msgid "代表元的差属于理想当且仅当两者的商类相同。"
 msgstr ""
 
+#: Game/Levels/ModularPowers/L04_ReduceExponent.lean:11
+msgid "令 q = r/k，把整周期幂与余数幂相乘。"
+msgstr ""
+
 #: Game/Levels/Gcd/L04_Remainder.lean:16
 msgid "以 b % a 和 a 替换 a 和 b，最大公约数保持。"
 msgstr ""
@@ -1366,6 +1442,10 @@ msgstr ""
 
 #: Game/Levels/Finset/L04_EraseSelf.lean:16
 msgid "任何数都等于自己，因而不可能满足删除条件中的自不等。"
+msgstr ""
+
+#: Game/Levels/Fibonacci/L06_CoprimeNeighbors.lean:9
+msgid "任意一个同时整除两项的自然数必须整除一。"
 msgstr ""
 
 #: Game/Levels/PrimeFactors/L09_BeyondBound.lean:18
@@ -1408,6 +1488,10 @@ msgstr ""
 msgid "何时达到点积上界"
 msgstr ""
 
+#: Game/Levels/ModularPowers/L04_ReduceExponent.lean:30
+msgid "余数加上除数与商的乘积等于原数。"
+msgstr ""
+
 #: Game/Levels/Distance.lean:13
 msgid "你可以在几何距离、绝对值和两个线性界之间来回转换。估计复合误差时，先选好比较点。"
 msgstr ""
@@ -1436,6 +1520,10 @@ msgstr ""
 msgid "你已把可积性写进证明，计算仿射函数的有向面积，并从相等积分恢复原函数的中点关系。"
 msgstr ""
 
+#: Game/Levels/ModularPowers.lean:14
+msgid "你已构造两个互素模数共用的幂周期。"
+msgstr ""
+
 #: Game/Levels/Binomial.lean:14
 msgid "你已用同一套计数方法处理边界、对称性、行和及插入新元素的递推。"
 msgstr ""
@@ -1460,7 +1548,7 @@ msgstr ""
 msgid "你已经把集合等式化为逐元素的归属问题。"
 msgstr ""
 
-#: Game.lean:37
+#: Game.lean:39
 msgid "你已经用 Lean 构造了逻辑证明、建立了平方不等式，也用成员关系证明了集合等式。回到一道变化题，试试另一条证明路线。"
 msgstr ""
 
@@ -1478,6 +1566,10 @@ msgstr ""
 
 #: Game/Levels/Bases.lean:14
 msgid "你已证明基上的值决定线性映射，并从两组基的指标数检验有限维数的刚性。"
+msgstr ""
+
+#: Game/Levels/Fibonacci.lean:14
+msgid "你已证明平方和公式，并用具体指标检验互素性传递的方向。"
 msgstr ""
 
 #: Game/Levels/LeastSquares.lean:14
@@ -1506,6 +1598,10 @@ msgstr ""
 
 #: Game/Levels/Limits/L03_EventuallyFixed.lean:14
 msgid "使用 K 作见证，再把 u n 改写成 a。"
+msgstr ""
+
+#: Game/Levels/Fibonacci/L02_PairUpdate.lean:13
+msgid "使用 Nat.fib_add_two。"
 msgstr ""
 
 #: Game/Levels/Bases/L01_UnitCoordinate.lean:12
@@ -1556,6 +1652,18 @@ msgstr ""
 msgid "保持加法的群同态也保持减法。"
 msgstr ""
 
+#: Game/Levels/ModularPowers/L01_PowerOfCongruence.lean:7
+msgid "保留模数和指数，同时替换幂运算的底数。"
+msgstr ""
+
+#: Game/Levels/Fibonacci/L07_DoubleIndex.lean:8
+msgid "倍增一步得到平方和"
+msgstr ""
+
+#: Game/Levels/Fibonacci/L07_DoubleIndex.lean:17
+msgid "倍增允许用两个相邻值跳过一大段逐项递推。"
+msgstr ""
+
 #: Game/Levels/Natural/L08_EvenWitness.lean:5
 msgid "倍数带来了见证"
 msgstr ""
@@ -1604,8 +1712,16 @@ msgstr ""
 msgid "元素的互异性是计数公式的一部分。"
 msgstr ""
 
+#: Game/Levels/Fibonacci/L04_ReverseStep.lean:13
+msgid "先 rw [Nat.fib_add_two]。"
+msgstr ""
+
 #: Game/Levels/PolynomialRoots/L06_CandidateRoots.lean:10
 msgid "先从乘积找候选因子，再把每个线性因子译回坐标相等。"
+msgstr ""
+
+#: Game/Levels/Fibonacci/L09_CoprimeIndices.lean:9
+msgid "先从指标互素推出对应项互素，再给出两个不互素的指标，它们的数值仍互素。"
 msgstr ""
 
 #: Game/Levels/PrimeFactors/L04_ReadFactorList.lean:11
@@ -1708,6 +1824,10 @@ msgstr ""
 msgid "先把两个差条件译成商环等式，再分别改写乘积的两项。"
 msgstr ""
 
+#: Game/Levels/ModularPowers/L02_RepeatedPeriod.lean:10
+msgid "先把指数乘积改写成迭代乘方。"
+msgstr ""
+
 #: Game/Levels/Quantifiers/L02_NoWitness.lean:10
 msgid "先拆 iff。正向要用任意 x 构出一个被禁止的见证。"
 msgstr ""
@@ -1774,6 +1894,10 @@ msgstr ""
 
 #: Game/Levels/Relations/L02_CommonEnd.lean:7
 msgid "先确定每条关系的方向，再从共同端点连接两个元素。"
+msgstr ""
+
+#: Game/Levels/ModularPowers/L05_LastDigit.lean:10
+msgid "先算出 3 的四次幂的末位。"
 msgstr ""
 
 #: Game/Levels/Logic/L02_SwapAnd.lean:10
@@ -1854,6 +1978,10 @@ msgstr ""
 
 #: Game/Levels/Gcd/L06_Shift.lean:14
 msgid "公因数集合对这种行变换保持不变。"
+msgstr ""
+
+#: Game/Levels/ModularPowers/L09_JointPeriod.lean:17
+msgid "共同周期在两个分量上都返回一，再由中国剩余原理合并。"
 msgstr ""
 
 #: Game/Levels/GroupMaps/L05_KernelConjugate.lean:6
@@ -2105,6 +2233,10 @@ msgstr ""
 msgid "单独归纳只保留一半信息，将结论加强成合取就能闭合归纳步。"
 msgstr ""
 
+#: Game/Levels/Fibonacci/L01_FirstPlateau.lean:16
+msgid "单调与严格单调在起始部分不同。"
+msgstr ""
+
 #: Game/Levels/PolynomialRoots/L06_CandidateRoots.lean:17
 msgid "即使 a = b，所有候选根仍被同一个析取式覆盖。"
 msgstr ""
@@ -2237,6 +2369,10 @@ msgstr ""
 msgid "取向量在给定基中的坐标表示。"
 msgstr ""
 
+#: Game/Levels/Fibonacci/L03_PositiveIncrement.lean:13
+msgid "取得 Nat.fib_pos.mpr hn 后用 omega。"
+msgstr ""
+
 #: Game/Levels/Distance/L08_Magnitude.lean:16
 msgid "取绝对值是一个不会放大实数距离的变换。"
 msgstr ""
@@ -2335,6 +2471,10 @@ msgstr ""
 msgid "可将 hf.continuousAt.tendsto 与 hu 复合。"
 msgstr ""
 
+#: Game/Levels/Fibonacci/L01_FirstPlateau.lean:12
+msgid "可用固定自然数上的可判定计算。"
+msgstr ""
+
 #: Game/Levels/Counting/L06_Disjoint.lean:11
 msgid "可直接用 Finset.card_union_of_disjoint，并将 h 作为参数。"
 msgstr ""
@@ -2357,6 +2497,10 @@ msgstr ""
 
 #: Game/Levels/Matrices/L08_ComposeActions.lean:17
 msgid "右侧的矩阵 B 先读取输入，A 再处理它的输出。"
+msgstr ""
+
+#: Game/Levels/ModularPowers/L09_JointPeriod.lean:22
+msgid "右输入整除最小公倍数。"
 msgstr ""
 
 #: Game/Levels/Functions/L07_RightInv.lean:6
@@ -2445,6 +2589,10 @@ msgstr ""
 
 #: Game/Levels/Congruences/L01_Residues.lean:6
 msgid "同余就是余数相等"
+msgstr ""
+
+#: Game/Levels/ModularPowers/L05_LastDigit.lean:18
+msgid "同余式两边可以同乘一个右因子。"
 msgstr ""
 
 #: Game/Levels/Congruences.lean:12
@@ -2541,6 +2689,10 @@ msgstr ""
 
 #: Game/Levels/QuotientRings/L01_AbsorbFactor.lean:16
 msgid "吸收性让我们能在商环中替换乘法的代表元。"
+msgstr ""
+
+#: Game/Levels/ModularPowers/L02_RepeatedPeriod.lean:15
+msgid "周期及其倍数都可以用于移除幂的高位部分。"
 msgstr ""
 
 #: Game/Levels/Expectation/L08_BernoulliVariance.lean:17
@@ -2659,6 +2811,10 @@ msgstr ""
 msgid "在任何点，线性部分的系数都是同一个 c。"
 msgstr ""
 
+#: Game/Levels/ModularPowers/L03_ShiftExponent.lean:7
+msgid "在任意指数上增加一个已知周期，证明余数保持相同。"
+msgstr ""
+
 #: Game/Levels/LeastSquares/L06_WeightedLoss.lean:13
 msgid "在偏币模型上比较任意预测与平均收益作为预测时的损失。"
 msgstr ""
@@ -2725,6 +2881,10 @@ msgstr ""
 
 #: Game/Levels/PolynomialRoots/L04_ProductRoots.lean:22
 msgid "在无零因子的环中，乘积为零当且仅当至少一个因子为零。"
+msgstr ""
+
+#: Game/Levels/Fibonacci/L03_PositiveIncrement.lean:9
+msgid "在明确的起始范围内比较两项，指出增量为什么严格大于零。"
 msgstr ""
 
 #: Game/Levels/PrimeFactors/L06_Multiplicity.lean:25
@@ -2883,6 +3043,10 @@ msgstr ""
 msgid "失效与成功的概率"
 msgstr ""
 
+#: Game/Levels/Fibonacci/L07_DoubleIndex.lean:22
+msgid "奇数倍增指标的值是相邻两项的平方和。"
+msgstr ""
+
 #: Game/Levels/Functions/L07_RightInv.lean:10
 msgid "如果先对 y 应用 g，再应用 f，假设给出了什么？"
 msgstr ""
@@ -2975,6 +3139,10 @@ msgstr ""
 msgid "对 [a,b] 和 [b,c] 需要分别提供 IntervalIntegrable 证书。"
 msgstr ""
 
+#: Game/Levels/ModularPowers/L02_RepeatedPeriod.lean:11
+msgid "对 h 再取 q 次幂。"
+msgstr ""
+
 #: Game/Levels/Continuity/L06_ComposeMaps.lean:14
 msgid "对 hg 使用 ε，得到的半径才是调用 hf 时的误差。"
 msgstr ""
@@ -3001,6 +3169,10 @@ msgstr ""
 
 #: Game/Levels/PrimeFactors/L03_DistinctPrimes.lean:21
 msgid "对一个素数，互素等价于它不整除另一个数。"
+msgstr ""
+
+#: Game/Levels/ModularPowers/L07_PrimePeriod.lean:7
+msgid "对不被素数 p 整除的底数，把欧拉周期写成 p-1。"
 msgstr ""
 
 #: Game/Levels/Congruences/L04_PolynomialSubstitution.lean:22
@@ -3077,6 +3249,10 @@ msgstr ""
 
 #: Game/Levels/Congruences/L04_PolynomialSubstitution.lean:16
 msgid "对同余式两边取相同的自然数次幂。"
+msgstr ""
+
+#: Game/Levels/ModularPowers/L01_PowerOfCongruence.lean:6
+msgid "对同余的底数取幂"
 msgstr ""
 
 #: Game/Levels/Decisions/L06_RejectPair.lean:11
@@ -3163,6 +3339,10 @@ msgstr ""
 msgid "将 f (x / y) 改写成像的商，使用商为一的判据。"
 msgstr ""
 
+#: Game/Levels/ModularPowers/L03_ShiftExponent.lean:11
+msgid "将 h 的两边乘以 a^r。"
+msgstr ""
+
 #: Game/Levels/Quantifiers/L06_Diagonal.lean:11
 msgid "将 hn 应用于 n + 1，比较 n 与其后继。"
 msgstr ""
@@ -3243,6 +3423,10 @@ msgstr ""
 msgid "将前 n+1 项的和拆成前 n 项与最后一项。"
 msgstr ""
 
+#: Game/Levels/Fibonacci/L05_PrefixTotal.lean:9
+msgid "将前 n+1 项的总和写成一个较远的数列项减一。"
+msgstr ""
+
 #: Game/Levels/Natural/L06_AddCancel.lean:9
 msgid "将加在右边的公共项消去。"
 msgstr ""
@@ -3297,6 +3481,14 @@ msgstr ""
 
 #: Game/Levels/Algebra/L01_Square.lean:9
 msgid "将库定理 sq_nonneg 用于一个完整的表达式。"
+msgstr ""
+
+#: Game/Levels/ModularPowers/L03_ShiftExponent.lean:6
+msgid "将指数平移一个周期"
+msgstr ""
+
+#: Game/Levels/ModularPowers/L02_RepeatedPeriod.lean:17
+msgid "将指数的乘积分解为迭代求幂。"
 msgstr ""
 
 #: Game/Levels/PolynomialRoots/L03_ReadRoot.lean:10
@@ -3464,6 +3656,14 @@ msgstr ""
 msgid "左右两侧的距离都非负，减法顺序随位置改变。"
 msgstr ""
 
+#: Game/Levels/Fibonacci/L02_PairUpdate.lean:12
+msgid "左坐标已经相同，只需计算右坐标。"
+msgstr ""
+
+#: Game/Levels/ModularPowers/L09_JointPeriod.lean:19
+msgid "左输入整除最小公倍数。"
+msgstr ""
+
 #: Game/Levels/Functions/L06_LeftInv.lean:6
 msgid "左逆推出单射"
 msgstr ""
@@ -3478,6 +3678,10 @@ msgstr ""
 
 #: Game/Doc/Theorems.lean:12
 msgid "差为零，当且仅当两数相等。"
+msgstr ""
+
+#: Game/Levels/Fibonacci/L03_PositiveIncrement.lean:12
+msgid "差由两步之前的数决定。"
 msgstr ""
 
 #: Game/Levels/Congruences/L03_ReduceModulus.lean:10
@@ -3652,6 +3856,10 @@ msgstr ""
 msgid "底层练习 · 两边之差"
 msgstr ""
 
+#: Game/Levels/ModularPowers/L09_JointPeriod.lean:7
+msgid "底数与两个模数各自互素，两个模数也互素。证明两个欧拉周期的最小公倍数给出乘积模数上的周期。"
+msgstr ""
+
 #: Game/Levels/Quantifiers/L01_Contra.lean:11
 msgid "引入 hn : ¬ Q 与 hp : P，试着将 f hp 交给 hn。"
 msgstr ""
@@ -3730,6 +3938,10 @@ msgstr ""
 
 #: Game/Levels/Congruences/L09_CanonicalResidue.lean:15
 msgid "当两个模数互素时，两条同余共同刻画乘积模数上的同余。"
+msgstr ""
+
+#: Game/Levels/ModularPowers/L06_EulerPeriod.lean:17
+msgid "当底数与模数互素时，欧拉函数给出幂的一个周期。"
 msgstr ""
 
 #: Game/Levels/Limits/L09_SqueezeZero.lean:22
@@ -3828,6 +4040,10 @@ msgstr ""
 msgid "找到一个非负平方，控制乘积和平方和的大小。"
 msgstr ""
 
+#: Game/Levels/Fibonacci/L07_DoubleIndex.lean:12
+msgid "把 2*n 展开为两个相等的下标。"
+msgstr ""
+
 #: Game/Levels/Relations/L02_CommonEnd.lean:18
 msgid "把 R x y 与 R y z 连接成 R x z。"
 msgstr ""
@@ -3888,6 +4104,10 @@ msgstr ""
 msgid "把一个列表重排关系反向使用。"
 msgstr ""
 
+#: Game/Levels/ModularPowers/L02_RepeatedPeriod.lean:6
+msgid "把一个周期重复任意次"
+msgstr ""
+
 #: Game/Levels/PolynomialRoots/L01_EvaluateAffine.lean:25
 msgid "把一个系数嵌入为常数多项式。"
 msgstr ""
@@ -3924,12 +4144,20 @@ msgstr ""
 msgid "把两个成员证明装入一个交集成员证明。"
 msgstr ""
 
+#: Game/Levels/ModularPowers/L03_ShiftExponent.lean:17
+msgid "把两个指数的和展开为幂的乘积。"
+msgstr ""
+
 #: Game/Levels/Derivatives/L05_SquareRule.lean:32
 msgid "把两个数之和乘以第三个数展开。"
 msgstr ""
 
 #: Game/Levels/Divisibility/L02_Add.lean:8
 msgid "把两个整数商相加，构造总和的商。"
+msgstr ""
+
+#: Game/Levels/Fibonacci/L06_CoprimeNeighbors.lean:12
+msgid "把两个整除条件变成整除最大公约数。"
 msgstr ""
 
 #: Game/Levels/Congruences/L07_Compatibility.lean:7
@@ -3980,6 +4208,14 @@ msgstr ""
 msgid "把交、并、差与子集翻译成逻辑语言，再把逐元素的证明还原为集合等式。"
 msgstr ""
 
+#: Game/Levels/ModularPowers/L04_ReduceExponent.lean:7
+msgid "把任意指数分解为若干整周期和一个剩余指数。"
+msgstr ""
+
+#: Game/Levels/ModularPowers/L05_LastDigit.lean:11
+msgid "把余下的二次幂单独乘在右边。"
+msgstr ""
+
 #: Game/Levels/Logic/L01_Identity.lean:6
 msgid "把假设交还给目标"
 msgstr ""
@@ -4006,6 +4242,10 @@ msgstr ""
 
 #: Game/Levels/Finset/L03_EraseMember.lean:7
 msgid "把删除后的成员假设还原为排除条件与原集合中的成员条件。"
+msgstr ""
+
+#: Game/Levels/Fibonacci/L05_PrefixTotal.lean:8
+msgid "把前缀和改写为下一项"
 msgstr ""
 
 #: Game/Levels/FiniteEvents/L06_ComplementMass.lean:25
@@ -4200,6 +4440,10 @@ msgstr ""
 msgid "把相等的列表映到它们的乘积，解释为何要排除零。"
 msgstr ""
 
+#: Game/Levels/Fibonacci.lean:13
+msgid "把相邻的两项视为状态，先推进或逆推一步，再追踪前缀和、倍增和最大公约数。"
+msgstr ""
+
 #: Game/Levels/Matrices/L07_MatrixLinear.lean:21
 msgid "把矩阵表示成作用在坐标向量上的线性映射。"
 msgstr ""
@@ -4212,6 +4456,10 @@ msgstr ""
 msgid "把等像关系编码成单个元素的核成员条件。"
 msgstr ""
 
+#: Game/Levels/Fibonacci/L05_PrefixTotal.lean:12
+msgid "把累加式移项时记住这是自然数减法。"
+msgstr ""
+
 #: Game/Levels/LinearMaps/L01_AddVectors.lean:16
 msgid "把线性映射打包进类型后，每次使用它都可以取出相应的保持性质。"
 msgstr ""
@@ -4222,6 +4470,10 @@ msgstr ""
 
 #: Game/Levels/Distance/L03_TwoBounds.lean:9
 msgid "把绝对值上界还原成带方向的两个不等式。"
+msgstr ""
+
+#: Game/Levels/ModularPowers/L02_RepeatedPeriod.lean:7
+msgid "把能得到余数一的指数乘以任意自然次数。"
 msgstr ""
 
 #: Game/Levels/Congruences.lean:13
@@ -4239,6 +4491,10 @@ msgstr ""
 #. §0: `intro hp`
 #: Game/Doc/Tactics.lean:3
 msgid "把蕴含或全称量词的前提引入上下文。例如 §0 后，用 hp 引用这个假设。"
+msgstr ""
+
+#: Game/Levels/Fibonacci/L04_ReverseStep.lean:12
+msgid "把被减数展开为两个非负数之和。"
 msgstr ""
 
 #: Game/Levels/Natural/L08_EvenWitness.lean:9
@@ -4271,6 +4527,10 @@ msgstr ""
 
 #: Game/Levels/Integrals/L07_FundamentalTheorem.lean:11
 msgid "把逐点导数证书和被积函数的连续性传给微积分基本定理。"
+msgstr ""
+
+#: Game/Levels/Fibonacci/L02_PairUpdate.lean:8
+msgid "把递推写成一对状态"
 msgstr ""
 
 #: Game/Levels/Binomial/L06_MarkedMember.lean:15
@@ -4317,6 +4577,22 @@ msgstr ""
 msgid "持有 P 的一个证明时，说明为何任何否定 P 的假设都会产生矛盾。"
 msgstr ""
 
+#: Game/Levels/ModularPowers/L01_PowerOfCongruence.lean:14
+msgid "指数为零时两个值都为一。"
+msgstr ""
+
+#: Game/Levels/ModularPowers/L03_ShiftExponent.lean:10
+msgid "指数加法对应乘法。"
+msgstr ""
+
+#: Game/Levels/Fibonacci/L03_PositiveIncrement.lean:20
+msgid "指标严格为正恰好对应数列值严格为正。"
+msgstr ""
+
+#: Game/Levels/Fibonacci/L09_CoprimeIndices.lean:20
+msgid "指标取最大公约数与数列值取最大公约数相容。"
+msgstr ""
+
 #: Game/Levels/Expectation/L02_IndicatorMean.lean:10
 msgid "指示函数的期望"
 msgstr ""
@@ -4325,12 +4601,20 @@ msgstr ""
 msgid "按 Nat.ModEq 看余数，或取用 Nat.ModEq.modulus_mul_add。"
 msgstr ""
 
+#: Game/Levels/ModularPowers/L04_ReduceExponent.lean:27
+msgid "按一个已知周期缩小指数，底数与模数保持原值。"
+msgstr ""
+
 #: Game/Levels/Decisions/L04_DisjunctionElimination.lean:6
 msgid "按两种输入拆解规则"
 msgstr ""
 
 #: Game/Doc/Tactics.lean:24
 msgid "按交换环运算规则整理多项式，自动证明多项式恒等式。"
+msgstr ""
+
+#: Game/Levels/ModularPowers/L04_ReduceExponent.lean:6
+msgid "按余数拆分指数"
 msgstr ""
 
 #: Game/Levels/Derivatives/L06_ChainRule.lean:12
@@ -4417,6 +4701,10 @@ msgstr ""
 msgid "挑战：三人的真假陈述"
 msgstr ""
 
+#: Game/Levels/ModularPowers/L08_CongruentExponents.lean:6
+msgid "挑战：两个大指数的比较"
+msgstr ""
+
 #: Game/Levels/Matrices/L09_Noncommuting.lean:9
 msgid "挑战：两次变换不能换序"
 msgstr ""
@@ -4445,6 +4733,10 @@ msgstr ""
 msgid "挑战：只知道边缘概率"
 msgstr ""
 
+#: Game/Levels/ModularPowers/L09_JointPeriod.lean:6
+msgid "挑战：合并两个互素模数的幂周期"
+msgstr ""
+
 #: Game/Levels/FiniteEvents/L08_InclusionExclusion.lean:10
 msgid "挑战：含重叠的事件"
 msgstr ""
@@ -4469,6 +4761,10 @@ msgstr ""
 msgid "挑战：平方函数在零点连续"
 msgstr ""
 
+#: Game/Levels/Fibonacci/L08_SumOfSquares.lean:8
+msgid "挑战：平方和的望远镜公式"
+msgstr ""
+
 #: Game/Levels/PolynomialRoots/L08_DifferenceSquares.lean:9
 msgid "挑战：平方差的整数根"
 msgstr ""
@@ -4483,6 +4779,10 @@ msgstr ""
 
 #: Game/Levels/Bases/L08_ChangeCoordinates.lean:7
 msgid "挑战：把一组坐标翻译为另一组"
+msgstr ""
+
+#: Game/Levels/Fibonacci/L09_CoprimeIndices.lean:8
+msgid "挑战：指标互素传到数值，但逆向呢"
 msgstr ""
 
 #: Game/Levels/Bases/L09_IncompatibleSize.lean:7
@@ -4597,6 +4897,10 @@ msgstr ""
 msgid "改变输入分组不影响最终能证明的命题。"
 msgstr ""
 
+#: Game/Levels/Fibonacci/L09_CoprimeIndices.lean:18
+msgid "数值映射保留互素性，但一和二都映到一，使逆向结论失效。"
+msgstr ""
+
 #: Game/Levels/Limits.lean:12
 msgid "数列极限"
 msgstr ""
@@ -4635,6 +4939,10 @@ msgstr ""
 
 #: Game/Levels/Divisibility/L03_Chain.lean:17
 msgid "整除的传递性来自乘法结合律。"
+msgstr ""
+
+#: Game/Levels/Fibonacci.lean:12
+msgid "斐波那契递推与整除"
 msgstr ""
 
 #: Game/Levels/Continuity/L05_Triple.lean:26
@@ -4715,6 +5023,10 @@ msgstr ""
 
 #: Game/Levels/Derivatives/L07_PassLimit.lean:20
 msgid "有一阶近似的函数不会破坏该点的数列极限。"
+msgstr ""
+
+#: Game/Levels/ModularPowers/L04_ReduceExponent.lean:21
+msgid "有了一个周期，就能把大指数化小。"
 msgstr ""
 
 #: Game/Levels/Integrals.lean:12
@@ -4885,8 +5197,16 @@ msgstr ""
 msgid "检验两个线性映射相等时，只需比较它们在基上的值。"
 msgstr ""
 
+#: Game/Levels/ModularPowers/L08_CongruentExponents.lean:16
+msgid "模 k 比较指数与模 n 比较幂是两种不同的同余关系。"
+msgstr ""
+
 #: Game/Levels/FiniteEvents/L07_TwoOutcomes.lean:11
 msgid "模型将概率参数分给零号结果。比较两个模型投中零号的概率。"
+msgstr ""
+
+#: Game/Levels/ModularPowers.lean:12
+msgid "模幂、周期与欧拉定理"
 msgstr ""
 
 #: Game/Levels/Congruences/L03_ReduceModulus.lean:14
@@ -4895,6 +5215,14 @@ msgstr ""
 
 #: Game/Levels/Congruences/L01_Residues.lean:14
 msgid "模数是同余关系的参数，两个代表元无需相等。"
+msgstr ""
+
+#: Game/Levels/ModularPowers/L07_PrimePeriod.lean:10
+msgid "模数是素数时，只要底数不是其倍数。"
+msgstr ""
+
+#: Game/Levels/ModularPowers/L06_EulerPeriod.lean:10
+msgid "欧拉函数提供一个可用的周期。"
 msgstr ""
 
 #: Game/Levels/Sets/L07_InterComm.lean:11
@@ -5213,6 +5541,10 @@ msgstr ""
 msgid "独立求出把两个坐标相加的线性映射的核，给出平面中的直线方程。"
 msgstr ""
 
+#: Game/Levels/Fibonacci/L08_SumOfSquares.lean:9
+msgid "独立证明从零到 n 的各项平方和等于最后两个相邻项的乘积。"
+msgstr ""
+
 #: Game/Levels/Integrals/L05_AddFunctions.lean:18
 msgid "现在可以把较复杂的函数拆成若干已知积分。"
 msgstr ""
@@ -5273,7 +5605,7 @@ msgstr ""
 msgid "用 Ideal.Quotient.eq_zero_iff_mem.mpr ht 计算 t 的像。"
 msgstr ""
 
-#: Game.lean:41
+#: Game.lean:43
 msgid "用 Lean 学会拆解本科数学证明"
 msgstr ""
 
@@ -5347,6 +5679,10 @@ msgstr ""
 
 #: Game/Levels/Distance/L01_PositiveError.lean:13
 msgid "用 h 将 0 ≤ x - c 化为已知的线性不等式。"
+msgstr ""
+
+#: Game/Levels/ModularPowers/L01_PowerOfCongruence.lean:11
+msgid "用 h.pow j。"
 msgstr ""
 
 #: Game/Levels/LinearMaps/L07_TrivialKernel.lean:13
@@ -5460,6 +5796,10 @@ msgstr ""
 msgid "用不含自然数截断减法的形式写出删除后的大小。"
 msgstr ""
 
+#: Game/Levels/Fibonacci/L07_DoubleIndex.lean:19
+msgid "用两对相邻值计算两指标相加再加一的项。"
+msgstr ""
+
 #: Game/Levels/Gcd/L07_NoCommon.lean:7
 msgid "用互素条件压缩公因数的可选范围。"
 msgstr ""
@@ -5470,6 +5810,10 @@ msgstr ""
 
 #: Game/Levels/FiniteEvents/L08_InclusionExclusion.lean:11
 msgid "用公共部分修正把两个事件直接相加得到的数值。"
+msgstr ""
+
+#: Game/Levels/Fibonacci/L02_PairUpdate.lean:18
+msgid "用前两个相邻项表达下标 n+2 的项。"
 msgstr ""
 
 #: Game/Levels/Counting/L04_EqualSize.lean:7
@@ -5522,6 +5866,10 @@ msgstr ""
 
 #: Game/Levels/Binomial/L05_CountSubsets.lean:7
 msgid "用有限集合实现按大小计数"
+msgstr ""
+
+#: Game/Levels/ModularPowers/L06_EulerPeriod.lean:6
+msgid "用欧拉函数给出周期"
 msgstr ""
 
 #: Game/Levels/Limits/L01_Threshold.lean:21
@@ -5594,6 +5942,10 @@ msgstr ""
 msgid "用集合代替带重复项的列表，不能从乘积恢复原数。"
 msgstr ""
 
+#: Game/Levels/ModularPowers/L07_PrimePeriod.lean:11
+msgid "由 hp.coprime_iff_not_dvd 得到互素条件。"
+msgstr ""
+
 #: Game/Levels/Decisions/L06_RejectPair.lean:6
 msgid "由一个失败前提排除合取"
 msgstr ""
@@ -5612,6 +5964,10 @@ msgstr ""
 
 #: Game/Levels/Expectation/L07_VarianceNonnegative.lean:23
 msgid "由各项非负推出和非负。"
+msgstr ""
+
+#: Game/Levels/Fibonacci/L04_ReverseStep.lean:8
+msgid "由后一对恢复前项"
 msgstr ""
 
 #: Game/Levels/Bases/L04_Reconstruct.lean:7
@@ -5634,6 +5990,10 @@ msgstr ""
 msgid "目标的竖线包住 x - c。需要证明这个差非负。"
 msgstr ""
 
+#: Game/Levels/Fibonacci/L01_FirstPlateau.lean:13
+msgid "直接 decide，或逐次展开递推。"
+msgstr ""
+
 #: Game/Levels/SetMaps/L01_Preimage.lean:11
 msgid "直接按定义比较 n ∈ f ⁻¹' t 与 f n ∈ t。"
 msgstr ""
@@ -5654,8 +6014,33 @@ msgstr ""
 msgid "相邻两段积累了相同的量，独立把积分条件转成三个原函数值之间的等式。"
 msgstr ""
 
+#: Game/Levels/Fibonacci/L01_FirstPlateau.lean:8
+msgid "相邻两项并非总是严格增加"
+msgstr ""
+
+#: Game/Levels/Fibonacci/L08_SumOfSquares.lean:18
+msgid "相邻乘积的增量正好等于新加入的平方。"
+msgstr ""
+
 #: Game/Levels/Divisibility/L08_Consecutive.lean:15
 msgid "相邻整数相差一，所以它们的每个公因数都整除一。"
+msgstr ""
+
+#: Game/Levels/Fibonacci/L06_CoprimeNeighbors.lean:13
+#: Game/Levels/Fibonacci/L06_CoprimeNeighbors.lean:19
+msgid "相邻斐波那契数互素。"
+msgstr ""
+
+#: Game/Levels/ModularPowers/L03_ShiftExponent.lean:15
+msgid "相邻的周期块给出相同的余数。"
+msgstr ""
+
+#: Game/Levels/Fibonacci/L06_CoprimeNeighbors.lean:8
+msgid "相邻项的共同因子"
+msgstr ""
+
+#: Game/Levels/Fibonacci/L02_PairUpdate.lean:9
+msgid "知道连续两项时，一步更新这对状态。"
 msgstr ""
 
 #: Game/Levels/Matrices/L01_ReadEntry.lean:17
@@ -5798,8 +6183,24 @@ msgstr ""
 msgid "素数整除乘积当且仅当它整除至少一个因子。"
 msgstr ""
 
+#: Game/Levels/ModularPowers/L07_PrimePeriod.lean:6
+msgid "素数模数上的费马小定理"
+msgstr ""
+
+#: Game/Levels/ModularPowers/L07_PrimePeriod.lean:15
+msgid "素数模数的欧拉函数等于 p-1。"
+msgstr ""
+
+#: Game/Levels/ModularPowers/L07_PrimePeriod.lean:17
+msgid "素数的欧拉函数值为该数减一。"
+msgstr ""
+
 #: Game/Levels/PrimeFactors/L01_PrimeDivisors.lean:17
 msgid "素数的自然数因数只有 1 和自身。"
+msgstr ""
+
+#: Game/Levels/Fibonacci/L03_PositiveIncrement.lean:18
+msgid "索引的限制排除了开头的一对相等项。"
 msgstr ""
 
 #: Game/Levels/LinearMaps.lean:11
@@ -5892,6 +6293,10 @@ msgstr ""
 msgid "给出带占位符的证明项，把尚缺的部分变成新目标。"
 msgstr ""
 
+#: Game/Levels/ModularPowers/L05_LastDigit.lean:7
+msgid "给出所有指数形如 4q+2 的三的幂的十进制末位。"
+msgstr ""
+
 #: Game/Levels/Decisions/L03_DecidableNegation.lean:7
 msgid "给定 P 的判定实例，从排除 ¬P 得到 P。"
 msgstr ""
@@ -5968,6 +6373,10 @@ msgstr ""
 msgid "群同态的核由像为单位元的元素组成。"
 msgstr ""
 
+#: Game/Levels/Fibonacci/L07_DoubleIndex.lean:13
+msgid "考虑 Nat.fib_add n n。"
+msgstr ""
+
 #: Game/Levels/Algebra/L06_Distance.lean:13
 msgid "考虑 sq_nonneg (x - m) 给出的不等式。"
 msgstr ""
@@ -5986,6 +6395,10 @@ msgstr ""
 
 #: Game/Levels/Invariants/L06_Nondecreasing.lean:17
 msgid "自然数不大于自身。"
+msgstr ""
+
+#: Game/Levels/ModularPowers/L04_ReduceExponent.lean:33
+msgid "自然数与自身同余。"
 msgstr ""
 
 #: Game/Levels/Divisibility/L06_Mutual.lean:7
@@ -6188,6 +6601,10 @@ msgstr ""
 msgid "解释同态在 I 上为零如何让它沿商映射分解，再在代表元上计算。"
 msgstr ""
 
+#: Game/Levels/ModularPowers/L06_EulerPeriod.lean:20
+msgid "计数从零到模数以下与它互素的整数。"
+msgstr ""
+
 #: Game/Levels/Counting/L03_Remainder.lean:14
 msgid "计数加法对应一个不相交且覆盖全体的划分。"
 msgstr ""
@@ -6202,6 +6619,10 @@ msgstr ""
 
 #: Game/Levels/Expectation/L06_CoinPayout.lean:10
 msgid "计算两种结果的收益"
+msgstr ""
+
+#: Game/Levels/Fibonacci/L01_FirstPlateau.lean:9
+msgid "计算开头的三个非零编号项，定位一个等号与随后的严格增长。"
 msgstr ""
 
 #: Game/Levels/Counting/L01_InsertFresh.lean:16
@@ -6270,6 +6691,10 @@ msgstr ""
 
 #: Game/Levels/Invariants/L03_SameOrbit.lean:6
 msgid "证明由同一个更新函数产生、起点相同的两个序列始终一致。"
+msgstr ""
+
+#: Game/Levels/Fibonacci/L04_ReverseStep.lean:9
+msgid "证明自然数的截断减法在本递推中能准确恢复前一项。"
 msgstr ""
 
 #: Game/Levels/Quantifiers/L07_Order.lean:7
@@ -6341,6 +6766,10 @@ msgstr ""
 msgid "读出线性因子的根"
 msgstr ""
 
+#: Game/Levels/Fibonacci/L05_PrefixTotal.lean:13
+msgid "读取 Nat.fib_succ_eq_succ_sum (n+1)。"
+msgstr ""
+
 #: Game/Levels/Derivatives/L01_ReadSlope.lean:16
 msgid "读取 hf.deriv 即可得到标准导函数在 a 处的值。"
 msgstr ""
@@ -6393,12 +6822,20 @@ msgstr ""
 msgid "跨越零点时同一个距离估计仍然有效。"
 msgstr ""
 
+#: Game/Levels/Fibonacci/L05_PrefixTotal.lean:19
+msgid "较远的一项是此前缀和加一。"
+msgstr ""
+
 #: Game/Levels/LinearMaps/L02_Scale.lean:16
 msgid "输入与输出可以属于不同空间，同一个标量作用在两侧。"
 msgstr ""
 
 #: Game/Levels/Continuity/L02_IdentityMap.lean:14
 msgid "输入和输出的距离相同，可以选择 δ = ε。"
+msgstr ""
+
+#: Game/Levels/ModularPowers/L06_EulerPeriod.lean:7
+msgid "输入底数与模数互素，用欧拉定理在任意剩余指数前加上整周期。"
 msgstr ""
 
 #: Game/Levels/SetMaps/L01_Preimage.lean:7
@@ -6419,6 +6856,10 @@ msgstr ""
 
 #: Game/Levels/Distance/L03_TwoBounds.lean:16
 msgid "这一步同时给出了上误差和下误差的控制。"
+msgstr ""
+
+#: Game/Levels/Fibonacci/L04_ReverseStep.lean:17
+msgid "这一步把正向递推转成了精确的反向步骤。"
 msgstr ""
 
 #: Game/Levels/Decisions/L02_TripleNegation.lean:18
@@ -6443,6 +6884,10 @@ msgstr ""
 
 #: Game/Levels/Gcd/L03_Characterize.lean:14
 msgid "这个刻画也适用于两个输入都是零的边界情况。"
+msgstr ""
+
+#: Game/Levels/ModularPowers/L06_EulerPeriod.lean:15
+msgid "这个周期可以使用，即使它未必是最小周期。"
 msgstr ""
 
 #: Game/Levels/Bases/L01_UnitCoordinate.lean:15
@@ -6597,7 +7042,7 @@ msgstr ""
 msgid "逐坐标相加"
 msgstr ""
 
-#: Game.lean:42
+#: Game.lean:44
 msgid "逐步练习逻辑、实数不等式和有限集合。每一步都会得到 Lean 的真实反馈。"
 msgstr ""
 
@@ -6619,6 +7064,14 @@ msgstr ""
 
 #: Game/Levels/Expectation/L05_MeanOrder.lean:20
 msgid "逐项不等式可以在同一有限集上求和。"
+msgstr ""
+
+#: Game/Levels/ModularPowers/L04_ReduceExponent.lean:36
+msgid "逐项相乘两个同余式。"
+msgstr ""
+
+#: Game/Levels/Fibonacci/L06_CoprimeNeighbors.lean:17
+msgid "递推中的欧几里得变换保持相邻项最大公约数。"
 msgstr ""
 
 #: Game/Levels/Congruences/L07_Compatibility.lean:20
@@ -6749,7 +7202,7 @@ msgstr ""
 msgid "面积项将成为柯西不等式的余量。"
 msgstr ""
 
-#: Game.lean:38
+#: Game.lean:40
 msgid "题目与提示为本项目原创。项目基于 GameSkeleton 与 lean4game。源码与开发记录见 [GitHub](https://github.com/Anchen0823/lean-odyssey)。"
 msgstr ""
 

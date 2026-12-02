@@ -14,6 +14,8 @@ modules=(
   Mathlib.Data.Nat.GCD.Basic
   Mathlib.Data.Nat.ModEq
   Mathlib.Data.Nat.Factors
+  Mathlib.Data.Nat.Fib.Basic
+  Mathlib.FieldTheory.Finite.Basic
   Mathlib.Data.Nat.Prime.Infinite
   Mathlib.Algebra.Polynomial.Roots
   Mathlib.LinearAlgebra.Basis.Basic
