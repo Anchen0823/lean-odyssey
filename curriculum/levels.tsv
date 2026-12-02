@@ -267,3 +267,21 @@ fit.twopoint	LeastSquares	6	L06_WeightedLoss	weightedLoss	fit.center	教学		在
 fit.max	LeastSquares	7	L07_LargestBernoulliVariance	largestBernoulliVariance	fit.twopoint	教学		把两点命中收益的方差限制在四分之一，并给出取等时的概率参数。
 fit.bias	LeastSquares	8	L08_BiasVariance	biasVariance	fit.max	挑战		从有限加权和证明，任意常数预测的平方损失等于方差加上其相对均值的平方偏差。
 fit.unique	LeastSquares	9	L09_UniqueBestPredictor	uniqueBestPredictor	fit.bias	挑战		对任意有限分布与实值收益，证明常数 m 使平方损失达到全局最小，当且仅当它恰为均值。
+fib.start	Fibonacci	1	L01_FirstPlateau	firstPlateau	inv.conserve	教学		计算开头的三个非零编号项，定位一个等号与随后的严格增长。
+fib.state	Fibonacci	2	L02_PairUpdate	pairUpdate	fib.start	教学		知道连续两项时，一步更新这对状态。
+fib.grow	Fibonacci	3	L03_PositiveIncrement	positiveIncrement	fib.state	教学		在明确的起始范围内比较两项，指出增量为什么严格大于零。
+fib.reverse	Fibonacci	4	L04_ReverseStep	reverseStep	fib.grow	教学		证明自然数的截断减法在本递推中能准确恢复前一项。
+fib.total	Fibonacci	5	L05_PrefixTotal	prefixTotal	fib.reverse	教学		将前 n+1 项的总和写成一个较远的数列项减一。
+fib.neighbor	Fibonacci	6	L06_CoprimeNeighbors	coprimeNeighbors	fib.total	教学		任意一个同时整除两项的自然数必须整除一。
+fib.double	Fibonacci	7	L07_DoubleIndex	doubleIndex	fib.neighbor	教学		从加法公式得到奇数下标的倍增公式。
+fib.squares	Fibonacci	8	L08_SumOfSquares	sumOfSquares	fib.double	挑战		独立证明从零到 n 的各项平方和等于最后两个相邻项的乘积。
+fib.common	Fibonacci	9	L09_CoprimeIndices	coprimeIndices	fib.squares	挑战		先从指标互素推出对应项互素，再给出两个不互素的指标，它们的数值仍互素。
+mpow.base	ModularPowers	1	L01_PowerOfCongruence	powerOfCongruence	mod.unique prime.euclid	教学		保留模数和指数，同时替换幂运算的底数。
+mpow.repeat	ModularPowers	2	L02_RepeatedPeriod	repeatedPeriod	mpow.base	教学		把能得到余数一的指数乘以任意自然次数。
+mpow.shift	ModularPowers	3	L03_ShiftExponent	shiftExponent	mpow.repeat	教学		在任意指数上增加一个已知周期，证明余数保持相同。
+mpow.reduce	ModularPowers	4	L04_ReduceExponent	reduceExponent	mpow.shift	教学		把任意指数分解为若干整周期和一个剩余指数。
+mpow.digits	ModularPowers	5	L05_LastDigit	lastDigit	mpow.reduce	教学		给出所有指数形如 4q+2 的三的幂的十进制末位。
+mpow.euler	ModularPowers	6	L06_EulerPeriod	eulerPeriod	mpow.digits	教学		输入底数与模数互素，用欧拉定理在任意剩余指数前加上整周期。
+mpow.fermat	ModularPowers	7	L07_PrimePeriod	primePeriod	mpow.euler	教学		对不被素数 p 整除的底数，把欧拉周期写成 p-1。
+mpow.exponents	ModularPowers	8	L08_CongruentExponents	congruentExponents	mpow.fermat	挑战		两个指数模 k 同余，且 k 是给定底数的一个周期。证明两个幂的余数相等。
+mpow.combine	ModularPowers	9	L09_JointPeriod	jointPeriod	mpow.exponents	挑战		底数与两个模数各自互素，两个模数也互素。证明两个欧拉周期的最小公倍数给出乘积模数上的周期。

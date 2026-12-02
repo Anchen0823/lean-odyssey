@@ -308,6 +308,32 @@ async (page) => {
         ],
         result: "Proved that only the mean minimizes the expected squared loss",
       },
+      {
+        world: "fibonacci", level: 9,
+        tactics: [
+          "constructor",
+          "intro m n h",
+          "have g := Nat.fib_gcd m n",
+          "rw [h.gcd_eq_one, Nat.fib_one] at g",
+          "exact Eq.symm g",
+          "exact ⟨2,4,by decide,by decide⟩",
+        ],
+        result: "Transferred coprimality to Fibonacci numbers and refuted the converse",
+      },
+      {
+        world: "modularpowers", level: 9,
+        tactics: [
+          "apply (Nat.modEq_and_modEq_iff_modEq_mul hmn).mp",
+          "constructor",
+          "obtain ⟨q,hq⟩ := Nat.dvd_lcm_left (Nat.totient m) (Nat.totient n)",
+          "rw [hq, pow_mul]",
+          "simpa using (Nat.ModEq.pow_totient ham).pow q",
+          "obtain ⟨q,hq⟩ := Nat.dvd_lcm_right (Nat.totient m) (Nat.totient n)",
+          "rw [hq, pow_mul]",
+          "simpa using (Nat.ModEq.pow_totient han).pow q",
+        ],
+        result: "Combined Euler periods for two coprime moduli",
+      },
     ];
     for (const example of examples) {
       await open(example.world, example.level);
