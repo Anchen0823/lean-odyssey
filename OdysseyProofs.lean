@@ -39,6 +39,8 @@ import OdysseyProofs.Conditioning
 import OdysseyProofs.Covariance
 import OdysseyProofs.ModelCounts
 import OdysseyProofs.Incidence
+import OdysseyProofs.MetricGeometry
+import OdysseyProofs.Series
 import OdysseyProofs.Compare
 
 -- Reject direct and indirect imports of game solutions in the independent proof library.

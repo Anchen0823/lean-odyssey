@@ -410,6 +410,32 @@ async (page) => {
         ],
         result: "Found an overloaded station by combining row demand and column capacity",
       },
+      {
+        world: "metricgeometry", level: 9,
+        tactics: [
+          "refine ⟨hf.fixedPoint f, ?_, ?_⟩",
+          "constructor",
+          "exact hf.fixedPoint_isFixedPt",
+          "intro y",
+          "exact hf.tendsto_iterate_fixedPoint y",
+          "intro x hx",
+          "exact hf.fixedPoint_unique hx.1",
+        ],
+        result: "Built a fixed point, global attraction and uniqueness in a complete metric space",
+      },
+      {
+        world: "series", level: 9,
+        tactics: [
+          "have tail := OdysseySeries.tail (1/2) (by norm_num) (by norm_num) k",
+          "norm_num at tail",
+          "constructor",
+          "rw [tail]",
+          "positivity",
+          "rw [Finset.sum_range_succ]",
+          "linarith",
+        ],
+        result: "Derived nonnegative truncation error and its exact halving after one further term",
+      },
     ];
     for (const example of examples) {
       await open(example.world, example.level);

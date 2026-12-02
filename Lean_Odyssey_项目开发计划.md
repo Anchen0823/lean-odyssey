@@ -6,7 +6,7 @@
 >
 > 核心技术：Lean 4、Mathlib、lean4game、TypeScript/React（按需扩展）。
 >
-> 项目固定 GameSkeleton 提交 `b4a0a675`。阶段 0–3 的验收从原样 HelloWorld 延伸到 100 关、技能树和中文多目标交互。阶段 4 的 250 关已标记为 v0.4.0。阶段 5 在同一技术基线上加入个性化复习与综合挑战，累计 340 关。当前批次、各学科覆盖和验收证据见[任务看板](docs/BOARD.md)、[教学评估](docs/TEACHING-REVIEW.md)和[开发记录](docs/STATUS.md)。
+> 项目固定 GameSkeleton 提交 `b4a0a675`。阶段 0–3 的验收从原样 HelloWorld 延伸到 100 关、技能树和中文多目标交互。阶段 4 的 250 关已标记为 v0.4.0。阶段 5 在同一技术基线上加入个性化复习与综合挑战，累计 358 关。当前批次、各学科覆盖和验收证据见[任务看板](docs/BOARD.md)、[教学评估](docs/TEACHING-REVIEW.md)和[开发记录](docs/STATUS.md)。
 
 ## 1. 项目定位
 
