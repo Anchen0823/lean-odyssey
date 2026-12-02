@@ -1,0 +1,61 @@
+async (page) => {
+  const match = page.url().match(/^https?:\/\/[^/]+\/g\/[^/]+\/[^/?#]+/);
+  if (!match) throw new Error("Open the game's overview before running this check.");
+  const root = match[0];
+  const context = await page.context().browser().newContext({ locale: "en-US" });
+  const student = await context.newPage();
+  const input = student.getByRole("textbox", { name: /Enter a tactic|输入策略/ });
+  const completed = student.getByText(/Level completed!|关卡完成！/);
+  const next = student.getByRole("link", { name: /Next level|下一关/ });
+  const results = [];
+
+  async function open(world, level) {
+    await student.goto(root + "/" + world + "/" + level);
+    await input.waitFor({ timeout: 120000 });
+  }
+
+  async function submit(tactic) {
+    await input.fill(tactic);
+    await input.press("Enter");
+  }
+
+  try {
+    await open("logic", 1);
+    await student.getByText("把假设交还给目标", { exact: false }).first().waitFor();
+    await submit("exact odysseyUnknown");
+    await student.getByText(/Unknown identifier/i).first().waitFor({ timeout: 120000 });
+    if (await completed.isVisible()) throw new Error("Invalid proof awarded completion");
+    results.push("L01 unknown identifier rejected");
+
+    await submit("intro learner");
+    await student.getByRole("button", { name: "learner", exact: true }).last().waitFor();
+    if (await completed.isVisible()) throw new Error("Incomplete proof awarded completion");
+    results.push("L01 introduced hypothesis visible in unfinished proof");
+
+    await submit("exact learner");
+    await completed.waitFor({ timeout: 120000 });
+    await student.reload();
+    await completed.waitFor({ timeout: 120000 });
+    await next.click();
+    await student.waitForURL("**/logic/2");
+    results.push("L01 completed, persisted after refresh and navigated to L02");
+
+    await open("algebra", 1);
+    await submit("exact sq_nonneg _");
+    await completed.waitFor({ timeout: 120000 });
+    results.push("A01 alternate square proof completed");
+
+    await open("finset", 4);
+    await submit("intro hx");
+    await student.getByRole("button", { name: "hx", exact: true }).last().waitFor();
+    await submit("exact (Finset.mem_erase.mp hx).1 rfl");
+    await completed.waitFor({ timeout: 120000 });
+    results.push("S04 erase proof completed with renamed hypothesis");
+
+    return results;
+  } catch (error) {
+    throw new Error([student.url(), ...results, await student.locator("main").innerText(), error.message].join("\n"));
+  } finally {
+    await context.close();
+  }
+}

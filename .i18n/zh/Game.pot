@@ -1,0 +1,566 @@
+msgid ""
+msgstr "Project-Id-Version: Game v4.36.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-02\n"
+"Last-Translator: \n"
+"Language-Team: none\n"
+"Language: zh\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Poedit-Basepath: ../..\n"
+"X-Poedit-SearchPath-0: ."
+
+#: Game.lean:5
+msgid "Lean Odyssey · 本科数学证明之旅"
+msgstr ""
+
+#: Game/Levels/Finset/L02_Insert.lean:11
+msgid "Or.inr hb 证明了 b = a ∨ b ∈ s。"
+msgstr ""
+
+#: Game/Levels/Finset/L02_Insert.lean:10
+msgid "mem_insert 把新成员关系写成一个析取。这里已知哪一项？"
+msgstr ""
+
+#: Game/Levels/Algebra/L02_Expand.lean:12
+msgid "ring 可以比较等式两侧的多项式系数。"
+msgstr ""
+
+#: Game/Levels/Algebra/L04_FixedSum.lean:9
+msgid "x 与 y 的和为 1。通过代换把二元问题化成一元问题。"
+msgstr ""
+
+#. §0: `exact`
+#: Game/Levels/Finset/L01_Member.lean:11
+msgid "§0 后可以写与目标同类型的局部假设名称。"
+msgstr ""
+
+#: Game/Levels/Logic/L04_NegateOr.lean:10
+msgid "一个 iff 要做两个方向。遇到被排除的分支时，先构造 False。"
+msgstr ""
+
+#: Game/Doc/Theorems.lean:15
+msgid "一个元素属于插入后的集合，当且仅当它等于新元素或原本已属于集合。"
+msgstr ""
+
+#: Game/Levels/Logic/L04_NegateOr.lean:6
+msgid "一侧已被排除"
+msgstr ""
+
+#: Game/Levels/Logic/L03_SwapOr.lean:6
+msgid "两条可能的路"
+msgstr ""
+
+#: Game/Levels/Algebra/L03_TwoAB.lean:12
+msgid "两边之差与上关的完全平方相同。"
+msgstr ""
+
+#. §0: `use x`
+#: Game/Doc/Tactics.lean:21
+msgid "为存在目标提供见证，例如 §0。检查剩余目标以补上性质。"
+msgstr ""
+
+#: Game/Levels/Logic/L02_SwapAnd.lean:6
+msgid "交换两个条件"
+msgstr ""
+
+#: Game/Levels/Algebra/L05_Equality.lean:8
+msgid "什么时候刚好相等"
+msgstr ""
+
+#: Game/Levels/Logic/L03_SwapOr.lean:22
+msgid "从 Q 的证明构造 P ∨ Q。证明 insert 后仍保留原成员时可以使用这个方向。"
+msgstr ""
+
+#: Game/Levels/Logic/L05_Forall.lean:11
+msgid "从 step x : P x → Q x 出发寻找 P x。"
+msgstr ""
+
+#: Game/Doc/Theorems.lean:3
+msgid "从一个矛盾可以得到任意命题。"
+msgstr ""
+
+#: Game/Levels/Logic/L02_SwapAnd.lean:7
+msgid "从一对同时成立的条件构造顺序相反的一对。"
+msgstr ""
+
+#: Game/Levels/Finset/L04_EraseSelf.lean:11
+msgid "从合取的第一项得到 a ≠ a，它不能接受 rfl。"
+msgstr ""
+
+#: Game/Levels/Algebra/L05_Equality.lean:12
+msgid "从平方为零得到底数为零，再使用减法与等式的关系。"
+msgstr ""
+
+#: Game/Levels/Algebra/L03_TwoAB.lean:8
+msgid "从平方读出不等式"
+msgstr ""
+
+#: Game.lean:6
+msgid "从逻辑之森开始。在每关输入一行证明，执行后读出新的目标。完成逻辑基础后，可以选择练习实数不等式或有限集合。"
+msgstr ""
+
+#: Game/Levels/Algebra/L04_FixedSum.lean:18
+msgid "代换让约束直接进入目标，平方非负给出最小值。"
+msgstr ""
+
+#: Game/Levels/Algebra.lean:9
+msgid "代数大陆"
+msgstr ""
+
+#: Game/Levels/Finset.lean:10
+msgid "以有限自然数集合为例，通过成员关系理解插入、删除和集合相等。"
+msgstr ""
+
+#: Game/Levels/Finset/L04_EraseSelf.lean:16
+msgid "任何数都等于自己，因而不可能满足删除条件中的自不等。"
+msgstr ""
+
+#: Game/Doc/Theorems.lean:6
+msgid "任意实数的平方非负。将底数作为参数。"
+msgstr ""
+
+#: Game/Levels/Logic.lean:11
+msgid "你已经可以在假设和结论之间转换视角，继续前往代数大陆或集合群岛。"
+msgstr ""
+
+#: Game/Levels/Finset.lean:11
+msgid "你已经把集合等式化为逐元素的归属问题。"
+msgstr ""
+
+#: Game.lean:7
+msgid "你已经用 Lean 构造了逻辑证明、建立了平方不等式，也用成员关系证明了集合等式。回到一道变化题，试试另一条证明路线。"
+msgstr ""
+
+#: Game/Levels/Logic/L05_Forall.lean:16
+msgid "使用全称假设等同于向函数提供参数。"
+msgstr ""
+
+#: Game/Levels/Algebra/L04_FixedSum.lean:12
+msgid "先写出 y 等于什么，再考虑 x 偏离一半的平方。"
+msgstr ""
+
+#: Game/Levels/Algebra/L04_FixedSum.lean:13
+msgid "先用 linarith 得到 y = 1 - x，代换后考虑 (x - 1/2)²。"
+msgstr ""
+
+#: Game/Levels/Logic/L02_SwapAnd.lean:10
+msgid "先给前提起名，然后用 constructor 将结论分成两项。"
+msgstr ""
+
+#: Game/Levels/Logic/L05_Forall.lean:13
+msgid "先读 «{step}» 在当前点的类型。它还需要什么？"
+msgstr ""
+
+#: Game/Levels/Logic.lean:10
+msgid "先读懂目标的最外层符号。六道题从一条蕴含出发，逐步学会拆解条件与传递见证。"
+msgstr ""
+
+#. §0: `have h := sq_nonneg (a - b)`
+#: Game/Levels/Algebra/L03_TwoAB.lean:13
+msgid "写出 §0，观察新的局部假设。"
+msgstr ""
+
+#: Game/Levels/Finset/L06_Restore.lean:6
+msgid "删除之后再放回"
+msgstr ""
+
+#: Game/Doc/Theorems.lean:18
+msgid "删除后的成员既要与被删元素不同，又要原本属于集合。"
+msgstr ""
+
+#: Game/Levels/Algebra/L06_Distance.lean:16
+msgid "即使不等式写法不同，也可以用两边之差寻找平方。"
+msgstr ""
+
+#: Game/Levels/Logic/L04_NegateOr.lean:21
+msgid "反向只需选择右分支，正向用否定排除了左分支。"
+msgstr ""
+
+#: Game/Levels/Finset/L05_EraseOther.lean:11
+msgid "反向需要把 hne 与成员证明打包为一对。"
+msgstr ""
+
+#: Game/Levels/Algebra/L06_Distance.lean:8
+msgid "变化题：偏离中点的代价"
+msgstr ""
+
+#: Game/Levels/Finset/L05_EraseOther.lean:6
+msgid "另一个成员的去留"
+msgstr ""
+
+#. §0: `intro h`
+#. §1: `exact h`
+#: Game/Levels/Logic/L01_Identity.lean:11
+msgid "可以依次输入 §0 和 §1，观察箭头何时从目标消失。"
+msgstr ""
+
+#: Game/Levels/Logic/L03_SwapOr.lean:10
+msgid "合取可同时取两项。析取需要分别讨论给你的那一项。"
+msgstr ""
+
+#: Game/Levels/Finset/L03_EraseMember.lean:14
+msgid "合取的第一项说明 b 存活的原因，第二项说明它原来在哪里。"
+msgstr ""
+
+#: Game/Levels/Finset/L05_EraseOther.lean:18
+msgid "同一个库引理分别负责拆开和组装成员证明。"
+msgstr ""
+
+#: Game/Levels/Logic/L01_Identity.lean:16
+msgid "同一个证明项可以直接用来关闭相同的目标。"
+msgstr ""
+
+#: Game/Levels/Finset/L04_EraseSelf.lean:10
+msgid "否定是通向 False 的函数，先引入成员假设。"
+msgstr ""
+
+#: Game/Levels/Algebra/L04_FixedSum.lean:8
+msgid "固定和时的下界"
+msgstr ""
+
+#: Game/Levels/Finset/L05_EraseOther.lean:7
+msgid "在已知 b 与 a 不同的条件下比较删除前后的成员关系。"
+msgstr ""
+
+#: Game/Levels/Logic/L05_Forall.lean:6
+msgid "在指定点使用全称命题"
+msgstr ""
+
+#: Game/Doc/Tactics.lean:30
+msgid "在给定线性约束下以线性组合证明目标。"
+msgstr ""
+
+#: Game/Levels/Finset/L06_Restore.lean:18
+msgid "外延性把集合等式化成逐元素问题；原先的成员假设保证能恢复原集合。"
+msgstr ""
+
+#: Game/Levels/Logic/L06_Witness.lean:17
+msgid "存在量词包含一个对象，以及关于该对象的证明。"
+msgstr ""
+
+#: Game/Levels/Algebra/L01_Square.lean:16
+msgid "定理可以作用于任意实数表达式。"
+msgstr ""
+
+#: Game/Levels/Finset/L04_EraseSelf.lean:13
+msgid "对 «{h}» 使用 mem_erase.mp。第一项会排除哪个等式？"
+msgstr ""
+
+#: Game/Levels/Finset/L06_Restore.lean:7
+msgid "对任意 b 比较两侧的成员资格，证明恢复原集合。"
+msgstr ""
+
+#: Game/Levels/Algebra/L01_Square.lean:9
+msgid "将库定理 sq_nonneg 用于一个完整的表达式。"
+msgstr ""
+
+#: Game/Levels/Algebra/L03_TwoAB.lean:15
+msgid "将目标和 «{h}» 的多项式项移到同一边比较。"
+msgstr ""
+
+#. §0: `rcases h with ⟨x, hx⟩`
+#: Game/Levels/Logic/L06_Witness.lean:11
+msgid "尝试 §0，再用 x 作为输出的见证。"
+msgstr ""
+
+#: Game/Doc/Theorems.lean:12
+msgid "差为零，当且仅当两数相等。"
+msgstr ""
+
+#: Game/Levels/Logic/L03_SwapOr.lean:7
+msgid "已知两种可能之一成立，证明顺序调换后的析取。"
+msgstr ""
+
+#: Game/Levels/Logic/L06_Witness.lean:7
+msgid "已知至少一点满足 P，在相同的点建立 Q。"
+msgstr ""
+
+#: Game/Doc/Theorems.lean:9
+msgid "平方为零恰好意味着底数为零。"
+msgstr ""
+
+#: Game/Levels/Algebra/L02_Expand.lean:8
+msgid "平方差了多少"
+msgstr ""
+
+#: Game/Levels/Logic/L01_Identity.lean:7
+msgid "引入蕴含的前提，然后从上下文中找到目标 P。"
+msgstr ""
+
+#: Game/Levels/Finset/L06_Restore.lean:11
+msgid "当 b ≠ a 时，成员条件 b ≠ a ∧ b ∈ s 可简化为 b ∈ s。"
+msgstr ""
+
+#: Game/Levels/Finset/L01_Member.lean:14
+msgid "成员关系本身是可以传递的证明。"
+msgstr ""
+
+#: Game/Levels/Algebra/L03_TwoAB.lean:9
+msgid "找到一个非负平方，控制乘积和平方和的大小。"
+msgstr ""
+
+#: Game/Levels/Algebra/L02_Expand.lean:9
+msgid "把二次式整理成完全平方。"
+msgstr ""
+
+#: Game/Levels/Logic/L01_Identity.lean:6
+msgid "把假设交还给目标"
+msgstr ""
+
+#: Game/Levels/Finset/L03_EraseMember.lean:7
+msgid "把删除后的成员假设还原为排除条件与原集合中的成员条件。"
+msgstr ""
+
+#: Game/Levels/Algebra/L06_Distance.lean:12
+msgid "把包含 m 的两项移到右侧，看看可以组成哪一个平方。"
+msgstr ""
+
+#: Game/Doc/Tactics.lean:9
+msgid "把合取或双向蕴含拆成两个目标，按顺序分别完成。"
+msgstr ""
+
+#: Game/Levels/Algebra.lean:10
+msgid "把平方非负转化为双变量不等式，在固定和的约束下寻找下界及等号条件。"
+msgstr ""
+
+#: Game/Levels/Algebra/L03_TwoAB.lean:18
+msgid "把数学信息作为引理交给 nlinarith，再由它完成代数整理。"
+msgstr ""
+
+#: Game/Levels/Logic/L05_Forall.lean:10
+msgid "把目标中的任意点取名为 x，再把两条假设用到同一点。"
+msgstr ""
+
+#. §0: `intro hp`
+#: Game/Doc/Tactics.lean:3
+msgid "把蕴含或全称量词的前提引入上下文。例如 §0 后，用 hp 引用这个假设。"
+msgstr ""
+
+#: Game/Levels/Logic/L02_SwapAnd.lean:17
+msgid "投影 .1 和 .2 读取合取左、右两项；目标决定取用顺序。"
+msgstr ""
+
+#: Game/Levels/Finset/L03_EraseMember.lean:6
+msgid "拆开删除后的成员条件"
+msgstr ""
+
+#: Game/Levels/Logic/L06_Witness.lean:10
+msgid "拆开存在前提，保留见证与它的性质。"
+msgstr ""
+
+#: Game/Doc/Tactics.lean:24
+msgid "按交换环运算规则整理多项式，自动证明多项式恒等式。"
+msgstr ""
+
+#. §0: `rcases h with hp | hq`
+#. §1: `rcases h with ⟨x, hx⟩`
+#: Game/Doc/Tactics.lean:12
+msgid "按命题结构拆开假设。用 §0 分情况，用 §1 取得见证。"
+msgstr ""
+
+#. §0: `simp [h]`
+#: Game/Doc/Tactics.lean:51
+msgid "按已知化简引理改写目标。用 §0 同时利用局部假设。"
+msgstr ""
+
+#. §0: `by_cases h : b = a`
+#: Game/Doc/Tactics.lean:45
+msgid "按某命题的真假分成两个目标，例如 §0。"
+msgstr ""
+
+#: Game/Levels/Logic/L04_NegateOr.lean:7
+msgid "排除 P 后，P 或 Q 的真值完全取决于 Q。"
+msgstr ""
+
+#: Game/Levels/Finset/L02_Insert.lean:6
+msgid "插入后怎样成为成员"
+msgstr ""
+
+#: Game/Levels/Logic/L06_Witness.lean:6
+msgid "搬运一个见证"
+msgstr ""
+
+#: Game/Levels/Algebra/L02_Expand.lean:13
+msgid "无需为 a 或 b 指定数值，等式对所有系数成立。"
+msgstr ""
+
+#: Game/Doc/Definitions.lean:3
+msgid "有限集合。例：s : Finset ℕ 表示 s 是自然数的有限集合。"
+msgstr ""
+
+#: Game/Levels/Finset/L02_Insert.lean:14
+msgid "构造成员关系时使用等价式的 .mpr 方向。"
+msgstr ""
+
+#: Game/Levels/Algebra/L01_Square.lean:12
+msgid "检查 sq_nonneg 的参数。平方底数可以包含减法。"
+msgstr ""
+
+#: Game/Levels/Finset/L05_EraseOther.lean:10
+msgid "正向提取合取的第二项，反向补上已知的不等条件。"
+msgstr ""
+
+#: Game/Levels/Algebra/L05_Equality.lean:13
+msgid "正向结合 sq_eq_zero_iff.mp 与 sub_eq_zero.mp。"
+msgstr ""
+
+#: Game/Levels/Logic/L03_SwapOr.lean:19
+msgid "每个输入分支都给出了构造输出所需的一项。"
+msgstr ""
+
+#: Game/Levels/Finset/L01_Member.lean:10
+msgid "比较目标与上下文中 ha 的完整类型。"
+msgstr ""
+
+#: Game/Levels/Logic/L01_Identity.lean:13
+msgid "现在目标是 P。刚引入的 «{hp}» 具有什么类型？"
+msgstr ""
+
+#: Game.lean:11
+msgid "用 Lean 学会拆解本科数学证明"
+msgstr ""
+
+#: Game/Levels/Finset/L06_Restore.lean:10
+msgid "用 ext 把集合相等变成成员等价。单独考虑 b 就是 a 的情况。"
+msgstr ""
+
+#. §0: `rcases h with hp | hq`
+#: Game/Levels/Logic/L03_SwapOr.lean:11
+msgid "用 §0，然后逐个决定输出分支。"
+msgstr ""
+
+#. §0: `exact h.2`
+#: Game/Doc/Tactics.lean:6
+msgid "用一个类型与目标匹配的证明项关闭目标。例如 §0 取合取的右半部分。"
+msgstr ""
+
+#. §0: `subst b`
+#: Game/Doc/Tactics.lean:48
+msgid "用上下文中的等式消去一个变量，例如 §0。"
+msgstr ""
+
+#: Game/Levels/Algebra/L05_Equality.lean:9
+msgid "用双向证明刻画平方为零的条件。"
+msgstr ""
+
+#. §0: `rw [h]`
+#. §1: `rw [← h]`
+#: Game/Doc/Tactics.lean:33
+msgid "用等式改写目标。§0 从左到右改写，§1 反向改写。"
+msgstr ""
+
+#: Game/Doc/Tactics.lean:39
+msgid "用自反性证明两侧按定义相同的等式，也可以把 rfl 当作证明项。"
+msgstr ""
+
+#: Game/Levels/Algebra/L05_Equality.lean:21
+msgid "等号条件给出唯一可能的相对位置。"
+msgstr ""
+
+#: Game/Levels/Logic/L01_Identity.lean:10
+msgid "箭头右边是你最终要交出的命题。"
+msgstr ""
+
+#. §0: `nlinarith [sq_nonneg (x - y)]`
+#: Game/Doc/Tactics.lean:27
+msgid "组合多项式等式、不等式与非负事实。把关键事实放在方括号内，例如 §0。"
+msgstr ""
+
+#: Game/Levels/Algebra/L01_Square.lean:13
+msgid "给 sq_nonneg 的唯一参数应是 x - 1。"
+msgstr ""
+
+#. §0: `have h := sq_nonneg x`
+#: Game/Doc/Tactics.lean:36
+msgid "给中间结论命名，例如 §0，随后可以引用 h。"
+msgstr ""
+
+#: Game/Levels/Logic/L05_Forall.lean:7
+msgid "给定逐点蕴含与处处成立的前提，证明结论也处处成立。"
+msgstr ""
+
+#: Game/Levels/Algebra/L06_Distance.lean:13
+msgid "考虑 sq_nonneg (x - m) 给出的不等式。"
+msgstr ""
+
+#: Game/Levels/Logic/L02_SwapAnd.lean:11
+msgid "若 h : P ∧ Q，第一个新目标 Q 对应 h.2。"
+msgstr ""
+
+#: Game/Levels/Logic/L04_NegateOr.lean:11
+msgid "若 hp : P，则 hn hp : False。False.elim 可以给出所需的 Q。"
+msgstr ""
+
+#: Game/Levels/Finset/L04_EraseSelf.lean:6
+msgid "被删除的元素"
+msgstr ""
+
+#: Game/Levels/Finset/L04_EraseSelf.lean:7
+msgid "证明从 s 删除 a 后，a 已经不在其中。"
+msgstr ""
+
+#: Game/Levels/Finset/L02_Insert.lean:7
+msgid "证明插入新元素时原有成员仍在集合中。"
+msgstr ""
+
+#. §0: `ext b`
+#: Game/Doc/Tactics.lean:42
+msgid "证明集合相等时，可用 §0 转为检查任意 b 的成员关系。"
+msgstr ""
+
+#: Game/Levels/Algebra/L06_Distance.lean:9
+msgid "识别平移后的同一个非负平方。"
+msgstr ""
+
+#: Game/Levels/Finset/L03_EraseMember.lean:11
+msgid "试着把 h 交给 Finset.mem_erase.mp。"
+msgstr ""
+
+#: Game/Levels/Algebra/L01_Square.lean:8
+msgid "读懂平方非负"
+msgstr ""
+
+#: Game/Levels/Finset/L01_Member.lean:7
+msgid "读懂成员关系：a 是自然数，s 是由自然数组成的有限集合。"
+msgstr ""
+
+#: Game/Levels/Algebra/L02_Expand.lean:16
+msgid "这个恒等式把代数整理与下一关的序关系连接起来。"
+msgstr ""
+
+#: Game/Levels/Finset/L03_EraseMember.lean:10
+msgid "这次从成员关系出发，选择 mem_erase 的 .mp 方向。"
+msgstr ""
+
+#: Game/Doc/Tactics.lean:18
+msgid "选择证明析取的右项。"
+msgstr ""
+
+#: Game/Doc/Tactics.lean:15
+msgid "选择证明析取的左项。"
+msgstr ""
+
+#: Game.lean:12
+msgid "逐步练习逻辑、实数不等式和有限集合。每一步都会得到 Lean 的真实反馈。"
+msgstr ""
+
+#: Game/Levels/Logic.lean:9
+msgid "逻辑之森"
+msgstr ""
+
+#: Game/Levels/Finset.lean:9
+msgid "集合群岛"
+msgstr ""
+
+#: Game/Levels/Finset/L01_Member.lean:6
+msgid "集合里的一个数"
+msgstr ""
+
+#: Game/Levels/Algebra.lean:11
+msgid "面对新的不等式，先试着计算两侧之差并寻找完全平方。"
+msgstr ""
+
+#: Game.lean:8
+msgid "题目与提示为本项目原创。项目基于 GameSkeleton 与 lean4game。源码与开发记录见 [GitHub](https://github.com/Anchen0823/lean-odyssey)。"
+msgstr ""

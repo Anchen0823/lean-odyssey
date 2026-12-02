@@ -67,7 +67,7 @@ require "leanprover-community" / mathlib @ git leanVersion
 ```
  -/
 
--- require "leanprover-community" / mathlib @ git leanVersion
+require "leanprover-community" / mathlib @ git leanVersion
 
 /-!
 # PACKAGE CONFIGURATION
@@ -127,5 +127,5 @@ lean_lib Game where
     `@/makeGameInputs] -- ensure non-Lean inputs are up to date
 
 @[test_driver]
-lean_lib test where
-  globs := #[.submodules `Test]
+lean_lib OdysseyProofs where
+  roots := #[`OdysseyProofs]

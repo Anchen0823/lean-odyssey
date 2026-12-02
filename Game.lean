@@ -1,31 +1,17 @@
-import Game.Levels.HelloWorld
+import Game.Levels.Logic
+import Game.Levels.Algebra
+import Game.Levels.Finset
 
-Title "Game Skeleton"
-Introduction
-"
-This is the introduction text of the game.
-"
-
-Conclusion
-"
-This conclusion is shown on the game overview once all worlds are completed.
-"
-
-Info "
-Here you can put additional information about the game. It is accessible
-from the starting through the drop-down menu.
-
-For example: Game version, Credits, Link to Github and Zulip, etc.
-
-Use **markdown**.
-"
-
-Languages "en" "de"
+Title "Lean Odyssey · 本科数学证明之旅"
+Introduction "从逻辑之森开始。在每关输入一行证明，执行后读出新的目标。完成逻辑基础后，可以选择练习实数不等式或有限集合。"
+Conclusion "你已经用 Lean 构造了逻辑证明、建立了平方不等式，也用成员关系证明了集合等式。回到一道变化题，试试另一条证明路线。"
+Info "题目与提示为本项目原创。项目基于 GameSkeleton 与 lean4game。源码与开发记录见 [GitHub](https://github.com/Anchen0823/lean-odyssey)。"
+Languages "zh"
 Settings
-CaptionShort "A small template game."
-CaptionLong "You should use this game as a template for your own game and add your own levels. `lean`"
--- Prerequisites "NNG & some Measure Theory"
+CaptionShort "用 Lean 学会拆解本科数学证明"
+CaptionLong "逐步练习逻辑、实数不等式和有限集合。每一步都会得到 Lean 的真实反馈。"
 CoverImage "images/cover.png"
+Dependency Logic → Algebra
+Dependency Logic → Finset
 
-/-! Build the game. Show's warnings if it found a problem with your game. -/
 MakeGame
