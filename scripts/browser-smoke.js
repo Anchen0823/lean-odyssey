@@ -17,7 +17,12 @@ async (page) => {
 
   async function submit(tactic) {
     await input.fill(tactic);
+    const checked = student.waitForResponse(response =>
+      response.url().endsWith("/check") && response.request().method() === "POST" &&
+      response.request().postDataJSON()?.tactics?.at(-1) === tactic, { timeout: 120000 });
     await input.press("Enter");
+    const result = await checked;
+    if (!result.ok()) throw new Error("Lean check failed (" + result.status() + "): " + await result.text());
   }
 
   try {
@@ -96,6 +101,11 @@ async (page) => {
     await submit("intro claim; have bad := claim 0 2 rfl; omega");
     await completed.waitFor({ timeout: 120000 });
     results.push("A counterexample separated congruence from equality");
+    await open("linearmaps", 8);
+    await submit("change p.1 + p.2 = 0 ↔ p.1 = -p.2");
+    await submit("exact add_eq_zero_iff_eq_neg");
+    await completed.waitFor({ timeout: 120000 });
+    results.push("Identified the kernel of the coordinate-sum linear map");
     return results;
   } catch (error) {
     throw new Error([student.url(), ...results, await student.locator("main").innerText(), error.message].join("\n"));

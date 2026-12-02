@@ -13,6 +13,9 @@ modules=(
   Mathlib.Data.Set.Basic
   Mathlib.Data.Set.Image
   Mathlib.Algebra.Group.Int.Defs
+  Mathlib.Algebra.Module.LinearMap.Prod
+  Mathlib.Algebra.Module.Submodule.Ker
+  Mathlib.LinearAlgebra.Prod
   Mathlib.Logic.Function.Basic
   Mathlib.Algebra.BigOperators.Group.Finset.Basic
 )

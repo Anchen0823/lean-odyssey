@@ -99,3 +99,11 @@ rel.pull	Relations	5	L05_Pullback	pullback	rel.inter	教学		将输出空间的�
 rel.class	Relations	6	L06_SameClass	sameClass	rel.pull	教学		证明两个元素等价，当且仅当它们拥有相同的相关元素。
 rel.residue	Relations	7	L07_ResidueMap	residueMap	rel.class real.fixed.sum	教学		检查同类输入经过同一运算后，输出是否仍属同类。
 rel.counter	Relations	8	L08_NotIdentity	notIdentity	rel.residue	挑战		独立构造反例，检验按奇偶分类能否恢复原来的自然数。
+linear.add	LinearMaps	1	L01_AddVectors	addVectors	fn.bijective real.square.expand	教学		读懂 (ℝ × ℝ) →ₗ[ℝ] ℝ 的定义域、标量域和值域，验证加法规律。
+linear.scale	LinearMaps	2	L02_Scale	scale	linear.add	教学		识别输入向量的数乘与输出实数的乘法。
+linear.combine	LinearMaps	3	L03_LinearCombination	linearCombination	linear.scale	教学		先拆加法，再逐项提出系数，比较两个向量的线性组合。
+linear.kernel	LinearMaps	4	L04_ReadKernel	readKernel	linear.combine	教学		将子空间中的成员关系翻译为一个具体方程。
+linear.kernel.sub	LinearMaps	5	L05_SubtractKernel	subtractKernel	linear.kernel	教学		通过像等于零，证明核在向量减法下封闭。
+linear.fiber	LinearMaps	6	L06_SameFiber	sameFiber	linear.kernel.sub	教学		把两个输出相同的问题转为一次核成员检验。
+linear.inj	LinearMaps	7	L07_TrivialKernel	trivialKernel	linear.fiber	教学		将平面的思路迁移到由类型类描述的任意实向量空间。
+linear.projection	LinearMaps	8	L08_Projection	projection	linear.inj	挑战		独立求出把两个坐标相加的线性映射的核，给出平面中的直线方程。
