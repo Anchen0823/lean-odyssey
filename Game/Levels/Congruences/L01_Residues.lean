@@ -4,10 +4,10 @@ import Mathlib.Data.Nat.ModEq
 World "Congruences"
 Level 1
 Title "同余就是余数相等"
-Introduction "在 Lean 中读出模数的位置，把同余记号还原成两个余数的等式。"
+Introduction "在 Lean 中读出模数的位置，把同余记号还原成两个余数的等式。\n\n相关练习：[互素只允许公因数一](../gcd/7)、[后继运算能否作用在余数类上](../relations/7)。"
 
 Statement (m a b : ℕ) : a ≡ b [MOD m] ↔ a % m = b % m := by
-  Hint "展开 Nat.ModEq 后，两边是同一个命题。"
+  Hint "展开 Nat.ModEq 后，两边是同一个命题。输入 `rfl`。"
   Hint (hidden := true) "可以直接用 rfl。"
   rfl
 

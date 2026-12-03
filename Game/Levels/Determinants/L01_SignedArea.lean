@@ -10,10 +10,10 @@ open scoped Matrix
 World "Determinants"
 Level 1
 Title "有向面积的两个乘积"
-Introduction "第一列取 (a,b)，第二列取 (c,d)，给出有序平行四边形的有向面积。"
+Introduction "第一列取 (a,b)，第二列取 (c,d)，给出有序平行四边形的有向面积。\n\n相关练习：[把矩阵解释成线性映射](../matrices/7)。"
 
 Statement (a b c d : ℝ) : Matrix.det !![a,c;b,d] = a*d-b*c := by
-  Hint "注意输入是两列，各自的坐标要落在矩阵对应的位置。"
+  Hint "注意输入是两列，各自的坐标要落在矩阵对应的位置。输入 `rw [Matrix.det_fin_two_of,mul_comm c b]`。"
   Hint (hidden := true) "二阶行列式是主对角乘积减反对角乘积。"
   rw [Matrix.det_fin_two_of,mul_comm c b]
 

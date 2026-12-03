@@ -8,10 +8,10 @@ open Odyssey
 World "FiniteEvents"
 Level 5
 Title "互斥事件相加"
-Introduction "为两个事件的可加性提供互斥条件。"
+Introduction "为两个事件的可加性提供互斥条件。\n\n相关练习：[扩大事件](../finiteevents/4)。"
 
 Statement {Ω : Type*} [Fintype Ω] [DecidableEq Ω] (P : FiniteLaw Ω) {s t : Finset Ω} (h : Disjoint s t) : P.mass (s ∪ t) = P.mass s + P.mass t := by
-  Hint "互斥使并集求和的两项没有重叠。"
+  Hint "互斥使并集求和的两项没有重叠。输入 `exact Finset.sum_union h`。"
   Hint (hidden := true) "Finset.sum_union 需要互斥证明。"
   exact Finset.sum_union h
 

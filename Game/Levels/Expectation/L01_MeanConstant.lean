@@ -8,10 +8,10 @@ open Odyssey
 World "Expectation"
 Level 1
 Title "常量的期望"
-Introduction "把常数提到有限和外，用总权重为一化简。"
+Introduction "把常数提到有限和外，用总权重为一化简。\n\n相关练习：[比较两枚偏币](../finiteevents/7)。"
 
 Statement {Ω : Type*} [Fintype Ω] (P : FiniteLaw Ω) (c : ℝ) : P.mean (fun _ => c) = c := by
-  Hint "常数 c 对每个样本点相同。"
+  Hint "常数 c 对每个样本点相同。输入 `simp only [FiniteLaw.mean, ← Finset.sum_mul, P.total, one_mul]`。"
   Hint (hidden := true) "可以反向使用 Finset.sum_mul。"
   simp only [FiniteLaw.mean, ← Finset.sum_mul, P.total, one_mul]
 

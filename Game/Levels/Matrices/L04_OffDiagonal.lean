@@ -7,10 +7,10 @@ open scoped Matrix
 World "Matrices"
 Level 4
 Title "手算右上角的两个乘积"
-Introduction "展开二阶矩阵乘积右上角的有限和，核对每项的行列顺序。"
+Introduction "展开二阶矩阵乘积右上角的有限和，核对每项的行列顺序。\n\n相关练习：[内层指标消失](../matrices/3)。"
 
 Statement (A B : Matrix (Fin 2) (Fin 2) ℤ) : (A * B) 0 1 = A 0 0 * B 0 1 + A 0 1 * B 1 1 := by
-  Hint "对 Fin 2 的求和只含下标 0 和 1。"
+  Hint "对 Fin 2 的求和只含下标 0 和 1。输入 `rw [Matrix.mul_apply, Fin.sum_univ_two]`。"
   Hint (hidden := true) "用 Fin.sum_univ_two 将有限和展开为两项。"
   rw [Matrix.mul_apply, Fin.sum_univ_two]
 

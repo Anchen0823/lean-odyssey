@@ -8,10 +8,10 @@ open MulAction
 World "GroupActions"
 Level 1
 Title "一次操作进入轨道"
-Introduction "知道某个操作 g 把 x 变成 y，为 y 可以从 x 到达给出显式见证。"
+Introduction "知道某个操作 g 把 x 变成 y，为 y 可以从 x 到达给出显式见证。\n\n相关练习：[复合同态的核](../groupmaps/7)、[后处理使划分变粗](../partitions/7)。"
 
 Statement {G X : Type*} [Group G] [MulAction G X] (g : G) (x y : X) (h : g • x=y) : y ∈ orbit G x := by
-  Hint "轨道收集群中所有操作所得的状态。"
+  Hint "轨道收集群中所有操作所得的状态。输入 `exact ⟨g,h⟩`。"
   Hint (hidden := true) "存在量词的见证可以直接取题中的 g。"
   exact ⟨g,h⟩
 

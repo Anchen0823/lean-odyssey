@@ -9,10 +9,10 @@ open scoped Topology NNReal
 World "MetricGeometry"
 Level 3
 Title "同中心球的包含"
-Introduction "同一中心的球，半径增大后原来的点仍然在球内。"
+Introduction "同一中心的球，半径增大后原来的点仍然在球内。\n\n相关练习：[到固定地标的距离变化](../metricgeometry/2)。"
 
 Statement {α : Type*} [MetricSpace α] (x : α) (r s : ℝ) (hrs : r ≤ s) : Metric.ball x r ⊆ Metric.ball x s := by
-  Hint "成员关系是一个严格的距离界。"
+  Hint "成员关系是一个严格的距离界。输入 `exact Metric.ball_subset_ball hrs`。"
   Hint (hidden := true) "从 dist y x < r 与 r ≤ s 传递得到结论。"
   exact Metric.ball_subset_ball hrs
 

@@ -7,10 +7,10 @@ open Polynomial
 World "PolynomialRoots"
 Level 1
 Title "把数代入一次多项式"
-Introduction "辨认多项式里的常数嵌入 C 和不定元 X，再把 x 代入。"
+Introduction "辨认多项式里的常数嵌入 C 和不定元 X，再把 x 代入。\n\n相关练习：[平方差了多少](../algebra/2)。"
 
 Statement (a b x : ℤ) : (C a * X + C b).eval x = a*x+b := by
-  Hint "先展开求值的加法，再计算常数项和 X 的值。"
+  Hint "先展开求值的加法，再计算常数项和 X 的值。输入 `simp`。"
   Hint (hidden := true) "simp 可以利用求值的加法、乘法、常数和不定元规则。"
   simp
 

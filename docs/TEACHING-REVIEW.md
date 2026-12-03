@@ -32,6 +32,8 @@ python scripts/course_coverage.py
 
 ## 一次教学回归怎样判读
 
+本课程采用自然数游戏中的三种引导方式：首次出现的写法配一个可执行示例，在证明状态变化处解释眼前的目标，用学习者实际起的名字引用归纳假设。原游戏的教程使用自定义自然数和策略；本课程用自己的 Lean 和 Mathlib 核对每个命令。参考固定版本的 [rfl 入门](https://github.com/leanprover-community/NNG4/blob/777d1c2b7a02f0ff769325c34647a8c09f76f10e/Game/Levels/Tutorial/L01rfl.lean)、[改写练习](https://github.com/leanprover-community/NNG4/blob/777d1c2b7a02f0ff769325c34647a8c09f76f10e/Game/Levels/Tutorial/L02rw.lean)和[第一次归纳](https://github.com/leanprover-community/NNG4/blob/777d1c2b7a02f0ff769325c34647a8c09f76f10e/Game/Levels/Addition/L01zero_add.lean)。
+
 | 样本 | 学习者实际操作 | 可观察的通过条件 |
 | --- | --- | --- |
 | 逻辑之森第 1 关 | 输入未知名称，改为引入假设，再提交该假设 | Lean 报错，修正后显示仍待证明的目标，最后通关并能刷新恢复 |

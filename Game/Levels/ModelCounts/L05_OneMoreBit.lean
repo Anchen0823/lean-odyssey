@@ -8,10 +8,10 @@ import Mathlib.Tactic.Ring
 World "ModelCounts"
 Level 5
 Title "多加入一个二进制位"
-Introduction "不直接枚举比特串，证明每加一个位置，可编码的消息数就翻倍。"
+Introduction "不直接枚举比特串，证明每加一个位置，可编码的消息数就翻倍。\n\n相关练习：[将字符串视作位置函数](../modelcounts/4)。"
 
 Statement (k : ℕ) : Fintype.card (Fin (k+1) → Bool) = 2*Fintype.card (Fin k → Bool) := by
-  Hint "将两边的类型基数转化为自然数的幂。"
+  Hint "将两边的类型基数转化为自然数的幂。输入 `simp [pow_succ,Nat.mul_comm]`。"
   Hint (hidden := true) "从 pow_succ 得到新增位置的贡献。"
   simp [pow_succ,Nat.mul_comm]
 

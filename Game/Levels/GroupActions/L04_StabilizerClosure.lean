@@ -8,11 +8,11 @@ open MulAction
 World "GroupActions"
 Level 4
 Title "稳定状态的相对操作"
-Introduction "若 a 与 b 都保持 x 不动，证明先做 b 再撤销 a 也保持 x 不动。"
+Introduction "若 a 与 b 都保持 x 不动，证明先做 b 再撤销 a 也保持 x 不动。\n\n相关练习：[拼接两段可达路径](../groupactions/3)。"
 
 Statement {G X : Type*} [Group G] [MulAction G X] (a b : G) (x : X) (ha : a ∈ stabilizer G x) (hb : b ∈ stabilizer G x) : a⁻¹*b ∈ stabilizer G x := by
   Hint "稳定子是群的子群。"
-  Hint (hidden := true) "分别使用对子群逆和乘法的封闭性。"
+  Hint (hidden := true) "分别使用对子群逆和乘法的封闭性。 输入 `exact (stabilizer G x).mul_mem ((stabilizer G x).inv_mem ha) hb`。"
   exact (stabilizer G x).mul_mem ((stabilizer G x).inv_mem ha) hb
 
 Conclusion "稳定子内部的相对位移仍不可观测。"

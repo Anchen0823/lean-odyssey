@@ -8,7 +8,7 @@ import Mathlib.Tactic.Ring
 World "ModelCounts"
 Level 8
 Title "挑战：有序且不重复的两个选择"
-Introduction "一个有限候选表中取两个不同标签，保留先后顺序。推导不用逐一枚举的计数式。"
+Introduction "一个有限候选表中取两个不同标签，保留先后顺序。推导不用逐一枚举的计数式。\n\n两个位置有先后，还要求标签不同；把同一标签用两次的记录不合格。 需要回看相关练习时，可打开[第二步选择数依赖第一步](../modelcounts/7)。"
 
 Statement {α : Type*} (s : Finset α) : s.offDiag.card = s.card*(s.card-1) := by
   rw [Finset.offDiag_card,Nat.mul_sub,Nat.mul_one]

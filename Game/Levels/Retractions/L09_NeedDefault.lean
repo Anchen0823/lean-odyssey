@@ -7,7 +7,7 @@ open Function
 World "Retractions"
 Level 9
 Title "挑战：空输入类型的例外"
-Introduction "给出一个单射，其目标非空但源类型为空。证明它不可能有左逆。"
+Introduction "给出一个单射，其目标非空但源类型为空。证明它不可能有左逆。\n\n单射的源类型为空，目标非空。留意假想的左逆必须从哪个类型向哪个类型取值。 需要回看相关练习时，可打开[像外恢复值可以不同](../retractions/7)。"
 
 Statement : Function.Injective (Empty.elim : Empty → Unit) ∧ ¬ ∃ g : Unit → Empty, LeftInverse g Empty.elim := by
   constructor

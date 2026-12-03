@@ -7,7 +7,7 @@ open Polynomial
 World "PolynomialRoots"
 Level 8
 Title "挑战：平方差的整数根"
-Introduction "将平方差在 x 处求值，分解成两个一次因子并恢复符号。"
+Introduction "将平方差在 x 处求值，分解成两个一次因子并恢复符号。\n\n结论描述取值点的可能性。特别留意平方等式可能留下两个符号。 需要回看相关练习时，可打开[根表中的根数上界](../polynomialroots/7)。"
 
 Statement (a x : ℤ) : ((X^2 - C (a^2)) : ℤ[X]).IsRoot x ↔ x=a ∨ x = -a := by
   change (X^2-C (a^2)).eval x = 0 ↔ _

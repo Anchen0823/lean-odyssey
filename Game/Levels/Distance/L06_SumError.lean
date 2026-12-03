@@ -6,11 +6,11 @@ import Mathlib.Tactic.Ring
 World "Distance"
 Level 6
 Title "合并两项误差"
-Introduction "把两个独立的误差界用于总误差。"
+Introduction "把两个独立的误差界用于总误差。\n\n相关练习：[交换端点](../distance/5)。"
 
 Statement (x y r s : ℝ) (hx : |x| ≤ r) (hy : |y| ≤ s) : |x + y| ≤ r + s := by
   Hint "先界住 |x + y|，再把 |x| 与 |y| 各自换成上界。"
-  Hint (hidden := true) "abs_add_le x y 后可接 add_le_add hx hy。"
+  Hint (hidden := true) "abs_add_le x y 后可接 add_le_add hx hy。 输入 `exact le_trans (abs_add_le x y) (add_le_add hx hy)`。"
   exact le_trans (abs_add_le x y) (add_le_add hx hy)
 
 Conclusion "误差的和可能抵消；两项上界的和始终有效。"

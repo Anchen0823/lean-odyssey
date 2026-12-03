@@ -6,10 +6,10 @@ import Mathlib.Tactic.Ring
 World "QuotientRings"
 Level 1
 Title "理想吸收外部因子"
-Introduction "已知 x 落在理想中，使用一个任意环元素左乘它。"
+Introduction "已知 x 落在理想中，使用一个任意环元素左乘它。\n\n相关练习：[复合同态的核](../groupmaps/7)、[两条余数约束的必要条件](../congruences/7)。"
 
 Statement {R : Type*} [CommRing R] (I : Ideal R) (x r : R) (hx : x ∈ I) : r*x ∈ I := by
-  Hint "理想的吸收性允许 r 取遍整个环。"
+  Hint "理想的吸收性允许 r 取遍整个环。输入 `exact I.mul_mem_left r hx`。"
   Hint (hidden := true) "I.mul_mem_left r 接受 hx 作为最后一个前提。"
   exact I.mul_mem_left r hx
 

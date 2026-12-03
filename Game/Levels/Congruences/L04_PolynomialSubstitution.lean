@@ -4,11 +4,11 @@ import Mathlib.Data.Nat.ModEq
 World "Congruences"
 Level 4
 Title "在多项式里替换代表元"
-Introduction "分别处理平方、常数倍、加法三个组成部分，证明替换代表元后多项式值同余。"
+Introduction "分别处理平方、常数倍、加法三个组成部分，证明替换代表元后多项式值同余。\n\n相关练习：[换成较小的因数模数](../congruences/3)。"
 
 Statement (m a b : ℕ) (h : a ≡ b [MOD m]) : a ^ 2 + 2 * a + 1 ≡ b ^ 2 + 2 * b + 1 [MOD m] := by
   Hint "把 h 传过每一个运算符，最后给两侧加上同一个 1。"
-  Hint (hidden := true) "h.pow 2 处理平方，h.mul_left 2 处理线性项，再用 add 和 add_right。"
+  Hint (hidden := true) "h.pow 2 处理平方，h.mul_left 2 处理线性项，再用 add 和 add_right。 输入 `exact ((h.pow 2).add (h.mul_left 2)).add_right 1`。"
   exact ((h.pow 2).add (h.mul_left 2)).add_right 1
 
 Conclusion "用相同的运算构造两个表达式，可以逐层传递同余。"

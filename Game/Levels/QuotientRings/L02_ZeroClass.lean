@@ -6,10 +6,10 @@ import Mathlib.Tactic.Ring
 World "QuotientRings"
 Level 2
 Title "哪些元素变为零"
-Introduction "将商映射的零类和理想 I 的成员关系相互翻译。"
+Introduction "将商映射的零类和理想 I 的成员关系相互翻译。\n\n相关练习：[理想吸收外部因子](../quotientrings/1)。"
 
 Statement {R : Type*} [CommRing R] (I : Ideal R) (a : R) : Ideal.Quotient.mk I a = 0 ↔ a ∈ I := by
-  Hint "商去 I 就是让 I 的全部元素成为零。"
+  Hint "商去 I 就是让 I 的全部元素成为零。输入 `exact Ideal.Quotient.eq_zero_iff_mem`。"
   Hint (hidden := true) "Ideal.Quotient.eq_zero_iff_mem 正好连接目标的两侧。"
   exact Ideal.Quotient.eq_zero_iff_mem
 

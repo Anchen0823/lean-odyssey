@@ -7,10 +7,10 @@ open OdysseyDivision
 World "CertifiedDivision"
 Level 2
 Title "递归调用严格下降"
-Introduction "证明执行扣除分支时，新输入严格小于原输入。"
+Introduction "证明执行扣除分支时，新输入严格小于原输入。\n\n相关练习：[余量小于除数时停机](../certifieddivision/1)。"
 
 Statement (n d : ℕ) (hd : 0<d) (step : d≤n) : n-d<n := by
-  Hint "用两个条件推出输入为正。"
+  Hint "用两个条件推出输入为正。输入 `omega`。"
   Hint (hidden := true) "正数减去正除数会严格减小。"
   omega
 

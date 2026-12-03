@@ -6,7 +6,7 @@ open OdysseyLogic
 World "FormulaSemantics"
 Level 9
 Title "挑战：为无效推理构造赋值"
-Introduction "否定“零号或一号原子为真便可推出零号原子为真”，给出击穿推理的具体赋值。"
+Introduction "否定“零号或一号原子为真便可推出零号原子为真”，给出击穿推理的具体赋值。\n\n`contradiction` 会在当前假设中寻找互相矛盾的证据。例如同时有 `h : R` 和 `hn : ¬R`，它就可以结束当前分支。\n\n给出的赋值应使推理的前提成立、结论失败，两项都要可检查。 需要回看相关练习时，可打开[矛盾前提的模型](../formulasemantics/7)。"
 
 Statement : ¬ Entails (.either (.atom 0) (.atom 1)) (.atom 0) := by
   intro consequence

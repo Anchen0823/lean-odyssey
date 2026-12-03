@@ -5,10 +5,10 @@ import Mathlib.Data.Nat.Prime.Infinite
 World "PrimeFactors"
 Level 1
 Title "枚举一个素数的正因数"
-Introduction "从 d 整除素数 p 的条件中分出两种可能，并留意 1 的特殊地位。"
+Introduction "从 d 整除素数 p 的条件中分出两种可能，并留意 1 的特殊地位。\n\n相关练习：[互素只允许公因数一](../gcd/7)。"
 
 Statement (p d : ℕ) (hp : Nat.Prime p) (hd : d ∣ p) : d = 1 ∨ d = p := by
-  Hint "Nat.dvd_prime 将整除关系化为两个可能的等式。"
+  Hint "Nat.dvd_prime 将整除关系化为两个可能的等式。输入 `exact (Nat.dvd_prime hp).mp hd`。"
   Hint (hidden := true) "用 (Nat.dvd_prime hp).mp hd。"
   exact (Nat.dvd_prime hp).mp hd
 

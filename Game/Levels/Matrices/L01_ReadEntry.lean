@@ -7,10 +7,10 @@ open scoped Matrix
 World "Matrices"
 Level 1
 Title "先行后列"
-Introduction "读出一个二行三列矩阵转置以后第 j 行第 i 列的值。"
+Introduction "读出一个二行三列矩阵转置以后第 j 行第 i 列的值。\n\n相关练习：[从零核推出单射](../linearmaps/7)。"
 
 Statement (A : Matrix (Fin 2) (Fin 3) ℤ) (i : Fin 2) (j : Fin 3) : A.transpose j i = A i j := by
-  Hint "将矩阵看作带有两个下标的函数，转置交换参数。"
+  Hint "将矩阵看作带有两个下标的函数，转置交换参数。输入 `rfl`。"
   Hint (hidden := true) "Matrix.transpose 的定义按相反顺序读取两个指标。"
   rfl
 

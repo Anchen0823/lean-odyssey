@@ -8,7 +8,7 @@ open MulAction
 World "GroupActions"
 Level 9
 Title "挑战：何时能从状态辨认操作"
-Introduction "证明从一次观测可辨认出操作，当且仅当固定起点的每个群元素都是单位元。"
+Introduction "证明从一次观测可辨认出操作，当且仅当固定起点的每个群元素都是单位元。\n\n看清一次观测固定了哪个起点；结论谈的是在该起点可区分的所有操作。 需要回看相关练习时，可打开[计数状态与稳定操作](../groupactions/7)。"
 
 Statement {G X : Type*} [Group G] [MulAction G X] (x : X) : Function.Injective (fun g : G => g • x) ↔ ∀ a : G, a ∈ stabilizer G x → a=1 := by
   constructor

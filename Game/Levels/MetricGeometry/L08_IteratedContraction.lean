@@ -9,7 +9,7 @@ open scoped Topology NNReal
 World "MetricGeometry"
 Level 8
 Title "挑战：量化多次迭代的误差"
-Introduction "对迭代次数归纳，给出两条轨道之间的距离界。"
+Introduction "对迭代次数归纳，给出两条轨道之间的距离界。\n\n左右两条轨道各有自己的起点，距离界应随相同的迭代次数变化。 需要回看相关练习时，可打开[压缩映射的不动点唯一](../metricgeometry/7)。"
 
 Statement {α : Type*} [MetricSpace α] {K : ℝ≥0} (f : α → α) (hf : ContractingWith K f) (x y : α) (n : ℕ) : dist (f^[n] x) (f^[n] y) ≤ (K:ℝ)^n*dist x y := by
   induction n with

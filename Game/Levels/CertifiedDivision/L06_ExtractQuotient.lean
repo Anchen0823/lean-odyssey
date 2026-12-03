@@ -7,11 +7,11 @@ open OdysseyDivision
 World "CertifiedDivision"
 Level 6
 Title "从规范分解读出商"
-Introduction "若余数满足严格上界，证明用标准自然数除法读回的商就是证书中的商。"
+Introduction "若余数满足严格上界，证明用标准自然数除法读回的商就是证书中的商。\n\n相关练习：[商余数重建输入](../certifieddivision/5)。"
 
 Statement (n d q r : ℕ) (hd : 0<d) (h : n=d*q+r) (hr : r<d) : n/d=q := by
   Hint "把完整倍数放在余数后面。"
-  Hint (hidden := true) "余数除以正除数的商为零。"
+  Hint (hidden := true) "余数除以正除数的商为零。 输入 `rw [h, Nat.add_comm, Nat.mul_comm, Nat.add_mul_div_right _ _ hd, Nat.div_eq_of_lt hr, Nat.zero_add]`。"
   rw [h, Nat.add_comm, Nat.mul_comm, Nat.add_mul_div_right _ _ hd, Nat.div_eq_of_lt hr, Nat.zero_add]
 
 Conclusion "只要余数在指定区间，商就唯一。"

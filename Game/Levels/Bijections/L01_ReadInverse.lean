@@ -4,15 +4,21 @@ import Mathlib.Logic.Equiv.Set
 World "Bijections"
 Level 1
 Title "用逆映射识别输入"
-Introduction "从 e x = y 恢复输入 x，再从恢复的输入推出原等式。"
+Introduction "从 e x = y 恢复输入 x，再从恢复的输入推出原等式。\n\n相关练习：[把两种性质配对](../functions/8)、[后处理使划分变粗](../partitions/7)。"
 
 Statement {α β : Type*} (e : α ≃ β) (x : α) (y : β) : e x = y ↔ x=e.symm y := by
-  Hint "两条方向分别使用左右逆。"
+  Hint "两条方向分别使用左右逆。输入 `constructor`。"
   Hint (hidden := true) "可把等式中的 y 或 x 代入后化简。"
   constructor
-  · rintro rfl
+  ·
+    Hint (strict := true) "先收下前提，再按模式拆出里面的证据。新取出的名字会出现在左栏。输入 `rintro rfl`。"
+    rintro rfl
+    Hint (strict := true) "化简会使用已有的规则。方括号可以补充本题要展开的定义或手里的假设。输入 `simp`。"
     simp
-  · rintro rfl
+  ·
+    Hint (strict := true) "先收下前提，再按模式拆出里面的证据。新取出的名字会出现在左栏。输入 `rintro rfl`。"
+    rintro rfl
+    Hint (strict := true) "化简会使用已有的规则。方括号可以补充本题要展开的定义或手里的假设。输入 `simp`。"
     simp
 
 Conclusion "一个等价不仅保证存在逆，还给出具体的逆。"

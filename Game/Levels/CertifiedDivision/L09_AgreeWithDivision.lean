@@ -9,7 +9,7 @@ open OdysseyDivision
 World "CertifiedDivision"
 Level 9
 Title "递归程序与标准商余完全一致"
-Introduction "把递归分解、余数上界和商的唯一性合并，证明两个程序部件同时符合标准自然数除法。"
+Introduction "把递归分解、余数上界和商的唯一性合并，证明两个程序部件同时符合标准自然数除法。\n\n与标准运算比较时，一个分量应对应商，另一个分量应对应余数。 需要回看相关练习时，可打开[在倍数边界跨越一步](../certifieddivision/7)。"
 
 Statement (d : ℕ) (hd : 0<d) (n : ℕ) : divide d hd n=(n/d,n%d) := by
   apply Prod.ext

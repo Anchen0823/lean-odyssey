@@ -7,12 +7,13 @@ open OdysseyDivision
 World "CertifiedDivision"
 Level 3
 Title "把较小输入的证书提升一步"
-Introduction "已知较小输入能写成除数乘商加余数，恢复原输入的分解。"
+Introduction "已知较小输入能写成除数乘商加余数，恢复原输入的分解。\n\n相关练习：[递归调用严格下降](../certifieddivision/2)。"
 
 Statement (n d q r : ℕ) (step : d≤n) (h : n-d=d*q+r) : n=d*(q+1)+r := by
-  Hint "恢复刚扣掉的一份除数。"
+  Hint "恢复刚扣掉的一份除数。输入 `rw [Nat.mul_add, Nat.mul_one]`。"
   Hint (hidden := true) "用乘法分配律将增加的一份并入商。"
   rw [Nat.mul_add, Nat.mul_one]
+  Hint (strict := true) "把当前自然数或整数目标和左栏条件交给整数线性算术检查。输入 `omega`。"
   omega
 
 Conclusion "每次回溯恰好让商增加一。"

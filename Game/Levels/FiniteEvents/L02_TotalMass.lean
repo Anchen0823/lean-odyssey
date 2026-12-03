@@ -8,10 +8,10 @@ open Odyssey
 World "FiniteEvents"
 Level 2
 Title "全空间的权重"
-Introduction "找出概率分布定义中记录归一化的位置。"
+Introduction "找出概率分布定义中记录归一化的位置。\n\n相关练习：[空事件的权重](../finiteevents/1)。"
 
 Statement {Ω : Type*} [Fintype Ω] (P : FiniteLaw Ω) : P.mass Finset.univ = 1 := by
-  Hint "univ 包含每个样本点。"
+  Hint "univ 包含每个样本点。输入 `exact P.total`。"
   Hint (hidden := true) "total 给出权重总和。"
   exact P.total
 

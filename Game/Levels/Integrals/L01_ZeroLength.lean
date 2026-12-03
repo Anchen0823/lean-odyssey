@@ -8,10 +8,10 @@ open MeasureTheory
 World "Integrals"
 Level 1
 Title "重合端点没有净面积"
-Introduction "从有向区间积分出发，判断两个端点相同时的结果。"
+Introduction "从有向区间积分出发，判断两个端点相同时的结果。\n\n相关练习：[可导性传递数列极限](../derivatives/7)。"
 
 Statement (f : ℝ → ℝ) (a : ℝ) : (∫ x in a..a, f x) = 0 := by
-  Hint "这一结论对任意实函数都成立。"
+  Hint "这一结论对任意实函数都成立。输入 `exact intervalIntegral.integral_same`。"
   Hint (hidden := true) "用 intervalIntegral.integral_same。"
   exact intervalIntegral.integral_same
 

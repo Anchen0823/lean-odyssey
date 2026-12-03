@@ -10,7 +10,7 @@ open Odyssey
 World "LeastSquares"
 Level 9
 Title "挑战：平方损失的唯一最优预测"
-Introduction "对任意有限分布与实值收益，证明常数 m 使平方损失达到全局最小，当且仅当它恰为均值。"
+Introduction "对任意有限分布与实值收益，证明常数 m 使平方损失达到全局最小，当且仅当它恰为均值。\n\n“全局最小”要和每一个备选常数比较，等价式的两个方向都要成立。 需要回看相关练习时，可打开[哪一种偏币波动最大](../leastsquares/7)。"
 
 Statement {Ω : Type*} [Fintype Ω] (P : FiniteLaw Ω) (X : Ω → ℝ) (m : ℝ) : (∀ t : ℝ, P.mean (fun i => (X i-m)^2) ≤ P.mean (fun i => (X i-t)^2)) ↔ m = P.mean X := by
   constructor

@@ -5,7 +5,7 @@ import Mathlib.Data.Nat.Prime.Basic
 World "CosetIndex"
 Level 9
 Title "挑战：素数指数之间没有中间层"
-Introduction "H 在 G 中的指数是素数，且 H ≤ K。证明中间子群 K 只能等于 H 或整个群。"
+Introduction "H 在 G 中的指数是素数，且 H ≤ K。证明中间子群 K 只能等于 H 或整个群。\n\n结论给出中间子群的两个端点可能性，需要排除严格居中的情况。 需要回看相关练习时，可打开[只有一个陪集会发生什么](../cosetindex/7)。"
 
 Statement {G : Type*} [Group G] (H K : Subgroup G) (nest : H ≤ K) (p : ℕ) (prime : p.Prime) (idx : H.index=p) : K=⊤ ∨ K=H := by
   have divides := Subgroup.index_dvd_of_le nest

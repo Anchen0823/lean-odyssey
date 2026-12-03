@@ -11,10 +11,10 @@ open scoped Topology BigOperators
 World "Series"
 Level 2
 Title "如何确定一个无穷和"
-Introduction "同一实数序列的两个求和值都满足无穷和的定义，证明它们相等。"
+Introduction "同一实数序列的两个求和值都满足无穷和的定义，证明它们相等。\n\n相关练习：[从无穷和读出部分和极限](../series/1)。"
 
 Statement (f : ℕ → ℝ) (s t : ℝ) (hs : HasSum f s) (ht : HasSum f t) : s=t := by
-  Hint "同一部分和列在实数上只有一个极限。"
+  Hint "同一部分和列在实数上只有一个极限。输入 `exact hs.unique ht`。"
   Hint (hidden := true) "也可把两个和都化到同一个 tsum。"
   exact hs.unique ht
 

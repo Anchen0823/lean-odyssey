@@ -7,10 +7,10 @@ open Polynomial
 World "PolynomialRoots"
 Level 4
 Title "乘积没有额外的根"
-Introduction "利用整数没有零因子，说明乘积的根来自至少一个因子。"
+Introduction "利用整数没有零因子，说明乘积的根来自至少一个因子。\n\n相关练习：[读出线性因子的根](../polynomialroots/3)。"
 
 Statement (p q : ℤ[X]) (a : ℤ) : (p*q).IsRoot a ↔ p.IsRoot a ∨ q.IsRoot a := by
-  Hint "用 eval_mul 将问题转成整数乘积等于零。"
+  Hint "用 eval_mul 将问题转成整数乘积等于零。输入 `simp only [IsRoot, eval_mul, mul_eq_zero]`。"
   Hint (hidden := true) "乘积求值后的目标可以交给 mul_eq_zero。"
   simp only [IsRoot, eval_mul, mul_eq_zero]
 

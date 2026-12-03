@@ -6,10 +6,10 @@ import Mathlib.Tactic.Ring
 World "Distance"
 Level 5
 Title "交换端点"
-Introduction "解释为什么从哪个端点开始测量都得到同一个距离。"
+Introduction "解释为什么从哪个端点开始测量都得到同一个距离。\n\n相关练习：[把误差区间移到中心](../distance/4)。"
 
 Statement (x y : ℝ) : |x - y| = |y - x| := by
-  Hint "将一个差写成另一个差的相反数。"
+  Hint "将一个差写成另一个差的相反数。输入 `rw [← abs_neg (y - x), neg_sub]`。"
   Hint (hidden := true) "neg_sub 能把 -(y-x) 改写为 x-y。"
   rw [← abs_neg (y - x), neg_sub]
 

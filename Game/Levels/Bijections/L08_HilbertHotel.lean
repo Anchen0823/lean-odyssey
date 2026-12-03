@@ -4,7 +4,7 @@ import Mathlib.Logic.Equiv.Set
 World "Bijections"
 Level 8
 Title "挑战：给无限旅馆增加一名住客"
-Introduction "构造新增一个元素后的自然数类型与自然数之间的双射，新元素住零号，旧住客依次后移。"
+Introduction "构造新增一个元素后的自然数类型与自然数之间的双射，新元素住零号，旧住客依次后移。\n\n若 `v : Option ℕ`，输入 `cases v` 会分别处理空值 none 和带一个自然数的 some。每个分支只需要处理一种形状。\n\n所构造的对应须覆盖零号房和所有其余房间，并能从房号找回住客。 需要回看相关练习时，可打开[单射给出与值域的等价](../bijections/7)。"
 
 Statement : ∃ e : Option ℕ ≃ ℕ, e none=0 ∧ ∀ n, e (some n)=n+1 := by
   let room : Option ℕ → ℕ := fun | none => 0 | some n => n+1

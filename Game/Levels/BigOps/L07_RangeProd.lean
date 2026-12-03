@@ -5,10 +5,10 @@ import Mathlib.Tactic.Ring
 World "BigOps"
 Level 7
 Title "再乘上一个因子"
-Introduction "寻找求和递推式的乘法版本。"
+Introduction "寻找求和递推式的乘法版本。\n\n相关练习：[没有因子时的积](../bigops/6)。"
 
 Statement (f : Nat → Nat) (n : Nat) : (∏ i ∈ Finset.range (n + 1), f i) = (∏ i ∈ Finset.range n, f i) * f n := by
-  Hint "将 sum_range_succ 的 sum 换为 prod，检查运算也是否相应改变。"
+  Hint "将 sum_range_succ 的 sum 换为 prod，检查运算也是否相应改变。输入 `exact Finset.prod_range_succ f n`。"
   Hint (hidden := true) "检查 Finset.prod_range_succ f n 与目标的对应关系。"
   exact Finset.prod_range_succ f n
 

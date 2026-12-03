@@ -8,7 +8,7 @@ open scoped Topology
 World "Continuity"
 Level 8
 Title "挑战：平方函数在零点连续"
-Introduction "通过同时控制 |x| 小于 1 和小于 ε，直接从定义证明零点处的连续性。"
+Introduction "通过同时控制 |x| 小于 1 和小于 ε，直接从定义证明零点处的连续性。\n\n对方先给任意正误差，你给出的输入半径须为正，且对半径内所有点有效。 需要回看相关练习时，可打开[把连续函数应用于收敛数列](../continuity/7)。"
 
 Statement : ContinuousAt (fun x : ℝ => x^2) 0 := by
   apply Metric.continuousAt_iff.mpr

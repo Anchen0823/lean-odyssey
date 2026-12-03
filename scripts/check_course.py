@@ -43,6 +43,7 @@ def main():
     proof_names = set()
     prompts = {}
     rows_by_id = {row["id"]: row for row in rows}
+    published = {(row["world"].lower(), row["level"]) for row in rows}
     audit = ["import Game", "import OdysseyProofs", "import OdysseyProofs.Compare"]
     for row in rows:
         world, module, proof = (row[k] for k in ("world", "module", "proof"))
@@ -65,6 +66,13 @@ def main():
         entry = data["worlds"]["nodes"][world]["levels"][level - 1]
         check(f'Title "{entry["title"]}"' in src.splitlines(), row)
         inventory = json.loads((ROOT / f".lake/gamedata/level__{world}__{level}.json").read_text(encoding="utf-8"))
+        links = re.findall(r"\]\(\.\./([a-z]+)/([0-9]+)\)", inventory["introduction"])
+        if row["prerequisites"]:
+            check(links and all(link in published for link in links), f"{row['id']}: missing or broken review lesson")
+        if mode != "挑战":
+            proof = src.split("Statement ", 1)[1].split(":= by", 1)[1].lstrip()
+            first_hints = re.match(r'(?:Hint [^\n]+\n\s*)+', proof)
+            check(first_hints and "`" in first_hints[0], f"{row['id']}: no concrete input at the initial goal")
         for field in ("theorems", "definitions"):
             groups = Counter(item["category"] for item in inventory[field] if not item["hidden"])
             small = {name: count for name, count in groups.items() if count < 6}
@@ -75,6 +83,11 @@ def main():
             unlocked = {item["name"] for item in inventory[field] if item["new"]}
             missing = declared - unlocked
             check(not missing, f"{row['id']}: missing student inventory for {sorted(missing)}")
+            if command == "NewTactic":
+                examples = re.findall(r"`([^`]+)`", inventory["introduction"])
+                for tactic in declared:
+                    check(any(example.split(maxsplit=1)[:1] == [tactic] for example in examples),
+                          f"{row['id']}: introduce {tactic} with an inline usage example before play")
         variant = row["variant_of"]
         if variant:
             check(variant in rows_by_id and variant != row["id"], row)

@@ -6,7 +6,7 @@ open Odyssey
 World "Incidence"
 Level 9
 Title "挑战：寻找至少五项任务的工位"
-Introduction "十个小组各至少使用九个工位中的四个。证明某个工位至少被五个小组使用。"
+Introduction "十个小组各至少使用九个工位中的四个。证明某个工位至少被五个小组使用。\n\n结论要求存在某个工位达到使用量，单个小组的使用数量描述的是另一侧。 需要回看相关练习时，可打开[行求和与列求和](../incidence/7)。"
 
 Statement (R : Fin 10 → Fin 9 → Prop) [∀ a b, Decidable (R a b)] (h : ∀ a, 4 ≤ degree R a) : ∃ b, 5 ≤ degree (fun b a => R a b) b := by
   by_contra none

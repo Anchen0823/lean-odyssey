@@ -10,7 +10,7 @@ open scoped Topology
 World "Derivatives"
 Level 8
 Title "挑战：平移再平方"
-Introduction "组合平移、平方与导数取值，在符号点 a 计算斜率。"
+Introduction "组合平移、平方与导数取值，在符号点 a 计算斜率。\n\n输入点是变量 a，所以答案要对任意 a 给出相应斜率。 需要回看相关练习时，可打开[可导性传递数列极限](../derivatives/7)。"
 
 Statement (a c : ℝ) : deriv (fun x : ℝ => (x+c)^2) a = 2*(a+c) := by
   have inner : HasDerivAt (fun x : ℝ => x+c) 1 a := (hasDerivAt_id a).add_const c

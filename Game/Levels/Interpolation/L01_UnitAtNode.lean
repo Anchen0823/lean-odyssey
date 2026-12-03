@@ -7,10 +7,10 @@ open Polynomial Lagrange
 World "Interpolation"
 Level 1
 Title "设计两点开关"
-Introduction "在两个不同节点 x 和 y，证明同一因子分别取一和零。"
+Introduction "在两个不同节点 x 和 y，证明同一因子分别取一和零。\n\n相关练习：[根表中的根数上界](../polynomialroots/7)。"
 
 Statement {F : Type*} [Field F] (x y : F) (h : x ≠ y) : (basisDivisor x y).eval x=1 ∧ (basisDivisor x y).eval y=0 := by
-  Hint "分别把因子代入两个节点。"
+  Hint "分别把因子代入两个节点。输入 `exact ⟨eval_basisDivisor_left_of_ne h,eval_basisDivisor_right⟩`。"
   Hint (hidden := true) "求左端值需要不同节点的证据，右端的值直接为零。"
   exact ⟨eval_basisDivisor_left_of_ne h,eval_basisDivisor_right⟩
 

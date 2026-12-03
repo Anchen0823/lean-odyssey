@@ -7,7 +7,7 @@ open Polynomial Lagrange
 World "Interpolation"
 Level 8
 Title "挑战：给出存在且唯一的重建"
-Introduction "构造符合所有样本且次数小于节点数的多项式，并证明任何符合这些条件的多项式都等于它。"
+Introduction "构造符合所有样本且次数小于节点数的多项式，并证明任何符合这些条件的多项式都等于它。\n\n一份合格的插值多项式要满足样本取值和次数界；唯一性只比较同样合格的候选。 需要回看相关练习时，可打开[未采样位置的扰动](../interpolation/7)。"
 
 Statement {F ι : Type*} [Field F] [DecidableEq ι] (s : Finset ι) (v : ι → F) (r : ι → F) (distinct : Set.InjOn v s) : ∃! p : F[X], p.degree < (s.card : WithBot ℕ) ∧ ∀ i ∈ s, p.eval (v i)=r i := by
   refine ⟨interpolate s v r,⟨degree_interpolate_lt r distinct,fun i hi => eval_interpolate_at_node r distinct hi⟩,?_⟩

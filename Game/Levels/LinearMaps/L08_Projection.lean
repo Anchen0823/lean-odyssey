@@ -6,7 +6,7 @@ import Mathlib.LinearAlgebra.Prod
 World "LinearMaps"
 Level 8
 Title "挑战：坐标和映射的核"
-Introduction "独立求出把两个坐标相加的线性映射的核，给出平面中的直线方程。"
+Introduction "独立求出把两个坐标相加的线性映射的核，给出平面中的直线方程。\n\n最后核对一个任意点是否在核中，以及它的两个坐标满足什么方程。 需要回看相关练习时，可打开[从零核推出单射](../linearmaps/7)。"
 
 Statement (p : ℝ × ℝ) : p ∈ LinearMap.ker (LinearMap.fst ℝ ℝ ℝ + LinearMap.snd ℝ ℝ ℝ) ↔ p.1 = -p.2 := by
   change p.1 + p.2 = 0 ↔ p.1 = -p.2

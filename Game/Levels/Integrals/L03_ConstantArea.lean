@@ -8,10 +8,10 @@ open MeasureTheory
 World "Integrals"
 Level 3
 Title "常数函数的有向面积"
-Introduction "把区间长度与常数值组合起来，保留长度的符号。"
+Introduction "把区间长度与常数值组合起来，保留长度的符号。\n\n相关练习：[交换端点改变符号](../integrals/2)。"
 
 Statement (a b c : ℝ) : (∫ _x in a..b, c) = (b-a)*c := by
-  Hint "实数上的标量乘法可以读成普通乘法。"
+  Hint "实数上的标量乘法可以读成普通乘法。输入 `simpa only [smul_eq_mul] using (intervalIntegral.integral_const (a := a) (b := b) c)`。"
   Hint (hidden := true) "intervalIntegral.integral_const 的结果是标量作用，smul_eq_mul 可继续化简。"
   simpa only [smul_eq_mul] using (intervalIntegral.integral_const (a := a) (b := b) c)
 

@@ -4,10 +4,10 @@ import Mathlib.Data.Nat.ModEq
 World "Congruences"
 Level 3
 Title "换成较小的因数模数"
-Introduction "从整除模数的条件出发，说明同余关系如何变弱。"
+Introduction "从整除模数的条件出发，说明同余关系如何变弱。\n\n相关练习：[去掉模数的整倍数](../congruences/2)。"
 
 Statement (d m a b : ℕ) (hd : d ∣ m) (h : a ≡ b [MOD m]) : a ≡ b [MOD d] := by
-  Hint "差被 m 整除，而 d 又整除 m。"
+  Hint "差被 m 整除，而 d 又整除 m。输入 `exact Nat.ModEq.of_dvd hd h`。"
   Hint (hidden := true) "Nat.ModEq.of_dvd 的第一个参数是 hd，第二个参数是 h。"
   exact Nat.ModEq.of_dvd hd h
 

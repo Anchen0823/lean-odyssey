@@ -6,7 +6,7 @@ open OdysseySets
 World "FiberClosure"
 Level 9
 Title "挑战：用单点检测无损观测"
-Introduction "若每个单点集在观测下补全后仍是它自身，证明观测函数单射；再证明逆命题。"
+Introduction "若每个单点集在观测下补全后仍是它自身，证明观测函数单射；再证明逆命题。\n\n假设覆盖每一个单点，结论覆盖每一对输入；还需要从单射性返回单点条件。 需要回看相关练习时，可打开[识别已补全的观测条件](../fiberclosure/7)。"
 
 Statement {α β : Type*} (f : α → β) : (∀ x : α, fiberHull f {x}={x}) ↔ Function.Injective f := by
   constructor

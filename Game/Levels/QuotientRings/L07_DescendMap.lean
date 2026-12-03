@@ -6,10 +6,10 @@ import Mathlib.Tactic.Ring
 World "QuotientRings"
 Level 7
 Title "把环同态降到商环"
-Introduction "解释同态在 I 上为零如何让它沿商映射分解，再在代表元上计算。"
+Introduction "解释同态在 I 上为零如何让它沿商映射分解，再在代表元上计算。\n\n相关练习：[主理想上的整数余类](../quotientrings/6)。"
 
 Statement {R S : Type*} [CommRing R] [CommRing S] (I : Ideal R) (f : R →+* S) (kills : ∀ x ∈ I, f x = 0) (a : R) : Ideal.Quotient.lift I f kills (Ideal.Quotient.mk I a) = f a := by
-  Hint "lift 从商类中读取代表元，kills 保证读出的值一致。"
+  Hint "lift 从商类中读取代表元，kills 保证读出的值一致。输入 `rfl`。"
   Hint (hidden := true) "用 rfl 检查 lift 在一个明确代表元上的计算规则。"
   rfl
 

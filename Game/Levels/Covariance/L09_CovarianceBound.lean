@@ -8,7 +8,7 @@ open Odyssey
 World "Covariance"
 Level 9
 Title "挑战：协方差的平方上界"
-Introduction "对任意有限分布证明协方差的平方不超过两个方差的乘积，包括方差为零的情形。"
+Introduction "对任意有限分布证明协方差的平方不超过两个方差的乘积，包括方差为零的情形。\n\n目标对任意收益成立，包括其中一个收益是常数、方差等于零的情况。 需要回看相关练习时，可打开[两个收益相加后的方差](../covariance/7)。"
 
 Statement {Ω : Type*} [Fintype Ω] (P : FiniteLaw Ω) (X Y : Ω → ℝ) : (P.cov X Y)^2 ≤ P.variance X * P.variance Y := by
   apply Finset.sum_sq_le_sum_mul_sum_of_sq_le_mul

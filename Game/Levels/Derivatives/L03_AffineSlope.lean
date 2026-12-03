@@ -10,10 +10,10 @@ open scoped Topology
 World "Derivatives"
 Level 3
 Title "仿射函数的斜率"
-Introduction "将直线拆成伸缩与平移，证明截距 d 不影响斜率。"
+Introduction "将直线拆成伸缩与平移，证明截距 d 不影响斜率。\n\n相关练习：[同一点的两个斜率](../derivatives/2)。"
 
 Statement (c d a : ℝ) : HasDerivAt (fun x : ℝ => c*x+d) c a := by
-  Hint "用 hasDerivAt_const_mul 处理 c*x，再加入常数项。"
+  Hint "用 hasDerivAt_const_mul 处理 c*x，再加入常数项。输入 `simpa using (hasDerivAt_const_mul c (x := a)).fun_add (hasDerivAt_const a d)`。"
   Hint (hidden := true) "加入常数函数的导数后，化简 c+0。"
   simpa using (hasDerivAt_const_mul c (x := a)).fun_add (hasDerivAt_const a d)
 

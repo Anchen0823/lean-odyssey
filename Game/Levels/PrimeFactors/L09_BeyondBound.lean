@@ -5,7 +5,7 @@ import Mathlib.Data.Nat.Prime.Infinite
 World "PrimeFactors"
 Level 9
 Title "挑战：越过任意素数上界"
-Introduction "为任意自然数界构造更大的素数，连接因数存在性与阶乘加一的障碍。"
+Introduction "为任意自然数界构造更大的素数，连接因数存在性与阶乘加一的障碍。\n\n给定的上界可以任意大，你选出的数仍需同时满足更大和为素数。 需要回看相关练习时，可打开[比较两份候选分解](../primefactors/7)。"
 
 Statement (n : ℕ) : ∃ p, n < p ∧ Nat.Prime p := by
   have different : n.factorial + 1 ≠ 1 := by have := Nat.factorial_pos n; omega

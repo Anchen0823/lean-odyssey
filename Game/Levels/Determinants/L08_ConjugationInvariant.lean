@@ -10,7 +10,7 @@ open scoped Matrix
 World "Determinants"
 Level 8
 Title "挑战：从换坐标证据消去因子"
-Introduction "P 与 Q 给出复合为恒等的坐标变换。证明用 P、Q 夹住任意 A 不改变行列式。"
+Introduction "P 与 Q 给出复合为恒等的坐标变换。证明用 P、Q 夹住任意 A 不改变行列式。\n\n矩阵本身可以改变。题面要求核对的是变换前后的行列式。 需要回看相关练习时，可打开[循环移动一个矩阵因子](../determinants/7)。"
 
 Statement {n : Type*} [Fintype n] [DecidableEq n] (A P Q : Matrix n n ℝ) (inv : P*Q=1) : ((P*A)*Q).det=A.det := by
   have h := congrArg Matrix.det inv

@@ -6,7 +6,7 @@ open scoped Topology
 World "Limits"
 Level 9
 Title "挑战：夹住一个未知数列"
-Introduction "只知道 v 的逐项上下界。用收敛的上界控制未知数列，证明它也趋于零。"
+Introduction "只知道 v 的逐项上下界。用收敛的上界控制未知数列，证明它也趋于零。\n\n被夹住的是 v；要为 v 满足收敛定义中的每个正误差。 需要回看相关练习时，可打开[为递减倒数列选阈值](../limits/7)。"
 
 Statement (u v : ℕ → ℝ) (hu : Filter.Tendsto u Filter.atTop (𝓝 0)) (lower : ∀ n, 0 ≤ v n) (upper : ∀ n, v n ≤ u n) : Filter.Tendsto v Filter.atTop (𝓝 0) := by
   apply Metric.tendsto_atTop.mpr

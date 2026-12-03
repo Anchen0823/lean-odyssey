@@ -10,10 +10,10 @@ open scoped Topology
 World "Derivatives"
 Level 1
 Title "把导数证书读成数值等式"
-Introduction "分辨 HasDerivAt 的函数、导数候选和取导点，把证书转成导函数的取值。"
+Introduction "分辨 HasDerivAt 的函数、导数候选和取导点，把证书转成导函数的取值。\n\n相关练习：[沿着复合逆向选择两个半径](../continuity/6)。"
 
 Statement (f : ℝ → ℝ) (a m : ℝ) (hf : HasDerivAt f m a) : deriv f a = m := by
-  Hint "读取 hf.deriv 即可得到标准导函数在 a 处的值。"
+  Hint "读取 hf.deriv 即可得到标准导函数在 a 处的值。输入 `exact hf.deriv`。"
   Hint (hidden := true) "用 exact hf.deriv。"
   exact hf.deriv
 

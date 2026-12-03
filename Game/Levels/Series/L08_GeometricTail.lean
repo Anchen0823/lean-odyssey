@@ -11,7 +11,7 @@ open scoped Topology BigOperators
 World "Series"
 Level 8
 Title "挑战：给出任意截断位置的精确误差"
-Introduction "对任意非负且严格小于一的公比，给出前 k 项几何和的精确余项。"
+Introduction "对任意非负且严格小于一的公比，给出前 k 项几何和的精确余项。\n\n给定截断位置 k，题目要求精确余项；注意第一项被略去的幂次。 需要回看相关练习时，可打开[求一个交错级数](../series/7)。"
 
 Statement (r : ℝ) (hr : 0 ≤ r) (h1 : r < 1) (k : ℕ) : (1-r)⁻¹ - (∑ i ∈ Finset.range k, r^i) = r^k*(1-r)⁻¹ := by
   have split := (summable_geometric_of_lt_one hr h1).sum_add_tsum_nat_add k

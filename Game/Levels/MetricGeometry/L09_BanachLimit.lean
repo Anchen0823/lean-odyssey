@@ -9,7 +9,7 @@ open scoped Topology NNReal
 World "MetricGeometry"
 Level 9
 Title "挑战：所有初值收敛到同一不动点"
-Introduction "在非空完备度量空间上构造不动点，并说明每个起点的迭代都会收敛到它。"
+Introduction "在非空完备度量空间上构造不动点，并说明每个起点的迭代都会收敛到它。\n\n最终选出的点应保持不动，而且每个起点产生的迭代都趋近这个点。 需要回看相关练习时，可打开[压缩映射的不动点唯一](../metricgeometry/7)。"
 
 Statement {α : Type*} [MetricSpace α] [CompleteSpace α] [Nonempty α] {K : ℝ≥0} (f : α → α) (hf : ContractingWith K f) : ∃! x : α, Function.IsFixedPt f x ∧ ∀ y, Tendsto (fun n : ℕ => f^[n] y) atTop (𝓝 x) := by
   refine ⟨hf.fixedPoint f, ⟨hf.fixedPoint_isFixedPt, fun y => hf.tendsto_iterate_fixedPoint y⟩, ?_⟩

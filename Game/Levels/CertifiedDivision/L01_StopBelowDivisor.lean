@@ -7,10 +7,10 @@ open OdysseyDivision
 World "CertifiedDivision"
 Level 1
 Title "余量小于除数时停机"
-Introduction "判断输入已经小于除数时程序返回的商和余数。"
+Introduction "判断输入已经小于除数时程序返回的商和余数。\n\n相关练习：[拼接两个低位优先字段](../binarycoding/7)。"
 
 Statement (n d : ℕ) (hd : 0<d) (h : n<d) : divide d hd n=(0,n) := by
-  Hint "展开一次程序方程。"
+  Hint "展开一次程序方程。输入 `rw [divide, dite_eq_left h]`。"
   Hint (hidden := true) "小于除数正好是停止分支的条件。"
   rw [divide, dite_eq_left h]
 

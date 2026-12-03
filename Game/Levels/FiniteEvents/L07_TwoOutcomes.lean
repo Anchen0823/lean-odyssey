@@ -8,10 +8,10 @@ open Odyssey
 World "FiniteEvents"
 Level 7
 Title "比较两枚偏币"
-Introduction "模型将概率参数分给零号结果。比较两个模型投中零号的概率。"
+Introduction "模型将概率参数分给零号结果。比较两个模型投中零号的概率。\n\n相关练习：[失效与成功的概率](../finiteevents/6)。"
 
 Statement (p q : ℝ) (hp : 0 ≤ p) (hp' : p ≤ 1) (hq : 0 ≤ q) (hq' : q ≤ 1) : (FiniteLaw.twoPoint p hp hp').mass {0} ≤ (FiniteLaw.twoPoint q hq hq').mass {0} ↔ p ≤ q := by
-  Hint "两个事件的样本编号相同，分布参数不同。"
+  Hint "两个事件的样本编号相同，分布参数不同。输入 `simp [FiniteLaw.mass, FiniteLaw.twoPoint]`。"
   Hint (hidden := true) "展开单点有限和和 twoPoint。"
   simp [FiniteLaw.mass, FiniteLaw.twoPoint]
 

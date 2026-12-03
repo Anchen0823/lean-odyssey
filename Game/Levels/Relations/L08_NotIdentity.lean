@@ -4,7 +4,7 @@ import Mathlib.Logic.Function.Basic
 World "Relations"
 Level 8
 Title "挑战：类相同就相等吗"
-Introduction "独立构造反例，检验按奇偶分类能否恢复原来的自然数。"
+Introduction "独立构造反例，检验按奇偶分类能否恢复原来的自然数。\n\n反例里的两个自然数要同时满足“同类”和“互不相等”。 需要回看相关练习时，可打开[后继运算能否作用在余数类上](../relations/7)。"
 
 Statement : ¬ (∀ x y : Nat, x % 2 = y % 2 → x = y) := by
   intro claim

@@ -6,7 +6,7 @@ import Mathlib.Tactic.Ring
 World "QuotientRings"
 Level 8
 Title "挑战：商上的映射由代表元决定"
-Introduction "用商映射的满射性，从代表元上的约束推出商环上两个映射相等。"
+Introduction "用商映射的满射性，从代表元上的约束推出商环上两个映射相等。\n\n已知两个映射在代表元上的行为；结论要求它们在整个商环上一致。 需要回看相关练习时，可打开[把环同态降到商环](../quotientrings/7)。"
 
 Statement {R S : Type*} [CommRing R] [CommRing S] (I : Ideal R) (f g : R ⧸ I →+* S) (same : ∀ x : R, f (Ideal.Quotient.mk I x) = g (Ideal.Quotient.mk I x)) : f = g := by
   apply RingHom.ext

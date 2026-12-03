@@ -4,10 +4,10 @@ import Mathlib.Data.Finset.Card
 World "Counting"
 Level 3
 Title "子集与剩余部分"
-Introduction "把大集合分成指定子集与它的补足部分。"
+Introduction "把大集合分成指定子集与它的补足部分。\n\n相关练习：[删去一个已知成员](../counting/2)。"
 
 Statement (s t : Finset Nat) (h : s ⊆ t) : (t \ s).card + s.card = t.card := by
-  Hint "因为 s ⊆ t，剩余部分与 s 不相交，合起来正是 t。"
+  Hint "因为 s ⊆ t，剩余部分与 s 不相交，合起来正是 t。输入 `exact Finset.card_sdiff_add_card_eq_card h`。"
   Hint (hidden := true) "Finset.card_sdiff_add_card_eq_card 接受子集证明。"
   exact Finset.card_sdiff_add_card_eq_card h
 

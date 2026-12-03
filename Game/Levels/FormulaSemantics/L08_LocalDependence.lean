@@ -6,7 +6,7 @@ open OdysseyLogic
 World "FormulaSemantics"
 Level 8
 Title "挑战：求值只依赖出现过的变量"
-Introduction "两份赋值在公式出现的全部原子处相同。证明它们给整棵公式树相同的真值。"
+Introduction "两份赋值在公式出现的全部原子处相同。证明它们给整棵公式树相同的真值。\n\n两份赋值在公式之外的原子上可以有差异，结论只比较这个公式的两个求值结果。 需要回看相关练习时，可打开[矛盾前提的模型](../formulasemantics/7)。"
 
 Statement (p : Formula) (v w : ℕ → Bool) (agree : ∀ i, p.occurs i → v i=w i) : p.eval v=p.eval w := by
   induction p with

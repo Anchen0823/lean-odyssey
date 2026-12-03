@@ -6,7 +6,7 @@ open OdysseyBits
 World "BinaryCoding"
 Level 8
 Title "挑战：恢复自然数的标准位表示"
-Introduction "用标准库把自然数转成低位优先的位串，证明解码总能还原原始自然数。"
+Introduction "用标准库把自然数转成低位优先的位串，证明解码总能还原原始自然数。\n\n先编码再解码，最终比较的是还原出的自然数与输入；注意位串从哪一端开始读取。 需要回看相关练习时，可打开[拼接两个低位优先字段](../binarycoding/7)。"
 
 Statement (n : ℕ) : readBits n.bits=n := by
   induction n using Nat.binaryRec' with

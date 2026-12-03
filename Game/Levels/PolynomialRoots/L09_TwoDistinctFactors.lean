@@ -7,7 +7,7 @@ open Polynomial
 World "PolynomialRoots"
 Level 9
 Title "挑战：逐个提取两个不同根"
-Introduction "已知 a 与 b 是不同的根。提取第一个因子之后，证明第二个根仍落在商上。"
+Introduction "已知 a 与 b 是不同的根。提取第一个因子之后，证明第二个根仍落在商上。\n\n题面给出两个不同的根，最终的整除式中必须同时出现两个因子。 需要回看相关练习时，可打开[根表中的根数上界](../polynomialroots/7)。"
 
 Statement (p : ℤ[X]) (a b : ℤ) (ha : p.IsRoot a) (hb : p.IsRoot b) (different : b ≠ a) : (X - C a)*(X - C b) ∣ p := by
   obtain ⟨q, rfl⟩ := Polynomial.dvd_iff_isRoot.mpr ha

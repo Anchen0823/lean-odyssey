@@ -8,10 +8,10 @@ open Odyssey
 World "FiniteEvents"
 Level 1
 Title "空事件的权重"
-Introduction "从事件的有限和定义读出空事件的概率。"
+Introduction "从事件的有限和定义读出空事件的概率。\n\n`unfold FiniteLaw.mass` 将事件概率的名字展开成它的定义。也可以把定义放在 `simp` 的方括号里，让 Lean 展开后继续化简。\n\n相关练习：[映射什么时候保留个数](../counting/7)。"
 
 Statement {Ω : Type*} [Fintype Ω] (P : FiniteLaw Ω) : P.mass ∅ = 0 := by
-  Hint "展开 mass，检查求和下标。"
+  Hint "展开 mass，检查求和下标。输入 `simp [FiniteLaw.mass]`。"
   Hint (hidden := true) "空和的值为零。"
   simp [FiniteLaw.mass]
 

@@ -61,9 +61,9 @@ import Game.Levels.CertifiedDivision
 import Game.Levels.LinearProjections
 
 Title "Lean Odyssey · 本科数学证明之旅"
-Introduction "从逻辑之森开始。在每关输入一行证明，执行后读出新的目标。完成逻辑基础后，选择自然数、实数不等式或有限集合，再沿地图进入函数、数论与组合。后续路线可以证明几何级数的误差界、判断投影能恢复哪些信息，或验证路径最优化程序。打开[个性化复习](/odyssey-review/index.html#practice)按本机记录选择下一次练习。用[课程复习](/odyssey-review/index.html)查找正在练习或看过提示的关卡；打开[技能树](/odyssey-review/index.html#skills)查看每道题的先修和后续应用。"
+Introduction "从逻辑之森开始。在每关输入一行证明，执行后读出新的目标。遇到陌生的点号、括号或箭头，可翻[证明写法速查](/odyssey-review/syntax.html)。完成逻辑基础后，选择自然数、实数不等式或有限集合，再沿地图进入函数、数论与组合。后续路线可以证明几何级数的误差界、判断投影能恢复哪些信息，或验证路径最优化程序。打开[个性化复习](/odyssey-review/index.html#practice)按本机记录选择下一次练习。用[课程复习](/odyssey-review/index.html)查找正在练习或看过提示的关卡；打开[技能树](/odyssey-review/index.html#skills)查看每道题的先修和后续应用。"
 Conclusion "回到你熟悉的一条路线，选一道无提示挑战，试着说明哪个假设让结论成立。例如，去掉多项式的次数上界后，原来的采样还足以确定它吗？"
-Info "题目与提示为本项目原创。项目基于 GameSkeleton 与 lean4game。源码与开发记录见 [GitHub](https://github.com/Anchen0823/lean-odyssey)。"
+Info "题目与提示为本项目原创。游戏中可随时翻阅[证明写法速查](/odyssey-review/syntax.html)。项目基于 GameSkeleton 与 lean4game。源码与开发记录见 [GitHub](https://github.com/Anchen0823/lean-odyssey)。"
 Languages "zh"
 Settings (printGoalText := true) (unbundleHyps := true)
 CaptionShort "用 Lean 学会拆解本科数学证明"

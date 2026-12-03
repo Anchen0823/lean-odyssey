@@ -8,7 +8,7 @@ import Mathlib.Tactic.Ring
 World "RingCharacteristic"
 Level 9
 Title "挑战：由两个整数观测确定域特征"
-Introduction "域中十四和二十一都映射为零。从这两条观测证明域的特征必为七。"
+Introduction "域中十四和二十一都映射为零。从这两条观测证明域的特征必为七。\n\n十四和二十一是在域中等于零的自然数。要确定的是域的特征本身。 需要回看相关练习时，可打开[多次使用素数幂](../ringcharacteristic/7)。"
 
 Statement (K : Type*) [Field K] (p : ℕ) [CharP K p] (a : ((14:ℕ):K)=0) (b : ((21:ℕ):K)=0) : p=7 := by
   have da := (CharP.cast_eq_zero_iff K p 14).mp a

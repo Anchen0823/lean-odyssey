@@ -8,10 +8,10 @@ open MeasureTheory
 World "Integrals"
 Level 6
 Title "幂函数积分与一次函数"
-Introduction "从幂函数积分公式取指数 1，化简新指数和分母。"
+Introduction "从幂函数积分公式取指数 1，化简新指数和分母。\n\n相关练习：[积分对被积函数可加](../integrals/5)。"
 
 Statement (a b : ℝ) : (∫ x in a..b, x) = (b^2-a^2)/2 := by
-  Hint "在 integral_pow 中令 n = 1。"
+  Hint "在 integral_pow 中令 n = 1。输入 `exact integral_id`。"
   Hint (hidden := true) "integral_id 已把这个特例整理成公式。"
   exact integral_id
 

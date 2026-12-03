@@ -4,10 +4,10 @@ import Mathlib.Data.Set.Basic
 World "Sets"
 Level 1
 Title "集合由条件定义"
-Introduction "把条件写成集合，再用已知的不等式证明成员关系。"
+Introduction "把条件写成集合，再用已知的不等式证明成员关系。\n\n花括号里的竖线读成“满足”。例如 `x ∈ {n : ℕ | n < 4}` 按定义就是 `x < 4`，对应的证明可以直接交给 `exact`。\n\n相关练习：[删除之后再放回](../finset/6)。"
 
 Statement (x : ℕ) (h : x < 4) : x ∈ ({n : ℕ | n < 4} : Set ℕ) := by
-  Hint "展开花括号的含义，得到哪条已知不等式？"
+  Hint "展开花括号的含义，得到哪条已知不等式？输入 `exact h`。"
   Hint (hidden := true) "在这里 x 属于集合的目标，按定义就是 x < 4。"
   exact h
 

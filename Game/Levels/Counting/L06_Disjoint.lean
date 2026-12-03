@@ -4,10 +4,10 @@ import Mathlib.Data.Finset.Card
 World "Counting"
 Level 6
 Title "没有重复时直接相加"
-Introduction "检查容斥公式在交集为空时如何化简。"
+Introduction "检查容斥公式在交集为空时如何化简。\n\n相关练习：[两集合计数中的重复项](../counting/5)。"
 
 Statement (s t : Finset Nat) (h : Disjoint s t) : (s ∪ t).card = s.card + t.card := by
-  Hint "交集的基数为零，重复计数项消失。"
+  Hint "交集的基数为零，重复计数项消失。输入 `exact Finset.card_union_of_disjoint h`。"
   Hint (hidden := true) "可直接用 Finset.card_union_of_disjoint，并将 h 作为参数。"
   exact Finset.card_union_of_disjoint h
 

@@ -4,7 +4,7 @@ import Mathlib.Data.Nat.ModEq
 World "Congruences"
 Level 9
 Title "挑战：规定区间里的唯一解"
-Introduction "说明在互素模数的乘积范围内，两条余数信息足以唯一识别一个自然数。"
+Introduction "说明在互素模数的乘积范围内，两条余数信息足以唯一识别一个自然数。\n\n两份余数相同给的是同余信息，结论要求两个自然数本身相等。 需要回看相关练习时，可打开[两条余数约束的必要条件](../congruences/7)。"
 
 Statement (m n x y : ℕ) (co : m.Coprime n) (hx : x < m * n) (hy : y < m * n) (hm : x ≡ y [MOD m]) (hn : x ≡ y [MOD n]) : x = y := by
   have h := (Nat.modEq_and_modEq_iff_modEq_mul co).mp ⟨hm, hn⟩

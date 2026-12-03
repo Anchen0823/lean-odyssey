@@ -6,10 +6,10 @@ open OdysseyBits
 World "BinaryCoding"
 Level 1
 Title "在低位加零"
-Introduction "给非空高位记录的值 n 添一个最低位零，说明数值怎样改变。"
+Introduction "给非空高位记录的值 n 添一个最低位零，说明数值怎样改变。\n\n相关练习：[倍数带来了见证](../natural/8)、[将字符串视作位置函数](../modelcounts/4)。"
 
 Statement (n : ℕ) : Nat.bit false n=2*n := by
-  Hint "低位放零相当于将旧的所有位左移一位。"
+  Hint "低位放零相当于将旧的所有位左移一位。输入 `rfl`。"
   Hint (hidden := true) "查看 Nat.bit_false_apply。"
   rfl
 

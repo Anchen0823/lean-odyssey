@@ -6,10 +6,10 @@ open OdysseyLogic
 World "FormulaSemantics"
 Level 1
 Title "从赋值表读取原子"
-Introduction "假定编号 i 的开关打开，计算表示该原子的公式在这份赋值下的真值。"
+Introduction "假定编号 i 的开关打开，计算表示该原子的公式在这份赋值下的真值。\n\n相关练习：[用一个可判定条件定位失败](../decisions/7)。"
 
 Statement (v : ℕ → Bool) (i : ℕ) (on : v i=true) : (Formula.atom i).eval v=true := by
-  Hint "原子不会引入任何逻辑运算。"
+  Hint "原子不会引入任何逻辑运算。输入 `exact on`。"
   Hint (hidden := true) "展开 Formula.eval 时，原子分支直接返回 v i。"
   exact on
 
