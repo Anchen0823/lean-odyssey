@@ -6,7 +6,6 @@ async (page) => {
   const student = await context.newPage();
   const input = student.getByRole("textbox", { name: /Enter a tactic|输入策略/ });
   const completed = student.getByText(/Level completed!|关卡完成！/);
-  const next = student.locator("main").getByRole("link", { name: /Next level|下一关/ });
   const results = [];
 
   async function open(world, level) {
@@ -50,7 +49,7 @@ async (page) => {
     await completed.waitFor({ timeout: 120000 });
     await student.reload();
     await completed.waitFor({ timeout: 120000 });
-    await next.click();
+    await student.locator('main a[href$="/logic/2"]').click();
     await student.waitForURL("**/logic/2");
     results.push("L01 completed, persisted after refresh and navigated to L02");
 
