@@ -6,7 +6,7 @@ async (page) => {
   const student = await context.newPage();
   const input = student.getByRole("textbox", { name: /Enter a tactic|输入策略/ });
   const completed = student.getByText(/Level completed!|关卡完成！/);
-  const next = student.getByRole("link", { name: /Next level|下一关/ });
+  const next = student.locator("main").getByRole("link", { name: /Next level|下一关/ });
   const results = [];
 
   async function open(world, level) {

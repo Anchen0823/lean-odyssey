@@ -3,7 +3,7 @@ import Game.Metadata
 World "Natural"
 Level 3
 Title "换一侧的零"
-Introduction "把目标拆成零与后继两种情况，使用归纳假设。\n\n`induction n` 把目标拆成 n 为零和 n 为后继两种情况。零的情况先算出来；后继情况还会给你“对上一个数已经成立”的归纳假设。写成 `induction n with | zero => … | succ k ih => …` 时，竖线区分分支，k 是上一个数，ih 是归纳假设；把两个省略号分别换成证明。\n\n相关练习：[零次迭代](../natural/2)。"
+Introduction "上一关是 n + 0，这次是 0 + n。加法要看第二个数才能开始算，而 n 可能是任何自然数。\n\n输入 `induction n` 会得到两个小目标。先检查零；再假设结论对某个 k 成立，证明对 k 的下一个数也成立。每次只输入一行，第一支完成后，第二支的提示会出现在左边。\n\n相关练习：[零次迭代](../natural/2)。"
 
 Statement (n : Nat) : 0 + n = n := by
   Hint "要证明每个 n 都满足这个等式。输入 `induction n`，先看 n = 0 的目标，然后证明从一个数到下一个数的那一步。"

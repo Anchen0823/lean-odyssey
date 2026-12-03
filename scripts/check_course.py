@@ -70,8 +70,8 @@ def main():
         if row["prerequisites"]:
             check(links and all(link in published for link in links), f"{row['id']}: missing or broken review lesson")
         if mode != "挑战":
-            proof = src.split("Statement ", 1)[1].split(":= by", 1)[1].lstrip()
-            first_hints = re.match(r'(?:Hint [^\n]+\n\s*)+', proof)
+            proof_body = src.split("Statement ", 1)[1].split(":= by", 1)[1].lstrip()
+            first_hints = re.match(r'(?:Hint [^\n]+\n\s*)+', proof_body)
             check(first_hints and "`" in first_hints[0], f"{row['id']}: no concrete input at the initial goal")
         for field in ("theorems", "definitions"):
             groups = Counter(item["category"] for item in inventory[field] if not item["hidden"])
