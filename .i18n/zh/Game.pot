@@ -603,16 +603,17 @@ msgstr ""
 msgid "§0 后可以写与目标同类型的局部假设名称。"
 msgstr ""
 
+#. §0: `«{hn}» «{hp}»`
+#: Game/Levels/Logic/L04_NegateOr.lean:16
+msgid "¬P 是 P → False 的简写。«{hn}» 接受一份 P 的证明；你手里的 «{hp}» 就是。把两个名字用空格连起来，§0 就是一份 False 的证明。"
+msgstr ""
+
 #: Game/Levels/LinearMaps/L01_AddVectors.lean:13
 msgid "→ₗ[ℝ] 标出标量环，map_add f u v 给出加法律。"
 msgstr ""
 
 #: Game/Levels/Limits/L01_Threshold.lean:19
 msgid "一个 N 同时控制它之后的每一项。"
-msgstr ""
-
-#: Game/Levels/Logic/L04_NegateOr.lean:10
-msgid "一个 iff 要做两个方向。遇到被排除的分支时，先构造 False。"
 msgstr ""
 
 #: Game/Levels/Binomial/L08_RowTotal.lean:18
@@ -4037,7 +4038,7 @@ msgstr ""
 msgid "反向只要把 ¬P 的证据交给 ¬¬P。"
 msgstr ""
 
-#: Game/Levels/Logic/L04_NegateOr.lean:21
+#: Game/Levels/Logic/L04_NegateOr.lean:25
 msgid "反向只需选择右分支，正向用否定排除了左分支。"
 msgstr ""
 
@@ -6540,6 +6541,10 @@ msgstr ""
 msgid "已知 K 在 G 中指数为三且 H 在 K 中相对指数为四，求 H 在 G 中的指数。"
 msgstr ""
 
+#: Game/Levels/Logic/L04_NegateOr.lean:7
+msgid "已知 P 不成立，也就是 ¬P。若 P 或 Q 至少有一个成立，只可能是哪一个？符号 ↔ 表示两个方向都要证明。"
+msgstr ""
+
 #: Game/Levels/PolynomialRoots/L09_TwoDistinctFactors.lean:10
 msgid "已知 a 与 b 是不同的根。提取第一个因子之后，证明第二个根仍落在商上。"
 msgstr ""
@@ -6914,6 +6919,11 @@ msgstr ""
 
 #: Game/Levels/Conditioning/L02_ConditionalBounds.lean:27
 msgid "当分母为正，商至多为一可以转为分子不超过分母。"
+msgstr ""
+
+#. §0: `exfalso`
+#: Game/Levels/Logic/L04_NegateOr.lean:29
+msgid "当前分支的假设互相矛盾时，输入 §0 将目标换成 False。接下来证明矛盾，便可结束这一分支。"
 msgstr ""
 
 #: Game/Levels/MetricGeometry/L05_SeparatedBalls.lean:12
@@ -8485,10 +8495,6 @@ msgstr ""
 msgid "换成较小的因数模数"
 msgstr ""
 
-#: Game/Levels/Logic/L04_NegateOr.lean:7
-msgid "排除 P 后，P 或 Q 的真值完全取决于 Q。"
-msgstr ""
-
 #: Game/Levels/Quantifiers/L02_NoWitness.lean:6
 msgid "排除所有见证"
 msgstr ""
@@ -9941,6 +9947,11 @@ msgstr ""
 msgid "用 some 把恒等函数视为总能成功的部分函数，验证它在组合的前后两侧都是单位。"
 msgstr ""
 
+#. §0: `constructor`
+#: Game/Levels/Logic/L04_NegateOr.lean:10
+msgid "用 §0 拆开 ↔。先从 P ∨ Q 推出 Q，再从 Q 推出 P ∨ Q。"
+msgstr ""
+
 #. §0: `rcases h with hp | hq`
 #: Game/Levels/Logic/L03_SwapOr.lean:11
 msgid "用 §0，然后逐个决定输出分支。"
@@ -11385,10 +11396,6 @@ msgstr ""
 msgid "若 hn : ¬ P x，则 hall x 正是一个被排除的证明。"
 msgstr ""
 
-#: Game/Levels/Logic/L04_NegateOr.lean:11
-msgid "若 hp : P，则 hn hp : False。False.elim 可以给出所需的 Q。"
-msgstr ""
-
 #: Game/Levels/Quantifiers/L02_NoWitness.lean:11
 msgid "若 hx : P x，则 ⟨x, hx⟩ 会推翻不存在见证的假设。"
 msgstr ""
@@ -12226,6 +12233,11 @@ msgstr ""
 msgid "较远的一项是此前缀和加一。"
 msgstr ""
 
+#. §0: `exact «{hn}» «{hp}»`
+#: Game/Levels/Logic/L04_NegateOr.lean:17
+msgid "输入 §0，把这个矛盾交给 Lean。"
+msgstr ""
+
 #: Game/Levels/FiberClosure/L06_PreimagesAreClosed.lean:13
 msgid "输入不同，但它们在 u 中的观测成员条件相同。"
 msgstr ""
@@ -12304,6 +12316,15 @@ msgstr ""
 
 #: Game/Levels/Interpolation/L05_ReadBack.lean:9
 msgid "还原被采样的读数"
+msgstr ""
+
+#. §0: `exfalso`
+#: Game/Levels/Logic/L04_NegateOr.lean:14
+msgid "这一支同时假设 P 成立和 P 不成立，因此不可能发生。输入 §0，把当前目标换成 False。False 在 Lean 里表示矛盾。"
+msgstr ""
+
+#: Game/Levels/Logic/L04_NegateOr.lean:19
+msgid "这一支给了你 «{hq}»，它正好证明目标 Q。"
 msgstr ""
 
 #: Game/Levels/FiberClosure/L02_IncludeOriginal.lean:13
