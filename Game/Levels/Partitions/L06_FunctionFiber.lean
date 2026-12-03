@@ -14,9 +14,9 @@ Statement {α β : Type*} (f : α → β) (x y : α) : Setoid.ker f x y ↔ x �
 Conclusion "纤维可以把所有输入按输出分类。"
 
 /-- 由函数输出相同定义的等价关系。 -/
-DefinitionDoc Setoid.ker as "Setoid.ker" in "集合划分"
+DefinitionDoc Setoid.ker as "Setoid.ker" in "集合与划分"
 
 /-- 属于同一函数纤维等价于具有相同的输出。 -/
-TheoremDoc Setoid.ker_iff_mem_preimage as "Setoid.ker_iff_mem_preimage" in "集合划分"
+TheoremDoc Setoid.ker_iff_mem_preimage as "Setoid.ker_iff_mem_preimage" in "集合与划分"
 NewDefinition Setoid.ker
 NewTheorem Setoid.ker_iff_mem_preimage

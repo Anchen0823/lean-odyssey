@@ -17,5 +17,5 @@ Statement {α β : Type*} (embed : α → β) (project : β → α) (recover : L
 Conclusion "解码器在输入空间上满射。"
 
 /-- 具有右逆的解码器满射。 -/
-TheoremDoc Function.LeftInverse.surjective as "Function.LeftInverse.surjective" in "恢复函数"
+TheoremDoc Function.LeftInverse.surjective as "Function.LeftInverse.surjective" in "函数与等价"
 NewTheorem Function.LeftInverse.surjective

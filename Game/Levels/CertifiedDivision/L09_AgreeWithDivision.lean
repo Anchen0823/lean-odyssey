@@ -23,8 +23,8 @@ Statement (d : ℕ) (hd : 0<d) (n : ℕ) : divide d hd n=(n/d,n%d) := by
 Conclusion "递归实现的终止性与全输入功能正确性分别得到证明。"
 
 /-- 自然数可以写成除数乘商加余数。 -/
-TheoremDoc Nat.div_add_mod as "Nat.div_add_mod" in "强归纳与商余算法"
+TheoremDoc Nat.div_add_mod as "Nat.div_add_mod" in "商余与归纳"
 
 /-- 等式两侧可以消去相同的左加数。 -/
-TheoremDoc Nat.add_left_cancel as "Nat.add_left_cancel" in "强归纳与商余算法"
+TheoremDoc Nat.add_left_cancel as "Nat.add_left_cancel" in "商余与归纳"
 NewTheorem Nat.div_add_mod Nat.add_left_cancel

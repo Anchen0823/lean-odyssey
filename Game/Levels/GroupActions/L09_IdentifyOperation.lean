@@ -24,8 +24,8 @@ Statement {G X : Type*} [Group G] [MulAction G X] (x : X) : Function.Injective (
 Conclusion "可辨识性由起点处的稳定子决定，即使同一群在别的点上产生不同的观测。"
 
 /-- 相对元素的乘积为一当且仅当原元素相等。 -/
-TheoremDoc inv_mul_eq_one as "inv_mul_eq_one" in "群作用"
+TheoremDoc inv_mul_eq_one as "inv_mul_eq_one" in "群作用与指数"
 
 /-- 单位操作保持任意状态。 -/
-TheoremDoc one_smul as "one_smul" in "群作用"
+TheoremDoc one_smul as "one_smul" in "群作用与指数"
 NewTheorem inv_mul_eq_one one_smul

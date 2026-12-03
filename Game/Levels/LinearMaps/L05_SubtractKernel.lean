@@ -17,7 +17,7 @@ Statement (f : (ℝ × ℝ) →ₗ[ℝ] ℝ) (u v : ℝ × ℝ) (hu : u ∈ Line
 Conclusion "子空间封闭性可以从线性方程直接读出。"
 
 /-- 保持加法的群同态也保持减法。 -/
-TheoremDoc map_sub as "map_sub" in "线性代数"
+TheoremDoc map_sub as "map_sub" in "线性代数与矩阵"
 /-- 任意加法群中的元素减去自身等于零。 -/
-TheoremDoc sub_self as "sub_self" in "线性代数"
+TheoremDoc sub_self as "sub_self" in "线性代数与矩阵"
 NewTheorem map_sub sub_self

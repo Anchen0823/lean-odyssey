@@ -19,5 +19,5 @@ Statement {Ω : Type*} [Fintype Ω] [DecidableEq Ω] (P : FiniteLaw Ω) (a b : F
 Conclusion "独立性说明给定条件后何时保持原概率。"
 
 /-- 有限分布上，交事件概率等于两个概率乘积的条件。 -/
-DefinitionDoc Odyssey.FiniteLaw.independent as "Odyssey.FiniteLaw.independent" in "条件概率"
+DefinitionDoc Odyssey.FiniteLaw.independent as "Odyssey.FiniteLaw.independent" in "概率与统计"
 NewDefinition Odyssey.FiniteLaw.independent

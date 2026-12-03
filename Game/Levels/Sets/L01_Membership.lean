@@ -14,5 +14,5 @@ Statement (x : ℕ) (h : x < 4) : x ∈ ({n : ℕ | n < 4} : Set ℕ) := by
 Conclusion "按谓词定义的集合允许直接使用该谓词的证明。"
 
 /-- Set α 是由成员谓词描述的集合。 -/
-DefinitionDoc Set as "Set" in "集合"
+DefinitionDoc Set as "Set" in "集合与划分"
 NewDefinition Set

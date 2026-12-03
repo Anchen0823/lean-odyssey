@@ -25,5 +25,5 @@ Statement {α : Type*} [MetricSpace α] (x y : α) (r s : ℝ) (h : r+s ≤ dist
 Conclusion "用开球时，半径和恰好等于中心距离也足以得到不相交。"
 
 /-- 以相同中转点的两段距离控制直达距离。 -/
-TheoremDoc dist_triangle_left as "dist_triangle_left" in "度量空间"
+TheoremDoc dist_triangle_left as "dist_triangle_left" in "度量与连续性"
 NewTheorem dist_triangle_left

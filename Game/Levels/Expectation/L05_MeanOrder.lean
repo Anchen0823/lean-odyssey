@@ -18,5 +18,5 @@ Statement {Ω : Type*} [Fintype Ω] (P : FiniteLaw Ω) (X Y : Ω → ℝ) (h : �
 Conclusion "非负权重保证求平均时保留次序。"
 
 /-- 逐项不等式可以在同一有限集上求和。 -/
-TheoremDoc Finset.sum_le_sum as "Finset.sum_le_sum" in "期望与方差"
+TheoremDoc Finset.sum_le_sum as "Finset.sum_le_sum" in "期望与协方差"
 NewTheorem Finset.sum_le_sum

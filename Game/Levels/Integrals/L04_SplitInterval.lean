@@ -18,8 +18,8 @@ Statement (f : ℝ → ℝ) (a b c : ℝ) (hf : Continuous f) : (∫ x in a..b, 
 Conclusion "中间端点可以用来分段处理被积函数。"
 
 /-- 沿相邻区间的积分相加得到全段积分。 -/
-TheoremDoc intervalIntegral.integral_add_adjacent_intervals as "intervalIntegral.integral_add_adjacent_intervals" in "区间积分"
+TheoremDoc intervalIntegral.integral_add_adjacent_intervals as "intervalIntegral.integral_add_adjacent_intervals" in "微分与积分"
 
 /-- 实连续函数在有向区间上可积。 -/
-TheoremDoc Continuous.intervalIntegrable as "Continuous.intervalIntegrable" in "区间积分"
+TheoremDoc Continuous.intervalIntegrable as "Continuous.intervalIntegrable" in "微分与积分"
 NewTheorem intervalIntegral.integral_add_adjacent_intervals Continuous.intervalIntegrable

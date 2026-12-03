@@ -18,5 +18,5 @@ Statement (n : ℕ) (size : Fin n → ℕ) : Fintype.card (Σ i : Fin n, Fin (si
 Conclusion "统一乘法公式由各纤维同样大这一特殊情况得到。"
 
 /-- 每个首字段的后续选择数可以不同，所有分支相加。 -/
-TheoremDoc Fintype.card_sigma as "Fintype.card_sigma" in "有限计数"
+TheoremDoc Fintype.card_sigma as "Fintype.card_sigma" in "有限集合"
 NewTheorem Fintype.card_sigma

@@ -34,11 +34,11 @@ theorem Odyssey.FiniteLaw.squared_loss {Ω : Type*} [Fintype Ω] (P : FiniteLaw 
   MyGame.LeastSquares.level8 P X c
 
 /-- 任意常数预测的均方误差等于方差加平方偏差。 -/
-TheoremDoc Odyssey.FiniteLaw.squared_loss as "Odyssey.FiniteLaw.squared_loss" in "平方损失"
+TheoremDoc Odyssey.FiniteLaw.squared_loss as "Odyssey.FiniteLaw.squared_loss" in "期望与协方差"
 
 /-- 对同一下标集的逐项差求和，得到两个和的差。 -/
-TheoremDoc Finset.sum_sub_distrib as "Finset.sum_sub_distrib" in "平方损失"
+TheoremDoc Finset.sum_sub_distrib as "Finset.sum_sub_distrib" in "期望与协方差"
 
 /-- 零作为左边因子时乘积为零。 -/
-TheoremDoc MulZeroClass.zero_mul as "MulZeroClass.zero_mul" in "平方损失"
+TheoremDoc MulZeroClass.zero_mul as "MulZeroClass.zero_mul" in "期望与协方差"
 NewTheorem Odyssey.FiniteLaw.squared_loss Finset.sum_sub_distrib MulZeroClass.zero_mul

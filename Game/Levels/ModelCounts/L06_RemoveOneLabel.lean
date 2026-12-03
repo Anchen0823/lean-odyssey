@@ -19,5 +19,5 @@ Statement (n : ℕ) (a : Fin (n+1)) : Fintype.card {i : Fin (n+1) // i ≠ a} = 
 Conclusion "每次禁止一个不同的标签，合法选择就少一个。"
 
 /-- 从全集的基数减去被删子类型的基数。 -/
-TheoremDoc Fintype.card_subtype_compl as "Fintype.card_subtype_compl" in "有限计数"
+TheoremDoc Fintype.card_subtype_compl as "Fintype.card_subtype_compl" in "有限集合"
 NewTheorem Fintype.card_subtype_compl

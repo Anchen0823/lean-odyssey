@@ -21,5 +21,5 @@ Statement (F f : ℝ → ℝ) (a b : ℝ) (hF : ∀ x, HasDerivAt F (f x) x) (hf
 Conclusion "微分与积分通过原函数的端点差相连接。"
 
 /-- 在导数条件与可积性成立时，定积分等于原函数端点差。 -/
-TheoremDoc intervalIntegral.integral_eq_sub_of_hasDerivAt as "intervalIntegral.integral_eq_sub_of_hasDerivAt" in "区间积分"
+TheoremDoc intervalIntegral.integral_eq_sub_of_hasDerivAt as "intervalIntegral.integral_eq_sub_of_hasDerivAt" in "微分与积分"
 NewTheorem intervalIntegral.integral_eq_sub_of_hasDerivAt

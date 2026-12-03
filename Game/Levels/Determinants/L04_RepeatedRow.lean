@@ -20,8 +20,8 @@ Statement {n : Type*} [Fintype n] [DecidableEq n] (A B : Matrix n n ℝ) (i j : 
 Conclusion "后续相乘无法恢复已经丢失的有向体积。"
 
 /-- 乘积矩阵的行列式等于两个行列式相乘。 -/
-TheoremDoc Matrix.det_mul as "Matrix.det_mul" in "行列式"
+TheoremDoc Matrix.det_mul as "Matrix.det_mul" in "矩阵与行列式"
 
 /-- 两条不同指标的行相同时，行列式为零。 -/
-TheoremDoc Matrix.det_zero_of_row_eq as "Matrix.det_zero_of_row_eq" in "行列式"
+TheoremDoc Matrix.det_zero_of_row_eq as "Matrix.det_zero_of_row_eq" in "矩阵与行列式"
 NewTheorem Matrix.det_mul Matrix.det_zero_of_row_eq

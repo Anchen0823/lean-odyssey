@@ -21,8 +21,8 @@ Statement {n : Type*} [Fintype n] [DecidableEq n] (A : Matrix n n ℝ) : 0 ≤ (
 Conclusion "平方结构解释了这个非负性结论。"
 
 /-- 转置保持行列式。 -/
-TheoremDoc Matrix.det_transpose as "Matrix.det_transpose" in "行列式"
+TheoremDoc Matrix.det_transpose as "Matrix.det_transpose" in "矩阵与行列式"
 
 /-- 实数与自身的乘积非负。 -/
-TheoremDoc mul_self_nonneg as "mul_self_nonneg" in "行列式"
+TheoremDoc mul_self_nonneg as "mul_self_nonneg" in "矩阵与行列式"
 NewTheorem Matrix.det_transpose mul_self_nonneg

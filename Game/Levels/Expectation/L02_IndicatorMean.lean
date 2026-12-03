@@ -18,8 +18,8 @@ Statement {Ω : Type*} [Fintype Ω] [DecidableEq Ω] (P : FiniteLaw Ω) (s : Fin
 Conclusion "若奖励只取零和一，平均奖励就是获奖概率。"
 
 /-- 把左乘分配到两种条件分支。 -/
-TheoremDoc mul_ite as "mul_ite" in "期望与方差"
+TheoremDoc mul_ite as "mul_ite" in "期望与协方差"
 
 /-- 按成员条件置零的有限和等于在交集上求和。 -/
-TheoremDoc Finset.sum_ite_mem as "Finset.sum_ite_mem" in "期望与方差"
+TheoremDoc Finset.sum_ite_mem as "Finset.sum_ite_mem" in "期望与协方差"
 NewTheorem mul_ite Finset.sum_ite_mem

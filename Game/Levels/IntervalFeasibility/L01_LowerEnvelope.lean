@@ -16,5 +16,5 @@ Statement (a b x : ℝ) : (a ≤ x ∧ b ≤ x) ↔ max a b ≤ x := by
 Conclusion "合并后仍然保留原有每条不等式的信息。"
 
 /-- 最大值的上界同时约束两个输入。 -/
-TheoremDoc max_le_iff as "max_le_iff" in "区间约束与可行解"
+TheoremDoc max_le_iff as "max_le_iff" in "序与不等式"
 NewTheorem max_le_iff

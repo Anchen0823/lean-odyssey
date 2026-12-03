@@ -14,5 +14,5 @@ Statement {α β γ δ : Type*} (e : α ≃ β) (d : γ ≃ δ) : Function.Bijec
 Conclusion "可逆的坐标变换能够逐项组合。"
 
 /-- 逐坐标运输两个等价，得到乘积类型之间的等价。 -/
-DefinitionDoc Equiv.prodCongr as "Equiv.prodCongr" in "双射"
+DefinitionDoc Equiv.prodCongr as "Equiv.prodCongr" in "函数与等价"
 NewDefinition Equiv.prodCongr

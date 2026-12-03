@@ -18,9 +18,9 @@ Statement {Ω : Type*} [Fintype Ω] [DecidableEq Ω] (P : FiniteLaw Ω) (x : Ω)
 Conclusion "把概率分配给单点就决定了整个有限分布。"
 
 /-- 读取一个样本点的概率权重。 -/
-DefinitionDoc Odyssey.FiniteLaw.weight as "Odyssey.FiniteLaw.weight" in "有限概率"
+DefinitionDoc Odyssey.FiniteLaw.weight as "Odyssey.FiniteLaw.weight" in "概率与统计"
 
 /-- 单点集上的和化为那个点的值。 -/
-TheoremDoc Finset.sum_singleton as "Finset.sum_singleton" in "有限概率"
+TheoremDoc Finset.sum_singleton as "Finset.sum_singleton" in "有限概率与耦合"
 NewDefinition Odyssey.FiniteLaw.weight
 NewTheorem Finset.sum_singleton

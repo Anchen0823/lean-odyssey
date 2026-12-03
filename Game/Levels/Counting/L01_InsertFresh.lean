@@ -17,5 +17,5 @@ Conclusion "元素的互异性是计数公式的一部分。"
 TheoremDoc Finset.card_insert_of_notMem as "Finset.card_insert_of_notMem" in "组合计数"
 NewTheorem Finset.card_insert_of_notMem
 /-- Finset.card s 是有限集合 s 的元素个数。 -/
-DefinitionDoc Finset.card as "Finset.card" in "组合计数"
+DefinitionDoc Finset.card as "Finset.card" in "有限集合与计数"
 NewDefinition Finset.card

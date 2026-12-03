@@ -12,5 +12,5 @@ Statement {α : Type*} (r s : Setoid α) (h : r.classes = s.classes) (x y : α) 
 Conclusion "类的集合已包含关系的全部信息。"
 
 /-- 两个等价关系相等当且仅当它们的块族相同。 -/
-TheoremDoc Setoid.classes_inj as "Setoid.classes_inj" in "集合划分"
+TheoremDoc Setoid.classes_inj as "Setoid.classes_inj" in "集合与划分"
 NewTheorem Setoid.classes_inj

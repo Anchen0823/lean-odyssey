@@ -15,5 +15,5 @@ Statement {G : Type*} [Group G] (H : Subgroup G) (g a b : G) : ((g*a : G) : G �
 Conclusion "左平移作用在陪集上，独立于代表元的选择。"
 
 /-- 同时左乘一个固定元素不会改变两个陪集是否相等。 -/
-TheoremDoc QuotientGroup.mk_mul_left_cancel_iff as "QuotientGroup.mk_mul_left_cancel_iff" in "陪集与指数"
+TheoremDoc QuotientGroup.mk_mul_left_cancel_iff as "QuotientGroup.mk_mul_left_cancel_iff" in "群作用与指数"
 NewTheorem QuotientGroup.mk_mul_left_cancel_iff

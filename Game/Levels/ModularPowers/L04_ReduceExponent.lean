@@ -25,14 +25,14 @@ theorem OdysseyPower.reduce (a n k r : ℕ) (h : a^k ≡ 1 [MOD n]) : a^r ≡ a^
   MyGame.ModularPowers.level4 a n k r h
 
 /-- 按一个已知周期缩小指数，底数与模数保持原值。 -/
-TheoremDoc OdysseyPower.reduce as "OdysseyPower.reduce" in "模幂"
+TheoremDoc OdysseyPower.reduce as "OdysseyPower.reduce" in "同余与模幂"
 
 /-- 余数加上除数与商的乘积等于原数。 -/
-TheoremDoc Nat.mod_add_div as "Nat.mod_add_div" in "模幂"
+TheoremDoc Nat.mod_add_div as "Nat.mod_add_div" in "同余与模幂"
 
 /-- 自然数与自身同余。 -/
-TheoremDoc Nat.ModEq.refl as "Nat.ModEq.refl" in "模幂"
+TheoremDoc Nat.ModEq.refl as "Nat.ModEq.refl" in "同余与模幂"
 
 /-- 逐项相乘两个同余式。 -/
-TheoremDoc Nat.ModEq.mul as "Nat.ModEq.mul" in "模幂"
+TheoremDoc Nat.ModEq.mul as "Nat.ModEq.mul" in "同余与模幂"
 NewTheorem OdysseyPower.reduce Nat.mod_add_div Nat.ModEq.refl Nat.ModEq.mul

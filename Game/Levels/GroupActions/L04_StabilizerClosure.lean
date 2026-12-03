@@ -18,15 +18,15 @@ Statement {G X : Type*} [Group G] [MulAction G X] (a b : G) (x : X) (ha : a ∈ 
 Conclusion "稳定子内部的相对位移仍不可观测。"
 
 /-- 作用后保持给定点不动的群元素组成的子群。 -/
-DefinitionDoc MulAction.stabilizer as "MulAction.stabilizer" in "群作用"
+DefinitionDoc MulAction.stabilizer as "MulAction.stabilizer" in "群与环"
 
 /-- 稳定子成员关系可以写成状态不变的等式。 -/
-TheoremDoc MulAction.mem_stabilizer_iff as "MulAction.mem_stabilizer_iff" in "群作用"
+TheoremDoc MulAction.mem_stabilizer_iff as "MulAction.mem_stabilizer_iff" in "群作用与指数"
 NewDefinition MulAction.stabilizer
 
 /-- 子群对逆操作封闭。 -/
-TheoremDoc InvMemClass.inv_mem as "InvMemClass.inv_mem" in "群作用"
+TheoremDoc InvMemClass.inv_mem as "InvMemClass.inv_mem" in "群作用与指数"
 
 /-- 子群对乘法封闭。 -/
-TheoremDoc MulMemClass.mul_mem as "MulMemClass.mul_mem" in "群作用"
+TheoremDoc MulMemClass.mul_mem as "MulMemClass.mul_mem" in "群作用与指数"
 NewTheorem MulAction.mem_stabilizer_iff InvMemClass.inv_mem MulMemClass.mul_mem

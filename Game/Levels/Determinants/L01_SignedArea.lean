@@ -20,9 +20,9 @@ Statement (a b c d : ℝ) : Matrix.det !![a,c;b,d] = a*d-b*c := by
 Conclusion "交换两列会改变有向面积的符号。"
 
 /-- 方阵的行列式，乘积转化为标量乘积。 -/
-DefinitionDoc Matrix.det as "Matrix.det" in "行列式"
+DefinitionDoc Matrix.det as "Matrix.det" in "线性代数与矩阵"
 
 /-- 二阶矩阵的行列式等于两个对角乘积之差。 -/
-TheoremDoc Matrix.det_fin_two_of as "Matrix.det_fin_two_of" in "行列式"
+TheoremDoc Matrix.det_fin_two_of as "Matrix.det_fin_two_of" in "矩阵与行列式"
 NewDefinition Matrix.det
 NewTheorem Matrix.det_fin_two_of

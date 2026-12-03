@@ -20,7 +20,7 @@ Statement {F ι : Type*} [Field F] [DecidableEq ι] (s : Finset ι) (v : ι → 
 Conclusion "节点处的选择性让每个采样值有独立贡献。"
 
 /-- 只在所选节点取一的拉格朗日基函数。 -/
-DefinitionDoc Lagrange.basis as "Lagrange.basis" in "插值"
+DefinitionDoc Lagrange.basis as "Lagrange.basis" in "多项式与插值"
 
 /-- 基函数在其所属节点取一。 -/
 TheoremDoc Lagrange.eval_basis_self as "Lagrange.eval_basis_self" in "插值"

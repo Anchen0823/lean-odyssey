@@ -18,7 +18,7 @@ Statement (d a b : Nat) : d ∣ Nat.gcd a b ↔ d ∣ a ∧ d ∣ b := by
 Conclusion "判断 d 是否整除 gcd 等价于同时检查两个输入。"
 
 /-- 同一个数整除两项时也整除它们的最大公约数。 -/
-TheoremDoc Nat.dvd_gcd as "Nat.dvd_gcd" in "数论"
+TheoremDoc Nat.dvd_gcd as "Nat.dvd_gcd" in "自然数与整除"
 /-- 将两段自然数整除关系相接。 -/
-TheoremDoc Nat.dvd_trans as "Nat.dvd_trans" in "数论"
+TheoremDoc Nat.dvd_trans as "Nat.dvd_trans" in "自然数与整除"
 NewTheorem Nat.dvd_gcd Nat.dvd_trans

@@ -20,12 +20,12 @@ Statement (f : ℝ → ℝ) (a m : ℝ) (hf : HasDerivAt f m a) : deriv f a = m 
 Conclusion "带证书的关系可以参与运算，导函数则方便写方程。"
 
 /-- 从点导数证书读出标准导函数的数值。 -/
-TheoremDoc HasDerivAt.deriv as "HasDerivAt.deriv" in "一元微分"
+TheoremDoc HasDerivAt.deriv as "HasDerivAt.deriv" in "微分与积分"
 NewTheorem HasDerivAt.deriv
 
 /-- 函数在指定点有给定导数的命题。 -/
-DefinitionDoc HasDerivAt as "HasDerivAt" in "一元微分"
+DefinitionDoc HasDerivAt as "HasDerivAt" in "极限与微积分"
 
 /-- 实函数在一点的标准导数值。 -/
-DefinitionDoc deriv as "deriv" in "一元微分"
+DefinitionDoc deriv as "deriv" in "极限与微积分"
 NewDefinition HasDerivAt deriv

@@ -20,5 +20,5 @@ Statement (f : ℝ → ℝ) (a m n : ℝ) (hm : HasDerivAt f m a) (hn : HasDeriv
 Conclusion "后续可以自由选择方便的求导证书，斜率相同。"
 
 /-- 同一点的点导数唯一。 -/
-TheoremDoc HasDerivAt.unique as "HasDerivAt.unique" in "一元微分"
+TheoremDoc HasDerivAt.unique as "HasDerivAt.unique" in "微分与积分"
 NewTheorem HasDerivAt.unique

@@ -15,9 +15,9 @@ Statement (s : Finset ℕ) (k : ℕ) : (s.powersetCard k).card = s.card.choose k
 Conclusion "组合数在这里计算一个可以枚举的集合。"
 
 /-- 固定大小的一层子集，其基数是一个二项式系数。 -/
-TheoremDoc Finset.card_powersetCard as "Finset.card_powersetCard" in "二项式计数"
+TheoremDoc Finset.card_powersetCard as "Finset.card_powersetCard" in "组合计数"
 NewTheorem Finset.card_powersetCard
 
 /-- 按给定大小枚举一个有限集合的子集。 -/
-DefinitionDoc Finset.powersetCard as "Finset.powersetCard" in "二项式计数"
+DefinitionDoc Finset.powersetCard as "Finset.powersetCard" in "有限集合与计数"
 NewDefinition Finset.powersetCard

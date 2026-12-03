@@ -14,5 +14,5 @@ Statement {α β : Type*} (f : α → β) (h : Function.Injective f) : ∃ e : �
 Conclusion "两个不同输入不会在缩小值域后碰撞。"
 
 /-- 单射的定义域等价于它实际达到的值域。 -/
-DefinitionDoc Equiv.ofInjective as "Equiv.ofInjective" in "双射"
+DefinitionDoc Equiv.ofInjective as "Equiv.ofInjective" in "函数与等价"
 NewDefinition Equiv.ofInjective

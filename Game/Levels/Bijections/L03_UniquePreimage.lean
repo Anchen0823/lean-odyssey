@@ -16,5 +16,5 @@ Statement {α β : Type*} (e : α ≃ β) (y : β) : ∃! x : α, e x=y := by
 Conclusion "唯一原像比单纯的满射见证多一条唯一性结论。"
 
 /-- 先取逆像再映回原输出。 -/
-TheoremDoc Equiv.apply_symm_apply as "Equiv.apply_symm_apply" in "双射"
+TheoremDoc Equiv.apply_symm_apply as "Equiv.apply_symm_apply" in "函数与等价"
 NewTheorem Equiv.apply_symm_apply

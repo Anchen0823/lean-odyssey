@@ -15,5 +15,5 @@ Statement (a b : Nat) (hab : a ∣ b) (hba : b ∣ a) : a = b := by
 Conclusion "自然数的相互整除把两个数确定为相等，包括零的情形。"
 
 /-- 两个自然数相互整除时相等。 -/
-TheoremDoc Nat.dvd_antisymm as "Nat.dvd_antisymm" in "整除"
+TheoremDoc Nat.dvd_antisymm as "Nat.dvd_antisymm" in "素因数与整除"
 NewTheorem Nat.dvd_antisymm

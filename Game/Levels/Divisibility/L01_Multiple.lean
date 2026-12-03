@@ -15,5 +15,5 @@ Statement (d k : Int) : d ∣ d * k := by
 Conclusion "这个定义也适用于零与负整数。"
 
 /-- 对整数，d ∣ a 表示存在整数 k 使 a = d * k。 -/
-DefinitionDoc Dvd.dvd as "∣（整除）" in "整除"
+DefinitionDoc Dvd.dvd as "∣（整除）" in "自然数与整除"
 NewDefinition Dvd.dvd

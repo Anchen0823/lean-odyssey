@@ -20,8 +20,8 @@ Statement {n : Type*} [Fintype n] [DecidableEq n] (d : n → ℝ) (k : ℕ) : ((
 Conclusion "每一坐标的缩放共同决定总体积的变化。"
 
 /-- 对角矩阵的行列式是对角元素之积。 -/
-TheoremDoc Matrix.det_diagonal as "Matrix.det_diagonal" in "行列式"
+TheoremDoc Matrix.det_diagonal as "Matrix.det_diagonal" in "矩阵与行列式"
 
 /-- 矩阵幂的行列式等于其行列式的幂。 -/
-TheoremDoc Matrix.det_pow as "Matrix.det_pow" in "行列式"
+TheoremDoc Matrix.det_pow as "Matrix.det_pow" in "矩阵与行列式"
 NewTheorem Matrix.det_diagonal Matrix.det_pow

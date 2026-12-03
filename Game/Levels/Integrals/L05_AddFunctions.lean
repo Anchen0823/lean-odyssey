@@ -18,5 +18,5 @@ Statement (f g : ℝ → ℝ) (a b : ℝ) (hf : IntervalIntegrable f volume a b)
 Conclusion "现在可以把较复杂的函数拆成若干已知积分。"
 
 /-- 将两项可积函数的和的积分拆开。 -/
-TheoremDoc intervalIntegral.integral_add as "intervalIntegral.integral_add" in "区间积分"
+TheoremDoc intervalIntegral.integral_add as "intervalIntegral.integral_add" in "微分与积分"
 NewTheorem intervalIntegral.integral_add

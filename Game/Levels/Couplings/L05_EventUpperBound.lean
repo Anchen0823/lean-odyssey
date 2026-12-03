@@ -26,5 +26,5 @@ theorem OdysseyCoupling.upper {Ω α : Type*} [Fintype Ω] [DecidableEq α] (P :
   MyGame.Couplings.level5 P X Y s
 
 /-- 任意事件的单向概率差由失配概率控制。 -/
-TheoremDoc OdysseyCoupling.upper as "OdysseyCoupling.upper" in "耦合"
+TheoremDoc OdysseyCoupling.upper as "OdysseyCoupling.upper" in "有限概率与耦合"
 NewTheorem OdysseyCoupling.upper

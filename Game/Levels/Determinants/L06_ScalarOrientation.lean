@@ -21,5 +21,5 @@ Statement (A : Matrix (Fin 3) (Fin 3) ℝ) : ((-1:ℝ) • A).det = -A.det := by
 Conclusion "奇数维的整体反向改变取向。"
 
 /-- 整体缩放矩阵后，行列式带上缩放常数的维数次幂。 -/
-TheoremDoc Matrix.det_smul as "Matrix.det_smul" in "行列式"
+TheoremDoc Matrix.det_smul as "Matrix.det_smul" in "矩阵与行列式"
 NewTheorem Matrix.det_smul

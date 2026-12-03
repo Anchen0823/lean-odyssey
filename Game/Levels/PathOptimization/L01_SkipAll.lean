@@ -18,12 +18,12 @@ Statement (xs : List ℕ) : Feasible xs [] := by
 Conclusion "这个证据保证每个输入的可行方案集合非空。"
 
 /-- 从带权路径选出非相邻位置的归纳证据。 -/
-DefinitionDoc OdysseyPath.Feasible as "OdysseyPath.Feasible" in "路径选择与动态规划"
+DefinitionDoc OdysseyPath.Feasible as "OdysseyPath.Feasible" in "算法与编码"
 
 /-- 空路径可采用空方案。 -/
-TheoremDoc OdysseyPath.Feasible.empty as "OdysseyPath.Feasible.empty" in "路径选择与动态规划"
+TheoremDoc OdysseyPath.Feasible.empty as "OdysseyPath.Feasible.empty" in "路径与策略"
 
 /-- 舍去首项保留尾路径的合法选择。 -/
-TheoremDoc OdysseyPath.Feasible.skip as "OdysseyPath.Feasible.skip" in "路径选择与动态规划"
+TheoremDoc OdysseyPath.Feasible.skip as "OdysseyPath.Feasible.skip" in "路径与策略"
 NewDefinition OdysseyPath.Feasible
 NewTheorem OdysseyPath.Feasible.empty OdysseyPath.Feasible.skip

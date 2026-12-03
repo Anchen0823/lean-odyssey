@@ -15,5 +15,5 @@ Statement (n k : ℕ) (h : n < k) : n.choose k = 0 := by
 Conclusion "三角形边界外补零，使递推能统一处理边缘。"
 
 /-- 人数不足时方案数为零。 -/
-TheoremDoc Nat.choose_eq_zero_of_lt as "Nat.choose_eq_zero_of_lt" in "二项式计数"
+TheoremDoc Nat.choose_eq_zero_of_lt as "Nat.choose_eq_zero_of_lt" in "组合计数"
 NewTheorem Nat.choose_eq_zero_of_lt

@@ -20,8 +20,8 @@ Statement (f g : ℝ → ℝ) (a p q : ℝ) (hf : HasDerivAt f p a) (hg : HasDer
 Conclusion "取值点不正确时，链式法则无法接上两个证书。"
 
 /-- 沿正确的内外函数和取值点应用链式法则。 -/
-TheoremDoc HasDerivAt.comp as "HasDerivAt.comp" in "一元微分"
+TheoremDoc HasDerivAt.comp as "HasDerivAt.comp" in "微分与积分"
 
 /-- 把函数复合展开为逐点应用的表达式。 -/
-TheoremDoc Function.comp_def as "Function.comp_def" in "一元微分"
+TheoremDoc Function.comp_def as "Function.comp_def" in "微分与积分"
 NewTheorem HasDerivAt.comp Function.comp_def

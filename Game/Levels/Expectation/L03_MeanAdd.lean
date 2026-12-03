@@ -18,5 +18,5 @@ Statement {Ω : Type*} [Fintype Ω] (P : FiniteLaw Ω) (X Y : Ω → ℝ) : P.me
 Conclusion "这一线性恒等式无需两个收益独立。"
 
 /-- 把权重乘法分配到两个加数。 -/
-TheoremDoc mul_add as "mul_add" in "期望与方差"
+TheoremDoc mul_add as "mul_add" in "期望与协方差"
 NewTheorem mul_add

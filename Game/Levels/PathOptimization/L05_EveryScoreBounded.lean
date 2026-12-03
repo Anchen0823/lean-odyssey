@@ -24,8 +24,8 @@ theorem OdysseyDP.upper (xs chosen : List ℕ) (legal : Feasible xs chosen) : ch
   MyGame.PathOptimization.level5 xs chosen legal
 
 /-- 任何合法选择的得分都不超过规格函数。 -/
-TheoremDoc OdysseyDP.upper as "OdysseyDP.upper" in "路径规划"
+TheoremDoc OdysseyDP.upper as "OdysseyDP.upper" in "路径与策略"
 
 /-- 同时在左侧加相同的自然数，保持不等式。 -/
-TheoremDoc Nat.add_le_add_left as "Nat.add_le_add_left" in "路径规划"
+TheoremDoc Nat.add_le_add_left as "Nat.add_le_add_left" in "路径与策略"
 NewTheorem OdysseyDP.upper Nat.add_le_add_left

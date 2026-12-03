@@ -25,5 +25,5 @@ theorem OdysseyCoupling.swap {Ω α : Type*} [Fintype Ω] [DecidableEq α] (P : 
   MyGame.Couplings.level4 P X Y
 
 /-- 交换观测不改变失配概率。 -/
-TheoremDoc OdysseyCoupling.swap as "OdysseyCoupling.swap" in "耦合"
+TheoremDoc OdysseyCoupling.swap as "OdysseyCoupling.swap" in "有限概率与耦合"
 NewTheorem OdysseyCoupling.swap

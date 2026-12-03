@@ -20,5 +20,5 @@ theorem OdysseyProj.fixed {K V : Type*} [Field K] [AddCommGroup V] [Module K V] 
   MyGame.LinearProjections.level1 p idem x hx
 
 /-- 像中的每个向量都是不动点。 -/
-TheoremDoc OdysseyProj.fixed as "OdysseyProj.fixed" in "线性投影"
+TheoremDoc OdysseyProj.fixed as "OdysseyProj.fixed" in "维数与投影"
 NewTheorem OdysseyProj.fixed

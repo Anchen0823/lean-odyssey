@@ -18,5 +18,5 @@ Statement {G X : Type*} [Group G] [MulAction G X] (x y z : X) (hx : z ∈ orbit 
 Conclusion "轨道构成状态空间的一个划分。"
 
 /-- 比较两个轨道是否相同可以只检查一次可达性。 -/
-TheoremDoc MulAction.orbit_eq_iff as "MulAction.orbit_eq_iff" in "群作用"
+TheoremDoc MulAction.orbit_eq_iff as "MulAction.orbit_eq_iff" in "群作用与指数"
 NewTheorem MulAction.orbit_eq_iff

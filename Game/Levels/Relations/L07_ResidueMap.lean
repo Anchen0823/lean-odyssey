@@ -14,5 +14,5 @@ Statement (x y : Nat) (h : x % 2 = y % 2) : (x + 1) % 2 = (y + 1) % 2 := by
 Conclusion "运算保持代表元之间的等价关系，才可在余数类上良好定义。"
 
 /-- 把和的余数改写为两个余数相加后再取余。 -/
-TheoremDoc Nat.add_mod as "Nat.add_mod" in "等价关系"
+TheoremDoc Nat.add_mod as "Nat.add_mod" in "函数与等价"
 NewTheorem Nat.add_mod

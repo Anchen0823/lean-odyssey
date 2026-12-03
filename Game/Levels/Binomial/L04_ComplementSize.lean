@@ -15,5 +15,5 @@ Statement (n k : ℕ) (hk : k ≤ n) : n.choose k = n.choose (n-k) := by
 Conclusion "每个大小为 k 的子集唯一决定一个大小为 n-k 的补集。"
 
 /-- 大小互补的两个子集层具有相同基数。 -/
-TheoremDoc Nat.choose_symm as "Nat.choose_symm" in "二项式计数"
+TheoremDoc Nat.choose_symm as "Nat.choose_symm" in "组合计数"
 NewTheorem Nat.choose_symm

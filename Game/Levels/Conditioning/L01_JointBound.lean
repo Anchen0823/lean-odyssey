@@ -19,5 +19,5 @@ Statement {Ω : Type*} [Fintype Ω] [DecidableEq Ω] (P : FiniteLaw Ω) (a b : F
 Conclusion "这给出了条件概率的分子上界。"
 
 /-- 交集中的元素必属于右侧事件。 -/
-TheoremDoc Finset.inter_subset_right as "Finset.inter_subset_right" in "条件概率"
+TheoremDoc Finset.inter_subset_right as "Finset.inter_subset_right" in "有限概率与耦合"
 NewTheorem Finset.inter_subset_right

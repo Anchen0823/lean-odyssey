@@ -18,5 +18,5 @@ Statement (a b : ℝ) : (∫ x in a..b, x) = (b^2-a^2)/2 := by
 Conclusion "被积函数是一次幂，原函数出现的是二次幂与系数二分之一。"
 
 /-- 积分一次函数得到平方端点差的一半。 -/
-TheoremDoc integral_id as "integral_id" in "区间积分"
+TheoremDoc integral_id as "integral_id" in "微分与积分"
 NewTheorem integral_id

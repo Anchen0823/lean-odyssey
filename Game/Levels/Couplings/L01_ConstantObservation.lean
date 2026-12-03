@@ -16,5 +16,5 @@ Statement {Ω α : Type*} [Fintype Ω] [DecidableEq α] (P : FiniteLaw Ω) (a : 
 Conclusion "下游只看到一个固定输出时，每个事件的概率都只能是零或一。"
 
 /-- 同一次有限抽样落入观测事件的权重总和。 -/
-DefinitionDoc Odyssey.FiniteLaw.observe as "Odyssey.FiniteLaw.observe" in "共享抽样与耦合误差"
+DefinitionDoc Odyssey.FiniteLaw.observe as "Odyssey.FiniteLaw.observe" in "概率与统计"
 NewDefinition Odyssey.FiniteLaw.observe

@@ -14,5 +14,5 @@ Statement {α β : Type*} (f : α → β) (g : β → α) (left : Function.LeftI
 Conclusion "构造好的等价可以作为普通函数直接应用。"
 
 /-- 从具有双射证据的函数构造等价。 -/
-DefinitionDoc Equiv.ofBijective as "Equiv.ofBijective" in "双射"
+DefinitionDoc Equiv.ofBijective as "Equiv.ofBijective" in "函数与等价"
 NewDefinition Equiv.ofBijective

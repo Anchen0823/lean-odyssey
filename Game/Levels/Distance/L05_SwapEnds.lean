@@ -16,7 +16,7 @@ Statement (x y : ℝ) : |x - y| = |y - x| := by
 Conclusion "带符号的差会变号，距离保持不变。"
 
 /-- 整体取反不会改变绝对值。 -/
-TheoremDoc abs_neg as "abs_neg" in "绝对值与距离"
+TheoremDoc abs_neg as "abs_neg" in "序与不等式"
 /-- 两数之差取反等于交换相减顺序。 -/
-TheoremDoc neg_sub as "neg_sub" in "绝对值与距离"
+TheoremDoc neg_sub as "neg_sub" in "序与不等式"
 NewTheorem abs_neg neg_sub

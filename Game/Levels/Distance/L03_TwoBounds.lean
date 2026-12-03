@@ -16,5 +16,5 @@ Statement (e r : ℝ) (h : |e| ≤ r) : -r ≤ e ∧ e ≤ r := by
 Conclusion "这一步同时给出了上误差和下误差的控制。"
 
 /-- 绝对值上界等价于正反两个不等式。 -/
-TheoremDoc abs_le as "abs_le" in "绝对值与距离"
+TheoremDoc abs_le as "abs_le" in "序与不等式"
 NewTheorem abs_le

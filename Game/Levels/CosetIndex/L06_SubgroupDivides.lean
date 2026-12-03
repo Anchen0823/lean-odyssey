@@ -16,5 +16,5 @@ Statement {G : Type*} [Group G] (H K : Subgroup G) (nest : H ≤ K) (size : Nat.
 Conclusion "整除比单独比较大小更能排除不可能的子群规格。"
 
 /-- 较小子群的阶整除较大子群的阶。 -/
-TheoremDoc Subgroup.card_dvd_of_le as "Subgroup.card_dvd_of_le" in "陪集与指数"
+TheoremDoc Subgroup.card_dvd_of_le as "Subgroup.card_dvd_of_le" in "群作用与指数"
 NewTheorem Subgroup.card_dvd_of_le

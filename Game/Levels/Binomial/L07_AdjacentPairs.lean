@@ -15,5 +15,5 @@ Statement (s : Finset ℕ) : (s.powersetCard 2).card = s.card * (s.card - 1) / 2
 Conclusion "每个无序对可以按两种次序列出。"
 
 /-- 二元子集数等于有序互异对数的一半。 -/
-TheoremDoc Nat.choose_two_right as "Nat.choose_two_right" in "二项式计数"
+TheoremDoc Nat.choose_two_right as "Nat.choose_two_right" in "组合计数"
 NewTheorem Nat.choose_two_right

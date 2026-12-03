@@ -17,13 +17,13 @@ Statement (a b x : ℤ) : (C a * X + C b).eval x = a*x+b := by
 Conclusion "多项式含有不定元，求值后得到系数环里的元素。"
 
 /-- Polynomial.eval 把不定元替换为系数环中的一个元素。 -/
-DefinitionDoc Polynomial.eval as "Polynomial.eval" in "多项式"
+DefinitionDoc Polynomial.eval as "Polynomial.eval" in "多项式与插值"
 
 /-- 表示系数环上的不定元。 -/
-DefinitionDoc Polynomial.X as "Polynomial.X" in "多项式"
+DefinitionDoc Polynomial.X as "Polynomial.X" in "多项式与插值"
 
 /-- 把一个系数嵌入为常数多项式。 -/
-DefinitionDoc Polynomial.C as "Polynomial.C" in "多项式"
+DefinitionDoc Polynomial.C as "Polynomial.C" in "多项式与插值"
 
 /-- 不定元的求值给出代入的数。 -/
 TheoremDoc Polynomial.eval_X as "Polynomial.eval_X" in "多项式"

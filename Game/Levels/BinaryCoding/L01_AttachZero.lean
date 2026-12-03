@@ -20,5 +20,5 @@ TheoremDoc Nat.bit_false_apply as "Nat.bit_false_apply" in "二进制编码"
 NewTheorem Nat.bit_false_apply
 
 /-- 在高位代表的自然数上附加一个最低位。 -/
-DefinitionDoc Nat.bit as "Nat.bit" in "二进制编码"
+DefinitionDoc Nat.bit as "Nat.bit" in "算法与编码"
 NewDefinition Nat.bit

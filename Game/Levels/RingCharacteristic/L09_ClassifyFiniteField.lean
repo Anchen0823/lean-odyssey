@@ -22,5 +22,5 @@ Statement (K : Type*) [Field K] (p : ℕ) [CharP K p] (a : ((14:ℕ):K)=0) (b : 
 Conclusion "多个消失系数给出公共整除条件，非平凡域的特征不能是一。"
 
 /-- 非平凡环的特征不能等于一。 -/
-TheoremDoc CharP.char_ne_one as "CharP.char_ne_one" in "环的特征与幂映射"
+TheoremDoc CharP.char_ne_one as "CharP.char_ne_one" in "环与商环"
 NewTheorem CharP.char_ne_one

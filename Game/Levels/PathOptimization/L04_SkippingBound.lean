@@ -22,8 +22,8 @@ theorem OdysseyDP.skipBound (x : ℕ) (xs : List ℕ) : optimum xs ≤ optimum (
   MyGame.PathOptimization.level4 x xs
 
 /-- 舍弃首项后的最佳得分不大于原路径。 -/
-TheoremDoc OdysseyDP.skipBound as "OdysseyDP.skipBound" in "路径规划"
+TheoremDoc OdysseyDP.skipBound as "OdysseyDP.skipBound" in "路径与策略"
 
 /-- 零是每个自然数的下界。 -/
-TheoremDoc Nat.zero_le as "Nat.zero_le" in "路径规划"
+TheoremDoc Nat.zero_le as "Nat.zero_le" in "路径与策略"
 NewTheorem OdysseyDP.skipBound Nat.zero_le

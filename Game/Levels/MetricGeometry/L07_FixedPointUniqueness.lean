@@ -24,12 +24,12 @@ Statement {α : Type*} [MetricSpace α] {K : ℝ≥0} (f : α → α) (hf : Cont
 Conclusion "完备性影响存在性，这个唯一性证明仅用到距离界。"
 
 /-- 倍率严格小于一的 Lipschitz 自映射。 -/
-DefinitionDoc ContractingWith as "ContractingWith" in "度量空间"
+DefinitionDoc ContractingWith as "ContractingWith" in "极限与微积分"
 
 /-- 读取压缩映射的距离控制条件。 -/
-TheoremDoc ContractingWith.toLipschitzWith as "ContractingWith.toLipschitzWith" in "度量空间"
+TheoremDoc ContractingWith.toLipschitzWith as "ContractingWith.toLipschitzWith" in "度量与连续性"
 NewDefinition ContractingWith
 
 /-- 两个严格正数的乘积严格为正。 -/
-TheoremDoc mul_pos as "mul_pos" in "度量空间"
+TheoremDoc mul_pos as "mul_pos" in "度量与连续性"
 NewTheorem ContractingWith.toLipschitzWith mul_pos

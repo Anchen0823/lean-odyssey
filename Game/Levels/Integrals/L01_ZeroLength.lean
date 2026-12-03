@@ -18,9 +18,9 @@ Statement (f : ℝ → ℝ) (a : ℝ) : (∫ x in a..a, f x) = 0 := by
 Conclusion "区间两端相同时，定义中的两个方向彼此抵消。"
 
 /-- 同一点之间的区间积分为零。 -/
-TheoremDoc intervalIntegral.integral_same as "intervalIntegral.integral_same" in "区间积分"
+TheoremDoc intervalIntegral.integral_same as "intervalIntegral.integral_same" in "微分与积分"
 NewTheorem intervalIntegral.integral_same
 
 /-- 区间积分默认使用的实数勒贝格测度。 -/
-DefinitionDoc MeasureTheory.MeasureSpace.volume as "MeasureTheory.MeasureSpace.volume" in "区间积分"
+DefinitionDoc MeasureTheory.MeasureSpace.volume as "MeasureTheory.MeasureSpace.volume" in "极限与微积分"
 NewDefinition MeasureTheory.MeasureSpace.volume

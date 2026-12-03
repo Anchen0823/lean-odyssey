@@ -13,7 +13,7 @@ Statement (m n a b : ℕ) (ok : a ≡ b [MOD m.gcd n]) : ∃ x, x ≡ a [MOD m] 
 Conclusion "公共模数上的一致性既是必要条件，也能构造公共解。"
 
 /-- 根据最大公约数上的相容性，构造同时满足两条余数约束的自然数。 -/
-DefinitionDoc Nat.chineseRemainder' as "Nat.chineseRemainder'" in "同余算术"
+DefinitionDoc Nat.chineseRemainder' as "Nat.chineseRemainder'" in "自然数与整除"
 NewDefinition Nat.chineseRemainder'
 
 /-- let 为当前证明中的一个表达式指定本地名字。 -/

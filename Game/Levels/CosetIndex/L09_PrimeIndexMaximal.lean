@@ -20,14 +20,14 @@ Statement {G : Type*} [Group G] (H K : Subgroup G) (nest : H ≤ K) (p : ℕ) (p
 Conclusion "指数为素数的子群是极大真子群。相对指数为一的证据把指数比较提升为实际的子群相等。"
 
 /-- 指数等于一当且仅当子群等于整个群。 -/
-TheoremDoc Subgroup.index_eq_one as "Subgroup.index_eq_one" in "陪集与指数"
+TheoremDoc Subgroup.index_eq_one as "Subgroup.index_eq_one" in "群作用与指数"
 
 /-- 相对指数为一当且仅当上层子群包含于下层子群。 -/
-TheoremDoc Subgroup.relIndex_eq_one as "Subgroup.relIndex_eq_one" in "陪集与指数"
+TheoremDoc Subgroup.relIndex_eq_one as "Subgroup.relIndex_eq_one" in "群作用与指数"
 
 /-- 自然数等式可消去共同的正右因子。 -/
-TheoremDoc Nat.eq_of_mul_eq_mul_right as "Nat.eq_of_mul_eq_mul_right" in "子群指数"
+TheoremDoc Nat.eq_of_mul_eq_mul_right as "Nat.eq_of_mul_eq_mul_right" in "群作用与指数"
 
 /-- 双向包含或双向小于等于给出相等。 -/
-TheoremDoc le_antisymm as "le_antisymm" in "子群指数"
+TheoremDoc le_antisymm as "le_antisymm" in "群作用与指数"
 NewTheorem Subgroup.index_eq_one Subgroup.relIndex_eq_one Nat.eq_of_mul_eq_mul_right le_antisymm

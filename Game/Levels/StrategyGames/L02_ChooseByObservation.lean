@@ -23,5 +23,5 @@ theorem OdysseyGame.respond {Y : Type*} (R : Bool → Y → Prop) (f : ∃ y, R 
   MyGame.StrategyGames.level2 R f t
 
 /-- 把两个逐行见证组装成依赖于布尔输入的策略。 -/
-TheoremDoc OdysseyGame.respond as "OdysseyGame.respond" in "对局策略"
+TheoremDoc OdysseyGame.respond as "OdysseyGame.respond" in "路径与策略"
 NewTheorem OdysseyGame.respond

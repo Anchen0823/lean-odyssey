@@ -19,17 +19,17 @@ Statement (n p : ℕ) (hn : n ≠ 0) : p ∈ n.primeFactorsList ↔ p.Prime ∧ 
 Conclusion "成员关系给出某个素数是否出现，重复次数则包含更多信息。"
 
 /-- 对非零数，一个素数在因数表中出现当且仅当它整除原数。 -/
-TheoremDoc Nat.mem_primeFactorsList_iff_dvd as "Nat.mem_primeFactorsList_iff_dvd" in "素因数"
+TheoremDoc Nat.mem_primeFactorsList_iff_dvd as "Nat.mem_primeFactorsList_iff_dvd" in "素因数与整除"
 
 /-- 按非降次序记录每个素因数，保留重数。 -/
-DefinitionDoc Nat.primeFactorsList as "Nat.primeFactorsList" in "素因数"
+DefinitionDoc Nat.primeFactorsList as "Nat.primeFactorsList" in "自然数与整除"
 NewDefinition Nat.primeFactorsList
 
 /-- 表中每一项都是素数。 -/
-TheoremDoc Nat.prime_of_mem_primeFactorsList as "Nat.prime_of_mem_primeFactorsList" in "素因数"
+TheoremDoc Nat.prime_of_mem_primeFactorsList as "Nat.prime_of_mem_primeFactorsList" in "素因数与整除"
 
 /-- 表中每一项都整除原自然数。 -/
-TheoremDoc Nat.dvd_of_mem_primeFactorsList as "Nat.dvd_of_mem_primeFactorsList" in "素因数"
+TheoremDoc Nat.dvd_of_mem_primeFactorsList as "Nat.dvd_of_mem_primeFactorsList" in "素因数与整除"
 
 /-- 引入一个前提并立即用给定模式拆解它。 -/
 TacticDoc rintro

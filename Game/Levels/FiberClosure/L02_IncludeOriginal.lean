@@ -17,5 +17,5 @@ Statement {α β : Type*} (f : α → β) (s : Set α) : s ⊆ fiberHull f s := 
 Conclusion "补全过程永远保留原来已经选中的点。"
 
 /-- 集合包含在自身像的原像中。 -/
-TheoremDoc Set.subset_preimage_image as "Set.subset_preimage_image" in "集合补全"
+TheoremDoc Set.subset_preimage_image as "Set.subset_preimage_image" in "集合与划分"
 NewTheorem Set.subset_preimage_image

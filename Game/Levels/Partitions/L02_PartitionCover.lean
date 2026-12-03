@@ -14,5 +14,5 @@ Statement {α : Type*} (r : Setoid α) (x : α) : ∃ s ∈ r.classes, x ∈ s :
 Conclusion "类族覆盖整个底集。"
 
 /-- 每个点恰好属于一个等价类。 -/
-TheoremDoc Setoid.classes_eqv_classes as "Setoid.classes_eqv_classes" in "集合划分"
+TheoremDoc Setoid.classes_eqv_classes as "Setoid.classes_eqv_classes" in "集合与划分"
 NewTheorem Setoid.classes_eqv_classes

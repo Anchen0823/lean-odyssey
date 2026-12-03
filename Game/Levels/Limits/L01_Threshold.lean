@@ -19,7 +19,7 @@ Statement (u : ℕ → ℝ) (a : ℝ) (hu : Filter.Tendsto u Filter.atTop (𝓝 
 Conclusion "一个 N 同时控制它之后的每一项。"
 
 /-- 用每个正误差对应的尾部距离界描述收敛。 -/
-TheoremDoc Metric.tendsto_atTop as "Metric.tendsto_atTop" in "数列极限"
+TheoremDoc Metric.tendsto_atTop as "Metric.tendsto_atTop" in "极限与级数"
 
 /-- 从一个已知命题里取出存在见证及其性质。 -/
 TacticDoc obtain
@@ -29,9 +29,9 @@ TacticDoc simpa
 NewTactic obtain simpa
 
 /-- dist x y 表示度量空间里两点的距离。 -/
-DefinitionDoc Dist.dist as "Dist.dist" in "数列极限"
+DefinitionDoc Dist.dist as "Dist.dist" in "极限与微积分"
 NewDefinition Dist.dist
 
 /-- 两个实数的距离等于它们的差的绝对值。 -/
-TheoremDoc Real.dist_eq as "Real.dist_eq" in "数列极限"
+TheoremDoc Real.dist_eq as "Real.dist_eq" in "极限与级数"
 NewTheorem Metric.tendsto_atTop Real.dist_eq

@@ -22,8 +22,8 @@ Statement (u v : ℕ → ℝ) (hu : Filter.Tendsto u Filter.atTop (𝓝 0)) (low
 Conclusion "当每一项都是非负数时，一个趋零的上界就能把整个数列夹向零。"
 
 /-- 连接一个非严格上界和一个严格上界。 -/
-TheoremDoc lt_of_le_of_lt as "lt_of_le_of_lt" in "数列极限"
+TheoremDoc lt_of_le_of_lt as "lt_of_le_of_lt" in "极限与级数"
 
 /-- 任意实数不超过自身的绝对值。 -/
-TheoremDoc le_abs_self as "le_abs_self" in "数列极限"
+TheoremDoc le_abs_self as "le_abs_self" in "极限与级数"
 NewTheorem lt_of_le_of_lt le_abs_self

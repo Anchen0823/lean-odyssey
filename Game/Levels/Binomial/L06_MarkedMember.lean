@@ -15,5 +15,5 @@ Statement (n k : ℕ) : n.choose (k+1) * (k+1) = n.choose k * (n-k) := by
 Conclusion "把除法形式改写为乘法关系，就无需单独处理整除。"
 
 /-- 两种顺序计算有标记成员的子集。 -/
-TheoremDoc Nat.choose_succ_right_eq as "Nat.choose_succ_right_eq" in "二项式计数"
+TheoremDoc Nat.choose_succ_right_eq as "Nat.choose_succ_right_eq" in "组合计数"
 NewTheorem Nat.choose_succ_right_eq

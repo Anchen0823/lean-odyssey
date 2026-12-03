@@ -20,5 +20,5 @@ Statement {α β : Type*} (f : α → β) (s : Set α) : fiberHull f (fiberHull 
 Conclusion "扩张性、单调性与幂等性一起使它成为一个闭包运算。"
 
 /-- 两个集合相互包含时相等。 -/
-TheoremDoc Set.Subset.antisymm as "Set.Subset.antisymm" in "集合补全"
+TheoremDoc Set.Subset.antisymm as "Set.Subset.antisymm" in "集合与划分"
 NewTheorem Set.Subset.antisymm

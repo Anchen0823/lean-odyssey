@@ -17,5 +17,5 @@ Statement (d a b : Int) (hs : d ∣ a + b) (ha : d ∣ a) : d ∣ b := by
 Conclusion "在整数中可以用减法剥离一个已知倍数。"
 
 /-- 若 d 同时整除两个整数，则 d 也整除它们的差。 -/
-TheoremDoc Int.dvd_sub as "Int.dvd_sub" in "整除"
+TheoremDoc Int.dvd_sub as "Int.dvd_sub" in "素因数与整除"
 NewTheorem Int.dvd_sub

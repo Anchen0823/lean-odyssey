@@ -18,6 +18,6 @@ Conclusion "归纳假设描述较小输入，而不是正在证明的后继情�
 /-- 对自然数使用 induction n with；分别证明 zero 与 succ 分支。 -/
 TacticDoc induction
 /-- 将同一函数作用于等式的两侧。 -/
-TheoremDoc congrArg as "congrArg" in "等式"
+TheoremDoc congrArg as "congrArg" in "逻辑与等式"
 NewTheorem congrArg
 NewTactic induction

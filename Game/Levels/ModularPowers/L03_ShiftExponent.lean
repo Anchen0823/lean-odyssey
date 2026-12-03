@@ -15,5 +15,5 @@ Statement (a n k r : ℕ) (h : a^k ≡ 1 [MOD n]) : a^(r+k) ≡ a^r [MOD n] := b
 Conclusion "相邻的周期块给出相同的余数。"
 
 /-- 把两个指数的和展开为幂的乘积。 -/
-TheoremDoc pow_add as "pow_add" in "模幂"
+TheoremDoc pow_add as "pow_add" in "同余与模幂"
 NewTheorem pow_add

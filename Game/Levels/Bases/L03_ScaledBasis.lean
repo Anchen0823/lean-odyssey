@@ -15,5 +15,5 @@ Statement {K V : Type*} [Field K] [AddCommGroup V] [Module K V] {n : ℕ} (b : M
 Conclusion "坐标能恢复沿指定方向的缩放系数。"
 
 /-- 线性映射将数乘送到像的同一标量倍。 -/
-TheoremDoc map_smul as "map_smul" in "基与维数"
+TheoremDoc map_smul as "map_smul" in "维数与投影"
 NewTheorem map_smul

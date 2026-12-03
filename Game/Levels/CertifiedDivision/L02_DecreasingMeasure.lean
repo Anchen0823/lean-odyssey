@@ -17,5 +17,5 @@ Statement (n d : ℕ) (hd : 0<d) (step : d≤n) : n-d<n := by
 Conclusion "这个下降量解释了递归能在有限步内终止。"
 
 /-- 从正数中减去一个正数会严格减小。 -/
-TheoremDoc Nat.sub_lt as "Nat.sub_lt" in "强归纳与商余算法"
+TheoremDoc Nat.sub_lt as "Nat.sub_lt" in "商余与归纳"
 NewTheorem Nat.sub_lt

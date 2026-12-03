@@ -14,5 +14,5 @@ Statement (m k r : ℕ) : m * k + r ≡ r [MOD m] := by
 Conclusion "去掉倍数后，r 仍可能比 m 大；同余式仍然成立。"
 
 /-- 去掉模数的整倍数保持同余。 -/
-TheoremDoc Nat.ModEq.modulus_mul_add as "Nat.ModEq.modulus_mul_add" in "同余算术"
+TheoremDoc Nat.ModEq.modulus_mul_add as "Nat.ModEq.modulus_mul_add" in "同余与模幂"
 NewTheorem Nat.ModEq.modulus_mul_add

@@ -15,5 +15,5 @@ Statement (s : Finset Nat) (a : Nat) (ha : a ∉ s) (f : Nat → Nat) : (∑ i �
 Conclusion "若元素原本已在集合中，插入不会增加一项。"
 
 /-- 插入未出现的指标后，将它的函数值加到旧和上。 -/
-TheoremDoc Finset.sum_insert as "Finset.sum_insert" in "有限运算"
+TheoremDoc Finset.sum_insert as "Finset.sum_insert" in "有限和与计数"
 NewTheorem Finset.sum_insert

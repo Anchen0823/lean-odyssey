@@ -14,7 +14,7 @@ Statement (α : Type) (R : α → α → Prop) (hR : Equivalence R) (x y z : α)
 Conclusion "对称性允许反转其中一段，随后才能用传递性连接。"
 
 /-- 将 R x y 的证据转成 R y x。 -/
-TheoremDoc Equivalence.symm as "Equivalence.symm" in "等价关系"
+TheoremDoc Equivalence.symm as "Equivalence.symm" in "函数与等价"
 /-- 把 R x y 与 R y z 连接成 R x z。 -/
-TheoremDoc Equivalence.trans as "Equivalence.trans" in "等价关系"
+TheoremDoc Equivalence.trans as "Equivalence.trans" in "函数与等价"
 NewTheorem Equivalence.symm Equivalence.trans

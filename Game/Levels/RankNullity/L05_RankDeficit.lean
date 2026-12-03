@@ -19,5 +19,5 @@ Statement {K V W : Type*} [Field K] [AddCommGroup V] [Module K V] [AddCommGroup 
 Conclusion "输出维数不足时，至少有一个确定数量的自由度被消掉。"
 
 /-- 子空间维数不超过整个空间的维数。 -/
-TheoremDoc Submodule.finrank_le as "Submodule.finrank_le" in "秩与零化度"
+TheoremDoc Submodule.finrank_le as "Submodule.finrank_le" in "维数与投影"
 NewTheorem Submodule.finrank_le

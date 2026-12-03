@@ -21,7 +21,7 @@ Statement {Ω : Type*} [Fintype Ω] (P : FiniteLaw Ω) (X Y : Ω → ℝ) : P.co
 Conclusion "协方差刻画的是对称的共同变化。"
 
 /-- 两个收益相对各自均值的偏差乘积的期望。 -/
-DefinitionDoc Odyssey.FiniteLaw.cov as "Odyssey.FiniteLaw.cov" in "协方差"
+DefinitionDoc Odyssey.FiniteLaw.cov as "Odyssey.FiniteLaw.cov" in "概率与统计"
 NewDefinition Odyssey.FiniteLaw.cov
 
 /-- 把具有共同外层运算的等式归约为相应参数之间的等式。 -/

@@ -18,5 +18,5 @@ Statement {R : Type*} [CommRing R] (p : ℕ) [Fact p.Prime] [CharP R p] (x y z :
 Conclusion "这一等式依赖环的特征，不能随意用于实数。"
 
 /-- 在素特征交换环中取特征次幂与加法交换。 -/
-TheoremDoc add_pow_char as "add_pow_char" in "环的特征与幂映射"
+TheoremDoc add_pow_char as "add_pow_char" in "环与商环"
 NewTheorem add_pow_char

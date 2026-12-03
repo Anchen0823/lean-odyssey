@@ -15,5 +15,5 @@ Statement (p : ℝ × ℝ) : p ∈ LinearMap.ker (LinearMap.fst ℝ ℝ ℝ + Li
 Conclusion "这个核是直线 y = -x。抽象的核成员关系已还原为具体坐标条件。"
 
 /-- 在加法群中，x+y=0 当且仅当 x=-y。 -/
-TheoremDoc add_eq_zero_iff_eq_neg as "add_eq_zero_iff_eq_neg" in "线性代数"
+TheoremDoc add_eq_zero_iff_eq_neg as "add_eq_zero_iff_eq_neg" in "线性代数与矩阵"
 NewTheorem add_eq_zero_iff_eq_neg

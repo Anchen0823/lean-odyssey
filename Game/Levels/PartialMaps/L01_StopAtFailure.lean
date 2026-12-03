@@ -17,5 +17,5 @@ Statement {α β γ : Type*} (f : α → Option β) (g : β → Option γ) (x : 
 Conclusion "失败可以在不同输出类型之间传递。"
 
 /-- 把只在成功时执行的后续步骤接到部分计算之后。 -/
-DefinitionDoc Option.bind as "Option.bind" in "部分函数与成功轨迹"
+DefinitionDoc Option.bind as "Option.bind" in "算法与编码"
 NewDefinition Option.bind

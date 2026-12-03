@@ -18,5 +18,5 @@ Statement (p q : ℝ) (hp : 0 ≤ p) (hp' : p ≤ 1) (hq : 0 ≤ q) (hq' : q ≤
 Conclusion "同一个事件在不同分布下有不同概率。"
 
 /-- 有限两点分布，零号结果取权重 p，一号结果取权重 1-p。 -/
-DefinitionDoc Odyssey.FiniteLaw.twoPoint as "Odyssey.FiniteLaw.twoPoint" in "有限概率"
+DefinitionDoc Odyssey.FiniteLaw.twoPoint as "Odyssey.FiniteLaw.twoPoint" in "概率与统计"
 NewDefinition Odyssey.FiniteLaw.twoPoint

@@ -18,5 +18,5 @@ Statement {Ω : Type*} [Fintype Ω] [DecidableEq Ω] (P : FiniteLaw Ω) (s t : F
 Conclusion "这个下界对任意两个事件成立，无须假定独立。"
 
 /-- 每个有限事件都包含在整个样本空间内。 -/
-TheoremDoc Finset.subset_univ as "Finset.subset_univ" in "有限概率"
+TheoremDoc Finset.subset_univ as "Finset.subset_univ" in "有限概率与耦合"
 NewTheorem Finset.subset_univ

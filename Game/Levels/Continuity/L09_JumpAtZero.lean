@@ -21,5 +21,5 @@ Statement : ¬ ContinuousAt (fun x : ℝ => if x < 0 then (0 : ℝ) else 1) 0 :=
 Conclusion "负半轴上的点可以任意接近零，但函数值始终与零处的值相差一。"
 
 /-- 负数的绝对值等于其相反数。 -/
-TheoremDoc abs_of_neg as "abs_of_neg" in "连续性"
+TheoremDoc abs_of_neg as "abs_of_neg" in "度量与连续性"
 NewTheorem abs_of_neg

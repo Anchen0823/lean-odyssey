@@ -21,8 +21,8 @@ Statement (f : ℕ → ℝ) (s t : ℝ) (hs : HasSum f s) (ht : HasSum f t) : s=
 Conclusion "唯一性允许用任何等价的求和证书识别答案。"
 
 /-- 一个实数序列的无穷和唯一。 -/
-TheoremDoc HasSum.unique as "HasSum.unique" in "无穷级数"
+TheoremDoc HasSum.unique as "HasSum.unique" in "极限与级数"
 
 /-- 用收敛证书识别 tsum 的值。 -/
-TheoremDoc HasSum.tsum_eq as "HasSum.tsum_eq" in "无穷级数"
+TheoremDoc HasSum.tsum_eq as "HasSum.tsum_eq" in "极限与级数"
 NewTheorem HasSum.unique HasSum.tsum_eq

@@ -13,5 +13,5 @@ Statement (m n x y : ℕ) (co : m.Coprime n) (hx : x < m * n) (hy : y < m * n) (
 Conclusion "两个模数合成一个乘积模数；范围条件把同余强化为相等。"
 
 /-- 当两个模数互素时，两条同余共同刻画乘积模数上的同余。 -/
-TheoremDoc Nat.modEq_and_modEq_iff_modEq_mul as "Nat.modEq_and_modEq_iff_modEq_mul" in "同余算术"
+TheoremDoc Nat.modEq_and_modEq_iff_modEq_mul as "Nat.modEq_and_modEq_iff_modEq_mul" in "同余与模幂"
 NewTheorem Nat.modEq_and_modEq_iff_modEq_mul

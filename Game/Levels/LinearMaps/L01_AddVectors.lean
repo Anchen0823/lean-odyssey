@@ -16,8 +16,8 @@ Statement (f : (ℝ × ℝ) →ₗ[ℝ] ℝ) (u v : ℝ × ℝ) : f (u + v) = f 
 Conclusion "把线性映射打包进类型后，每次使用它都可以取出相应的保持性质。"
 
 /-- 对可加映射，map_add f u v 将 f (u+v) 拆成两项。 -/
-TheoremDoc map_add as "map_add" in "线性代数"
+TheoremDoc map_add as "map_add" in "线性代数与矩阵"
 NewTheorem map_add
 /-- V →ₗ[R] W 表示带加法律和数乘相容性的线性映射。 -/
-DefinitionDoc LinearMap as "LinearMap（线性映射）" in "线性代数"
+DefinitionDoc LinearMap as "LinearMap（线性映射）" in "线性代数与矩阵"
 NewDefinition LinearMap

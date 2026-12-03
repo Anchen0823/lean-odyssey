@@ -27,9 +27,9 @@ theorem OdysseyDP.pair (xs : List ℕ) : scores xs=(optimum xs,optimum xs.tail) 
   MyGame.PathOptimization.level7 xs
 
 /-- 单遍递归返回当前路径和尾路径的两个最佳值。 -/
-TheoremDoc OdysseyDP.pair as "OdysseyDP.pair" in "路径规划"
+TheoremDoc OdysseyDP.pair as "OdysseyDP.pair" in "路径与策略"
 NewTheorem OdysseyDP.pair
 
 /-- 一次递归返回当前及尾路径的两项最佳得分。 -/
-DefinitionDoc OdysseyPath.scores as "OdysseyPath.scores" in "路径选择与动态规划"
+DefinitionDoc OdysseyPath.scores as "OdysseyPath.scores" in "算法与编码"
 NewDefinition OdysseyPath.scores

@@ -17,7 +17,7 @@ Statement {F : Type*} [Field F] (x y : F) (h : x ≠ y) : (basisDivisor x y).eva
 Conclusion "这样的因子能保留一个样本，同时清除另一个。"
 
 /-- 用于区分两个节点的一次插值因子。 -/
-DefinitionDoc Lagrange.basisDivisor as "Lagrange.basisDivisor" in "插值"
+DefinitionDoc Lagrange.basisDivisor as "Lagrange.basisDivisor" in "多项式与插值"
 
 /-- 基本因子在右节点取零。 -/
 TheoremDoc Lagrange.eval_basisDivisor_right as "Lagrange.eval_basisDivisor_right" in "插值"

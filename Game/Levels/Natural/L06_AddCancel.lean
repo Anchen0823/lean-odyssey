@@ -13,5 +13,5 @@ Statement (a b k : Nat) (h : a + k = b + k) : a = b := by
 Conclusion "抵消与上一关的结合律是两种不同性质。"
 
 /-- 从 a + k = b + k 推得 a = b。 -/
-TheoremDoc Nat.add_right_cancel as "Nat.add_right_cancel" in "自然数"
+TheoremDoc Nat.add_right_cancel as "Nat.add_right_cancel" in "自然数与整除"
 NewTheorem Nat.add_right_cancel

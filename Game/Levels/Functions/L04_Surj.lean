@@ -14,5 +14,5 @@ Statement (f : Nat → Nat) (hf : Function.Surjective f) (y : Nat) : ∃ x, f x 
 Conclusion "满射假设会交出原像和它符合要求的证明。"
 
 /-- 满射：每个输出值都有原像。 -/
-DefinitionDoc Function.Surjective as "Surjective" in "函数"
+DefinitionDoc Function.Surjective as "Surjective" in "函数与等价"
 NewDefinition Function.Surjective

@@ -16,5 +16,5 @@ Statement (p q : Formula) (v : ℕ → Bool) : (Formula.both p q).eval v=(Formul
 Conclusion "语法树可以不同而在任意赋值下具有相同的语义。"
 
 /-- 交换布尔合取的两边保持结果。 -/
-TheoremDoc Bool.and_comm as "Bool.and_comm" in "命题语义"
+TheoremDoc Bool.and_comm as "Bool.and_comm" in "逻辑与等式"
 NewTheorem Bool.and_comm

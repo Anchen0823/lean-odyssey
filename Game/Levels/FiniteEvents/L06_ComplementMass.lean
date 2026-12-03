@@ -20,8 +20,8 @@ Statement {Ω : Type*} [Fintype Ω] [DecidableEq Ω] (P : FiniteLaw Ω) (s : Fin
 Conclusion "计算至少一次成功时常先计算全都失败的概率。"
 
 /-- 补集与原事件的和等于全体上的和。 -/
-TheoremDoc Finset.sum_compl_add_sum as "Finset.sum_compl_add_sum" in "有限概率"
+TheoremDoc Finset.sum_compl_add_sum as "Finset.sum_compl_add_sum" in "有限概率与耦合"
 
 /-- 把加法等式改写成一个差。 -/
-TheoremDoc eq_sub_of_add_eq as "eq_sub_of_add_eq" in "有限概率"
+TheoremDoc eq_sub_of_add_eq as "eq_sub_of_add_eq" in "有限概率与耦合"
 NewTheorem Finset.sum_compl_add_sum eq_sub_of_add_eq

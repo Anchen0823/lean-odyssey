@@ -20,5 +20,5 @@ Statement (a b u v : ℝ) : (∃ x, (a≤x ∧ b≤x) ∧ x≤u ∧ x≤v) ↔ (
 Conclusion "从上下界交叉配对可以消去变量，同时保留可恢复解的见证。"
 
 /-- 两项共享的上界也是最大值的上界。 -/
-TheoremDoc max_le as "max_le" in "区间约束与可行解"
+TheoremDoc max_le as "max_le" in "序与不等式"
 NewTheorem max_le

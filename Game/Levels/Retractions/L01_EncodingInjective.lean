@@ -17,5 +17,5 @@ Statement {α β : Type*} (embed : α → β) (project : β → α) (recover : L
 Conclusion "恢复函数的存在可以直接证明编码不会碰撞。"
 
 /-- 先编码再解码能恢复每个原输入。 -/
-DefinitionDoc Function.LeftInverse as "Function.LeftInverse" in "恢复函数"
+DefinitionDoc Function.LeftInverse as "Function.LeftInverse" in "函数与等价"
 NewDefinition Function.LeftInverse

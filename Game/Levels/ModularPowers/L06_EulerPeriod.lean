@@ -15,9 +15,9 @@ Statement (a n q r : ℕ) (ha : Nat.Coprime a n) : a^(Nat.totient n*q+r) ≡ a^r
 Conclusion "这个周期可以使用，即使它未必是最小周期。"
 
 /-- 当底数与模数互素时，欧拉函数给出幂的一个周期。 -/
-TheoremDoc Nat.ModEq.pow_totient as "Nat.ModEq.pow_totient" in "模幂"
+TheoremDoc Nat.ModEq.pow_totient as "Nat.ModEq.pow_totient" in "同余与模幂"
 
 /-- 计数从零到模数以下与它互素的整数。 -/
-DefinitionDoc Nat.totient as "Nat.totient" in "模幂"
+DefinitionDoc Nat.totient as "Nat.totient" in "自然数与整除"
 NewTheorem Nat.ModEq.pow_totient
 NewDefinition Nat.totient

@@ -19,5 +19,5 @@ Statement {G X : Type*} [Group G] [MulAction G X] (x y : X) (h : y ∈ orbit G x
 Conclusion "群作用的每条路径都能撤销。"
 
 /-- 先施加操作再施加其逆会回到原点。 -/
-TheoremDoc inv_smul_smul as "inv_smul_smul" in "群作用"
+TheoremDoc inv_smul_smul as "inv_smul_smul" in "群作用与指数"
 NewTheorem inv_smul_smul

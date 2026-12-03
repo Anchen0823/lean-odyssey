@@ -17,8 +17,8 @@ Statement (a m n : ℕ) (hmn : Nat.Coprime m n) (ham : Nat.Coprime a m) (han : N
 Conclusion "共同周期在两个分量上都返回一，再由中国剩余原理合并。"
 
 /-- 左输入整除最小公倍数。 -/
-TheoremDoc Nat.dvd_lcm_left as "Nat.dvd_lcm_left" in "模幂"
+TheoremDoc Nat.dvd_lcm_left as "Nat.dvd_lcm_left" in "同余与模幂"
 
 /-- 右输入整除最小公倍数。 -/
-TheoremDoc Nat.dvd_lcm_right as "Nat.dvd_lcm_right" in "模幂"
+TheoremDoc Nat.dvd_lcm_right as "Nat.dvd_lcm_right" in "同余与模幂"
 NewTheorem Nat.dvd_lcm_left Nat.dvd_lcm_right

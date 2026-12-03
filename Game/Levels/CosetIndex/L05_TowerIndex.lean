@@ -15,9 +15,9 @@ Statement {G : Type*} [Group G] (H K : Subgroup G) (nest : H ≤ K) (inside : H.
 Conclusion "在链式分组中必须保留每个指数对应的环境群。"
 
 /-- 相对于另一子群计算指数。 -/
-DefinitionDoc Subgroup.relIndex as "Subgroup.relIndex" in "陪集与指数"
+DefinitionDoc Subgroup.relIndex as "Subgroup.relIndex" in "群与环"
 
 /-- 嵌套子群沿链的相对指数相乘。 -/
-TheoremDoc Subgroup.relIndex_mul_index as "Subgroup.relIndex_mul_index" in "陪集与指数"
+TheoremDoc Subgroup.relIndex_mul_index as "Subgroup.relIndex_mul_index" in "群作用与指数"
 NewDefinition Subgroup.relIndex
 NewTheorem Subgroup.relIndex_mul_index

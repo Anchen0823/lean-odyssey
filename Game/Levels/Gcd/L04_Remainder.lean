@@ -14,5 +14,5 @@ Statement (a b : Nat) : Nat.gcd (b % a) a = Nat.gcd a b := by
 Conclusion "当 a 大于零时，新的首参数比 a 小，这给出递推下降的依据。"
 
 /-- 以 b % a 和 a 替换 a 和 b，最大公约数保持。 -/
-TheoremDoc Nat.gcd_rec as "Nat.gcd_rec" in "数论"
+TheoremDoc Nat.gcd_rec as "Nat.gcd_rec" in "自然数与整除"
 NewTheorem Nat.gcd_rec

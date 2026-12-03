@@ -16,10 +16,10 @@ Statement (n : ℕ) : readBits n.bits=n := by
 Conclusion "二进制归纳自然处理零的规范表示，以及一般的追加位步骤。"
 
 /-- 自然数的低位优先规范二进制表示。 -/
-DefinitionDoc Nat.bits as "Nat.bits" in "二进制编码"
+DefinitionDoc Nat.bits as "Nat.bits" in "算法与编码"
 
 /-- 使用零和规范的二进制位分支进行递归证明。 -/
-DefinitionDoc Nat.binaryRec' as "Nat.binaryRec'" in "二进制编码"
+DefinitionDoc Nat.binaryRec' as "Nat.binaryRec'" in "算法与编码"
 
 /-- 在规范前提下读取附位数的二进制列表。 -/
 TheoremDoc Nat.bits_append_bit as "Nat.bits_append_bit" in "二进制编码"

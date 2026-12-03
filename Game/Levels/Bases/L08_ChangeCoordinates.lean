@@ -13,5 +13,5 @@ Statement {K V : Type*} [Field K] [AddCommGroup V] [Module K V] {n : ℕ} (b : M
 Conclusion "求和的第一项说明新基向量在旧基中的位置，第二项给出输入坐标。"
 
 /-- 把另一组基的坐标代入线性组合以计算换基。 -/
-TheoremDoc Module.Basis.sum_repr_mul_repr as "Module.Basis.sum_repr_mul_repr" in "基与维数"
+TheoremDoc Module.Basis.sum_repr_mul_repr as "Module.Basis.sum_repr_mul_repr" in "维数与投影"
 NewTheorem Module.Basis.sum_repr_mul_repr

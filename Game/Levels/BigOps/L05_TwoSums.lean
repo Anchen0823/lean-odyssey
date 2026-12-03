@@ -15,5 +15,5 @@ Statement (s : Finset Nat) (f g : Nat → Nat) : (∑ i ∈ s, (f i + g i)) = (�
 Conclusion "逐点加法的有限和等于两个有限和之和。"
 
 /-- 有限和在逐点加法上可分配。 -/
-TheoremDoc Finset.sum_add_distrib as "Finset.sum_add_distrib" in "有限运算"
+TheoremDoc Finset.sum_add_distrib as "Finset.sum_add_distrib" in "有限和与计数"
 NewTheorem Finset.sum_add_distrib

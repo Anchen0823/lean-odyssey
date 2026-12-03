@@ -20,5 +20,5 @@ Statement {α : Type*} (p : α → α) (idem : ∀ x, p (p x)=p x) : ∃ q : α 
 Conclusion "所有幂等映射都能经由它自己的固定像分解。"
 
 /-- 子类型中的两个元素只需比较底层值。 -/
-TheoremDoc Subtype.ext as "Subtype.ext" in "恢复函数"
+TheoremDoc Subtype.ext as "Subtype.ext" in "函数与等价"
 NewTheorem Subtype.ext

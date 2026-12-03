@@ -15,5 +15,5 @@ Statement {K V : Type*} [Field K] [AddCommGroup V] [Module K V] {n : ℕ} (b : M
 Conclusion "检验两个线性映射相等时，只需比较它们在基上的值。"
 
 /-- 在线性映射上，通过一组基的像判等。 -/
-TheoremDoc Module.Basis.ext as "Module.Basis.ext" in "基与维数"
+TheoremDoc Module.Basis.ext as "Module.Basis.ext" in "维数与投影"
 NewTheorem Module.Basis.ext

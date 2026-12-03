@@ -19,5 +19,5 @@ Statement : Function.Injective (Empty.elim : Empty → Unit) ∧ ¬ ∃ g : Unit
 Conclusion "从单射选择全域左逆时，源类型的非空性可能是不可去掉的条件。"
 
 /-- 从空类型定义到任意目标类型的函数。 -/
-DefinitionDoc Empty.elim as "Empty.elim" in "恢复函数"
+DefinitionDoc Empty.elim as "Empty.elim" in "函数与等价"
 NewDefinition Empty.elim

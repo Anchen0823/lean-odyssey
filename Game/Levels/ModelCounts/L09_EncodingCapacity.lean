@@ -22,8 +22,8 @@ Statement (k : ℕ) : Nonempty ((Fin k → Bool) ≃ Fin (2^k)) ∧ ∀ m < 2^k,
 Conclusion "这里的下界适用于任何编码函数，而合适大小的编号表确实能实现。"
 
 /-- 用基数等式构造到指定有限序数的等价。 -/
-TheoremDoc Fintype.equivFinOfCardEq as "Fintype.equivFinOfCardEq" in "有限计数"
+TheoremDoc Fintype.equivFinOfCardEq as "Fintype.equivFinOfCardEq" in "有限集合"
 
 /-- 单射把源类型的基数限制在目标基数以内。 -/
-TheoremDoc Fintype.card_le_of_injective as "Fintype.card_le_of_injective" in "有限计数"
+TheoremDoc Fintype.card_le_of_injective as "Fintype.card_le_of_injective" in "有限集合"
 NewTheorem Fintype.equivFinOfCardEq Fintype.card_le_of_injective

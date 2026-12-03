@@ -16,5 +16,5 @@ Statement {α β : Type*} [Fintype β] (a : α) : degree (fun (_ : α) (_ : β) 
 Conclusion "度数由不同的邻居数决定。"
 
 /-- 一个顶点所关联的另一侧顶点数。 -/
-DefinitionDoc Odyssey.degree as "Odyssey.degree" in "双计数"
+DefinitionDoc Odyssey.degree as "Odyssey.degree" in "有限集合与计数"
 NewDefinition Odyssey.degree

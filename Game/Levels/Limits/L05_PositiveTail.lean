@@ -23,5 +23,5 @@ Statement (u : ℕ → ℝ) (a : ℝ) (ha : 0 < a) (hu : Filter.Tendsto u Filter
 Conclusion "极限和零之间的空隙决定了可用的半径。"
 
 /-- 将严格的绝对值上界拆成严格的下界和上界。 -/
-TheoremDoc abs_lt as "abs_lt" in "数列极限"
+TheoremDoc abs_lt as "abs_lt" in "极限与级数"
 NewTheorem abs_lt

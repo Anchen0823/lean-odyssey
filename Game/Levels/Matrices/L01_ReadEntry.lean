@@ -17,7 +17,7 @@ Statement (A : Matrix (Fin 2) (Fin 3) ℤ) (i : Fin 2) (j : Fin 3) : A.transpose
 Conclusion "矩形矩阵的行列指标类型不同，可以帮助发现下标错误。"
 
 /-- Matrix m n R 是以 m 为行指标、n 为列指标、R 为元素类型的矩阵。 -/
-DefinitionDoc Matrix as "Matrix" in "矩阵"
+DefinitionDoc Matrix as "Matrix" in "线性代数与矩阵"
 /-- Fin n 表示小于 n 的自然数，可作一个维度的坐标下标。 -/
-DefinitionDoc Fin as "Fin（有限下标）" in "矩阵"
+DefinitionDoc Fin as "Fin（有限下标）" in "线性代数与矩阵"
 NewDefinition Matrix Fin

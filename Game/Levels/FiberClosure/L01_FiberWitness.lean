@@ -16,5 +16,5 @@ Statement {α β : Type*} (f : α → β) (s : Set α) (x : α) : x ∈ fiberHul
 Conclusion "补全加入了所有与某个已选输入不可区分的输入。"
 
 /-- 把每个入选点所在的整个观测纤维加入集合。 -/
-DefinitionDoc OdysseySets.fiberHull as "OdysseySets.fiberHull" in "集合补全"
+DefinitionDoc OdysseySets.fiberHull as "OdysseySets.fiberHull" in "集合与划分"
 NewDefinition OdysseySets.fiberHull

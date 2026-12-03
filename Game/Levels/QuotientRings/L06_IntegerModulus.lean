@@ -16,8 +16,8 @@ Statement (m a b : ℤ) : Ideal.Quotient.mk (Ideal.span ({m} : Set ℤ)) a = Ide
 Conclusion "普通整数同余是主理想商环中的相等。"
 
 /-- 候选元素属于主理想，当且仅当生成元整除它。 -/
-TheoremDoc Ideal.mem_span_singleton as "Ideal.mem_span_singleton" in "商环"
+TheoremDoc Ideal.mem_span_singleton as "Ideal.mem_span_singleton" in "环与商环"
 
 /-- 通过代表元之差是否属于理想判断商环元素相等。 -/
-TheoremDoc Ideal.Quotient.eq as "Ideal.Quotient.eq" in "商环"
+TheoremDoc Ideal.Quotient.eq as "Ideal.Quotient.eq" in "环与商环"
 NewTheorem Ideal.mem_span_singleton Ideal.Quotient.eq

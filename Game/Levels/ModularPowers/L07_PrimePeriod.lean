@@ -15,5 +15,5 @@ Statement (p a : ℕ) (hp : Nat.Prime p) (ha : ¬p ∣ a) : a^(p-1) ≡ 1 [MOD p
 Conclusion "素数模数的欧拉函数等于 p-1。"
 
 /-- 素数的欧拉函数值为该数减一。 -/
-TheoremDoc Nat.totient_prime as "Nat.totient_prime" in "模幂"
+TheoremDoc Nat.totient_prime as "Nat.totient_prime" in "同余与模幂"
 NewTheorem Nat.totient_prime

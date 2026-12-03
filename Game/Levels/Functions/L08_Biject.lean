@@ -14,5 +14,5 @@ Statement (f : Nat → Nat) (hinj : Function.Injective f) (hsurj : Function.Surj
 Conclusion "证明某函数是双射时，可以分别寻找左逆和右逆。"
 
 /-- 双射同时具有单射性与满射性。 -/
-DefinitionDoc Function.Bijective as "Bijective" in "函数"
+DefinitionDoc Function.Bijective as "Bijective" in "函数与等价"
 NewDefinition Function.Bijective

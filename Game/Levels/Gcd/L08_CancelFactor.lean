@@ -12,5 +12,5 @@ Statement (a b c : Nat) (hab : Nat.Coprime a b) (h : a ∣ b * c) : a ∣ c := b
 Conclusion "互素性让不可从 b 获得的因子全部来自 c。"
 
 /-- 若 a 与 b 互素且 a 整除 b*c，则 a 整除 c。 -/
-TheoremDoc Nat.Coprime.dvd_of_dvd_mul_left as "Nat.Coprime.dvd_of_dvd_mul_left" in "数论"
+TheoremDoc Nat.Coprime.dvd_of_dvd_mul_left as "Nat.Coprime.dvd_of_dvd_mul_left" in "自然数与整除"
 NewTheorem Nat.Coprime.dvd_of_dvd_mul_left

@@ -19,8 +19,8 @@ Statement (d : ℕ) (hd : 0<d) : divide d hd (d-1)=(0,d-1) ∧ divide d hd d=(1,
 Conclusion "边界例子同时验证商跳变和余数归零。"
 
 /-- 依赖条件为假时选用右分支。 -/
-TheoremDoc dite_eq_right as "dite_eq_right" in "强归纳与商余算法"
+TheoremDoc dite_eq_right as "dite_eq_right" in "商余与归纳"
 
 /-- 自然数减去自身所得为零。 -/
-TheoremDoc Nat.sub_self as "Nat.sub_self" in "强归纳与商余算法"
+TheoremDoc Nat.sub_self as "Nat.sub_self" in "商余与归纳"
 NewTheorem dite_eq_right Nat.sub_self

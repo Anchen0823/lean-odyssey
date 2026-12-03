@@ -18,5 +18,5 @@ Statement {Ω : Type*} [Fintype Ω] [DecidableEq Ω] (P : FiniteLaw Ω) (a b : F
 Conclusion "交换交集里的事件不改变概率，条件分母会随方向改变。"
 
 /-- 交换有限交的两个事件。 -/
-TheoremDoc Finset.inter_comm as "Finset.inter_comm" in "条件概率"
+TheoremDoc Finset.inter_comm as "Finset.inter_comm" in "有限概率与耦合"
 NewTheorem Finset.inter_comm

@@ -17,5 +17,5 @@ Statement (A B : Matrix (Fin 2) (Fin 2) ℤ) : (A * B) 0 1 = A 0 0 * B 0 1 + A 0
 Conclusion "右上角来自第一行与第二列的点积。"
 
 /-- 对 Fin 2 的求和展开为在 0 和 1 处的两项。 -/
-TheoremDoc Fin.sum_univ_two as "Fin.sum_univ_two" in "矩阵"
+TheoremDoc Fin.sum_univ_two as "Fin.sum_univ_two" in "矩阵与行列式"
 NewTheorem Fin.sum_univ_two

@@ -16,5 +16,5 @@ Statement (q : ℕ) : 3^(4*q+2) ≡ 9 [MOD 10] := by
 Conclusion "一次小指数计算确定整个无穷子序列的末位。"
 
 /-- 同余式两边可以同乘一个右因子。 -/
-TheoremDoc Nat.ModEq.mul_right as "Nat.ModEq.mul_right" in "模幂"
+TheoremDoc Nat.ModEq.mul_right as "Nat.ModEq.mul_right" in "同余与模幂"
 NewTheorem Nat.ModEq.mul_right

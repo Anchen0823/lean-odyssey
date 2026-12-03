@@ -20,11 +20,11 @@ Statement (c d a : ℝ) : HasDerivAt (fun x : ℝ => c*x+d) c a := by
 Conclusion "在任何点，线性部分的系数都是同一个 c。"
 
 /-- 函数 x ↦ c*x 的导数恒为 c。 -/
-TheoremDoc hasDerivAt_const_mul as "hasDerivAt_const_mul" in "一元微分"
+TheoremDoc hasDerivAt_const_mul as "hasDerivAt_const_mul" in "微分与积分"
 
 /-- 常函数在任何点的导数为零。 -/
-TheoremDoc hasDerivAt_const as "hasDerivAt_const" in "一元微分"
+TheoremDoc hasDerivAt_const as "hasDerivAt_const" in "微分与积分"
 
 /-- 逐点相加的两个函数可以逐项求导。 -/
-TheoremDoc HasDerivAt.fun_add as "HasDerivAt.fun_add" in "一元微分"
+TheoremDoc HasDerivAt.fun_add as "HasDerivAt.fun_add" in "微分与积分"
 NewTheorem hasDerivAt_const_mul hasDerivAt_const HasDerivAt.fun_add

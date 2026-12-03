@@ -14,10 +14,10 @@ Statement (a b : Nat) : Nat.gcd a b ∣ a ∧ Nat.gcd a b ∣ b := by
 Conclusion "公因数性质提供了两个方向固定的整除事实。"
 
 /-- 最大公约数整除左侧输入。 -/
-TheoremDoc Nat.gcd_dvd_left as "Nat.gcd_dvd_left" in "数论"
+TheoremDoc Nat.gcd_dvd_left as "Nat.gcd_dvd_left" in "自然数与整除"
 /-- 最大公约数整除右侧输入。 -/
-TheoremDoc Nat.gcd_dvd_right as "Nat.gcd_dvd_right" in "数论"
+TheoremDoc Nat.gcd_dvd_right as "Nat.gcd_dvd_right" in "自然数与整除"
 NewTheorem Nat.gcd_dvd_left Nat.gcd_dvd_right
 /-- 自然数最大公约数；Nat.gcd 0 0 等于零。 -/
-DefinitionDoc Nat.gcd as "Nat.gcd" in "数论"
+DefinitionDoc Nat.gcd as "Nat.gcd" in "自然数与整除"
 NewDefinition Nat.gcd

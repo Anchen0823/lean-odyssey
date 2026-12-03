@@ -30,5 +30,5 @@ theorem OdysseyMoments.product {Ω : Type*} [Fintype Ω] (P : FiniteLaw Ω) (X Y
   MyGame.Covariance.level5 P X Y
 
 /-- 协方差等于乘积的期望减去两个期望的乘积。 -/
-TheoremDoc OdysseyMoments.product as "OdysseyMoments.product" in "协方差"
+TheoremDoc OdysseyMoments.product as "OdysseyMoments.product" in "期望与协方差"
 NewTheorem OdysseyMoments.product

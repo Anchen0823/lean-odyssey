@@ -14,5 +14,5 @@ Statement (m c a b : ℕ) (hc : m.Coprime c) (h : c * a ≡ c * b [MOD m]) : a �
 Conclusion "是否可以约分由因子与模数的最大公约数决定。"
 
 /-- 与模数互素的因子可以从同余式两侧约去。 -/
-TheoremDoc Nat.ModEq.cancel_left_of_coprime as "Nat.ModEq.cancel_left_of_coprime" in "同余算术"
+TheoremDoc Nat.ModEq.cancel_left_of_coprime as "Nat.ModEq.cancel_left_of_coprime" in "同余与模幂"
 NewTheorem Nat.ModEq.cancel_left_of_coprime

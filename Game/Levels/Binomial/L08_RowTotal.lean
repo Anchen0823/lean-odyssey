@@ -13,8 +13,8 @@ Statement (s : Finset ℕ) : (∑ k ∈ Finset.range (s.card+1), (s.powersetCard
 Conclusion "对各个 k 的计数求和，得到每个元素选或不选的全部方案。"
 
 /-- 杨辉三角第 n 行的总和等于 2 的 n 次幂。 -/
-TheoremDoc Nat.sum_range_choose as "Nat.sum_range_choose" in "二项式计数"
+TheoremDoc Nat.sum_range_choose as "Nat.sum_range_choose" in "组合计数"
 
 /-- 一个 n 元有限集的幂集有 2 的 n 次方个成员。 -/
-TheoremDoc Finset.card_powerset as "Finset.card_powerset" in "二项式计数"
+TheoremDoc Finset.card_powerset as "Finset.card_powerset" in "组合计数"
 NewTheorem Nat.sum_range_choose Finset.card_powerset

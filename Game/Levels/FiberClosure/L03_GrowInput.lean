@@ -17,8 +17,8 @@ Statement {α β : Type*} (f : α → β) (s t : Set α) (st : s ⊆ t) : fiberH
 Conclusion "单调性可用于在不同初始信息量之间比较补全。"
 
 /-- 原像保持输入集合的包含关系。 -/
-TheoremDoc Set.preimage_mono as "Set.preimage_mono" in "集合补全"
+TheoremDoc Set.preimage_mono as "Set.preimage_mono" in "集合与划分"
 
 /-- 像保持源集合的包含关系。 -/
-TheoremDoc Set.image_mono as "Set.image_mono" in "集合补全"
+TheoremDoc Set.image_mono as "Set.image_mono" in "集合与划分"
 NewTheorem Set.preimage_mono Set.image_mono

@@ -22,12 +22,12 @@ Statement {Ω : Type*} [Fintype Ω] [DecidableEq Ω] (P : FiniteLaw Ω) (a b : F
 Conclusion "正分母使归一化有明确的数学含义。"
 
 /-- 对一个正概率条件重新归一化后的事件概率。 -/
-DefinitionDoc Odyssey.FiniteLaw.given as "Odyssey.FiniteLaw.given" in "条件概率"
+DefinitionDoc Odyssey.FiniteLaw.given as "Odyssey.FiniteLaw.given" in "概率与统计"
 
 /-- 当分母为正，商至多为一可以转为分子不超过分母。 -/
-TheoremDoc div_le_one as "div_le_one" in "条件概率"
+TheoremDoc div_le_one as "div_le_one" in "有限概率与耦合"
 
 /-- 两个非负数相除得到非负数。 -/
-TheoremDoc div_nonneg as "div_nonneg" in "条件概率"
+TheoremDoc div_nonneg as "div_nonneg" in "有限概率与耦合"
 NewDefinition Odyssey.FiniteLaw.given
 NewTheorem div_le_one div_nonneg

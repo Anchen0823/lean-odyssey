@@ -20,5 +20,5 @@ theorem OdysseyProj.hidden {K V : Type*} [Field K] [AddCommGroup V] [Module K V]
   MyGame.LinearProjections.level2 p idem v
 
 /-- 任意向量与其投影的差落在投影的核内。 -/
-TheoremDoc OdysseyProj.hidden as "OdysseyProj.hidden" in "线性投影"
+TheoremDoc OdysseyProj.hidden as "OdysseyProj.hidden" in "维数与投影"
 NewTheorem OdysseyProj.hidden

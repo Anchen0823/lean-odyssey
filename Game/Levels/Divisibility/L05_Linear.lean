@@ -15,7 +15,7 @@ Statement (d a b m n : Int) (ha : d ∣ a) (hb : d ∣ b) : d ∣ m * a + n * b 
 Conclusion "权重可以为负，从而同时覆盖加法和减法。"
 
 /-- 整除两个加数即可整除它们的和。 -/
-TheoremDoc Int.dvd_add as "Int.dvd_add" in "整除"
+TheoremDoc Int.dvd_add as "Int.dvd_add" in "素因数与整除"
 /-- 已知 d ∣ a，可推出 d ∣ m * a。 -/
-TheoremDoc dvd_mul_of_dvd_right as "dvd_mul_of_dvd_right" in "整除"
+TheoremDoc dvd_mul_of_dvd_right as "dvd_mul_of_dvd_right" in "素因数与整除"
 NewTheorem Int.dvd_add dvd_mul_of_dvd_right

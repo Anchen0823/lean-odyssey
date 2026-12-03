@@ -19,12 +19,12 @@ Statement {α β γ : Type*} [MetricSpace α] [MetricSpace β] [MetricSpace γ] 
 Conclusion "每次变换的误差倍率会相乘。"
 
 /-- 用全局非负常数约束距离的放大倍率。 -/
-DefinitionDoc LipschitzWith as "LipschitzWith" in "度量空间"
+DefinitionDoc LipschitzWith as "LipschitzWith" in "极限与微积分"
 
 /-- 把距离倍率应用于具体输入。 -/
-TheoremDoc LipschitzWith.dist_le_mul as "LipschitzWith.dist_le_mul" in "度量空间"
+TheoremDoc LipschitzWith.dist_le_mul as "LipschitzWith.dist_le_mul" in "度量与连续性"
 
 /-- 复合映射的距离倍率可以取各倍率的乘积。 -/
-TheoremDoc LipschitzWith.comp as "LipschitzWith.comp" in "度量空间"
+TheoremDoc LipschitzWith.comp as "LipschitzWith.comp" in "度量与连续性"
 NewDefinition LipschitzWith
 NewTheorem LipschitzWith.dist_le_mul LipschitzWith.comp

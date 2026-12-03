@@ -18,5 +18,5 @@ Statement (K : Type*) [Field K] (p : ℕ) [CharP K p] (pos : p ≠ 0) : p.Prime 
 Conclusion "模六的现象不能在域中出现。"
 
 /-- 整环的特征是素数或零。 -/
-TheoremDoc CharP.char_is_prime_or_zero as "CharP.char_is_prime_or_zero" in "环的特征与幂映射"
+TheoremDoc CharP.char_is_prime_or_zero as "CharP.char_is_prime_or_zero" in "环与商环"
 NewTheorem CharP.char_is_prime_or_zero

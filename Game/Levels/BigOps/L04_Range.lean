@@ -15,9 +15,9 @@ Statement (f : Nat → Nat) (n : Nat) : (∑ i ∈ Finset.range (n + 1), f i) = 
 Conclusion "范围上界是开端点，最后一项的下标比上界小一。"
 
 /-- 把半开范围末尾的新项拆出来。 -/
-TheoremDoc Finset.sum_range_succ as "Finset.sum_range_succ" in "有限运算"
+TheoremDoc Finset.sum_range_succ as "Finset.sum_range_succ" in "有限和与计数"
 NewTheorem Finset.sum_range_succ
 
 /-- 从零开始、小于 n 的所有自然数组成的有限集。 -/
-DefinitionDoc Finset.range as "Finset.range" in "有限运算"
+DefinitionDoc Finset.range as "Finset.range" in "有限集合与计数"
 NewDefinition Finset.range

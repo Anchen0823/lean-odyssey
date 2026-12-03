@@ -19,18 +19,18 @@ Statement {α : Type*} [MetricSpace α] [CompleteSpace α] [Nonempty α] {K : �
 Conclusion "严格压缩、完备与非空三个条件共同支持从任意初值找到同一个解。"
 
 /-- 映射在给定点的值等于该点。 -/
-DefinitionDoc Function.IsFixedPt as "Function.IsFixedPt" in "度量空间"
+DefinitionDoc Function.IsFixedPt as "Function.IsFixedPt" in "极限与微积分"
 
 /-- 在非空完备空间中选取压缩映射的不动点。 -/
-DefinitionDoc ContractingWith.fixedPoint as "ContractingWith.fixedPoint" in "度量空间"
+DefinitionDoc ContractingWith.fixedPoint as "ContractingWith.fixedPoint" in "极限与微积分"
 
 /-- 验证选定点是不动点。 -/
-TheoremDoc ContractingWith.fixedPoint_isFixedPt as "ContractingWith.fixedPoint_isFixedPt" in "度量空间"
+TheoremDoc ContractingWith.fixedPoint_isFixedPt as "ContractingWith.fixedPoint_isFixedPt" in "度量与连续性"
 
 /-- 任意不动点都等于选定点。 -/
-TheoremDoc ContractingWith.fixedPoint_unique as "ContractingWith.fixedPoint_unique" in "度量空间"
+TheoremDoc ContractingWith.fixedPoint_unique as "ContractingWith.fixedPoint_unique" in "度量与连续性"
 
 /-- 从任意起点迭代都趋于同一不动点。 -/
-TheoremDoc ContractingWith.tendsto_iterate_fixedPoint as "ContractingWith.tendsto_iterate_fixedPoint" in "度量空间"
+TheoremDoc ContractingWith.tendsto_iterate_fixedPoint as "ContractingWith.tendsto_iterate_fixedPoint" in "度量与连续性"
 NewDefinition Function.IsFixedPt ContractingWith.fixedPoint
 NewTheorem ContractingWith.fixedPoint_isFixedPt ContractingWith.fixedPoint_unique ContractingWith.tendsto_iterate_fixedPoint

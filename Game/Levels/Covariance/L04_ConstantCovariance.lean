@@ -18,5 +18,5 @@ Statement {Ω : Type*} [Fintype Ω] (P : FiniteLaw Ω) (X : Ω → ℝ) (c : ℝ
 Conclusion "一个没有波动的变量与任何变量的协方差为零。"
 
 /-- 常量收益的期望就是它自身。 -/
-TheoremDoc Odyssey.FiniteLaw.mean_const as "Odyssey.FiniteLaw.mean_const" in "协方差"
+TheoremDoc Odyssey.FiniteLaw.mean_const as "Odyssey.FiniteLaw.mean_const" in "期望与协方差"
 NewTheorem Odyssey.FiniteLaw.mean_const

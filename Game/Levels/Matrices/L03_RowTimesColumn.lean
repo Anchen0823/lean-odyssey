@@ -17,5 +17,5 @@ Statement (A : Matrix (Fin 2) (Fin 3) ℤ) (B : Matrix (Fin 3) (Fin 4) ℤ) (i :
 Conclusion "乘积的行索引来自左矩阵，列索引来自右矩阵。"
 
 /-- 矩阵乘积的一个坐标是一行与一列逐项乘积之和。 -/
-TheoremDoc Matrix.mul_apply as "Matrix.mul_apply" in "矩阵"
+TheoremDoc Matrix.mul_apply as "Matrix.mul_apply" in "矩阵与行列式"
 NewTheorem Matrix.mul_apply

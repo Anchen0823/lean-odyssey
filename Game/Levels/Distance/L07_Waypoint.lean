@@ -17,5 +17,5 @@ Statement (x y z r s : ℝ) (hxy : |x - y| ≤ r) (hyz : |y - z| ≤ s) : |x - z
 Conclusion "折线的两段长度可以分别估计，再合并成端点距离的上界。"
 
 /-- 三点距离的三角不等式，第二个参数是中间点。 -/
-TheoremDoc abs_sub_le as "abs_sub_le" in "绝对值与距离"
+TheoremDoc abs_sub_le as "abs_sub_le" in "序与不等式"
 NewTheorem abs_sub_le

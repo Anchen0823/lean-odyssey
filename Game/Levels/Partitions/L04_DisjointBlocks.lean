@@ -16,5 +16,5 @@ Statement {α : Type*} (r : Setoid α) {s t : Set α} (hs : s ∈ r.classes) (ht
 Conclusion "划分的覆盖与不同块不交这两个性质现在都有证据。"
 
 /-- 用公共点会导出矛盾来刻画集合不交。 -/
-TheoremDoc Set.disjoint_left as "Set.disjoint_left" in "集合划分"
+TheoremDoc Set.disjoint_left as "Set.disjoint_left" in "集合与划分"
 NewTheorem Set.disjoint_left

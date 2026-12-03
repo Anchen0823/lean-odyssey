@@ -20,5 +20,5 @@ Statement {G X : Type*} [Group G] [MulAction G X] (x y z : X) (h : y ∈ orbit G
 Conclusion "从长路径提取一个操作要保持乘法方向。"
 
 /-- 乘积元素的作用等于依次施加两个操作。 -/
-TheoremDoc SemigroupAction.mul_smul as "mul_smul" in "群作用"
+TheoremDoc SemigroupAction.mul_smul as "mul_smul" in "群作用与指数"
 NewTheorem SemigroupAction.mul_smul

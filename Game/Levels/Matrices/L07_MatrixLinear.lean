@@ -19,5 +19,5 @@ Statement (A : Matrix (Fin 2) (Fin 2) ℤ) (u v : Fin 2 → ℤ) : A.mulVecLin (
 Conclusion "mulVecLin 把基于坐标的运算接到抽象线性映射的定理上。"
 
 /-- 把矩阵表示成作用在坐标向量上的线性映射。 -/
-DefinitionDoc Matrix.mulVecLin as "Matrix.mulVecLin" in "矩阵"
+DefinitionDoc Matrix.mulVecLin as "Matrix.mulVecLin" in "线性代数与矩阵"
 NewDefinition Matrix.mulVecLin

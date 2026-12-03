@@ -19,5 +19,5 @@ theorem OdysseyGame.pack (pay : Bool → Bool → Bool) (h : ∀ a, ∃ b, pay a
   MyGame.StrategyGames.level7 pay h
 
 /-- 把逐行失败见证合成为后手的反制策略。 -/
-TheoremDoc OdysseyGame.pack as "OdysseyGame.pack" in "对局策略"
+TheoremDoc OdysseyGame.pack as "OdysseyGame.pack" in "路径与策略"
 NewTheorem OdysseyGame.pack

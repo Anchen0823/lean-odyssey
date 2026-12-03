@@ -23,5 +23,5 @@ theorem OdysseyIncidence.capacity {α β : Type*} [Fintype α] [Fintype β] (R :
   MyGame.Incidence.level8 R d k low high
 
 /-- 每行的下界和每列的上界给出关联表的总容量限制。 -/
-TheoremDoc OdysseyIncidence.capacity as "OdysseyIncidence.capacity" in "双计数"
+TheoremDoc OdysseyIncidence.capacity as "OdysseyIncidence.capacity" in "有限和与计数"
 NewTheorem OdysseyIncidence.capacity

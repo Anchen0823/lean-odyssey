@@ -21,5 +21,5 @@ Statement (a : ℝ) : deriv (fun x : ℝ => x^2-4*x+5) a = 0 ↔ a=2 := by
 Conclusion "这个临界点来自一阶必要条件。确定极值还需要额外论证。"
 
 /-- 逐点相减的两个函数可以逐项求导。 -/
-TheoremDoc HasDerivAt.fun_sub as "HasDerivAt.fun_sub" in "一元微分"
+TheoremDoc HasDerivAt.fun_sub as "HasDerivAt.fun_sub" in "微分与积分"
 NewTheorem HasDerivAt.fun_sub

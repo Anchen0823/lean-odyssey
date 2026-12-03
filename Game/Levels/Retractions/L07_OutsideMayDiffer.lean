@@ -17,5 +17,5 @@ Statement : ∃ g h : Option ℕ → ℕ, LeftInverse g some ∧ LeftInverse h s
 Conclusion "仅靠左逆不能强迫像外的恢复值相同。"
 
 /-- 在 some 情形返回所存值，在 none 情形使用指定默认值。 -/
-DefinitionDoc Option.getD as "Option.getD" in "恢复函数"
+DefinitionDoc Option.getD as "Option.getD" in "函数与等价"
 NewDefinition Option.getD

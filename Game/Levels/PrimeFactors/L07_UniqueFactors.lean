@@ -17,8 +17,8 @@ Statement (a b : List ℕ) (ha : ∀ p ∈ a, Nat.Prime p) (hb : ∀ p ∈ b, Na
 Conclusion "素因数分解的唯一性保留每种素数的重数，允许重排。"
 
 /-- 把一个列表重排关系反向使用。 -/
-TheoremDoc List.Perm.symm as "List.Perm.symm" in "素因数"
+TheoremDoc List.Perm.symm as "List.Perm.symm" in "素因数与整除"
 
 /-- 将两次列表重排连接起来。 -/
-TheoremDoc List.Perm.trans as "List.Perm.trans" in "素因数"
+TheoremDoc List.Perm.trans as "List.Perm.trans" in "素因数与整除"
 NewTheorem List.Perm.symm List.Perm.trans

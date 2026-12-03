@@ -16,5 +16,5 @@ Statement (v : ℕ → Bool) (p : Formula) : (Formula.neg p).eval v=true ↔ p.e
 Conclusion "布尔假值可以作为真值表中的否定证据。"
 
 /-- 将真和假互换的布尔操作。 -/
-DefinitionDoc Bool.not as "Bool.not" in "命题语义"
+DefinitionDoc Bool.not as "Bool.not" in "逻辑与等式"
 NewDefinition Bool.not

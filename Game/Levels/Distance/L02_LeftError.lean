@@ -17,5 +17,5 @@ Statement (x c : ℝ) (h : x ≤ c) : |x - c| = c - x := by
 Conclusion "左右两侧的距离都非负，减法顺序随位置改变。"
 
 /-- 当 t 非正时，把 |t| 改写成 -t。 -/
-TheoremDoc abs_of_nonpos as "abs_of_nonpos" in "绝对值与距离"
+TheoremDoc abs_of_nonpos as "abs_of_nonpos" in "序与不等式"
 NewTheorem abs_of_nonpos

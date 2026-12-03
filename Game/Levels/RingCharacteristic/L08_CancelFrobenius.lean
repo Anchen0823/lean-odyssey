@@ -21,5 +21,5 @@ Statement (K : Type*) [Field K] (p : ℕ) [Fact p.Prime] [CharP K p] (x y : K) :
 Conclusion "域上的单射弗罗贝尼乌斯使取素数次幂的过程不会产生额外碰撞。"
 
 /-- 在约化环上 Frobenius 映射是单射。 -/
-TheoremDoc frobenius_inj as "frobenius_inj" in "环的特征与幂映射"
+TheoremDoc frobenius_inj as "frobenius_inj" in "环与商环"
 NewTheorem frobenius_inj

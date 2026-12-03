@@ -16,9 +16,9 @@ Statement {R S : Type*} [CommRing R] [CommRing S] (I : Ideal R) (f : R →+* S) 
 Conclusion "降下来的同态把每个余类送到其任何代表元的像。"
 
 /-- 降到商环的映射在代表元上与原映射一致。 -/
-TheoremDoc Ideal.Quotient.lift_mk as "Ideal.Quotient.lift_mk" in "商环"
+TheoremDoc Ideal.Quotient.lift_mk as "Ideal.Quotient.lift_mk" in "环与商环"
 NewTheorem Ideal.Quotient.lift_mk
 
 /-- 原环同态在理想上为零时，沿商映射得到一个新同态。 -/
-DefinitionDoc Ideal.Quotient.lift as "Ideal.Quotient.lift" in "商环"
+DefinitionDoc Ideal.Quotient.lift as "Ideal.Quotient.lift" in "群与环"
 NewDefinition Ideal.Quotient.lift

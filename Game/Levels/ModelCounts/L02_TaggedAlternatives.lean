@@ -18,5 +18,5 @@ Statement (m n : ℕ) : Fintype.card (Fin m ⊕ Fin n)=m+n := by
 Conclusion "加法计数要求在记录中保留互斥的类别。"
 
 /-- 互斥的带标签分支按加法计数。 -/
-TheoremDoc Fintype.card_sum as "Fintype.card_sum" in "有限计数"
+TheoremDoc Fintype.card_sum as "Fintype.card_sum" in "有限集合"
 NewTheorem Fintype.card_sum

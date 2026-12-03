@@ -14,5 +14,5 @@ Statement (d m a b : ℕ) (hd : d ∣ m) (h : a ≡ b [MOD m]) : a ≡ b [MOD d]
 Conclusion "模数之间的整除方向决定可以保留多少信息。"
 
 /-- 对模数的因数也保持同余。 -/
-TheoremDoc Nat.ModEq.of_dvd as "Nat.ModEq.of_dvd" in "同余算术"
+TheoremDoc Nat.ModEq.of_dvd as "Nat.ModEq.of_dvd" in "同余与模幂"
 NewTheorem Nat.ModEq.of_dvd

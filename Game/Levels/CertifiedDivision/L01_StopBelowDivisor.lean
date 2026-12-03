@@ -17,9 +17,9 @@ Statement (n d : ℕ) (hd : 0<d) (h : n<d) : divide d hd n=(0,n) := by
 Conclusion "每个停止状态都有明确的返回值。"
 
 /-- 反复扣减正除数，同时返回商和余数。 -/
-DefinitionDoc OdysseyDivision.divide as "OdysseyDivision.divide" in "强归纳与商余算法"
+DefinitionDoc OdysseyDivision.divide as "OdysseyDivision.divide" in "自然数与整除"
 
 /-- 依赖条件为真时选用左分支。 -/
-TheoremDoc dite_eq_left as "dite_eq_left" in "强归纳与商余算法"
+TheoremDoc dite_eq_left as "dite_eq_left" in "商余与归纳"
 NewDefinition OdysseyDivision.divide
 NewTheorem dite_eq_left

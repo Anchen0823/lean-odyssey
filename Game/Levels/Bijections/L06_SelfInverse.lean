@@ -14,5 +14,5 @@ Statement {α : Type*} (f : α → α) (h : Function.Involutive f) : ∃ e : α 
 Conclusion "交换两个位置是一个常见的自逆置换。"
 
 /-- 一个函数连续应用两次等于原输入。 -/
-DefinitionDoc Function.Involutive as "Function.Involutive" in "双射"
+DefinitionDoc Function.Involutive as "Function.Involutive" in "函数与等价"
 NewDefinition Function.Involutive

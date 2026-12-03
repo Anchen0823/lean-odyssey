@@ -16,9 +16,9 @@ Statement {R : Type*} [CommRing R] (I : Ideal R) (a : R) : Ideal.Quotient.mk I a
 Conclusion "零类包含的所有代表元正好构成这个理想。"
 
 /-- 商映射的像等于零当且仅当代表元属于理想。 -/
-TheoremDoc Ideal.Quotient.eq_zero_iff_mem as "Ideal.Quotient.eq_zero_iff_mem" in "商环"
+TheoremDoc Ideal.Quotient.eq_zero_iff_mem as "Ideal.Quotient.eq_zero_iff_mem" in "环与商环"
 NewTheorem Ideal.Quotient.eq_zero_iff_mem
 
 /-- 把原环元素送到它的商类。 -/
-DefinitionDoc Ideal.Quotient.mk as "Ideal.Quotient.mk" in "商环"
+DefinitionDoc Ideal.Quotient.mk as "Ideal.Quotient.mk" in "群与环"
 NewDefinition Ideal.Quotient.mk

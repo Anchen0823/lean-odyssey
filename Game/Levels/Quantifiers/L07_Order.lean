@@ -20,5 +20,5 @@ Statement : (∀ x : Nat, ∃ y : Nat, y = x + 1) ∧ ¬ (∃ y : Nat, ∀ x : N
 Conclusion "全称在前时见证可随输入变化；存在在前时只能预先选一个见证。"
 
 /-- 每个对象等于其自身。Eq.refl x 的类型是 x = x。 -/
-DefinitionDoc Eq.refl as "Eq.refl" in "等式"
+DefinitionDoc Eq.refl as "Eq.refl" in "逻辑与等式"
 NewDefinition Eq.refl

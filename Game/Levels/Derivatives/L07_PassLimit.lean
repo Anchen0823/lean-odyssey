@@ -20,5 +20,5 @@ Statement (f : ℝ → ℝ) (u : ℕ → ℝ) (a m : ℝ) (hf : HasDerivAt f m a
 Conclusion "有一阶近似的函数不会破坏该点的数列极限。"
 
 /-- 点可导蕴含在该点连续。 -/
-TheoremDoc HasDerivAt.continuousAt as "HasDerivAt.continuousAt" in "一元微分"
+TheoremDoc HasDerivAt.continuousAt as "HasDerivAt.continuousAt" in "微分与积分"
 NewTheorem HasDerivAt.continuousAt

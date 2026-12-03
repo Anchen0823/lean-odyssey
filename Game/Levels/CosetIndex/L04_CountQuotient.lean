@@ -18,15 +18,15 @@ Statement {G : Type*} [Group G] (H : Subgroup G) (order : Nat.card G=36) (subord
 Conclusion "在有限群里，陪集计数将元素总数分成等大的块。"
 
 /-- 左陪集的个数。 -/
-DefinitionDoc Subgroup.index as "Subgroup.index" in "陪集与指数"
+DefinitionDoc Subgroup.index as "Subgroup.index" in "群与环"
 
 /-- 子群阶乘以指数得到环境群的阶。 -/
-TheoremDoc Subgroup.card_mul_index as "Subgroup.card_mul_index" in "陪集与指数"
+TheoremDoc Subgroup.card_mul_index as "Subgroup.card_mul_index" in "群作用与指数"
 
 /-- 将指数解释为陪集类型的基数。 -/
-TheoremDoc Subgroup.index_eq_card as "Subgroup.index_eq_card" in "陪集与指数"
+TheoremDoc Subgroup.index_eq_card as "Subgroup.index_eq_card" in "群作用与指数"
 
 /-- 交换两个因子的子群阶公式。 -/
-TheoremDoc Subgroup.index_mul_card as "Subgroup.index_mul_card" in "陪集与指数"
+TheoremDoc Subgroup.index_mul_card as "Subgroup.index_mul_card" in "群作用与指数"
 NewDefinition Subgroup.index
 NewTheorem Subgroup.card_mul_index Subgroup.index_eq_card Subgroup.index_mul_card

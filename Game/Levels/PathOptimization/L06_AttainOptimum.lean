@@ -28,17 +28,17 @@ theorem OdysseyDP.attain (xs : List ℕ) : ∃ chosen, Feasible xs chosen ∧ ch
   MyGame.PathOptimization.level6 xs
 
 /-- 存在一个得分达到规格上界的合法方案。 -/
-TheoremDoc OdysseyDP.attain as "OdysseyDP.attain" in "路径规划"
+TheoremDoc OdysseyDP.attain as "OdysseyDP.attain" in "路径与策略"
 
 /-- 按最优得分规格的三个分支同时提供所需的归纳假设。 -/
-TheoremDoc OdysseyPath.optimum.induct as "OdysseyPath.optimum.induct" in "路径选择与动态规划"
+TheoremDoc OdysseyPath.optimum.induct as "OdysseyPath.optimum.induct" in "路径与策略"
 
 /-- 左项不大于右项时最大值等于右项。 -/
-TheoremDoc max_eq_right as "max_eq_right" in "路径选择与动态规划"
+TheoremDoc max_eq_right as "max_eq_right" in "路径与策略"
 
 /-- 右项不大于左项时最大值等于左项。 -/
-TheoremDoc max_eq_left as "max_eq_left" in "路径选择与动态规划"
+TheoremDoc max_eq_left as "max_eq_left" in "路径与策略"
 
 /-- 由线序中反向比较失败得到同向弱不等式。 -/
-TheoremDoc le_of_not_ge as "le_of_not_ge" in "路径选择与动态规划"
+TheoremDoc le_of_not_ge as "le_of_not_ge" in "路径与策略"
 NewTheorem OdysseyDP.attain OdysseyPath.optimum.induct max_eq_right max_eq_left le_of_not_ge

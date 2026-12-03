@@ -20,5 +20,5 @@ Statement {α β : Type*} (f : α → β) : (∀ x : α, fiberHull f {x}={x}) �
 Conclusion "检测每一个单点已足以判断观测是否在整个输入空间中保留所有区别。"
 
 /-- 单射使集合的像再取原像后恢复原集合。 -/
-TheoremDoc Set.preimage_image_eq as "Set.preimage_image_eq" in "集合补全"
+TheoremDoc Set.preimage_image_eq as "Set.preimage_image_eq" in "集合与划分"
 NewTheorem Set.preimage_image_eq

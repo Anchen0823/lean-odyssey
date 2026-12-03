@@ -16,5 +16,5 @@ Statement (f : (ℝ × ℝ) →ₗ[ℝ] ℝ) (c : ℝ) (v : ℝ × ℝ) : f (c �
 Conclusion "输入与输出可以属于不同空间，同一个标量作用在两侧。"
 
 /-- 将输入中的标量移到映射外面。 -/
-TheoremDoc LinearMap.map_smul as "LinearMap.map_smul" in "线性代数"
+TheoremDoc LinearMap.map_smul as "LinearMap.map_smul" in "线性代数与矩阵"
 NewTheorem LinearMap.map_smul

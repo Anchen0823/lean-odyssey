@@ -14,11 +14,11 @@ Statement (m a b : ℕ) (h : a ≡ b [MOD m]) : a ^ 2 + 2 * a + 1 ≡ b ^ 2 + 2 
 Conclusion "用相同的运算构造两个表达式，可以逐层传递同余。"
 
 /-- 对同余式两边取相同的自然数次幂。 -/
-TheoremDoc Nat.ModEq.pow as "Nat.ModEq.pow" in "同余算术"
+TheoremDoc Nat.ModEq.pow as "Nat.ModEq.pow" in "同余与模幂"
 /-- 将同一模数的两条同余式逐项相加。 -/
-TheoremDoc Nat.ModEq.add as "Nat.ModEq.add" in "同余算术"
+TheoremDoc Nat.ModEq.add as "Nat.ModEq.add" in "同余与模幂"
 /-- 同时在等式两侧的左边乘上一个系数，保持同余。 -/
-TheoremDoc Nat.ModEq.mul_left as "Nat.ModEq.mul_left" in "同余算术"
+TheoremDoc Nat.ModEq.mul_left as "Nat.ModEq.mul_left" in "同余与模幂"
 /-- 对两个同余的代表元加上同一个自然数。 -/
-TheoremDoc Nat.ModEq.add_right as "Nat.ModEq.add_right" in "同余算术"
+TheoremDoc Nat.ModEq.add_right as "Nat.ModEq.add_right" in "同余与模幂"
 NewTheorem Nat.ModEq.pow Nat.ModEq.add Nat.ModEq.mul_left Nat.ModEq.add_right

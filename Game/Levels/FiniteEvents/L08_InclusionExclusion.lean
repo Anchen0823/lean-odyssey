@@ -17,5 +17,5 @@ Statement {Ω : Type*} [Fintype Ω] [DecidableEq Ω] (P : FiniteLaw Ω) (s t : F
 Conclusion "并集公式能精确处理属于两个事件的点。"
 
 /-- 并集与交集的和恰好修正重复计数。 -/
-TheoremDoc Finset.sum_union_inter as "Finset.sum_union_inter" in "有限概率"
+TheoremDoc Finset.sum_union_inter as "Finset.sum_union_inter" in "有限概率与耦合"
 NewTheorem Finset.sum_union_inter

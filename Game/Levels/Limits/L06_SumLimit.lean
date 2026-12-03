@@ -31,12 +31,12 @@ Statement (u v : ℕ → ℝ) (a b : ℝ) (hu : Filter.Tendsto u Filter.atTop (�
 Conclusion "max A B 让两个原本独立的估计在同一项上成立。"
 
 /-- max A B 取两个下标中较大的一个。 -/
-DefinitionDoc Max.max as "Max.max" in "数列极限"
+DefinitionDoc Max.max as "Max.max" in "极限与微积分"
 NewDefinition Max.max
 
 /-- 左侧下标不超过两个下标的最大值。 -/
-TheoremDoc le_max_left as "le_max_left" in "数列极限"
+TheoremDoc le_max_left as "le_max_left" in "极限与级数"
 
 /-- 右侧下标不超过两个下标的最大值。 -/
-TheoremDoc le_max_right as "le_max_right" in "数列极限"
+TheoremDoc le_max_right as "le_max_right" in "极限与级数"
 NewTheorem le_max_left le_max_right

@@ -16,5 +16,5 @@ Statement {R : Type*} [CommRing R] (I : Ideal R) (x t : R) (ht : t ∈ I) : Idea
 Conclusion "这条等式说明了同一个商类为什么有多个写法。"
 
 /-- 一个环元素加零得到自身。 -/
-TheoremDoc add_zero as "add_zero" in "商环"
+TheoremDoc add_zero as "add_zero" in "环与商环"
 NewTheorem add_zero

@@ -17,8 +17,8 @@ Statement {R S : Type*} [CommRing R] [CommRing S] (I : Ideal R) (f g : R ⧸ I �
 Conclusion "因为每个商类都有代表元，所有代表元上的取值决定了整个映射。"
 
 /-- 每个商环元素都有一个原环中的代表元。 -/
-TheoremDoc Ideal.Quotient.mk_surjective as "Ideal.Quotient.mk_surjective" in "商环"
+TheoremDoc Ideal.Quotient.mk_surjective as "Ideal.Quotient.mk_surjective" in "环与商环"
 
 /-- 两个环同态在所有输入处产生相同的像，就能推出同态相等。 -/
-TheoremDoc RingHom.ext as "RingHom.ext" in "商环"
+TheoremDoc RingHom.ext as "RingHom.ext" in "环与商环"
 NewTheorem Ideal.Quotient.mk_surjective RingHom.ext

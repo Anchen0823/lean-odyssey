@@ -16,8 +16,8 @@ Statement {α β : Type*} (f : α → β) (s t : Set α) : fiberHull f (s ∪ t)
 Conclusion "两批观测中的任一条见证都足以使点被补全。"
 
 /-- 像保持并集。 -/
-TheoremDoc Set.image_union as "Set.image_union" in "集合补全"
+TheoremDoc Set.image_union as "Set.image_union" in "集合与划分"
 
 /-- 原像保持并集。 -/
-TheoremDoc Set.preimage_union as "Set.preimage_union" in "集合补全"
+TheoremDoc Set.preimage_union as "Set.preimage_union" in "集合与划分"
 NewTheorem Set.image_union Set.preimage_union

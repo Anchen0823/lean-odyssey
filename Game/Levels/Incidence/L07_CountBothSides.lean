@@ -21,8 +21,8 @@ theorem OdysseyIncidence.flip_total {α β : Type*} [Fintype α] [Fintype β] (R
   MyGame.Incidence.level7 R
 
 /-- 按行求总度数等于按列求总度数。 -/
-TheoremDoc OdysseyIncidence.flip_total as "OdysseyIncidence.flip_total" in "双计数"
+TheoremDoc OdysseyIncidence.flip_total as "OdysseyIncidence.flip_total" in "有限和与计数"
 
 /-- 交换两个有限求和的顺序。 -/
-TheoremDoc Finset.sum_comm as "Finset.sum_comm" in "双计数"
+TheoremDoc Finset.sum_comm as "Finset.sum_comm" in "有限和与计数"
 NewTheorem OdysseyIncidence.flip_total Finset.sum_comm

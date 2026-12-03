@@ -18,5 +18,5 @@ Statement {Ω : Type*} [Fintype Ω] [DecidableEq Ω] (P : FiniteLaw Ω) {s t : F
 Conclusion "非互斥的两项相加时要扣除重叠。"
 
 /-- 互斥的两部分可分别求和后相加。 -/
-TheoremDoc Finset.sum_union as "Finset.sum_union" in "有限概率"
+TheoremDoc Finset.sum_union as "Finset.sum_union" in "有限概率与耦合"
 NewTheorem Finset.sum_union

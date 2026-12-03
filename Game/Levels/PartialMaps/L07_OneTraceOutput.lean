@@ -20,8 +20,8 @@ theorem OdysseyPartial.unique {α β : Type*} (f : α → Option β) (x : α) (u
   MyGame.PartialMaps.level7 f x u v hu hv
 
 /-- 同一个部分函数在固定输入上的成功输出唯一。 -/
-TheoremDoc OdysseyPartial.unique as "OdysseyPartial.unique" in "部分函数"
+TheoremDoc OdysseyPartial.unique as "OdysseyPartial.unique" in "程序与部分函数"
 
 /-- 相等的成功结果包含同一个值。 -/
-TheoremDoc Option.some.inj as "Option.some.inj" in "部分函数与成功轨迹"
+TheoremDoc Option.some.inj as "Option.some.inj" in "程序与部分函数"
 NewTheorem OdysseyPartial.unique Option.some.inj

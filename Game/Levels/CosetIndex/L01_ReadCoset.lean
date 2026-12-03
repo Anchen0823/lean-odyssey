@@ -15,5 +15,5 @@ Statement {G : Type*} [Group G] (H : Subgroup G) (x y : G) : (x : G ⧸ H)=(y : 
 Conclusion "此处只需子群，陪集集合本身即可使用。"
 
 /-- 两个左陪集相等当且仅当相对位移落在子群中。 -/
-TheoremDoc QuotientGroup.eq as "QuotientGroup.eq" in "陪集与指数"
+TheoremDoc QuotientGroup.eq as "QuotientGroup.eq" in "群作用与指数"
 NewTheorem QuotientGroup.eq

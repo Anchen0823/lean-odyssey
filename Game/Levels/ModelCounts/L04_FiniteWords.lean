@@ -18,5 +18,5 @@ Statement (k q : ℕ) : Fintype.card (Fin k → Fin q) = q^k := by
 Conclusion "零长度的字只有一个。"
 
 /-- 有限函数的数目来自各输入位置的独立选择。 -/
-TheoremDoc Fintype.card_fun as "Fintype.card_fun" in "有限计数"
+TheoremDoc Fintype.card_fun as "Fintype.card_fun" in "有限集合"
 NewTheorem Fintype.card_fun

@@ -18,9 +18,9 @@ Statement (p : Formula) (v w : ℕ → Bool) (agree : ∀ i, p.occurs i → v i=
 Conclusion "未出现的变量无论怎样取值，都不会干扰当前公式。"
 
 /-- 给定编号是否在公式的某个原子处出现。 -/
-DefinitionDoc OdysseyLogic.Formula.occurs as "OdysseyLogic.Formula.occurs" in "命题语义"
+DefinitionDoc OdysseyLogic.Formula.occurs as "OdysseyLogic.Formula.occurs" in "逻辑与等式"
 NewDefinition OdysseyLogic.Formula.occurs
 
 /-- 对二元运算的两个输入同时使用相等证据。 -/
-TheoremDoc congrArg₂ as "congrArg₂" in "命题语义"
+TheoremDoc congrArg₂ as "congrArg₂" in "逻辑与等式"
 NewTheorem congrArg₂

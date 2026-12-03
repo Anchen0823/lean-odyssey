@@ -20,7 +20,7 @@ Statement (R : Type*) [Ring R] (p : ℕ) [CharP R p] (h : ((35:ℕ):R)=0) : p=1 
 Conclusion "观测到的一个消失系数可以限制未知特征。"
 
 /-- 正自然数的任一自然数因数都不超过它。 -/
-TheoremDoc Nat.le_of_dvd as "Nat.le_of_dvd" in "环的特征"
+TheoremDoc Nat.le_of_dvd as "Nat.le_of_dvd" in "环与商环"
 
 /-- 给自然数或整数变量提供有限上下界，依次检查每个可能值。 -/
 TacticDoc interval_cases

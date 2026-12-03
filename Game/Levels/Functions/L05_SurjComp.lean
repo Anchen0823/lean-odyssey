@@ -17,5 +17,5 @@ Statement (f g : Nat → Nat) (hf : Function.Surjective f) (hg : Function.Surjec
 Conclusion "中间值把两个存在证明连接起来。"
 
 /-- 将 x = y 与 y = z 串成 x = z。 -/
-TheoremDoc Eq.trans as "Eq.trans" in "等式"
+TheoremDoc Eq.trans as "Eq.trans" in "逻辑与等式"
 NewTheorem Eq.trans

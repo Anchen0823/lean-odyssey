@@ -28,5 +28,5 @@ Statement (p : Formula) (sign : Bool) : (p.normalize sign).nodes+p.negations=p.n
 Conclusion "每个输入否定恰好消去一个节点，两个子树不会被重复复制。"
 
 /-- 输入树中否定节点的总数。 -/
-DefinitionDoc OdysseyLogic.Formula.negations as "OdysseyLogic.Formula.negations" in "程序正确性"
+DefinitionDoc OdysseyLogic.Formula.negations as "OdysseyLogic.Formula.negations" in "算法与编码"
 NewDefinition OdysseyLogic.Formula.negations

@@ -14,5 +14,5 @@ Statement {α : Type*} (r : Setoid α) (x y : α) : r x y ↔ ∃ s ∈ r.classe
 Conclusion "从划分本身可以恢复原来的二元关系。"
 
 /-- 两个点等价恰好等于它们落入同一块。 -/
-TheoremDoc Setoid.rel_iff_exists_classes as "Setoid.rel_iff_exists_classes" in "集合划分"
+TheoremDoc Setoid.rel_iff_exists_classes as "Setoid.rel_iff_exists_classes" in "集合与划分"
 NewTheorem Setoid.rel_iff_exists_classes

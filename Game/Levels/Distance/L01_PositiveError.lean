@@ -16,5 +16,5 @@ Statement (x c : ℝ) (h : c ≤ x) : |x - c| = x - c := by
 Conclusion "位置给出了符号，因此能选对绝对值的分支。"
 
 /-- 当 t 非负时，把 |t| 改写成 t。 -/
-TheoremDoc abs_of_nonneg as "abs_of_nonneg" in "绝对值与距离"
+TheoremDoc abs_of_nonneg as "abs_of_nonneg" in "序与不等式"
 NewTheorem abs_of_nonneg

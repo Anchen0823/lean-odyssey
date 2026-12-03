@@ -17,7 +17,7 @@ Statement {F ι : Type*} [Field F] [DecidableEq ι] (v r : ι → F) (i : ι) (x
 Conclusion "一次观测足以重建常数模型。"
 
 /-- 从有限采样表构造多项式的线性映射。 -/
-DefinitionDoc Lagrange.interpolate as "Lagrange.interpolate" in "插值"
+DefinitionDoc Lagrange.interpolate as "Lagrange.interpolate" in "多项式与插值"
 
 /-- 单节点插值产生常值多项式。 -/
 TheoremDoc Lagrange.interpolate_singleton as "Lagrange.interpolate_singleton" in "插值"

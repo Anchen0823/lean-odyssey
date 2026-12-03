@@ -15,5 +15,5 @@ Statement (n k : ℕ) : (n + 1).choose (k + 1) = n.choose k + n.choose (k + 1) :
 Conclusion "两类互斥而且覆盖全部选法，计数相加。"
 
 /-- 分别计数选与不选最后一个元素的方案。 -/
-TheoremDoc Nat.choose_succ_succ' as "Nat.choose_succ_succ'" in "二项式计数"
+TheoremDoc Nat.choose_succ_succ' as "Nat.choose_succ_succ'" in "组合计数"
 NewTheorem Nat.choose_succ_succ'

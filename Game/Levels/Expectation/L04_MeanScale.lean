@@ -21,8 +21,8 @@ Statement {Ω : Type*} [Fintype Ω] (P : FiniteLaw Ω) (X : Ω → ℝ) (c : ℝ
 Conclusion "更换收益单位会按同一倍率改变期望。"
 
 /-- 把左侧的同一因子移入有限和。 -/
-TheoremDoc Finset.mul_sum as "Finset.mul_sum" in "期望与方差"
+TheoremDoc Finset.mul_sum as "Finset.mul_sum" in "期望与协方差"
 
 /-- 在相同的下标集上用逐项相等证明求和相等。 -/
-TheoremDoc Finset.sum_congr as "Finset.sum_congr" in "期望与方差"
+TheoremDoc Finset.sum_congr as "Finset.sum_congr" in "期望与协方差"
 NewTheorem Finset.mul_sum Finset.sum_congr

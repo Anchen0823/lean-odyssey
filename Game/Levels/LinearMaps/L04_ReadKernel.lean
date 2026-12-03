@@ -17,10 +17,10 @@ Statement (f : (ℝ × ℝ) →ₗ[ℝ] ℝ) (v : ℝ × ℝ) : v ∈ LinearMap.
 Conclusion "核是定义域中的子空间，零位于值域。"
 
 /-- v 属于线性映射 f 的核，当且仅当 f v = 0。 -/
-TheoremDoc LinearMap.mem_ker as "LinearMap.mem_ker" in "线性代数"
+TheoremDoc LinearMap.mem_ker as "LinearMap.mem_ker" in "线性代数与矩阵"
 NewTheorem LinearMap.mem_ker
 /-- LinearMap.ker f 是所有映到零的输入向量组成的子模。 -/
-DefinitionDoc LinearMap.ker as "ker（核）" in "线性代数"
+DefinitionDoc LinearMap.ker as "ker（核）" in "线性代数与矩阵"
 NewDefinition LinearMap.ker
 
 /-- change 将目标换写为定义上相等的表达式，同时保留原有证明义务。 -/

@@ -21,12 +21,12 @@ Statement (f : ℕ → ℝ) (s : ℝ) (h : HasSum f s) (ε : ℝ) (he : 0 < ε) 
 Conclusion "无穷和证书可以用于回答具体的误差问题。"
 
 /-- 级数的有限部分和趋于给定值的证书。 -/
-DefinitionDoc HasSum as "HasSum" in "无穷级数"
+DefinitionDoc HasSum as "HasSum" in "极限与微积分"
 
 /-- 自然数部分和趋于级数给定的和。 -/
-TheoremDoc HasSum.tendsto_sum_nat as "HasSum.tendsto_sum_nat" in "无穷级数"
+TheoremDoc HasSum.tendsto_sum_nat as "HasSum.tendsto_sum_nat" in "极限与级数"
 
 /-- 用任意正误差刻画趋于给定点。 -/
-TheoremDoc Metric.tendsto_nhds as "Metric.tendsto_nhds" in "无穷级数"
+TheoremDoc Metric.tendsto_nhds as "Metric.tendsto_nhds" in "极限与级数"
 NewDefinition HasSum
 NewTheorem HasSum.tendsto_sum_nat Metric.tendsto_nhds

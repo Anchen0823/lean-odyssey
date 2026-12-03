@@ -18,5 +18,5 @@ Statement {K V W : Type*} [Field K] [AddCommGroup V] [Module K V] [AddCommGroup 
 Conclusion "有限维的零化度可以代替逐点可辨识性测试。"
 
 /-- 在有限维条件下，子空间维数为零当且仅当子空间为底。 -/
-TheoremDoc Submodule.finrank_eq_zero as "Submodule.finrank_eq_zero" in "秩与零化度"
+TheoremDoc Submodule.finrank_eq_zero as "Submodule.finrank_eq_zero" in "维数与投影"
 NewTheorem Submodule.finrank_eq_zero

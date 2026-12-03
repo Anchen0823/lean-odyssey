@@ -15,9 +15,9 @@ Statement (p d : ℕ) (hp : Nat.Prime p) (hd : d ∣ p) : d = 1 ∨ d = p := by
 Conclusion "要证明某个因数等于 p，只需再排除它等于 1。"
 
 /-- 素数的自然数因数只有 1 和自身。 -/
-TheoremDoc Nat.dvd_prime as "Nat.dvd_prime" in "素因数"
+TheoremDoc Nat.dvd_prime as "Nat.dvd_prime" in "素因数与整除"
 NewTheorem Nat.dvd_prime
 
 /-- 自然数为素数表示它至少为二，只有一和自身作为正因数。 -/
-DefinitionDoc Nat.Prime as "Nat.Prime" in "素因数"
+DefinitionDoc Nat.Prime as "Nat.Prime" in "自然数与整除"
 NewDefinition Nat.Prime

@@ -20,15 +20,15 @@ Statement (p : Formula) (sign : Bool) : (p.normalize sign).nodes ≤ p.nodes := 
 Conclusion "这里的保证针对树节点数，可在任何输入上使用。"
 
 /-- 输入公式的树节点总数。 -/
-DefinitionDoc OdysseyLogic.Formula.nodes as "OdysseyLogic.Formula.nodes" in "程序正确性"
+DefinitionDoc OdysseyLogic.Formula.nodes as "OdysseyLogic.Formula.nodes" in "算法与编码"
 
 /-- 范式语法树的节点数。 -/
-DefinitionDoc OdysseyLogic.Normal.nodes as "OdysseyLogic.Normal.nodes" in "程序正确性"
+DefinitionDoc OdysseyLogic.Normal.nodes as "OdysseyLogic.Normal.nodes" in "算法与编码"
 NewDefinition OdysseyLogic.Formula.nodes OdysseyLogic.Normal.nodes
 
 /-- 自然数加法保留两个分支的上界。 -/
-TheoremDoc Nat.add_le_add as "Nat.add_le_add" in "程序正确性"
+TheoremDoc Nat.add_le_add as "Nat.add_le_add" in "程序与部分函数"
 
 /-- 自然数不大于其后继。 -/
-TheoremDoc Nat.le_succ as "Nat.le_succ" in "程序正确性"
+TheoremDoc Nat.le_succ as "Nat.le_succ" in "程序与部分函数"
 NewTheorem Nat.add_le_add Nat.le_succ

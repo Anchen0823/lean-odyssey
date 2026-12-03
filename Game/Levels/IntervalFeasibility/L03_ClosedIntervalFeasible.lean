@@ -20,5 +20,5 @@ Statement (a b : ℝ) : (∃ x : ℝ, a≤x ∧ x≤b) ↔ a≤b := by
 Conclusion "闭端点允许长度为零的可行集合。"
 
 /-- 每个数都小于或等于自身。 -/
-TheoremDoc le_rfl as "le_rfl" in "区间约束"
+TheoremDoc le_rfl as "le_rfl" in "序与不等式"
 NewTheorem le_rfl

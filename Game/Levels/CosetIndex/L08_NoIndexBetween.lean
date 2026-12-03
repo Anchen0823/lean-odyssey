@@ -16,5 +16,5 @@ Statement {G : Type*} [Group G] (H : Subgroup G) (outer : H.index=12) : ¬ ∃ K
 Conclusion "指数五无法整除十二，因而无论群如何具体表示，这条子群链都不能出现。"
 
 /-- 上层子群的环境指数整除下层子群的指数。 -/
-TheoremDoc Subgroup.index_dvd_of_le as "Subgroup.index_dvd_of_le" in "陪集与指数"
+TheoremDoc Subgroup.index_dvd_of_le as "Subgroup.index_dvd_of_le" in "群作用与指数"
 NewTheorem Subgroup.index_dvd_of_le

@@ -17,13 +17,13 @@ Statement {α β γ : Type*} (e : α ≃ β) : ∃ h : (α → γ) ≃ (β → �
 Conclusion "重标输入索引不会丢失任何函数。"
 
 /-- 同时运输函数的定义域与值域。 -/
-DefinitionDoc Equiv.arrowCongr as "Equiv.arrowCongr" in "双射"
+DefinitionDoc Equiv.arrowCongr as "Equiv.arrowCongr" in "函数与等价"
 
 /-- 先正向应用再取逆像会返回输入。 -/
-TheoremDoc Equiv.symm_apply_apply as "Equiv.symm_apply_apply" in "双射"
+TheoremDoc Equiv.symm_apply_apply as "Equiv.symm_apply_apply" in "函数与等价"
 
 NewTheorem Equiv.symm_apply_apply
 
 /-- 在同一个类型上保持每个元素的恒等等价。 -/
-DefinitionDoc Equiv.refl as "Equiv.refl" in "双射"
+DefinitionDoc Equiv.refl as "Equiv.refl" in "函数与等价"
 NewDefinition Equiv.arrowCongr Equiv.refl

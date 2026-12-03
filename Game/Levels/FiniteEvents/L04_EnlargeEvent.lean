@@ -18,8 +18,8 @@ Statement {Ω : Type*} [Fintype Ω] (P : FiniteLaw Ω) {s t : Finset Ω} (h : s 
 Conclusion "比较事件时无需列出所有结果。"
 
 /-- 增加非负项的有限和不会减少。 -/
-TheoremDoc Finset.sum_le_sum_of_subset_of_nonneg as "Finset.sum_le_sum_of_subset_of_nonneg" in "有限概率"
+TheoremDoc Finset.sum_le_sum_of_subset_of_nonneg as "Finset.sum_le_sum_of_subset_of_nonneg" in "有限概率与耦合"
 
 /-- 每个样本点的权重非负。 -/
-TheoremDoc Odyssey.FiniteLaw.nonneg as "Odyssey.FiniteLaw.nonneg" in "有限概率"
+TheoremDoc Odyssey.FiniteLaw.nonneg as "Odyssey.FiniteLaw.nonneg" in "有限概率与耦合"
 NewTheorem Finset.sum_le_sum_of_subset_of_nonneg Odyssey.FiniteLaw.nonneg

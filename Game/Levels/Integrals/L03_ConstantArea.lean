@@ -18,8 +18,8 @@ Statement (a b c : ℝ) : (∫ _x in a..b, c) = (b-a)*c := by
 Conclusion "当 b 小于 a 时，代数公式仍然记录反向的积分。"
 
 /-- 常数函数的区间积分由有向长度与该常数给出。 -/
-TheoremDoc intervalIntegral.integral_const as "intervalIntegral.integral_const" in "区间积分"
+TheoremDoc intervalIntegral.integral_const as "intervalIntegral.integral_const" in "微分与积分"
 
 /-- 实数对实数的标量乘法等于普通乘法。 -/
-TheoremDoc smul_eq_mul as "smul_eq_mul" in "区间积分"
+TheoremDoc smul_eq_mul as "smul_eq_mul" in "微分与积分"
 NewTheorem intervalIntegral.integral_const smul_eq_mul

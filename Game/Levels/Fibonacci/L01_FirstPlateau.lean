@@ -16,5 +16,5 @@ Statement : Nat.fib 1 = Nat.fib 2 ∧ Nat.fib 2 < Nat.fib 3 := by
 Conclusion "单调与严格单调在起始部分不同。"
 
 /-- 从零与一开始，后两项按相邻和递推的自然数列。 -/
-DefinitionDoc Nat.fib as "Nat.fib" in "斐波那契"
+DefinitionDoc Nat.fib as "Nat.fib" in "自然数与整除"
 NewDefinition Nat.fib

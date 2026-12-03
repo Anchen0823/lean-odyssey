@@ -19,5 +19,5 @@ Statement : ¬ Feasible [3,4] [3,4] := by
 Conclusion "合法性约束作用在位置上。两个位置即使很有价值也可能不能并取。"
 
 /-- 选择首项、跳过邻项并接上合法尾方案。 -/
-TheoremDoc OdysseyPath.Feasible.take as "OdysseyPath.Feasible.take" in "路径选择与动态规划"
+TheoremDoc OdysseyPath.Feasible.take as "OdysseyPath.Feasible.take" in "路径与策略"
 NewTheorem OdysseyPath.Feasible.take

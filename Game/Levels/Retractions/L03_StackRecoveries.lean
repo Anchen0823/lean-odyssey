@@ -19,5 +19,5 @@ Statement {α β γ : Type*} (f : α → β) (g : β → γ) (back : β → α) 
 Conclusion "多个可恢复字段可以按逆顺序组合其恢复程序。"
 
 /-- 可恢复函数可以按逆序组合恢复器。 -/
-TheoremDoc Function.LeftInverse.comp as "Function.LeftInverse.comp" in "恢复函数"
+TheoremDoc Function.LeftInverse.comp as "Function.LeftInverse.comp" in "函数与等价"
 NewTheorem Function.LeftInverse.comp

@@ -16,5 +16,5 @@ Statement (x y r : ℝ) (h : |x - y| ≤ r) : |(|x| - |y|)| ≤ r := by
 Conclusion "取绝对值是一个不会放大实数距离的变换。"
 
 /-- 两个实数大小的变化不超过它们之间的距离。 -/
-TheoremDoc abs_abs_sub_abs_le_abs_sub as "abs_abs_sub_abs_le_abs_sub" in "绝对值与距离"
+TheoremDoc abs_abs_sub_abs_le_abs_sub as "abs_abs_sub_abs_le_abs_sub" in "序与不等式"
 NewTheorem abs_abs_sub_abs_le_abs_sub

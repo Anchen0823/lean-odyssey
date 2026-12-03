@@ -15,5 +15,5 @@ Statement (p a b : ℕ) (hp : Nat.Prime p) (h : p ∣ a*b) (ha : ¬p ∣ a) : p 
 Conclusion "合数不能普遍这样拆分乘积的整除性。"
 
 /-- 素数整除乘积当且仅当它整除至少一个因子。 -/
-TheoremDoc Nat.Prime.dvd_mul as "Nat.Prime.dvd_mul" in "素因数"
+TheoremDoc Nat.Prime.dvd_mul as "Nat.Prime.dvd_mul" in "素因数与整除"
 NewTheorem Nat.Prime.dvd_mul

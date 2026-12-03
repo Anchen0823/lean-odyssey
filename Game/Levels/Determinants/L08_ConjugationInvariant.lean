@@ -23,5 +23,5 @@ Statement {n : Type*} [Fintype n] [DecidableEq n] (A P Q : Matrix n n ℝ) (inv 
 Conclusion "只需复合为恒等的证据，就能在标量行列式中消去两个坐标变换。"
 
 /-- 单位矩阵的行列式为一。 -/
-TheoremDoc Matrix.det_one as "Matrix.det_one" in "行列式"
+TheoremDoc Matrix.det_one as "Matrix.det_one" in "矩阵与行列式"
 NewTheorem Matrix.det_one

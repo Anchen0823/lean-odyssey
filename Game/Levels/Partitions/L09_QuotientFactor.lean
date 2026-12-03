@@ -18,18 +18,18 @@ Statement {α β : Type*} (r : Setoid α) (f : α → β) (h : ∀ x y, r x y �
 Conclusion "证明唯一性时，只需在任意代表元的等价类上比较取值。"
 
 /-- 把彼此等价的元素识别为同一个元素的类型。 -/
-DefinitionDoc Quotient as "Quotient" in "集合划分"
+DefinitionDoc Quotient as "Quotient" in "集合与划分"
 
 /-- 将一个代表元送到商集。 -/
-DefinitionDoc Quotient.mk as "Quotient.mk" in "集合划分"
+DefinitionDoc Quotient.mk as "Quotient.mk" in "集合与划分"
 
 /-- 让在等价类上取值不变的函数降到商集。 -/
-DefinitionDoc Quotient.lift as "Quotient.lift" in "集合划分"
+DefinitionDoc Quotient.lift as "Quotient.lift" in "集合与划分"
 
 /-- 要证明每个商元素的性质，可以考察任一代表元。 -/
-TheoremDoc Quotient.inductionOn as "Quotient.inductionOn" in "集合划分"
+TheoremDoc Quotient.inductionOn as "Quotient.inductionOn" in "集合与划分"
 NewDefinition Quotient Quotient.mk Quotient.lift
 
 /-- 若两个函数在任意输入点的值相同，它们作为函数就相等。 -/
-TheoremDoc funext as "funext" in "集合划分"
+TheoremDoc funext as "funext" in "集合与划分"
 NewTheorem Quotient.inductionOn funext

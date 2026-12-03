@@ -16,5 +16,5 @@ Statement {R : Type*} [CommRing R] (I : Ideal R) (a b : R) : Ideal.Quotient.mk I
 Conclusion "可以自由更换代表元，只要两者相差一个理想元素。"
 
 /-- 代表元的差属于理想当且仅当两者的商类相同。 -/
-TheoremDoc Ideal.Quotient.mk_eq_mk_iff_sub_mem as "Ideal.Quotient.mk_eq_mk_iff_sub_mem" in "商环"
+TheoremDoc Ideal.Quotient.mk_eq_mk_iff_sub_mem as "Ideal.Quotient.mk_eq_mk_iff_sub_mem" in "环与商环"
 NewTheorem Ideal.Quotient.mk_eq_mk_iff_sub_mem

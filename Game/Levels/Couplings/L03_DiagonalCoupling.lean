@@ -16,5 +16,5 @@ Statement {Ω α : Type*} [Fintype Ω] [DecidableEq α] (P : FiniteLaw Ω) (X : 
 Conclusion "这个零误差证据对应两份完全同步的观测。"
 
 /-- 同一次抽样上两个观测不相等的总权重。 -/
-DefinitionDoc Odyssey.FiniteLaw.mismatch as "Odyssey.FiniteLaw.mismatch" in "共享抽样与耦合误差"
+DefinitionDoc Odyssey.FiniteLaw.mismatch as "Odyssey.FiniteLaw.mismatch" in "概率与统计"
 NewDefinition Odyssey.FiniteLaw.mismatch

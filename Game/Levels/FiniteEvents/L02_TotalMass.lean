@@ -18,5 +18,5 @@ Statement {Ω : Type*} [Fintype Ω] (P : FiniteLaw Ω) : P.mass Finset.univ = 1 
 Conclusion "归一化把权重的单位固定为一。"
 
 /-- 全样本空间的权重和为一。 -/
-TheoremDoc Odyssey.FiniteLaw.total as "Odyssey.FiniteLaw.total" in "有限概率"
+TheoremDoc Odyssey.FiniteLaw.total as "Odyssey.FiniteLaw.total" in "有限概率与耦合"
 NewTheorem Odyssey.FiniteLaw.total

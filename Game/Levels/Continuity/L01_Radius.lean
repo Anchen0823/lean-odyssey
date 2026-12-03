@@ -19,5 +19,5 @@ Statement (f : ℝ → ℝ) (a : ℝ) (hf : ContinuousAt f a) (ε : ℝ) (he : 0
 Conclusion "选出的 δ 可以依赖 a 和 ε，但不能随待检查的 x 改变。"
 
 /-- 把度量空间中的点连续写成正半径之间的误差控制。 -/
-TheoremDoc Metric.continuousAt_iff as "Metric.continuousAt_iff" in "连续性"
+TheoremDoc Metric.continuousAt_iff as "Metric.continuousAt_iff" in "度量与连续性"
 NewTheorem Metric.continuousAt_iff

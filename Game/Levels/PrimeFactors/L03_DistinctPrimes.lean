@@ -19,5 +19,5 @@ Statement (p q : ℕ) (hp : p.Prime) (hq : q.Prime) (hne : p ≠ q) : p.Coprime 
 Conclusion "后面讨论素因数表时，可以分别追踪不同的素数。"
 
 /-- 对一个素数，互素等价于它不整除另一个数。 -/
-TheoremDoc Nat.Prime.coprime_iff_not_dvd as "Nat.Prime.coprime_iff_not_dvd" in "素因数"
+TheoremDoc Nat.Prime.coprime_iff_not_dvd as "Nat.Prime.coprime_iff_not_dvd" in "素因数与整除"
 NewTheorem Nat.Prime.coprime_iff_not_dvd

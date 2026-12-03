@@ -14,5 +14,5 @@ Statement (m a b : ℕ) : a ≡ b [MOD m] ↔ a % m = b % m := by
 Conclusion "模数是同余关系的参数，两个代表元无需相等。"
 
 /-- Nat.ModEq m a b 表示 a 与 b 除以 m 的余数相同。 -/
-DefinitionDoc Nat.ModEq as "Nat.ModEq" in "同余算术"
+DefinitionDoc Nat.ModEq as "Nat.ModEq" in "自然数与整除"
 NewDefinition Nat.ModEq

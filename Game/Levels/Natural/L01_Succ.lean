@@ -15,5 +15,5 @@ Conclusion "Lean 只展开定义就能看出两边相等。"
 NewTactic rfl
 
 /-- 后继把一个自然数送到下一个自然数。例如 Nat.succ 0 = 1。 -/
-DefinitionDoc Nat.succ as "Nat.succ" in "自然数"
+DefinitionDoc Nat.succ as "Nat.succ" in "自然数与整除"
 NewDefinition Nat.succ

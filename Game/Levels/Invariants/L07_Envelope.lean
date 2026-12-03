@@ -16,5 +16,5 @@ Statement (u : Nat → Nat) (c : Nat) (start : u 0 ≤ c) (step : ∀ k, u (k + 
 Conclusion "即使每步增量不恒定，相同的预算也能给出统一上界。"
 
 /-- 给自然数不等式两侧加上相同的右项。 -/
-TheoremDoc Nat.add_le_add_right as "Nat.add_le_add_right" in "自然数"
+TheoremDoc Nat.add_le_add_right as "Nat.add_le_add_right" in "自然数与整除"
 NewTheorem Nat.add_le_add_right

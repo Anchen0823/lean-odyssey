@@ -15,5 +15,5 @@ Statement {K V : Type*} [Field K] [AddCommGroup V] [Module K V] {n : ℕ} (b : M
 Conclusion "有限基的坐标给出了向量的完整信息。"
 
 /-- 把有限坐标的线性组合重新合成为原向量。 -/
-TheoremDoc Module.Basis.sum_repr as "Module.Basis.sum_repr" in "基与维数"
+TheoremDoc Module.Basis.sum_repr as "Module.Basis.sum_repr" in "维数与投影"
 NewTheorem Module.Basis.sum_repr

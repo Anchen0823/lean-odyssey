@@ -14,5 +14,5 @@ Statement (f : Nat → Nat) (hf : Function.Injective f) (x y : Nat) (h : f x = f
 Conclusion "单射让我们从相同的像恢复相同的原像。"
 
 /-- 单射：像相同的两个输入必相同。 -/
-DefinitionDoc Function.Injective as "Injective" in "函数"
+DefinitionDoc Function.Injective as "Injective" in "函数与等价"
 NewDefinition Function.Injective
