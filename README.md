@@ -74,6 +74,8 @@
 
 修改课程后，在容器内执行 `lake build` 并刷新浏览器。执行 `lake test` 运行独立证明回归。开发容器和浏览器 CI 使用同一个上游客户端提交，锁定文件见 [.devcontainer/lean4game-revision](.devcontainer/lean4game-revision)。手动安装的步骤见 [上游运行说明](https://github.com/leanprover-community/lean4game/blob/v4.36.0/doc/game/running_locally.md)。
 
+世界地图支持按住鼠标左键拖动、在指针位置滚动滚轮缩放。右上角的加减按钮也可以缩放，点百分比可回到原始比例并定位可继续的世界。
+
 ## 课程版本
 
 当前课程版本与可兼容的历史发布列在 [版本清单](curriculum/version.json)。1.0.0 冻结全部 520 个坐标，并逐项兼容 0.4.0 已发布的 250 关。稳定清单保存每关的 ID、世界、关号和 Lean 编译出的题面摘要。检查程序会指明被删除、移动或更换题面的练习。复习页可查看本次安装的版本。同一地址上的学习进度继续沿用。[1.0.0 课程坐标](curriculum/releases/1.0.0.tsv) · [0.4.0 课程坐标](curriculum/releases/0.4.0.tsv) · [GitHub 发行包与校验文件](https://github.com/Anchen0823/lean-odyssey/releases)

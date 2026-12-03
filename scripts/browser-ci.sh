@@ -35,6 +35,7 @@ check_browser() {
   python3 "$root/scripts/check_browser_result.py" "$output"
 }
 python3 "$root/tests/test_browser_result.py"
+check_browser world-map-smoke
 check_browser browser-smoke
 check_browser review-smoke
 check_browser progress-smoke
