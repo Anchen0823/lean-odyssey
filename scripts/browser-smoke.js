@@ -50,7 +50,7 @@ async (page) => {
     await student.reload();
     await completed.waitFor({ timeout: 120000 });
     await student.locator('main a[href$="/logic/2"]').click();
-    await student.waitForURL("**/logic/2");
+    await student.waitForURL(url => url.pathname.endsWith("/logic/2"));
     results.push("L01 completed, persisted after refresh and navigated to L02");
 
     await open("logic", 2);
