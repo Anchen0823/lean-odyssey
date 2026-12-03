@@ -2,6 +2,7 @@
 
 | 工作包 | 状态 | 证据及交接位置 |
 | --- | --- | --- |
+| 入门试学 · 逻辑第 4 关 | 本机浏览器已验收 | 在矛盾分支先用 `exfalso` 看见 False，再用学生实际命名的假设证明它。[关卡](../Game/Levels/Logic/L04_NegateOr.lean) |
 | P0 模板与开发环境 | 完成 | 原样 HelloWorld 两步浏览器通关、125 个构建任务、Dev Container 镜像重建见开发记录 |
 | P1 三世界首发 | 已合入 | [PR #1](https://github.com/Anchen0823/lean-odyssey/pull/1)，18 关、独立证明和三个代表关的浏览器测试 |
 | P2 自然数课程 | 已合入 | [PR #2](https://github.com/Anchen0823/lean-odyssey/pull/2)，累计 26 关；N03 零与后继归纳证明已在浏览器通关 |

@@ -54,6 +54,23 @@ async (page) => {
     await student.waitForURL("**/logic/2");
     results.push("L01 completed, persisted after refresh and navigated to L02");
 
+    await open("logic", 4);
+    await submit("constructor");
+    await submit("intro either");
+    await submit("rcases either with evidence | answer");
+    await student.getByText(/这一支同时假设 P 成立和 P 不成立/).first().waitFor();
+    await submit("exfalso");
+    await student.getByText("hn evidence", { exact: true }).first().waitFor();
+    if (await completed.isVisible()) throw new Error("Switching to False completed the proof");
+    await submit("exact evidence", { expectError: true });
+    await submit("exact hn evidence");
+    await submit("exact answer");
+    await submit("intro answer");
+    await submit("right");
+    await submit("exact answer");
+    await completed.waitFor({ timeout: 120000 });
+    results.push("L04 taught contradiction at the active branch using the student's hypothesis name");
+
     await open("algebra", 1);
     await submit("exact sq_nonneg _");
     await completed.waitFor({ timeout: 120000 });
