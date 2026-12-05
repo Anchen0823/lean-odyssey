@@ -4,14 +4,14 @@ import Mathlib.Algebra.Group.Subgroup.Ker
 World "GroupMaps"
 Level 1
 Title "单位元的像"
-Introduction "识别同态 f 的源群与目标群，确定两个单位元各属于哪里。"
+Introduction "神殿的机关有两套操作系统 G 和 H。守门人用同态 f 将旧系统的操作转换为新系统的操作。\n\n`f : G →* H` 表示乘法同态，类型已经携带保持乘法和单位元的性质。题面中的两个 1 分别属于 G 和 H，而不是普通自然数。"
 
 Statement {G H : Type*} [Group G] [Group H] (f : G →* H) : f 1 = 1 := by
-  Hint "目标中的 1 分属两个群。用同态在单位元上的性质连接它们。"
-  Hint (hidden := true) "在目标上使用 exact f.map_one。"
+  Hint "目标是同态对单位元的保持性质，查看 f 已经携带的证据。"
+  Hint (hidden := true) "`exact f.map_one`。"
   exact f.map_one
 
-Conclusion "Lean 根据 f 的定义域和值域推断两个单位元的类型。"
+Conclusion "单位元在同态下仍是单位元。Lean 能从 f 的输入和输出类型推断两个 1 所属的群，不需要另外标注。"
 
 /-- 群同态把源群的单位元送到目标群的单位元。 -/
 TheoremDoc map_one as "map_one" in "群同态"

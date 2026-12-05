@@ -10,14 +10,14 @@ open scoped Topology
 World "Derivatives"
 Level 8
 Title "挑战：平移再平方"
-Introduction "组合平移、平方与导数取值，在符号点 a 计算斜率。"
+Introduction "测量站改变了误差公式：先将输入平移 c，再对结果平方。工程师要求你独立计算任意参考点 a 处的导数。\n\n这是本世界的挑战关。请证明 `deriv (fun x : ℝ => (x+c)^2) a` 等于题面给出的值。"
 
 Statement (a c : ℝ) : deriv (fun x : ℝ => (x+c)^2) a = 2*(a+c) := by
   have inner : HasDerivAt (fun x : ℝ => x+c) 1 a := (hasDerivAt_id a).add_const c
   have square := inner.fun_pow 2
   simpa using square.deriv
 
-Conclusion "平移改变平方的取值点，内层导数依旧是一。"
+Conclusion "平移后的内层导数仍为 1，但平方函数的取值点变成 a+c。组合导数证书再取出导函数值，就能得到 2*(a+c)。"
 
 /-- 幂函数在任意点的导数。 -/
 TheoremDoc hasDerivAt_pow as "hasDerivAt_pow" in "一元微分"

@@ -6,7 +6,7 @@ open scoped Topology
 World "Limits"
 Level 9
 Title "挑战：夹住一个未知数列"
-Introduction "只知道 v 的逐项上下界。用收敛的上界控制未知数列，证明它也趋于零。"
+Introduction "绘图师无法直接读取一座灯塔的信号 v，但传感器保证每次读数非负，且不超过另一列已知趋零的信号 u。\n\n这是本世界的独立挑战。仅使用题面给出的逐项上下界与收敛条件，证明 v 也趋于零。"
 
 Statement (u v : ℕ → ℝ) (hu : Filter.Tendsto u Filter.atTop (𝓝 0)) (lower : ∀ n, 0 ≤ v n) (upper : ∀ n, v n ≤ u n) : Filter.Tendsto v Filter.atTop (𝓝 0) := by
   apply Metric.tendsto_atTop.mpr
@@ -19,7 +19,7 @@ Statement (u v : ℕ → ℝ) (hu : Filter.Tendsto u Filter.atTop (𝓝 0)) (low
   rw [abs_of_nonneg (lower n)]
   exact lt_of_le_of_lt (le_trans (upper n) (le_abs_self _)) h
 
-Conclusion "当每一项都是非负数时，一个趋零的上界就能把整个数列夹向零。"
+Conclusion "非负的 v 被夹在 0 与趋零的 u 之间，因此可以继承 u 的尾部误差界。夹逼定理说明，有时不需要知道数列的具体公式也能证明收敛。"
 
 /-- 连接一个非严格上界和一个严格上界。 -/
 TheoremDoc lt_of_le_of_lt as "lt_of_le_of_lt" in "数列极限"

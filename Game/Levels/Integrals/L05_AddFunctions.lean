@@ -8,14 +8,14 @@ open MeasureTheory
 World "Integrals"
 Level 5
 Title "积分对被积函数可加"
-Introduction "区分拆区间与拆函数，确认两个函数的可积性在哪一步需要。"
+Introduction "这次两台仪器在同一段航程上分别给出 f x 与 g x，调度员想计算它们的总累积量。\n\n上一关拆分的是区间，本关拆分的是被积函数。题面中的 hf、hg 是关于同一有向区间及同一测度 volume 的可积性证书。"
 
 Statement (f g : ℝ → ℝ) (a b : ℝ) (hf : IntervalIntegrable f volume a b) (hg : IntervalIntegrable g volume a b) : (∫ x in a..b, f x + g x) = (∫ x in a..b, f x) + ∫ x in a..b, g x := by
-  Hint "积分的线性法则需要分别检查 hf 与 hg。"
-  Hint (hidden := true) "用 intervalIntegral.integral_add hf hg。"
+  Hint "查看 `intervalIntegral.integral_add`，它需要的两份证书是否就是 hf、hg？"
+  Hint (hidden := true) "`exact intervalIntegral.integral_add hf hg`。"
   exact intervalIntegral.integral_add hf hg
 
-Conclusion "现在可以把较复杂的函数拆成若干已知积分。"
+Conclusion "积分对可积函数的加法具有线性性。因此可以将复杂的被积函数拆为几个容易计算的部分，同时保留必要的可积性条件。"
 
 /-- 将两项可积函数的和的积分拆开。 -/
 TheoremDoc intervalIntegral.integral_add as "intervalIntegral.integral_add" in "区间积分"

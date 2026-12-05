@@ -8,14 +8,14 @@ open MeasureTheory
 World "Integrals"
 Level 1
 Title "重合端点没有净面积"
-Introduction "从有向区间积分出发，判断两个端点相同时的结果。"
+Introduction "分析之海的调度员开始记录沿航程累积的量。他使用 `∫ x in a..b, f x` 表示从 a 到 b 的有向区间积分。\n\n当起点与终点重合时，没有净累积量。这个结论对任意实值函数都成立，不需要额外的连续性假设。"
 
 Statement (f : ℝ → ℝ) (a : ℝ) : (∫ x in a..a, f x) = 0 := by
-  Hint "这一结论对任意实函数都成立。"
-  Hint (hidden := true) "用 intervalIntegral.integral_same。"
+  Hint "积分的上下端点都是 a，寻找专门处理重合端点的库定理。"
+  Hint (hidden := true) "`exact intervalIntegral.integral_same`。"
   exact intervalIntegral.integral_same
 
-Conclusion "区间两端相同时，定义中的两个方向彼此抵消。"
+Conclusion "有向积分在相同端点处等于零。它提供了以后分段积分和反向积分的基本边界情形。"
 
 /-- 同一点之间的区间积分为零。 -/
 TheoremDoc intervalIntegral.integral_same as "intervalIntegral.integral_same" in "区间积分"

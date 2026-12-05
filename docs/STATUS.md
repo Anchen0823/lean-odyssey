@@ -1,5 +1,11 @@
 # 开发记录与交接
 
+## 2026-12-05 · 逐关精修第三批（累计 250 关）
+
+沿课程清单顺序逐题阅读并重写 Limits、GroupMaps、Congruences、Matrices、Binomial、Continuity、PrimeFactors、PolynomialRoots、Bases、QuotientRings、Derivatives、Integrals、FiniteEvents 和 Expectation，共 14 个世界、126 关。强化新符号与类型解释、数学前提、量词顺序、误差预算、代表元、求导与可积证书以及有限概率权重。每关静态比较去除 Introduction、Hint、Conclusion 文本后的源码一致，保留原始题面、作者证明、提示位置与可见性、关号、工具及挑战模式，核对第三批关卡树无删除。累计 31 个世界、250 关完成逐关精修；剩余 270 关。
+
+第一批 `30c2e08` 的 [Course verification](https://github.com/Anchen0823/lean-odyssey/actions/runs/47495855452) 全部通过。第二批 `4948e11` 的 [CI](https://github.com/Anchen0823/lean-odyssey/actions/runs/47498237494) 中 Lean 构建、lake test、课程审计均通过，但 modes-smoke 浏览器用例仍查找旧提示 `自动化需要知道`，等待超时。已检查各浏览器脚本中的固定文本，将该断言更新为实际的新工程提示，保留手工模式限制、工程模式通关、挑战无提示及 sorry 不通关等原始检查；连续性复合关的动态半径提示保留原断言所需文本。新提交需由 PR CI 完整复验，本地未运行 Lean 与浏览器。真人学习成效仍待试学采样。
+
 ## 2026-12-05 · 逐关精修第二批（累计 124 关）
 
 在第一批 26 道入门关基础上，逐题读取 13 个世界的 98 关题面、作者证明、提示与结语，围绕集合、函数、有限运算、量词、像与原像、绝对值、归纳不变量、整除、等价关系、线性映射、最大公约数及计数重写教学文本。保留底层与工程模式的限制、挑战关无策略提示的设计、提示触发位置以及原有数学证明。逐文件静态比较去除 Introduction、Hint 和 Conclusion 后的源码一致，最终树差异核对 98 个关卡文件且无删除；其余仅改动教学进度文档。未运行本地 Lean 构建与浏览器测试，当前环境缺少 Lean/Lake 且无法直接连接 GitHub；通过功能分支 PR 的 CI 复验。累计 17 个世界、124 关完成逐关精修，396 关待完成。

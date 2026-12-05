@@ -5,11 +5,11 @@ import Mathlib.Data.Nat.Prime.Infinite
 World "PrimeFactors"
 Level 6
 Title "具体分解中的重复因子"
-Introduction "比较 84 的素因数表与不保留重复项的版本，检查丢失的倍数。"
+Introduction "档案员为 84 写下两份记录：一份是 [2, 2, 3, 7]，另一份为了省空间，只留下 [2, 3, 7]。请核验第一份是正确的素因数分解，而第二份不能恢复原数。\n\n`List.Perm` 表示两个列表只相差排列，保留所有重复项。先证明候选列表中的每项都是素数且乘积为 84，再核验简化记录的乘积。"
 
 Statement : List.Perm [2, 2, 3, 7] (84 : ℕ).primeFactorsList ∧ ([2, 3, 7] : List ℕ).prod ≠ 84 := by
-  Hint "84 = 4 × 21，其中素数 2 贡献了两次。"
-  Hint (hidden := true) "用素因数分解唯一性验证候选表及其乘积；删掉一个 2 后，实际乘积可以直接计算。"
+  Hint "先拆开合取。第一支用 `Nat.primeFactorsList_unique`，分别处理候选乘积与列表成员的素性。"
+  Hint (hidden := true) "对列表成员条件用 `simp only [List.mem_cons, List.not_mem_nil, or_false] at member` 展开，再逐个讨论 2、2、3、7；具体素性及第二支可用 `decide` 核验。"
   constructor
   · apply Nat.primeFactorsList_unique (by decide)
     intro p member
@@ -17,7 +17,7 @@ Statement : List.Perm [2, 2, 3, 7] (84 : ℕ).primeFactorsList ∧ ([2, 3, 7] : 
     rcases member with rfl | rfl | rfl | rfl <;> decide
   · decide
 
-Conclusion "用集合代替带重复项的列表，不能从乘积恢复原数。"
+Conclusion "84 包含两个因子 2。删去重复项后乘积变为 42，信息就丢失了。集合与列表的区别在这里不是表示细节，而是数学内容。"
 
 /-- 同一数的任意素数分解与规范表互为重排。 -/
 TheoremDoc Nat.primeFactorsList_unique as "Nat.primeFactorsList_unique" in "素因数"

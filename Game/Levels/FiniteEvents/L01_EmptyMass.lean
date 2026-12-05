@@ -8,14 +8,14 @@ open Odyssey
 World "FiniteEvents"
 Level 1
 Title "空事件的权重"
-Introduction "从事件的有限和定义读出空事件的概率。"
+Introduction "概率之境的气象站把所有可能的观测结果放进一个有限样本空间 Ω。它使用课程自定义的 `FiniteLaw Ω` 表示概率分布：每个样本点有非负权重，所有权重之和为 1。\n\n`P.mass s` 是事件 s 中各样本点权重的有限和。第一关先核验没有任何样本点的空事件，其概率是多少。"
 
 Statement {Ω : Type*} [Fintype Ω] (P : FiniteLaw Ω) : P.mass ∅ = 0 := by
-  Hint "展开 mass，检查求和下标。"
-  Hint (hidden := true) "空和的值为零。"
+  Hint "展开 `FiniteLaw.mass`，观察求和的指标集合是不是空集。"
+  Hint (hidden := true) "用 `simp [FiniteLaw.mass]` 化简空和。"
   simp [FiniteLaw.mass]
 
-Conclusion "它也允许样本空间中的个别结果权重为零。"
+Conclusion "空事件的概率为零，因为空和的值为零。反过来，概率为零的事件不一定是空集：某些样本点的权重也可能为零。"
 
 /-- 给有限样本点赋予非负权重，所有权重的和为一。 -/
 DefinitionDoc Odyssey.FiniteLaw as "Odyssey.FiniteLaw" in "有限概率"

@@ -37,7 +37,7 @@ async (page) => {
     await submit("rw [he]");
     if (!(await submit("exact sq_nonneg (a - b)")).completed) throw new Error("Manual proof failed");
     await student.goto(root + "/modes/2");
-    await student.getByText(/自动化需要知道/).first().waitFor({ timeout: 120000 });
+    await student.getByText(/能从哪个平方的非负性得到需要的关系/).first().waitFor({ timeout: 120000 });
     if (!(await submit("nlinarith [sq_nonneg (a - b)]")).completed) throw new Error("Engineering proof failed");
     await student.goto(root + "/modes/3");
     await student.getByRole("button", { name: /Active Goal|当前目标/ }).first().waitFor({ timeout: 120000 });

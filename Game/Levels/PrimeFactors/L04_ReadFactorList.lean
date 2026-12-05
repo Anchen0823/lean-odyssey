@@ -5,18 +5,18 @@ import Mathlib.Data.Nat.Prime.Infinite
 World "PrimeFactors"
 Level 4
 Title "读出因数表的成员"
-Introduction "把一张含重复元素的素因数表翻译成关于单个素数的两个命题。"
+Introduction "矿洞不再只记录某个数有哪些素因子，还要保留每个因子出现多少次。Lean 使用 `n.primeFactorsList` 表示带重复项的素因数列表。\n\n本关只核验某个 p 是否在列表中。正向同时得到 p 的素性与整除性；反向则需要非零条件 hn。"
 
 Statement (n p : ℕ) (hn : n ≠ 0) : p ∈ n.primeFactorsList ↔ p.Prime ∧ p ∣ n := by
-  Hint "先从表中读出素性，再检验整除；反向利用素数在表中的判据。"
-  Hint (hidden := true) "反向可先拆出 hp 和 hd，再用 Nat.mem_primeFactorsList_iff_dvd。"
+  Hint "拆开 ↔。正向从列表成员分别获得素性和整除性；反向把合取拆为 hp、hd。"
+  Hint (hidden := true) "正向使用 `Nat.prime_of_mem_primeFactorsList` 与 `Nat.dvd_of_mem_primeFactorsList`；反向用 `(Nat.mem_primeFactorsList_iff_dvd hn hp).mpr hd`。"
   constructor
   · intro h
     exact ⟨Nat.prime_of_mem_primeFactorsList h, Nat.dvd_of_mem_primeFactorsList h⟩
   · rintro ⟨hp, hd⟩
     exact (Nat.mem_primeFactorsList_iff_dvd hn hp).mpr hd
 
-Conclusion "成员关系给出某个素数是否出现，重复次数则包含更多信息。"
+Conclusion "列表成员关系只能说明素因子出现过，不能说明出现次数。这个区别对下一关从因数表恢复原数十分重要。"
 
 /-- 对非零数，一个素数在因数表中出现当且仅当它整除原数。 -/
 TheoremDoc Nat.mem_primeFactorsList_iff_dvd as "Nat.mem_primeFactorsList_iff_dvd" in "素因数"

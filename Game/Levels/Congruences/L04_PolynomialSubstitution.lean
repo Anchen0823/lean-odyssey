@@ -4,14 +4,14 @@ import Mathlib.Data.Nat.ModEq
 World "Congruences"
 Level 4
 Title "在多项式里替换代表元"
-Introduction "分别处理平方、常数倍、加法三个组成部分，证明替换代表元后多项式值同余。"
+Introduction "计时装置要计算一条多项式公式，但原始时刻只以余数类的形式保存。工程师想确认，换用同余的代表元不会改变公式结果的余数。\n\n将 a² + 2a + 1 按表达式结构分开：平方、常数倍、两次加法。每一步都使用相应的同余保持性质。"
 
 Statement (m a b : ℕ) (h : a ≡ b [MOD m]) : a ^ 2 + 2 * a + 1 ≡ b ^ 2 + 2 * b + 1 [MOD m] := by
-  Hint "把 h 传过每一个运算符，最后给两侧加上同一个 1。"
-  Hint (hidden := true) "h.pow 2 处理平方，h.mul_left 2 处理线性项，再用 add 和 add_right。"
+  Hint "分别从 h 得到平方项和线性项的同余，再将它们相加。"
+  Hint (hidden := true) "`h.pow 2` 与 `h.mul_left 2` 给出两项；用 `.add` 合并，再用 `.add_right 1` 添加常数。"
   exact ((h.pow 2).add (h.mul_left 2)).add_right 1
 
-Conclusion "用相同的运算构造两个表达式，可以逐层传递同余。"
+Conclusion "同余对加法、乘法和自然数次幂相容。因此许多计算只需操作余数类，不必恢复原来的数值。"
 
 /-- 对同余式两边取相同的自然数次幂。 -/
 TheoremDoc Nat.ModEq.pow as "Nat.ModEq.pow" in "同余算术"
