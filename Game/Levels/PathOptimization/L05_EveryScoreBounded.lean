@@ -6,18 +6,18 @@ open OdysseyPath
 World "PathOptimization"
 Level 5
 Title "任一可行方案都不会更好"
-Introduction "给定合法选择记录，证明其权重之和不超过规格给出的值。"
+Introduction "工程师现在需要验证递归规格真的能控制所有合法方案，而不是只计算了某几个候选。\n\n这次归纳的对象不是输入列表，而是合法性证据 `legal`。它的构造子恰好描述空、跳过、最后一项和选取首项后跳过邻居的四种情况。"
 
 Statement (xs chosen : List ℕ) (legal : Feasible xs chosen) : chosen.sum ≤ optimum xs := by
-  Hint "这次按可行性的证据归纳，正好对应最后使用的构造子。"
-  Hint (hidden := true) "take 分支跳过邻居，再对尾部收益使用归纳假设。"
+  Hint "使用 `induction legal with`，让每个分支与可行性构造子对应。"
+  Hint (hidden := true) "skip 分支使用 `OdysseyDP.skipBound`；take 分支先用 `Nat.add_le_add_left ih x`，再接 `le_max_right _ _`。"
   induction legal with
   | empty => decide
   | skip x rest ih => exact le_trans ih (OdysseyDP.skipBound x _)
   | last x => simp [optimum]
   | take x y rest ih => exact le_trans (Nat.add_le_add_left ih x) (le_max_right _ _)
 
-Conclusion "规格成为所有合法选择的共同上界。"
+Conclusion "任何合法记录的收益和都不超过 optimum。这是一半最优性证明：规格给出统一上界，但还需要证明这个值能被某个方案达到。"
 
 /-- 任何合法选择的得分都不超过规格函数。 -/
 theorem OdysseyDP.upper (xs chosen : List ℕ) (legal : Feasible xs chosen) : chosen.sum ≤ optimum xs :=

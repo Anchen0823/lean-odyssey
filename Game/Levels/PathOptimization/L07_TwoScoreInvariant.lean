@@ -6,11 +6,11 @@ open OdysseyPath
 World "PathOptimization"
 Level 7
 Title "一次遍历保存的两个数"
-Introduction "证明一次递归返回的第一项是完整路径的最优值，第二项是去掉首位置后的最优值。"
+Introduction "递归规格可能重复计算相同的尾部问题。工程师改写了程序 `scores`，每次递归只返回一对收益：当前路径的最优值与去掉首位置后的最优值。\n\n本关要求证明这两个返回字段同时正确。若只归纳第一项，下一轮更新可能缺少第二项所携带的信息。"
 
 Statement (xs : List ℕ) : scores xs=(optimum xs,optimum xs.tail) := by
-  Hint "处理首位置只需要尾部的最优值以及再向后移动一次的最优值。"
-  Hint (hidden := true) "对列表归纳，让同一归纳假设同时说明这两个数。"
+  Hint "对 xs 归纳，保持 `scores xs=(optimum xs,optimum xs.tail)` 这一完整的归纳假设。"
+  Hint (hidden := true) "cons 分支用 `change` 展开 scores 的两个字段，改写 ih 后，再按尾部为空或非空分类。"
   induction xs with
   | nil => rfl
   | cons x xs ih =>
@@ -20,7 +20,7 @@ Statement (xs : List ℕ) : scores xs=(optimum xs,optimum xs.tail) := by
     | nil => simp [optimum]
     | cons y ys => rfl
 
-Conclusion "这说明代码每个输入位置只需要一次递归调用。"
+Conclusion "一个成对的不变量使递归程序只需处理一次尾部，再利用两项已有结果计算当前状态。这里验证了返回值规格；实际运行复杂度还需要结合执行模型分析。"
 
 /-- 单遍递归返回当前路径和尾路径的两个最佳值。 -/
 theorem OdysseyDP.pair (xs : List ℕ) : scores xs=(optimum xs,optimum xs.tail) :=

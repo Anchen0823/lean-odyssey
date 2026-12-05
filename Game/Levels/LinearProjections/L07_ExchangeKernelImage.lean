@@ -5,11 +5,11 @@ import Mathlib.Tactic.Abel
 World "LinearProjections"
 Level 7
 Title "互补投影的像恰好是原来的核"
-Introduction "建立双向包含，证明互补映射可以且只可以表示那些被原观测消去的向量。"
+Introduction "现在有两台互补的观测设备，绘图师希望精确确认第二台设备能够输出的向量集合。\n\n要证明互补投影的像等于原投影的核，需要验证双向成员关系：互补投影的每个输出都不可见；而任意不可见向量都可以作为互补投影的输出。"
 
 Statement {K V : Type*} [Field K] [AddCommGroup V] [Module K V] (p : V →ₗ[K] V) (idem : ∀ v, p (p v)=p v) : LinearMap.range (LinearMap.id-p)=LinearMap.ker p := by
-  Hint "从互补投影的值出发可以直接验证核条件。"
-  Hint (hidden := true) "反向对核成员取自身为原像。"
+  Hint "用 `ext x` 和 `constructor`。正向取出互补投影的原像 v，使用 `OdysseyProj.hidden p idem v`。"
+  Hint (hidden := true) "反向选择 x 自身作为原像，将 hx 改成 `p x=0`，剩余等式 `x-p x=x` 可由 `rw [hx,sub_zero]` 完成。"
   ext x
   constructor
   · rintro ⟨v,rfl⟩
@@ -20,4 +20,4 @@ Statement {K V : Type*} [Field K] [AddCommGroup V] [Module K V] (p : V →ₗ[K]
     change p x=0 at hx
     rw [hx,sub_zero]
 
-Conclusion "交换投影视角时，不可见向量成为完整的像。"
+Conclusion "互补投影的像恰好是原投影的核。因此切换观测视角后，原先不可见的方向变成了完整的可见空间。"

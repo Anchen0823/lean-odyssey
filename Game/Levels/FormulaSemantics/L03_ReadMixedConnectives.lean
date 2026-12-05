@@ -6,14 +6,14 @@ open OdysseyLogic
 World "FormulaSemantics"
 Level 3
 Title "从混合联结词恢复子证据"
-Introduction "在 q 为假的赋值下，若 p 或 q 为真且 r 为真，恢复 p 和 r 都为真的证据。"
+Introduction "档案中一条复合条例要求「p 或 q」与 r 同时为真。当前赋值已经排除了 q，调度员要恢复其余条件的证据。\n\n先按语法树展开最外层的合取，再利用 q 的假值化简内部析取。"
 
 Statement (v : ℕ → Bool) (p q r : Formula) (hq : q.eval v=false) (h : (Formula.both (.either p q) r).eval v=true) : p.eval v=true ∧ r.eval v=true := by
-  Hint "先展开最外面的合取。"
-  Hint (hidden := true) "q 为假时，p 或 q 的值就是 p 的值。"
+  Hint "先展开 `Formula.eval`，再用 hq 将 q 的求值替换为 false。"
+  Hint (hidden := true) "`simpa [Formula.eval,hq] using h`。"
   simpa [Formula.eval,hq] using h
 
-Conclusion "给定的局部赋值能排除析取中的一个分支。"
+Conclusion "局部赋值可以让复杂公式化简为更简单的真值约束。这是布尔推理中利用已知信息的基本方式。"
 
 /-- 两项至少一项取真时为真。 -/
 DefinitionDoc Bool.or as "Bool.or" in "命题语义"

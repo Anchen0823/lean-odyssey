@@ -5,18 +5,18 @@ import Mathlib.Data.Nat.Basic
 World "StrategyGames"
 Level 2
 Title "按观测选择不同的见证"
-Introduction "先读到一个布尔值，再选取满足 R 的应答。把两行存在证据组成一个可调用的策略，且不使用一般选择公理。"
+Introduction "这一轮允许玩家先看见对手的布尔行动，再选择自己的应答。裁判已经为 false 和 true 各提供一份可行应答的存在证明。\n\n任务不是只交出两个孤立的见证，而是构造一个实际可以调用的函数 `strategy : Bool → Y`。它应根据观察结果返回相应见证。"
 
 Statement {Y : Type*} (R : Bool → Y → Prop) (f : ∃ y, R false y) (t : ∃ y, R true y) : ∃ strategy : Bool → Y, ∀ b, R b (strategy b) := by
-  Hint "先分别拆出两份存在证据。"
-  Hint (hidden := true) "按实际观测的布尔值返回对应见证。"
+  Hint "用 `obtain` 分别从 f、t 中取出两种应答与对应性质。"
+  Hint (hidden := true) "构造 `fun b => if b then y else x`，再对任意 b 分类并验证该分支的性质。"
   obtain ⟨x,hx⟩ := f
   obtain ⟨y,hy⟩ := t
   refine ⟨fun b => if b then y else x,?_⟩
   intro b
   cases b <;> assumption
 
-Conclusion "有限的两行证据足以显式构造应答函数。"
+Conclusion "在有限的两种输入上，可以逐一提取见证并组成显式策略。这次构造不需要额外调用一般选择公理。"
 
 /-- 把两个逐行见证组装成依赖于布尔输入的策略。 -/
 theorem OdysseyGame.respond {Y : Type*} (R : Bool → Y → Prop) (f : ∃ y, R false y) (t : ∃ y, R true y) : ∃ strategy : Bool → Y, ∀ b, R b (strategy b) :=

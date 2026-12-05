@@ -6,14 +6,14 @@ open OdysseyLogic
 World "FormulaSemantics"
 Level 9
 Title "挑战：为无效推理构造赋值"
-Introduction "否定“零号或一号原子为真便可推出零号原子为真”，给出击穿推理的具体赋值。"
+Introduction "一位抄写员宣称，零号或一号原子为真，就足以推出零号原子为真。档案员需要独立检查这条语义蕴涵。\n\n这是反例挑战。题面要求否定 `Entails`，也就是说明不存在一份适用于所有赋值的这类保真证书。"
 
 Statement : ¬ Entails (.either (.atom 0) (.atom 1)) (.atom 0) := by
   intro consequence
   have no := consequence (fun i => decide (i=1)) (by decide)
   contradiction
 
-Conclusion "一个取零号为假、一号为真的赋值就能推翻全称蕴涵。"
+Conclusion "令零号原子为假、一号为真，析取前提就成立而结论不成立。一个具体反模型足以否定全称语义蕴涵。"
 
 /-- 把可判定的命题作为布尔值计算。 -/
 DefinitionDoc Decidable.decide as "Decidable.decide" in "命题语义"

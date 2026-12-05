@@ -6,7 +6,7 @@ import Mathlib.Data.Nat.Basic
 World "PartialMaps"
 Level 9
 Title "挑战：在成功域上验证双向恢复"
-Introduction "编码和解码在每个成功输出上都能反向恢复。证明一个具体编码成功当且仅当相应解码成功，并证明同一编码字符不能来自两个不同输入。"
+Introduction "转运系统迎来双向编码验收。编码 enc 和解码 dec 都可能失败，但规格保证每次成功的编码都能被相应解码恢复，每次成功的解码也能反向编码。\n\n这是独立综合挑战。请证明具体成功编码与具体成功解码互为充要条件，并证明同一个成功编码不可能来自两个不同输入。"
 
 Statement {α β : Type*} (enc : α → Option β) (dec : β → Option α) (back : ∀ a b, enc a=some b → dec b=some a) (round : ∀ a b, dec b=some a → enc a=some b) : (∀ a b, enc a=some b ↔ dec b=some a) ∧ ∀ x y b, enc x=some b → enc y=some b → x=y := by
   constructor
@@ -14,4 +14,4 @@ Statement {α β : Type*} (enc : α → Option β) (dec : β → Option α) (bac
   · intro x y b hx hy
     exact OdysseyPartial.unique dec b x y (back x b hx) (back y b hy)
 
-Conclusion "部分编码的可逆性约束所有成功结果，同时允许输入或输出位于成功域之外。"
+Conclusion "两条往返证书刻画了成功结果之间的双向对应，而确定的解码结果保证编码没有碰撞。这样的规格允许输入或输出位于成功域之外，不必假装每次调用都成功。"

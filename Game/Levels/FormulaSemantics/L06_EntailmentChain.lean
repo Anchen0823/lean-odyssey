@@ -6,12 +6,12 @@ open OdysseyLogic
 World "FormulaSemantics"
 Level 6
 Title "组合两份蕴涵证书"
-Introduction "从 p 蕴涵 q 与 q 蕴涵 r 的证书组合出 p 蕴涵 r。"
+Introduction "两份已经核验的航行条例分别保证 p 蕴涵 q、q 蕴涵 r。调度员希望将它们合并成从 p 到 r 的规则。\n\n对同一份任意赋值依次使用两份语义证书，不需要重新枚举全部赋值。"
 
 Statement (p q r : Formula) (first : Entails p q) (next : Entails q r) : Entails p r := by
-  Hint "两份证书要作用在同一份赋值上。"
-  Hint (hidden := true) "先由 p 的真值得到 q 的真值，再交给第二份证书。"
+  Hint "引入任意赋值 v 和 p 为真的证据 hp。先使用 first，再使用 next。"
+  Hint (hidden := true) "`exact next v (first v hp)`。"
   intro v hp
   exact next v (first v hp)
 
-Conclusion "语义推理可以沿多次保真变换继续传递。"
+Conclusion "语义蕴涵具有传递性。中间真值证据把两份对所有赋值有效的规则连接起来。"

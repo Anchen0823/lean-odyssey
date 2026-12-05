@@ -6,14 +6,14 @@ open OdysseyLogic
 World "FormulaSemantics"
 Level 1
 Title "从赋值表读取原子"
-Introduction "假定编号 i 的开关打开，计算表示该原子的公式在这份赋值下的真值。"
+Introduction "档案室开始将航行条例写成计算机可处理的公式树。`Formula.atom i` 表示编号 i 的原子命题，赋值 `v : ℕ → Bool` 为每个编号指定真假。\n\n求值 `.eval v` 计算整棵树的布尔真值。原子没有子公式，其值直接来自赋值表。"
 
 Statement (v : ℕ → Bool) (i : ℕ) (on : v i=true) : (Formula.atom i).eval v=true := by
-  Hint "原子不会引入任何逻辑运算。"
-  Hint (hidden := true) "展开 Formula.eval 时，原子分支直接返回 v i。"
+  Hint "展开原子公式的求值定义，看看目标是否就是已有的 on。"
+  Hint (hidden := true) "`exact on`。"
   exact on
 
-Conclusion "同一公式可随赋值不同而产生不同真值。"
+Conclusion "原子公式的语法只记录编号，真假则由赋值决定。接下来将逐层解释逻辑联结词。"
 
 /-- 由编号原子、否定、合取、析取递归构成的语法树。 -/
 DefinitionDoc OdysseyLogic.Formula as "OdysseyLogic.Formula" in "命题语义"

@@ -7,16 +7,16 @@ open OdysseyDivision
 World "CertifiedDivision"
 Level 7
 Title "在倍数边界跨越一步"
-Introduction "证明正除数的相邻两次输入 d−1、d 的程序输出，从最大可能余数跳到商一余零。"
+Introduction "工程师专门检查除法的分支边界：相邻输入 d−1 和 d。前者应当立即停止，后者恰好可以扣除一次，然后在零处停止。\n\n这关同时核验两组商余对。题面给出的 hd 保证 d>0，因此 d−1<d，且 0<d。"
 
 Statement (d : ℕ) (hd : 0<d) : divide d hd (d-1)=(0,d-1) ∧ divide d hd d=(1,0) := by
-  Hint "分别判断两个相邻输入是否到达除数。"
-  Hint (hidden := true) "第二个输入仅扣除一次就到零。"
+  Hint "用 `constructor`。第一支展开 divide 并使用 `dite_eq_left (by omega)`。"
+  Hint (hidden := true) "第二支先选递归分支 `dite_eq_right (by omega)`，用 `Nat.sub_self` 将子输入化为零，再展开 divide 并使用 hd 进入停止分支。"
   constructor
   · rw [divide, dite_eq_left (by omega)]
   · rw [divide, dite_eq_right (by omega), Nat.sub_self, divide, dite_eq_left hd]
 
-Conclusion "边界例子同时验证商跳变和余数归零。"
+Conclusion "在倍数边界跨过去的一步中，余数从 d−1 变为 0，商从 0 变为 1。这个例子能检查分支边界有没有差一错误，但不能代替全输入正确性证明。"
 
 /-- 依赖条件为假时选用右分支。 -/
 TheoremDoc dite_eq_right as "dite_eq_right" in "强归纳与商余算法"

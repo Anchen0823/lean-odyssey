@@ -6,17 +6,17 @@ open OdysseyBits
 World "BinaryCoding"
 Level 6
 Title "k 位记录的最大范围"
-Introduction "证明任意布尔列表解码后的值都严格小于二的列表长度次幂。"
+Introduction "档案员想知道任意固定长度的二进制记录需要多大的整数范围，而不可能枚举所有列表。\n\n对列表结构归纳。空列表解码为零；非空列表由最低位 b 与剩余高位 tail 组成。加回一个位时，新值至多是尾部解码值的两倍加一。"
 
 Statement (bits : List Bool) : readBits bits < 2^bits.length := by
-  Hint "去掉列表头后，剩下的是一条短一位的记录。"
-  Hint (hidden := true) "重新加回最低位至多得到两倍尾部值加一。"
+  Hint "对 bits 使用列表归纳。cons 分支对布尔位 b 分类，利用尾部的严格上界。"
+  Hint (hidden := true) "用 `simp only [List.length_cons,readBits,Nat.bit_false_apply,Nat.bit_true_apply,pow_succ]` 展开，再用 `omega`。"
   induction bits with
   | nil => decide
   | cons b tail ih =>
     cases b <;> simp only [List.length_cons,readBits,Nat.bit_false_apply,Nat.bit_true_apply,pow_succ] <;> omega
 
-Conclusion "固定宽度提供统一的容量上界。"
+Conclusion "长度 k 的位串总能解码到 0 至 2^k−1。这个统一上界联系了记录宽度与有限编码容量。"
 
 /-- 附加位的值等于二倍高位加最低位。 -/
 TheoremDoc Nat.bit_val as "Nat.bit_val" in "二进制编码"

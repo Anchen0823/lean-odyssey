@@ -1,5 +1,11 @@
 # 开发记录与交接
 
+## 2026-12-05 · 逐关精修第五批（520 关源码精修完成）
+
+逐题阅读并改写 FormulaSemantics、Normalization、BinaryCoding、Interpolation、Retractions、FiberClosure、Couplings、PathOptimization、IntervalFeasibility、RingCharacteristic、StrategyGames、PartialMaps、CertifiedDivision、LinearProjections，共 14 个世界、126 关。重点解释程序语义与规格、结构归纳、有限编码、可恢复性、耦合误差、可行性与最优性、部分计算、终止性与功能正确性。挑战关保留无策略提示，最后的投影挑战回扣入门逻辑故事。
+
+第四批 `2719196` 的 [Course verification](https://github.com/Anchen0823/lean-odyssey/actions/runs/47513031339) 在编译 `Game/Levels/Partitions/L02_PartitionCover.lean` 时因 Hint 内集合构造式花括号被解释成动态插值，报 `expected '}'`，后续课程审计和浏览器检查未执行。第五批将这条提示改为自然语言，保留原有数学证明；所有新增 Hint 文本均检查无未经转义花括号。第五批逐关比较仅替换 Introduction、Hint、Conclusion 字符串后的源码完全一致，提示命令及其可见性、触发位置均保留。与初始主分支 `969b08e` 对比 Git 树，全部 520 个关卡文件和 61 个世界文件均有改写，无关卡删除，课程清单及独立证明文件未变。累计 520/520 关完成文本精修。最新 PR CI 尚待完整运行，本地未执行 Lean/Lake 或浏览器测试，真人试学亦未进行。合入前仍须检查最新构建、证明审计和真实浏览器回归结果。
+
 ## 2026-12-05 · 逐关精修第四批（累计 394 关）
 
 沿课程清单继续逐题阅读并重写 Decisions、LeastSquares、Fibonacci、ModularPowers、Partitions、Bijections、Conditioning、Covariance、ModelCounts、Incidence、MetricGeometry、Series、Determinants、RankNullity、GroupActions、CosetIndex 共 16 个世界、144 关。加强逻辑前提、极值证书、递推状态、可逆编码、概率条件、抽象度量、有限容量、秩零化度、轨道与陪集的概念解释。各关使用相互衔接的叙事场景，教学关提示由思路推进到操作，独立挑战仍不显示策略提示。

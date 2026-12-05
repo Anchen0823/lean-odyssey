@@ -6,14 +6,14 @@ import Mathlib.Data.Nat.Basic
 World "PartialMaps"
 Level 7
 Title "同一输入不可能有两个成功终值"
-Introduction "对同一份部分计算比较两条成功运行证据，证明它们给出的终值相同。"
+Introduction "两份运输日志都声称来自同一个输入 x、同一个确定的函数 f，但分别记录成功返回 u 与 v。档案员需要核验它们是否可能不同。\n\n将两条等式连接成 `some u = some v`，再利用 Option 的 some 构造子具有单射性的性质。"
 
 Statement {α β : Type*} (f : α → Option β) (x : α) (u v : β) (hu : f x=some u) (hv : f x=some v) : u=v := by
-  Hint "把两条关于 f x 的等式连接起来。"
-  Hint (hidden := true) "some 是单射。"
+  Hint "先用 `hu.symm.trans hv` 得到两个 some 值相等。"
+  Hint (hidden := true) "`exact Option.some.inj (hu.symm.trans hv)`。"
   exact Option.some.inj (hu.symm.trans hv)
 
-Conclusion "部分性允许没有结果，但不允许同一输入得到两个不同结果。"
+Conclusion "部分函数可以返回失败，却不能在相同输入下同时返回两个不同的成功值。这个唯一性来自确定性函数的返回结构。"
 
 /-- 同一个部分函数在固定输入上的成功输出唯一。 -/
 theorem OdysseyPartial.unique {α β : Type*} (f : α → Option β) (x : α) (u v : β) (hu : f x=some u) (hv : f x=some v) : u=v :=
