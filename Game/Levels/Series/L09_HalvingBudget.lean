@@ -11,7 +11,7 @@ open scoped Topology BigOperators
 World "Series"
 Level 9
 Title "挑战：二分预算的剩余额度"
-Introduction "每轮支出依次为 1、1/2、1/4 等。证明任意截断点的剩余量非负，并且再执行一轮后剩余量恰好减半。"
+Introduction "航程预算最初为 2，每轮依次支出 1、1/2、1/4 等。调度员要求证明任何有限轮次后预算都不会为负，并验证每执行一轮后剩余预算恰好减半。\n\n这是独立综合挑战。目标是一个合取，需要同时证明剩余量非负和下一轮的递推等式。"
 
 Statement (k : ℕ) : 0 ≤ (2:ℝ)-(∑ i ∈ Finset.range k, (1/2:ℝ)^i) ∧ 2-(∑ i ∈ Finset.range (k+1), (1/2:ℝ)^i) = (2-(∑ i ∈ Finset.range k, (1/2:ℝ)^i))/2 := by
   have tail := OdysseySeries.tail (1/2) (by norm_num) (by norm_num) k
@@ -23,4 +23,4 @@ Statement (k : ℕ) : 0 ≤ (2:ℝ)-(∑ i ∈ Finset.range k, (1/2:ℝ)^i) ∧ 
   · rw [tail,next,pow_succ]
     ring
 
-Conclusion "从一般的截断定理得到了可反复使用的二分预算规则。"
+Conclusion "将一般几何级数余项公式应用于公比 1/2，便得到显式的剩余量。它不仅保证预算始终非负，还提供了可直接用于迭代程序的更新规则。"

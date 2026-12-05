@@ -10,7 +10,7 @@ open Odyssey
 World "LeastSquares"
 Level 9
 Title "挑战：平方损失的唯一最优预测"
-Introduction "对任意有限分布与实值收益，证明常数 m 使平方损失达到全局最小，当且仅当它恰为均值。"
+Introduction "测量站迎来最终验收：为任意有限分布选择常数预测 m，并要求它的平均平方损失不大于所有其他常数预测。\n\n这是独立挑战。请证明这种全局最优性恰好等价于 m 是随机变量的均值。"
 
 Statement {Ω : Type*} [Fintype Ω] (P : FiniteLaw Ω) (X : Ω → ℝ) (m : ℝ) : (∀ t : ℝ, P.mean (fun i => (X i-m)^2) ≤ P.mean (fun i => (X i-t)^2)) ↔ m = P.mean X := by
   constructor
@@ -23,4 +23,4 @@ Statement {Ω : Type*} [Fintype Ω] (P : FiniteLaw Ω) (X : Ω → ℝ) (m : ℝ
     rw [FiniteLaw.squared_loss P X (P.mean X), FiniteLaw.squared_loss P X t]
     nlinarith [sq_nonneg (P.mean X-t)]
 
-Conclusion "一个全局最优值必须至少与均值一样好；平方偏差只能在两者相等时消失。"
+Conclusion "若 m 全局最优，它就不能比均值产生更大损失；偏差平方的非负性迫使 m 等于均值。反过来，均值使偏差项为零，因而确实全局最优。"

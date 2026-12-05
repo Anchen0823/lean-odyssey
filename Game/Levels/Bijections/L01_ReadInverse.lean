@@ -4,18 +4,18 @@ import Mathlib.Logic.Equiv.Set
 World "Bijections"
 Level 1
 Title "用逆映射识别输入"
-Introduction "从 e x = y 恢复输入 x，再从恢复的输入推出原等式。"
+Introduction "函数之城安装了能够来回转运的通道。`e : α ≃ β` 不仅说明两个类型之间存在双射，还保存了正向函数、逆函数及往返恒等的证明。\n\n这关比较同一个转运事实的两种说法：从 x 正向到达 y，或者从 y 逆向恢复 x。"
 
 Statement {α β : Type*} (e : α ≃ β) (x : α) (y : β) : e x = y ↔ x=e.symm y := by
-  Hint "两条方向分别使用左右逆。"
-  Hint (hidden := true) "可把等式中的 y 或 x 代入后化简。"
+  Hint "两个方向各引入一个等式，将未知的输出或输入替换为已知函数值。"
+  Hint (hidden := true) "每个方向都可先用 `rintro rfl` 进行替换，再用 `simp` 化简往返。"
   constructor
   · rintro rfl
     simp
   · rintro rfl
     simp
 
-Conclusion "一个等价不仅保证存在逆，还给出具体的逆。"
+Conclusion "`e.symm` 是可直接调用的逆映射。一个 `Equiv` 对象不仅表达集合等势，还包含具体的转换方法。"
 
 /-- 保存正向、逆向函数及两个复合恒等式。 -/
 DefinitionDoc Equiv as "Equiv" in "双射"

@@ -11,15 +11,15 @@ open scoped Topology BigOperators
 World "Series"
 Level 4
 Title "精确拆开前缀与尾和"
-Introduction "从可求和性推出，截断后的误差恰好等于剩余级数的和。"
+Introduction "船上的计算器已经求出前 k 项，但绘图师还想知道没算进去的部分究竟是多少。\n\n`Summable f` 表示 f 可求和，`∑' n, f n` 是无穷和。先用可求和性将总和拆成 `Finset.range k` 上的有限前缀与从第 k 项开始的无穷尾和，再将前缀移到等式另一侧。"
 
 Statement (f : ℕ → ℝ) (h : Summable f) (k : ℕ) : (∑' n, f n) - (∑ i ∈ Finset.range k, f i) = ∑' n, f (n+k) := by
-  Hint "先写出有限前缀加尾和等于总和。"
-  Hint (hidden := true) "右侧下标从 n+k 开始，第 k 项属于尾部。"
+  Hint "用 `have eqn := h.sum_add_tsum_nat_add k` 取得前缀加尾和等于总和的等式。"
+  Hint (hidden := true) "用 `linarith` 将该等式整理成题面需要的总和减前缀。"
   have eqn := h.sum_add_tsum_nat_add k
   linarith
 
-Conclusion "截断误差是一个新的级数，后面的估计都从这个恒等式开始。"
+Conclusion "截断误差恰好等于剩余级数的和。注意前缀包含 0 到 k−1 项，因此第 k 项属于尾部，而不是已经计算的部分。"
 
 /-- 存在可由部分和逼近的无穷和。 -/
 DefinitionDoc Summable as "Summable" in "无穷级数"

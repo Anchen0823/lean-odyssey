@@ -4,11 +4,11 @@ import Mathlib.FieldTheory.Finite.Basic
 World "ModularPowers"
 Level 4
 Title "按余数拆分指数"
-Introduction "把任意指数分解为若干整周期和一个剩余指数。"
+Introduction "档案员收到一个很大的指数 r，但通信站已经知道 a^k 模 n 等于 1。他希望只计算余数 r%k 对应的幂。\n\n`Nat.mod_add_div r k` 给出 r%k+k*(r/k)=r。将指数分成余数部分与完整周期部分，分别计算它们的同余。"
 
 Statement (a n k r : ℕ) (h : a^k ≡ 1 [MOD n]) : a^r ≡ a^(r%k) [MOD n] := by
-  Hint "Nat.mod_add_div 给出余数加整周期的等式。"
-  Hint (hidden := true) "令 q = r/k，把整周期幂与余数幂相乘。"
+  Hint "先证明 `a^(k*(r/k)) ≡ 1 [MOD n]`，利用周期的倍数仍然返回 1。"
+  Hint (hidden := true) "用 `congrArg (fun j => a^j)` 将 `Nat.mod_add_div r k` 的反向等式传给幂，再以 `pow_add` 拆开两个指数部分。"
   have many : a^(k*(r/k)) ≡ 1 [MOD n] := by
     rw [pow_mul]
     simpa using h.pow (r/k)
@@ -18,7 +18,7 @@ Statement (a n k r : ℕ) (h : a^k ≡ 1 [MOD n]) : a^r ≡ a^(r%k) [MOD n] := b
       rw [pow_add]
       simpa using (Nat.ModEq.refl (a^(r%k))).mul many
 
-Conclusion "有了一个周期，就能把大指数化小。"
+Conclusion "只需保留余数指数即可得到原幂的模 n 余数。这是大指数模运算中常见的降指数方法；计算时通常选一个正周期 k。"
 
 /-- Reduce the exponent modulo a known period for this base and modulus. -/
 theorem OdysseyPower.reduce (a n k r : ℕ) (h : a^k ≡ 1 [MOD n]) : a^r ≡ a^(r%k) [MOD n] :=

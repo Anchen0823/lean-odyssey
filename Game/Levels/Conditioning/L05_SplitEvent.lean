@@ -9,11 +9,11 @@ open Odyssey
 World "Conditioning"
 Level 5
 Title "依条件事件划分总量"
-Introduction "按 b 是否发生将 a 分为两块，证明两块的概率之和等于原概率。"
+Introduction "档案员要统计报警事件 a，并按设备是否故障 b 将记录分成两类：报警且故障、报警且未故障。\n\n先证明这两类互斥，再证明它们的并集恰好是 a。完成集合层面的划分后，才可使用互斥事件的概率加法公式。"
 
 Statement {Ω : Type*} [Fintype Ω] [DecidableEq Ω] (P : FiniteLaw Ω) (a b : Finset Ω) : P.mass (a ∩ b) + P.mass (a ∩ bᶜ) = P.mass a := by
-  Hint "一个点要么属于 b，要么属于它的补集。"
-  Hint (hidden := true) "先证两块互斥，再证明并集等于 a。"
+  Hint "用 `Finset.disjoint_left.mpr` 排除公共点；若一个点同时属于两块，它就既属于 b 又属于 bᶜ。"
+  Hint (hidden := true) "用 `ext i; simp` 核验并集，再通过 `Finset.sum_union` 与 `congrArg P.mass` 连接概率等式。"
   have dis : Disjoint (a∩b) (a∩bᶜ) := by
     apply Finset.disjoint_left.mpr
     intro i hi hj
@@ -25,7 +25,7 @@ Statement {Ω : Type*} [Fintype Ω] [DecidableEq Ω] (P : FiniteLaw Ω) (a b : F
     P.mass (a∩b)+P.mass (a∩bᶜ) = P.mass ((a∩b)∪(a∩bᶜ)) := Eq.symm (Finset.sum_union dis)
     _ = P.mass a := congrArg P.mass parts
 
-Conclusion "这个分解给出全概率公式的两个分支。"
+Conclusion "按 b 与其补集划分，既不会漏掉 a 中的任何结果，也不会重复计数。全概率公式建立在这项划分之上。"
 
 /-- 以一个事件及其补集划分待计算的事件。 -/
 theorem OdysseyCondition.split {Ω : Type*} [Fintype Ω] [DecidableEq Ω] (P : FiniteLaw Ω) (a b : Finset Ω) : P.mass (a ∩ b) + P.mass (a ∩ bᶜ) = P.mass a :=

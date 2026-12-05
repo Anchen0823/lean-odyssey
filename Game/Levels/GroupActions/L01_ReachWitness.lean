@@ -8,14 +8,14 @@ open MulAction
 World "GroupActions"
 Level 1
 Title "一次操作进入轨道"
-Introduction "知道某个操作 g 把 x 变成 y，为 y 可以从 x 到达给出显式见证。"
+Introduction "对称神殿的机关可以通过旋转、翻转或其他可逆操作改变状态。题面将所有操作组成一个群 G，将机关的状态组成类型 X。\n\n`MulAction G X` 表示 G 在 X 上的群作用，`g • x` 表示对状态 x 执行操作 g。`orbit G x` 是从 x 出发能够到达的全部状态。现在已经知道具体的操作 g，请证明目标状态 y 确实可达。"
 
 Statement {G X : Type*} [Group G] [MulAction G X] (g : G) (x y : X) (h : g • x=y) : y ∈ orbit G x := by
-  Hint "轨道收集群中所有操作所得的状态。"
-  Hint (hidden := true) "存在量词的见证可以直接取题中的 g。"
+  Hint "展开轨道成员关系后，需要给出一个群元素及其作用结果的等式。"
+  Hint (hidden := true) "`exact ⟨g,h⟩`。"
   exact ⟨g,h⟩
 
-Conclusion "轨道成员关系记录的是可达性。"
+Conclusion "轨道成员关系是一项存在性声明，需要提供能够将起点变成目标的操作。"
 
 /-- 指定状态在所有群元素作用下可到达的点。 -/
 DefinitionDoc MulAction.orbit as "MulAction.orbit" in "群作用"

@@ -8,14 +8,14 @@ import Mathlib.Tactic.Ring
 World "ModelCounts"
 Level 2
 Title "区分两类互斥的标签"
-Introduction "记录要么来自左边表，要么来自右边表。即使两个表有相同的编号，也保留来源标签。"
+Introduction "入口改用两种不同类别的通行证，分别有 m 种和 n 种编号。即使两类恰好使用相同的数字，也必须保留类别信息。\n\n`Fin m ⊕ Fin n` 是带来源标签的和类型，左、右构造子互不混淆，因此可以直接相加计数。"
 
 Statement (m n : ℕ) : Fintype.card (Fin m ⊕ Fin n)=m+n := by
-  Hint "直和类型的两个构造子区分来源。"
-  Hint (hidden := true) "用 Fintype.card_sum。"
+  Hint "把 `Fintype.card_sum` 用于两个编号类型。"
+  Hint (hidden := true) "试用 `simp`，将两个有限类型的基数化为 m、n。"
   simp
 
-Conclusion "加法计数要求在记录中保留互斥的类别。"
+Conclusion "乘积表示同时作两个选择，和类型表示在两个互斥类别中选择一个。类别标签保证加法计数不会重复。"
 
 /-- 互斥的带标签分支按加法计数。 -/
 TheoremDoc Fintype.card_sum as "Fintype.card_sum" in "有限计数"

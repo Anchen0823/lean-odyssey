@@ -4,14 +4,14 @@ import Mathlib.Order.Setoid.Partition
 World "Partitions"
 Level 6
 Title "把函数纤维读成块"
-Introduction "只记录函数的输出时，判断两个输入何时落入同一纤维。"
+Introduction "转运站不再保存输入编号，只保存函数 f 的输出。档案员将所有能到达同一输出的输入分到一组。\n\n`Setoid.ker f` 是由函数值相等定义的等价关系，并不要求 f 是群同态或线性映射。某个输出的原像称为纤维。"
 
 Statement {α β : Type*} (f : α → β) (x y : α) : Setoid.ker f x y ↔ x ∈ f ⁻¹' {f y} := by
-  Hint "像相同等价于其中一个输入属于另一个输出的原像。"
-  Hint (hidden := true) "展开核关系或使用 Setoid.ker_iff_mem_preimage。"
+  Hint "展开左侧，得到 f x=f y；再展开右侧的原像与单点集合成员条件。"
+  Hint (hidden := true) "`exact Setoid.ker_iff_mem_preimage`。"
   exact Setoid.ker_iff_mem_preimage
 
-Conclusion "纤维可以把所有输入按输出分类。"
+Conclusion "对普通函数而言，核关系记录哪些输入无法通过输出区分。同一纤维中的元素具有同一个观测值。"
 
 /-- 由函数输出相同定义的等价关系。 -/
 DefinitionDoc Setoid.ker as "Setoid.ker" in "集合划分"

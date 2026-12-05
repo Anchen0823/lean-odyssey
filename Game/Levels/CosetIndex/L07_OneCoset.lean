@@ -5,17 +5,17 @@ import Mathlib.Data.Nat.Prime.Basic
 World "CosetIndex"
 Level 7
 Title "只有一个陪集会发生什么"
-Introduction "如果每个陪集都等于单位元的陪集，证明 H 包含整个群。"
+Introduction "档案员发现，所有群元素所代表的陪集都与单位元的陪集相同。也就是说，不管使用哪个代表元，分类系统都只返回同一个标签。\n\n要证明 H=⊤，需要证明整个环境群中的每个元素都属于 H。将单位元和任意 x 的陪集等式转为子群成员关系，就能获得这样的证明。"
 
 Statement {G : Type*} [Group G] (H : Subgroup G) (collapse : ∀ x : G, ((1:G) : G ⧸ H)=(x : G ⧸ H)) : H=⊤ := by
-  Hint "要证等于顶子群，只需证明每个 x 属于 H。"
-  Hint (hidden := true) "比较一和 x 的左陪集。"
+  Hint "用 `apply top_unique`，引入任意 x 及其顶子群成员证明。"
+  Hint (hidden := true) "`have hx := QuotientGroup.eq.mp (collapse x)`，再用 `simpa using hx`。"
   apply top_unique
   intro x _
   have hx := QuotientGroup.eq.mp (collapse x)
   simpa using hx
 
-Conclusion "陪集划分坍缩为一块时，子群就是整个环境群。"
+Conclusion "单位元的左陪集就是 H 自身。如果所有陪集都与它相同，H 就已经包含全部群元素，因此等于顶子群。"
 
 /-- 若顶元素也小于等于给定元素，则后者等于顶元素。 -/
 TheoremDoc top_unique as "top_unique" in "子群指数"

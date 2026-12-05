@@ -33,7 +33,7 @@
 
 ## 逐关精修进度
 
-61 个世界的入口与结语已改写。逐关精修覆盖以下 31 个世界、250 个关卡坐标；另有 30 个世界、270 关待逐关改写。这里的精修指逐题阅读 Statement、作者证明和现有提示，重写开场、提示及结语，并保留原有提示的可见性和触发位置。
+61 个世界的入口与结语已改写。逐关精修覆盖以下 47 个世界、394 个关卡坐标；另有 14 个世界、126 关待逐关改写。这里的精修指逐题阅读 Statement、作者证明和现有提示，重写开场、提示及结语，并保留原有提示的可见性和触发位置。
 
 | 批次 | 已精修世界 | 关数 |
 | --- | --- | ---: |
@@ -43,9 +43,13 @@
 | 第三批：分析、群与同余、矩阵、组合 | Limits、GroupMaps、Congruences、Matrices、Binomial、Continuity | 54 |
 | 第三批：素因数、多项式、基与商环 | PrimeFactors、PolynomialRoots、Bases、QuotientRings | 36 |
 | 第三批：微积分与有限概率 | Derivatives、Integrals、FiniteEvents、Expectation | 36 |
-| 合计 | 31 个世界 | 250 |
+| 第四批：逻辑、预测与递推 | Decisions、LeastSquares、Fibonacci、ModularPowers | 36 |
+| 第四批：划分、双射与概率 | Partitions、Bijections、Conditioning、Covariance | 36 |
+| 第四批：有限编码、关联与分析 | ModelCounts、Incidence、MetricGeometry、Series | 36 |
+| 第四批：线性代数与群论 | Determinants、RankNullity、GroupActions、CosetIndex | 36 |
+| 合计 | 47 个世界 | 394 |
 
-第二批特别关注定义、假设的必要性、证明中间状态与相邻关卡的迁移关系。第三批继续强化 ε–N 与 ε–δ 的量词顺序、误差预算、同态与商的代表元、基与坐标、微积分证书和有限概率模型的定义；保持现有提示的显示时机，并在挑战关的通关结语中回顾关键理由。下一批沿课程顺序从 Decisions、LeastSquares、Fibonacci、ModularPowers 等世界开始。
+第二批特别关注定义、假设的必要性、证明中间状态与相邻关卡的迁移关系。第三批继续强化 ε–N 与 ε–δ 的量词顺序、误差预算、同态与商的代表元、基与坐标、微积分证书和有限概率模型的定义；保持现有提示的显示时机，并在挑战关的通关结语中回顾关键理由。第四批进一步区分可判定性与排中律、平方损失的最优性与唯一性、递推与周期、商集与可逆编码、条件概率的方向、有限容量、压缩映射的存在性和唯一性，以及秩、轨道和陪集所揭示的信息结构。第五批将处理余下 14 个世界的综合数学与算法验证关卡，完成全课程精修。
 
 ## 验收
 

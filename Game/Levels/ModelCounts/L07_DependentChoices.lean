@@ -8,14 +8,14 @@ import Mathlib.Tactic.Ring
 World "ModelCounts"
 Level 7
 Title "第二步选择数依赖第一步"
-Introduction "每个类别有自己的标签数。对所有带类别的标签计数。"
+Introduction "迷宫的不同区域提供不同数量的通行证。选定区域 i 后，才能知道第二步有 `size i` 种编号，不能直接套用一个固定乘积。\n\n`Σ i : Fin n, Fin (size i)` 是依赖对类型，第二个分量的类型随第一个分量而变化。按区域分别计算基数，再求和。"
 
 Statement (n : ℕ) (size : Fin n → ℕ) : Fintype.card (Σ i : Fin n, Fin (size i)) = ∑ i, size i := by
-  Hint "不同类别对应不同大小的纤维。"
-  Hint (hidden := true) "Fintype.card_sigma 会给出各纤维基数的和。"
+  Hint "查看依赖对的基数公式 `Fintype.card_sigma`。"
+  Hint (hidden := true) "`simp` 将每个 `Fin (size i)` 的基数化为 size i。"
   simp
 
-Conclusion "统一乘法公式由各纤维同样大这一特殊情况得到。"
+Conclusion "当第二步的选择数随第一步变化时，应对各个纤维的基数求和。乘法原理是所有纤维大小相同的特殊情况。"
 
 /-- 每个首字段的后续选择数可以不同，所有分支相加。 -/
 TheoremDoc Fintype.card_sigma as "Fintype.card_sigma" in "有限计数"

@@ -1,5 +1,11 @@
 # 开发记录与交接
 
+## 2026-12-05 · 逐关精修第四批（累计 394 关）
+
+沿课程清单继续逐题阅读并重写 Decisions、LeastSquares、Fibonacci、ModularPowers、Partitions、Bijections、Conditioning、Covariance、ModelCounts、Incidence、MetricGeometry、Series、Determinants、RankNullity、GroupActions、CosetIndex 共 16 个世界、144 关。加强逻辑前提、极值证书、递推状态、可逆编码、概率条件、抽象度量、有限容量、秩零化度、轨道与陪集的概念解释。各关使用相互衔接的叙事场景，教学关提示由思路推进到操作，独立挑战仍不显示策略提示。
+
+逐文件静态比较去除 Introduction、Hint、Conclusion 后的源码，全部保持一致；关卡文件树核对恰有 144 项变更、无删除，题面、作者证明、独立证明、提示触发位置与可见性、世界和关卡编号、先修关系、工具及模式限制均保留。已复查浏览器测试的固定文案断言，本批不涉及其匹配的课程提示。第三批 `1292f58` 的 [完整 Course verification](https://github.com/Anchen0823/lean-odyssey/actions/runs/47500544687) 已成功，确认第二批旧提示断言问题得到修复。第四批尚未本地运行 Lean/Lake 和浏览器，需由最新 PR CI 复验；真人学习效果仍待试学。累计 47 个世界、394 关逐关精修，剩余 14 个世界、126 关。
+
 ## 2026-12-05 · 逐关精修第三批（累计 250 关）
 
 沿课程清单顺序逐题阅读并重写 Limits、GroupMaps、Congruences、Matrices、Binomial、Continuity、PrimeFactors、PolynomialRoots、Bases、QuotientRings、Derivatives、Integrals、FiniteEvents 和 Expectation，共 14 个世界、126 关。强化新符号与类型解释、数学前提、量词顺序、误差预算、代表元、求导与可积证书以及有限概率权重。每关静态比较去除 Introduction、Hint、Conclusion 文本后的源码一致，保留原始题面、作者证明、提示位置与可见性、关号、工具及挑战模式，核对第三批关卡树无删除。累计 31 个世界、250 关完成逐关精修；剩余 270 关。

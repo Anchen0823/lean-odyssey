@@ -8,11 +8,11 @@ import Mathlib.Tactic.Ring
 World "ModelCounts"
 Level 3
 Title "允许某一字段为空"
-Introduction "一个字段可以缺失，另一个字段必须填写。计算所有记录数。"
+Introduction "档案员新增了一种记录格式：第一字段可以填写 m 种编号中的一个，也可以留空；第二字段必须填写 n 种编号中的一个。\n\n`Option (Fin m)` 的 `none` 是独立的缺失状态，`some i` 则表示已填写编号。先计算可选字段的基数，再使用乘法原理。"
 
 Statement (m n : ℕ) : Fintype.card (Option (Fin m) × Fin n) = m*n+n := by
-  Hint "可选字段的选项比原表多一个。"
-  Hint (hidden := true) "先按乘积计数，再展开 (m+1)*n。"
+  Hint "第一字段的选项数是 m+1，而不是 m。展开与第二字段的乘积。"
+  Hint (hidden := true) "用 `simp [add_mul]`。"
   simp [add_mul]
 
-Conclusion "缺失是一个可观测的独立选项。"
+Conclusion "完整记录有 (m+1)n 种，其中 mn 种填了第一字段，另外 n 种留空。是否缺失本身也是可编码的信息。"

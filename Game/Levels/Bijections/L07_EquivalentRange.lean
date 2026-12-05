@@ -4,14 +4,14 @@ import Mathlib.Logic.Equiv.Set
 World "Bijections"
 Level 7
 Title "单射给出与值域的等价"
-Introduction "把单射的目标限制到它实际到达的值，使正向计算保持原样。"
+Introduction "某条转运路线 f 能保证不同货物不会混淆，但有些目的编号永远到达不了。工程师只想对实际到达的目的地建立可逆系统。\n\n`Set.range f` 是所有实际输出组成的子类型，其中的元素带有属于值域的证明。把值域限制到这里后，单射自然可以成为双射。"
 
 Statement {α β : Type*} (f : α → β) (h : Function.Injective f) : ∃ e : α ≃ Set.range f, ∀ x, (e x).1=f x := by
-  Hint "值域成员随身带有原像见证。"
-  Hint (hidden := true) "Equiv.ofInjective 以实际值域作为目标。"
+  Hint "查找 `Equiv.ofInjective`，它的目标类型恰好是 Set.range f。"
+  Hint (hidden := true) "`exact ⟨Equiv.ofInjective f h,fun _ => rfl⟩`。"
   exact ⟨Equiv.ofInjective f h,fun _ => rfl⟩
 
-Conclusion "两个不同输入不会在缩小值域后碰撞。"
+Conclusion "单射不一定覆盖原值域，但必然与自己的实际像集建立等价。缩小目标范围可以补上原先缺少的满射性。"
 
 /-- 单射的定义域等价于它实际达到的值域。 -/
 DefinitionDoc Equiv.ofInjective as "Equiv.ofInjective" in "双射"

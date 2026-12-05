@@ -8,14 +8,14 @@ import Mathlib.Tactic.Ring
 World "ModelCounts"
 Level 5
 Title "多加入一个二进制位"
-Introduction "不直接枚举比特串，证明每加一个位置，可编码的消息数就翻倍。"
+Introduction "通信站考虑将消息长度从 k 位增加到 k+1 位。工程师希望核验容量究竟增加多少，而不必枚举所有位串。\n\n`Bool` 只有两个值。新增位置有两种选择，可以分别接在每个已有消息后面。"
 
 Statement (k : ℕ) : Fintype.card (Fin (k+1) → Bool) = 2*Fintype.card (Fin k → Bool) := by
-  Hint "将两边的类型基数转化为自然数的幂。"
-  Hint (hidden := true) "从 pow_succ 得到新增位置的贡献。"
+  Hint "先将两个有限函数类型的基数化为 2 的幂。"
+  Hint (hidden := true) "使用 `simp [pow_succ,Nat.mul_comm]`。"
   simp [pow_succ,Nat.mul_comm]
 
-Conclusion "每个已有消息都产生两个后继。"
+Conclusion "增加一位会让固定长度的二进制消息数翻倍。这个递推规律解释了为什么编码容量随位数指数增长。"
 
 /-- 交换自然数乘积的两个因子。 -/
 TheoremDoc Nat.mul_comm as "Nat.mul_comm" in "有限计数"

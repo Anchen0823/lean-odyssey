@@ -10,7 +10,7 @@ open Odyssey
 World "LeastSquares"
 Level 8
 Title "挑战：一般有限分布的偏差–方差分解"
-Introduction "从有限加权和证明，任意常数预测的平方损失等于方差加上其相对均值的平方偏差。"
+Introduction "工程师不再局限于两种天气，而要针对任意有限概率分布评估常数预测 c 的平均平方损失。\n\n这是独立综合挑战。题面的右侧是随机变量的方差与其均值偏离 c 的平方之和，请证明两种计算方式一致。"
 
 Statement {Ω : Type*} [Fintype Ω] (P : FiniteLaw Ω) (X : Ω → ℝ) (c : ℝ) : P.mean (fun i => (X i-c)^2) = P.variance X + (P.mean X-c)^2 := by
   let μ := P.mean X
@@ -27,7 +27,7 @@ Statement {Ω : Type*} [Fintype Ω] (P : FiniteLaw Ω) (X : Ω → ℝ) (c : ℝ
       simp only [Finset.sum_add_distrib, ← Finset.sum_mul, centered, zero_mul, add_zero, P.total, one_mul]
       rfl
 
-Conclusion "中心化后，加权偏差的一阶交叉项总和为零。"
+Conclusion "围绕均值展开平方后，所有加权的一阶偏差之和为零，交叉项便消失。这种分解把不可避免的固有波动与可由预测选择控制的偏差区分开来。"
 
 /-- A constant predictor's weighted squared loss splits into variance and squared bias. -/
 theorem Odyssey.FiniteLaw.squared_loss {Ω : Type*} [Fintype Ω] (P : FiniteLaw Ω) (X : Ω → ℝ) (c : ℝ) : P.mean (fun i => (X i-c)^2) = P.variance X + (P.mean X-c)^2 :=
