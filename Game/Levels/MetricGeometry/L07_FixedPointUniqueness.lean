@@ -24,12 +24,12 @@ Statement {α : Type*} [MetricSpace α] {K : ℝ≥0} (f : α → α) (hf : Cont
 Conclusion "压缩映射至多有一个不动点。这里已经给出两个候选点，所以只需要证明唯一性，并不需要空间完备；完备性主要用于后面构造不动点。"
 
 /-- 倍率严格小于一的 Lipschitz 自映射。 -/
-DefinitionDoc ContractingWith as "ContractingWith" in "度量空间"
+DefinitionDoc ContractingWith as "ContractingWith" in "极限与微积分"
 
 /-- 读取压缩映射的距离控制条件。 -/
-TheoremDoc ContractingWith.toLipschitzWith as "ContractingWith.toLipschitzWith" in "度量空间"
+TheoremDoc ContractingWith.toLipschitzWith as "ContractingWith.toLipschitzWith" in "度量与连续性"
 NewDefinition ContractingWith
 
 /-- 两个严格正数的乘积严格为正。 -/
-TheoremDoc mul_pos as "mul_pos" in "度量空间"
+TheoremDoc mul_pos as "mul_pos" in "度量与连续性"
 NewTheorem ContractingWith.toLipschitzWith mul_pos

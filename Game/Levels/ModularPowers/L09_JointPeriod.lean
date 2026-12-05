@@ -17,8 +17,8 @@ Statement (a m n : ℕ) (hmn : Nat.Coprime m n) (ham : Nat.Coprime a m) (han : N
 Conclusion "最小公倍数同时是两个欧拉周期的倍数，因此在两个模数下都返回 1。再利用互素模数上的同余合并定理，就能得到乘积模数的周期。"
 
 /-- 左输入整除最小公倍数。 -/
-TheoremDoc Nat.dvd_lcm_left as "Nat.dvd_lcm_left" in "模幂"
+TheoremDoc Nat.dvd_lcm_left as "Nat.dvd_lcm_left" in "同余与模幂"
 
 /-- 右输入整除最小公倍数。 -/
-TheoremDoc Nat.dvd_lcm_right as "Nat.dvd_lcm_right" in "模幂"
+TheoremDoc Nat.dvd_lcm_right as "Nat.dvd_lcm_right" in "同余与模幂"
 NewTheorem Nat.dvd_lcm_left Nat.dvd_lcm_right

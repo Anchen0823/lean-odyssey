@@ -15,7 +15,7 @@ Statement (d a b m n : Int) (ha : d ∣ a) (hb : d ∣ b) : d ∣ m * a + n * b 
 Conclusion "公共因数整除任意整数线性组合。这一性质会在欧几里得算法、互素证明和同余运算中发挥作用。"
 
 /-- 整除两个加数即可整除它们的和。 -/
-TheoremDoc Int.dvd_add as "Int.dvd_add" in "整除"
+TheoremDoc Int.dvd_add as "Int.dvd_add" in "素因数与整除"
 /-- 已知 d ∣ a，可推出 d ∣ m * a。 -/
-TheoremDoc dvd_mul_of_dvd_right as "dvd_mul_of_dvd_right" in "整除"
+TheoremDoc dvd_mul_of_dvd_right as "dvd_mul_of_dvd_right" in "素因数与整除"
 NewTheorem Int.dvd_add dvd_mul_of_dvd_right

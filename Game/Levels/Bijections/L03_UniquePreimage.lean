@@ -16,5 +16,5 @@ Statement {α β : Type*} (e : α ≃ β) (y : β) : ∃! x : α, e x=y := by
 Conclusion "逆函数保证原像存在，单射保证原像唯一。证明唯一存在时，必须完成这两个不同的证明义务。"
 
 /-- 先取逆像再映回原输出。 -/
-TheoremDoc Equiv.apply_symm_apply as "Equiv.apply_symm_apply" in "双射"
+TheoremDoc Equiv.apply_symm_apply as "Equiv.apply_symm_apply" in "函数与等价"
 NewTheorem Equiv.apply_symm_apply

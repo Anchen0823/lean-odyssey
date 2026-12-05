@@ -20,5 +20,5 @@ Statement (f : ℝ → ℝ) (u : ℕ → ℝ) (a m : ℝ) (hf : HasDerivAt f m a
 Conclusion "不必知道导数值 m 的具体大小，就能由可导性传递这个数列极限。连续性是连接导数与极限的中间性质。"
 
 /-- 点可导蕴含在该点连续。 -/
-TheoremDoc HasDerivAt.continuousAt as "HasDerivAt.continuousAt" in "一元微分"
+TheoremDoc HasDerivAt.continuousAt as "HasDerivAt.continuousAt" in "微分与积分"
 NewTheorem HasDerivAt.continuousAt

@@ -14,5 +14,5 @@ Statement {α : Type*} (r : Setoid α) (x y : α) : r x y ↔ ∃ s ∈ r.classe
 Conclusion "两个点等价，恰好意味着它们属于同一个块。因此保存完整的划分也能恢复原来的二元等价关系。"
 
 /-- 两个点等价恰好等于它们落入同一块。 -/
-TheoremDoc Setoid.rel_iff_exists_classes as "Setoid.rel_iff_exists_classes" in "集合划分"
+TheoremDoc Setoid.rel_iff_exists_classes as "Setoid.rel_iff_exists_classes" in "集合与划分"
 NewTheorem Setoid.rel_iff_exists_classes

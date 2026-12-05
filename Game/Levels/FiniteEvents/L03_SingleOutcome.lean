@@ -18,9 +18,9 @@ Statement {Ω : Type*} [Fintype Ω] [DecidableEq Ω] (P : FiniteLaw Ω) (x : Ω)
 Conclusion "有限概率分布可以由所有单点权重确定。多个样本点构成的事件，其概率就是这些权重的和。"
 
 /-- 读取一个样本点的概率权重。 -/
-DefinitionDoc Odyssey.FiniteLaw.weight as "Odyssey.FiniteLaw.weight" in "有限概率"
+DefinitionDoc Odyssey.FiniteLaw.weight as "Odyssey.FiniteLaw.weight" in "概率与统计"
 
 /-- 单点集上的和化为那个点的值。 -/
-TheoremDoc Finset.sum_singleton as "Finset.sum_singleton" in "有限概率"
+TheoremDoc Finset.sum_singleton as "Finset.sum_singleton" in "有限概率与耦合"
 NewDefinition Odyssey.FiniteLaw.weight
 NewTheorem Finset.sum_singleton

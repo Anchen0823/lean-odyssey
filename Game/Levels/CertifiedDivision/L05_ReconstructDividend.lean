@@ -26,5 +26,5 @@ theorem OdysseyDiv.rebuild (d : ℕ) (hd : 0<d) (n : ℕ) : n=d*(divide d hd n).
   MyGame.CertifiedDivision.level5 d hd n
 
 /-- 除数乘输出商加余数能够还原被除数。 -/
-TheoremDoc OdysseyDiv.rebuild as "OdysseyDiv.rebuild" in "商余算法"
+TheoremDoc OdysseyDiv.rebuild as "OdysseyDiv.rebuild" in "商余与归纳"
 NewTheorem OdysseyDiv.rebuild

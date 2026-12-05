@@ -19,5 +19,5 @@ Statement : Function.Injective (Empty.elim : Empty → Unit) ∧ ¬ ∃ g : Unit
 Conclusion "空域中的单射性是空泛成立的，而从非空 Unit 返回 Empty 的函数无法构造。全域左逆在像外也必须返回一个输入，因此源类型非空可能是必要条件。"
 
 /-- 从空类型定义到任意目标类型的函数。 -/
-DefinitionDoc Empty.elim as "Empty.elim" in "恢复函数"
+DefinitionDoc Empty.elim as "Empty.elim" in "函数与等价"
 NewDefinition Empty.elim

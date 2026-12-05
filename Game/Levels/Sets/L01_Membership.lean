@@ -14,5 +14,5 @@ Statement (x : ℕ) (h : x < 4) : x ∈ ({n : ℕ | n < 4} : Set ℕ) := by
 Conclusion "集合并不一定要由一张有限清单表示。`Set ℕ` 可以直接用关于自然数的谓词来描述；成员资格就是该谓词在具体元素处成立的证明。"
 
 /-- Set α 是由成员谓词描述的集合。 -/
-DefinitionDoc Set as "Set" in "集合"
+DefinitionDoc Set as "Set" in "集合与划分"
 NewDefinition Set

@@ -16,9 +16,9 @@ Statement (a b : ℕ) (ha : a ≠ 0) (hb : b ≠ 0) (lists : a.primeFactorsList 
 Conclusion "非零自然数能由其素因数列表的乘积恢复。零与一的列表都为空，因此排除零是这项恢复保证的重要条件。"
 
 /-- 非零自然数的素因数表乘积恢复原数。 -/
-TheoremDoc Nat.prod_primeFactorsList as "Nat.prod_primeFactorsList" in "素因数"
+TheoremDoc Nat.prod_primeFactorsList as "Nat.prod_primeFactorsList" in "素因数与整除"
 NewTheorem Nat.prod_primeFactorsList
 
 /-- 把列表中的所有数相乘，空列表的乘积为一。 -/
-DefinitionDoc List.prod as "List.prod" in "素因数"
+DefinitionDoc List.prod as "List.prod" in "自然数与整除"
 NewDefinition List.prod

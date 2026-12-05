@@ -14,5 +14,5 @@ Statement {α : Type*} (r : Setoid α) (x : α) : ∃ s ∈ r.classes, x ∈ s :
 Conclusion "每个元素都落在至少一个等价类中。自反性保证以自身为代表元的类一定包含它。"
 
 /-- 每个点恰好属于一个等价类。 -/
-TheoremDoc Setoid.classes_eqv_classes as "Setoid.classes_eqv_classes" in "集合划分"
+TheoremDoc Setoid.classes_eqv_classes as "Setoid.classes_eqv_classes" in "集合与划分"
 NewTheorem Setoid.classes_eqv_classes

@@ -18,5 +18,5 @@ Statement (P Q R : Prop) : ((P ∨ Q) → R) ↔ ((P → R) ∧ (Q → R)) := by
 Conclusion "按情况处理输入，可以在一条析取规则与两条分支规则之间自由转换。`Or.elim` 正是将两个分支处理函数组合起来的工具。"
 
 /-- 分别处理左右两个分支，从析取中得到同一结论。 -/
-TheoremDoc Or.elim as "Or.elim" in "可判定性与逻辑"
+TheoremDoc Or.elim as "Or.elim" in "逻辑与等式"
 NewTheorem Or.elim

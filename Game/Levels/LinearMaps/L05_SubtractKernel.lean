@@ -17,7 +17,7 @@ Statement (f : (ℝ × ℝ) →ₗ[ℝ] ℝ) (u v : ℝ × ℝ) (hu : u ∈ Line
 Conclusion "核对减法封闭。`rw [...] at hu hv ⊢` 表示同时改写两个假设与当前目标，这样抽象的子空间问题就变成了简单的线性等式。"
 
 /-- 保持加法的群同态也保持减法。 -/
-TheoremDoc map_sub as "map_sub" in "线性代数"
+TheoremDoc map_sub as "map_sub" in "线性代数与矩阵"
 /-- 任意加法群中的元素减去自身等于零。 -/
-TheoremDoc sub_self as "sub_self" in "线性代数"
+TheoremDoc sub_self as "sub_self" in "线性代数与矩阵"
 NewTheorem map_sub sub_self

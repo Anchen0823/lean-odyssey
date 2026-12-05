@@ -14,5 +14,5 @@ Statement (d m a b : ℕ) (hd : d ∣ m) (h : a ≡ b [MOD m]) : a ≡ b [MOD d]
 Conclusion "降到一个因数模数会保留同余关系，但通常丢失部分信息。注意整除方向是 d ∣ m，而不是 m ∣ d。"
 
 /-- 对模数的因数也保持同余。 -/
-TheoremDoc Nat.ModEq.of_dvd as "Nat.ModEq.of_dvd" in "同余算术"
+TheoremDoc Nat.ModEq.of_dvd as "Nat.ModEq.of_dvd" in "同余与模幂"
 NewTheorem Nat.ModEq.of_dvd

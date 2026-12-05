@@ -26,5 +26,5 @@ theorem OdysseyHull.preimage {α β : Type*} (f : α → β) (u : Set β) : fibe
   MyGame.FiberClosure.level6 f u
 
 /-- 由输出条件取原像得到的集合已经在每个纤维上补全。 -/
-TheoremDoc OdysseyHull.preimage as "OdysseyHull.preimage" in "集合补全"
+TheoremDoc OdysseyHull.preimage as "OdysseyHull.preimage" in "集合与划分"
 NewTheorem OdysseyHull.preimage

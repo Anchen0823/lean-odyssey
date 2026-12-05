@@ -15,5 +15,5 @@ Statement (n k : ℕ) (h : n < k) : n.choose k = 0 := by
 Conclusion "边界上的 1 和边界外的 0 有不同的计数意义。将不可能的大小层定义为零，可以统一处理帕斯卡递推的边缘情形。"
 
 /-- 人数不足时方案数为零。 -/
-TheoremDoc Nat.choose_eq_zero_of_lt as "Nat.choose_eq_zero_of_lt" in "二项式计数"
+TheoremDoc Nat.choose_eq_zero_of_lt as "Nat.choose_eq_zero_of_lt" in "组合计数"
 NewTheorem Nat.choose_eq_zero_of_lt

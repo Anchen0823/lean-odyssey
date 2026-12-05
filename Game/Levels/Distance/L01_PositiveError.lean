@@ -16,5 +16,5 @@ Statement (x c : ℝ) (h : c ≤ x) : |x - c| = x - c := by
 Conclusion "右侧距离直接写成 x - c。消去绝对值前先确定内部表达式的符号；下一关将处理相反方向。"
 
 /-- 当 t 非负时，把 |t| 改写成 t。 -/
-TheoremDoc abs_of_nonneg as "abs_of_nonneg" in "绝对值与距离"
+TheoremDoc abs_of_nonneg as "abs_of_nonneg" in "序与不等式"
 NewTheorem abs_of_nonneg

@@ -16,5 +16,5 @@ Statement (x y r : ℝ) (h : |x - y| ≤ r) : |(|x| - |y|)| ≤ r := by
 Conclusion "取绝对值不会放大实数之间的距离。这样的变换在分析中称为 1-Lipschitz；你也可以用同类距离估计来证明它的连续性。"
 
 /-- 两个实数大小的变化不超过它们之间的距离。 -/
-TheoremDoc abs_abs_sub_abs_le_abs_sub as "abs_abs_sub_abs_le_abs_sub" in "绝对值与距离"
+TheoremDoc abs_abs_sub_abs_le_abs_sub as "abs_abs_sub_abs_le_abs_sub" in "序与不等式"
 NewTheorem abs_abs_sub_abs_le_abs_sub

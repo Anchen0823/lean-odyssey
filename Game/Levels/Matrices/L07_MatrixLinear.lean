@@ -19,5 +19,5 @@ Statement (A : Matrix (Fin 2) (Fin 2) ℤ) (u v : Fin 2 → ℤ) : A.mulVecLin (
 Conclusion "具体矩阵运算与抽象线性映射可以互相转换。借助 `mulVecLin`，不必展开全部坐标就能利用线性代数定理。"
 
 /-- 把矩阵表示成作用在坐标向量上的线性映射。 -/
-DefinitionDoc Matrix.mulVecLin as "Matrix.mulVecLin" in "矩阵"
+DefinitionDoc Matrix.mulVecLin as "Matrix.mulVecLin" in "线性代数与矩阵"
 NewDefinition Matrix.mulVecLin

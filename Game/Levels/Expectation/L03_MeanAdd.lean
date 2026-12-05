@@ -18,5 +18,5 @@ Statement {Ω : Type*} [Fintype Ω] (P : FiniteLaw Ω) (X Y : Ω → ℝ) : P.me
 Conclusion "期望对加法具有线性性，无论两个随机变量之间有什么依赖关系都成立。这和之后方差加法需要考虑共同波动的情形不同。"
 
 /-- 把权重乘法分配到两个加数。 -/
-TheoremDoc mul_add as "mul_add" in "期望与方差"
+TheoremDoc mul_add as "mul_add" in "期望与协方差"
 NewTheorem mul_add

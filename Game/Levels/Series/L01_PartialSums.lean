@@ -21,12 +21,12 @@ Statement (f : ℕ → ℝ) (s : ℝ) (h : HasSum f s) (ε : ℝ) (he : 0 < ε) 
 Conclusion "无穷和证书不仅给出一个形式上的和值，还能提供部分和最终满足的距离界。下一步会区分这样的证书与单独的和值表达式。"
 
 /-- 级数的有限部分和趋于给定值的证书。 -/
-DefinitionDoc HasSum as "HasSum" in "无穷级数"
+DefinitionDoc HasSum as "HasSum" in "极限与微积分"
 
 /-- 自然数部分和趋于级数给定的和。 -/
-TheoremDoc HasSum.tendsto_sum_nat as "HasSum.tendsto_sum_nat" in "无穷级数"
+TheoremDoc HasSum.tendsto_sum_nat as "HasSum.tendsto_sum_nat" in "极限与级数"
 
 /-- 用任意正误差刻画趋于给定点。 -/
-TheoremDoc Metric.tendsto_nhds as "Metric.tendsto_nhds" in "无穷级数"
+TheoremDoc Metric.tendsto_nhds as "Metric.tendsto_nhds" in "极限与级数"
 NewDefinition HasSum
 NewTheorem HasSum.tendsto_sum_nat Metric.tendsto_nhds

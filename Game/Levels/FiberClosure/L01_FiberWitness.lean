@@ -16,5 +16,5 @@ Statement {α β : Type*} (f : α → β) (s : Set α) (x : α) : x ∈ fiberHul
 Conclusion "纤维补全将所有与 s 中某个元素无法区分的位置纳入集合。这是对观测信息的补全，而不是对几何空间作拓扑闭包。"
 
 /-- 把每个入选点所在的整个观测纤维加入集合。 -/
-DefinitionDoc OdysseySets.fiberHull as "OdysseySets.fiberHull" in "集合补全"
+DefinitionDoc OdysseySets.fiberHull as "OdysseySets.fiberHull" in "集合与划分"
 NewDefinition OdysseySets.fiberHull

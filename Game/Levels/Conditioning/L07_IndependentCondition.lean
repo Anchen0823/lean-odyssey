@@ -19,5 +19,5 @@ Statement {Ω : Type*} [Fintype Ω] [DecidableEq Ω] (P : FiniteLaw Ω) (a b : F
 Conclusion "当 b 具有正概率时，独立性恰好意味着给定 b 不改变 a 的概率。独立并不意味着两个事件不可能同时发生。"
 
 /-- 有限分布上，交事件概率等于两个概率乘积的条件。 -/
-DefinitionDoc Odyssey.FiniteLaw.independent as "Odyssey.FiniteLaw.independent" in "条件概率"
+DefinitionDoc Odyssey.FiniteLaw.independent as "Odyssey.FiniteLaw.independent" in "概率与统计"
 NewDefinition Odyssey.FiniteLaw.independent

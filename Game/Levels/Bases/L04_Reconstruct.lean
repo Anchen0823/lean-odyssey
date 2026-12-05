@@ -15,5 +15,5 @@ Statement {K V : Type*} [Field K] [AddCommGroup V] [Module K V] {n : ℕ} (b : M
 Conclusion "有限基提供完整的坐标表示。重建公式把坐标信息重新组合成原来的向量，为后面用基验证线性映射做好准备。"
 
 /-- 把有限坐标的线性组合重新合成为原向量。 -/
-TheoremDoc Module.Basis.sum_repr as "Module.Basis.sum_repr" in "基与维数"
+TheoremDoc Module.Basis.sum_repr as "Module.Basis.sum_repr" in "维数与投影"
 NewTheorem Module.Basis.sum_repr

@@ -16,7 +16,7 @@ Statement (x y : ℝ) : |x - y| = |y - x| := by
 Conclusion "距离具有对称性，即使带符号的差没有这种对称性。之后用三角不等式比较不同路线时，交换端点有时能让已知条件与目标匹配。"
 
 /-- 整体取反不会改变绝对值。 -/
-TheoremDoc abs_neg as "abs_neg" in "绝对值与距离"
+TheoremDoc abs_neg as "abs_neg" in "序与不等式"
 /-- 两数之差取反等于交换相减顺序。 -/
-TheoremDoc neg_sub as "neg_sub" in "绝对值与距离"
+TheoremDoc neg_sub as "neg_sub" in "序与不等式"
 NewTheorem abs_neg neg_sub

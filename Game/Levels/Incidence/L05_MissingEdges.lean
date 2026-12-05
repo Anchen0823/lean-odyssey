@@ -20,8 +20,8 @@ Statement {α β : Type*} [Fintype β] (R : α → β → Prop) [∀ a b, Decida
 Conclusion "已有关系与缺失关系构成互补划分，因此两个度数之和等于候选工位数。这个结论也可以用集合补集的计数来理解。"
 
 /-- 满足判定条件与不满足条件的两部分构成全部。 -/
-TheoremDoc Finset.card_filter_add_card_filter_not as "Finset.card_filter_add_card_filter_not" in "双计数"
+TheoremDoc Finset.card_filter_add_card_filter_not as "Finset.card_filter_add_card_filter_not" in "有限和与计数"
 
 /-- 把筛选得到的元素数表示成指示值的有限和。 -/
-TheoremDoc Finset.card_filter as "Finset.card_filter" in "双计数"
+TheoremDoc Finset.card_filter as "Finset.card_filter" in "有限和与计数"
 NewTheorem Finset.card_filter_add_card_filter_not Finset.card_filter

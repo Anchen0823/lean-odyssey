@@ -19,5 +19,5 @@ Statement {α : Type*} [MetricSpace α] (x y z : α) : |dist x z - dist y z| ≤
 Conclusion "到固定地标的距离函数不会放大位置误差。它是一个 1-Lipschitz 函数，这一性质也能用来建立连续性。"
 
 /-- 到同一地标的距离变化不超过两点间的距离。 -/
-TheoremDoc abs_dist_sub_le as "abs_dist_sub_le" in "度量空间"
+TheoremDoc abs_dist_sub_le as "abs_dist_sub_le" in "度量与连续性"
 NewTheorem abs_dist_sub_le

@@ -19,5 +19,5 @@ Statement {Ω : Type*} [Fintype Ω] [DecidableEq Ω] (P : FiniteLaw Ω) (b : Fin
 Conclusion "在已知 b 发生的条件下，b 的概率为 1。这一结论来自对条件事件内部权重的重新归一化。"
 
 /-- 分母非零时，可把除法等式变为乘法等式。 -/
-TheoremDoc div_eq_iff as "div_eq_iff" in "条件概率"
+TheoremDoc div_eq_iff as "div_eq_iff" in "有限概率与耦合"
 NewTheorem div_eq_iff

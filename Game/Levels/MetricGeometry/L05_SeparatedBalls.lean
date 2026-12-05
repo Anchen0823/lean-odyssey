@@ -25,5 +25,5 @@ Statement {α : Type*} [MetricSpace α] (x y : α) (r s : ℝ) (h : r+s ≤ dist
 Conclusion "即使半径之和恰好等于中心距离，两个开球也不相交，因为开球不包含边界。换成闭球时，这个边界情形就需要另行讨论。"
 
 /-- 以相同中转点的两段距离控制直达距离。 -/
-TheoremDoc dist_triangle_left as "dist_triangle_left" in "度量空间"
+TheoremDoc dist_triangle_left as "dist_triangle_left" in "度量与连续性"
 NewTheorem dist_triangle_left

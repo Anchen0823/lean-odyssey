@@ -16,11 +16,11 @@ Statement {α : Type*} (s : Finset α) : s.offDiag.card = s.card*(s.card-1) := b
 Conclusion "先选第一项，再从其余元素中选第二项，得到 n(n−1)。这一公式统计有序对，因此与此前无序二元组的计数相差一个顺序因素。"
 
 /-- 有序选取两个不同元素的数量。 -/
-TheoremDoc Finset.offDiag_card as "Finset.offDiag_card" in "有限计数"
+TheoremDoc Finset.offDiag_card as "Finset.offDiag_card" in "有限集合"
 
 /-- 自然数的左乘对截断减法分配。 -/
-TheoremDoc Nat.mul_sub as "Nat.mul_sub" in "有限计数"
+TheoremDoc Nat.mul_sub as "Nat.mul_sub" in "有限集合"
 
 /-- 乘以一保持原自然数。 -/
-TheoremDoc Nat.mul_one as "Nat.mul_one" in "有限计数"
+TheoremDoc Nat.mul_one as "Nat.mul_one" in "有限集合"
 NewTheorem Finset.offDiag_card Nat.mul_sub Nat.mul_one

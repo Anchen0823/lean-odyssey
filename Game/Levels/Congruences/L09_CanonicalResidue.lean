@@ -13,5 +13,5 @@ Statement (m n x y : ℕ) (co : m.Coprime n) (hx : x < m * n) (hy : y < m * n) (
 Conclusion "互素条件使两条同余合成为模 m * n 的同余；而 x、y 都在标准代表元范围内，所以同余意味着相等。中国剩余定理的存在性和这里的唯一性共同解释了多周期编码。"
 
 /-- 当两个模数互素时，两条同余共同刻画乘积模数上的同余。 -/
-TheoremDoc Nat.modEq_and_modEq_iff_modEq_mul as "Nat.modEq_and_modEq_iff_modEq_mul" in "同余算术"
+TheoremDoc Nat.modEq_and_modEq_iff_modEq_mul as "Nat.modEq_and_modEq_iff_modEq_mul" in "同余与模幂"
 NewTheorem Nat.modEq_and_modEq_iff_modEq_mul

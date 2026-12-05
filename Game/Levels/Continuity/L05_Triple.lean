@@ -26,12 +26,12 @@ Statement (a : ℝ) : ContinuousAt (fun x : ℝ => 3*x) a := by
 Conclusion "对于三倍放大，δ = ε / 3 足够。先由输出容差反推输入容差，再证明误差传播规律，是连续性证明中常见的设计过程。"
 
 /-- 两个数乘积的绝对值等于绝对值的乘积。 -/
-TheoremDoc abs_mul as "abs_mul" in "连续性"
+TheoremDoc abs_mul as "abs_mul" in "度量与连续性"
 
 /-- 对具体整数、实数等规范化并验证数值等式或不等式。 -/
 TacticDoc norm_num
 
 /-- 将同一左因子的两个乘积之差写成因子与差的乘积。 -/
-TheoremDoc mul_sub as "mul_sub" in "连续性"
+TheoremDoc mul_sub as "mul_sub" in "度量与连续性"
 NewTactic norm_num
 NewTheorem abs_mul mul_sub

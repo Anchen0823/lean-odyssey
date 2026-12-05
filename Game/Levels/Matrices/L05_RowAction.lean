@@ -18,7 +18,7 @@ Statement (A : Matrix (Fin 2) (Fin 2) ℤ) (v : Fin 2 → ℤ) (i : Fin 2) : (A 
 Conclusion "矩阵乘向量可以逐行计算。将向量理解为坐标函数，就能自然地使用有限和与函数外延性。"
 
 /-- A *ᵥ v 的一个坐标等于 A 对应行与 v 的点积。 -/
-DefinitionDoc Matrix.mulVec as "Matrix.mulVec" in "矩阵"
+DefinitionDoc Matrix.mulVec as "Matrix.mulVec" in "线性代数与矩阵"
 /-- dotProduct 将两个坐标函数在相同下标处相乘，再对所有下标求和。 -/
-DefinitionDoc dotProduct as "dotProduct" in "矩阵"
+DefinitionDoc dotProduct as "dotProduct" in "线性代数与矩阵"
 NewDefinition Matrix.mulVec dotProduct

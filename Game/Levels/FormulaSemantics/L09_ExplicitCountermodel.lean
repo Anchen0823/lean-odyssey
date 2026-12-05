@@ -16,7 +16,7 @@ Statement : ¬ Entails (.either (.atom 0) (.atom 1)) (.atom 0) := by
 Conclusion "令零号原子为假、一号为真，析取前提就成立而结论不成立。一个具体反模型足以否定全称语义蕴涵。"
 
 /-- 把可判定的命题作为布尔值计算。 -/
-DefinitionDoc Decidable.decide as "Decidable.decide" in "命题语义"
+DefinitionDoc Decidable.decide as "Decidable.decide" in "逻辑与等式"
 NewDefinition Decidable.decide
 
 /-- 从上下文中找出互相矛盾的证据并结束证明。 -/

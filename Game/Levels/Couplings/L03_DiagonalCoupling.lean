@@ -16,5 +16,5 @@ Statement {Ω α : Type*} [Fintype Ω] [DecidableEq α] (P : FiniteLaw Ω) (X : 
 Conclusion "同一观测与自身的失配概率为零。这是共享随机输入的最简单耦合，也是后续误差比较的基准。"
 
 /-- 同一次抽样上两个观测不相等的总权重。 -/
-DefinitionDoc Odyssey.FiniteLaw.mismatch as "Odyssey.FiniteLaw.mismatch" in "共享抽样与耦合误差"
+DefinitionDoc Odyssey.FiniteLaw.mismatch as "Odyssey.FiniteLaw.mismatch" in "概率与统计"
 NewDefinition Odyssey.FiniteLaw.mismatch

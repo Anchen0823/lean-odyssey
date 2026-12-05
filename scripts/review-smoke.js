@@ -15,8 +15,10 @@ async (page) => {
     if (catalogSize < 50) throw new Error("Missing course entries");
     await review.locator("#library summary").click();
     const query = review.getByLabel("查找课程定理");
-    await query.fill("数列极限 dist");
-    await review.locator("#theorem-results").getByText("Real.dist_eq", { exact: true }).waitFor();
+    for (const topic of ["数列极限", "极限与级数"]) {
+      await query.fill(topic + " dist");
+      await review.locator("#theorem-results").getByText("Real.dist_eq", { exact: true }).waitFor();
+    }
     await query.fill("Nat.gcd_rec");
     const card = review.locator("#theorem-results li");
     await card.getByText("Nat.gcd_rec", { exact: true }).waitFor();

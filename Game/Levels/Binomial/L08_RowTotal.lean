@@ -13,8 +13,8 @@ Statement (s : Finset ℕ) : (∑ k ∈ Finset.range (s.card+1), (s.powersetCard
 Conclusion "每个子集恰好属于一个大小层。改写各层基数后，组合数的行和为 2 的 s.card 次幂，与幂集基数一致。"
 
 /-- 杨辉三角第 n 行的总和等于 2 的 n 次幂。 -/
-TheoremDoc Nat.sum_range_choose as "Nat.sum_range_choose" in "二项式计数"
+TheoremDoc Nat.sum_range_choose as "Nat.sum_range_choose" in "组合计数"
 
 /-- 一个 n 元有限集的幂集有 2 的 n 次方个成员。 -/
-TheoremDoc Finset.card_powerset as "Finset.card_powerset" in "二项式计数"
+TheoremDoc Finset.card_powerset as "Finset.card_powerset" in "组合计数"
 NewTheorem Nat.sum_range_choose Finset.card_powerset

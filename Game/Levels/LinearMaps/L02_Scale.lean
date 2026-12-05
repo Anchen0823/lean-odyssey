@@ -16,5 +16,5 @@ Statement (f : (ℝ × ℝ) →ₗ[ℝ] ℝ) (c : ℝ) (v : ℝ × ℝ) : f (c �
 Conclusion "输入和输出不必属于同一个空间，但标量的作用必须与线性映射相容。这是线性映射的另一条基本性质。"
 
 /-- 将输入中的标量移到映射外面。 -/
-TheoremDoc LinearMap.map_smul as "LinearMap.map_smul" in "线性代数"
+TheoremDoc LinearMap.map_smul as "LinearMap.map_smul" in "线性代数与矩阵"
 NewTheorem LinearMap.map_smul

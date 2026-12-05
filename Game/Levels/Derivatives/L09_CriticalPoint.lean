@@ -21,5 +21,5 @@ Statement (a : ℝ) : deriv (fun x : ℝ => x^2-4*x+5) a = 0 ↔ a=2 := by
 Conclusion "将导数化为 2a-4，再解线性方程，就能唯一确定临界点。导数为零本身不保证极值；判断极值还需要额外的数学依据。"
 
 /-- 逐点相减的两个函数可以逐项求导。 -/
-TheoremDoc HasDerivAt.fun_sub as "HasDerivAt.fun_sub" in "一元微分"
+TheoremDoc HasDerivAt.fun_sub as "HasDerivAt.fun_sub" in "微分与积分"
 NewTheorem HasDerivAt.fun_sub

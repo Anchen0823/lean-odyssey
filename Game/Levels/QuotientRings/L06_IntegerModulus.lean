@@ -16,8 +16,8 @@ Statement (m a b : ℤ) : Ideal.Quotient.mk (Ideal.span ({m} : Set ℤ)) a = Ide
 Conclusion "整数模 m 的同余可以理解为模主理想后的相等。商环把此前的同余算术放进了更一般的代数框架。"
 
 /-- 候选元素属于主理想，当且仅当生成元整除它。 -/
-TheoremDoc Ideal.mem_span_singleton as "Ideal.mem_span_singleton" in "商环"
+TheoremDoc Ideal.mem_span_singleton as "Ideal.mem_span_singleton" in "环与商环"
 
 /-- 通过代表元之差是否属于理想判断商环元素相等。 -/
-TheoremDoc Ideal.Quotient.eq as "Ideal.Quotient.eq" in "商环"
+TheoremDoc Ideal.Quotient.eq as "Ideal.Quotient.eq" in "环与商环"
 NewTheorem Ideal.mem_span_singleton Ideal.Quotient.eq

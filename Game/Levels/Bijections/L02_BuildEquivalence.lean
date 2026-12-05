@@ -14,5 +14,5 @@ Statement {α β : Type*} (f : α → β) (g : β → α) (left : Function.LeftI
 Conclusion "双射可以通过两套互逆的函数来具体构造。完成封装后，可以像调用普通函数那样使用 e x。"
 
 /-- 从具有双射证据的函数构造等价。 -/
-DefinitionDoc Equiv.ofBijective as "Equiv.ofBijective" in "双射"
+DefinitionDoc Equiv.ofBijective as "Equiv.ofBijective" in "函数与等价"
 NewDefinition Equiv.ofBijective

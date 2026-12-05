@@ -18,13 +18,13 @@ Statement {Ω : Type*} [Fintype Ω] (P : FiniteLaw Ω) : P.mass ∅ = 0 := by
 Conclusion "空事件的概率为零，因为空和的值为零。反过来，概率为零的事件不一定是空集：某些样本点的权重也可能为零。"
 
 /-- 给有限样本点赋予非负权重，所有权重的和为一。 -/
-DefinitionDoc Odyssey.FiniteLaw as "Odyssey.FiniteLaw" in "有限概率"
+DefinitionDoc Odyssey.FiniteLaw as "Odyssey.FiniteLaw" in "概率与统计"
 
 /-- 对事件中的样本点求权重之和。 -/
-DefinitionDoc Odyssey.FiniteLaw.mass as "Odyssey.FiniteLaw.mass" in "有限概率"
+DefinitionDoc Odyssey.FiniteLaw.mass as "Odyssey.FiniteLaw.mass" in "概率与统计"
 
 /-- 空有限集上的和为零。 -/
-TheoremDoc Finset.sum_empty as "Finset.sum_empty" in "有限概率"
+TheoremDoc Finset.sum_empty as "Finset.sum_empty" in "有限概率与耦合"
 NewDefinition Odyssey.FiniteLaw Odyssey.FiniteLaw.mass
 NewTheorem Finset.sum_empty
 

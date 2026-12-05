@@ -17,5 +17,5 @@ Statement {α β γ : Type*} (f : α → Option β) (g : β → Option γ) (x : 
 Conclusion "失败会沿流水线传递，即使两个阶段的输出类型不同。它是程序行为的一部分，而不是一个没有解释的异常结果。"
 
 /-- 把只在成功时执行的后续步骤接到部分计算之后。 -/
-DefinitionDoc Option.bind as "Option.bind" in "部分函数与成功轨迹"
+DefinitionDoc Option.bind as "Option.bind" in "算法与编码"
 NewDefinition Option.bind

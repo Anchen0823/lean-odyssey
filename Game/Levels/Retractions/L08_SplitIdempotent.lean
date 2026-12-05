@@ -20,5 +20,5 @@ Statement {α : Type*} (p : α → α) (idem : ∀ x, p (p x)=p x) : ∃ q : α 
 Conclusion "幂等性保证像上的元素都是固定点。将 p 的输出封装进像集，就能得到一侧的逆律，并将原映射分解为到像的映射与包含映射。"
 
 /-- 子类型中的两个元素只需比较底层值。 -/
-TheoremDoc Subtype.ext as "Subtype.ext" in "恢复函数"
+TheoremDoc Subtype.ext as "Subtype.ext" in "函数与等价"
 NewTheorem Subtype.ext

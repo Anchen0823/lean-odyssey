@@ -20,8 +20,8 @@ Statement {Ω : Type*} [Fintype Ω] [DecidableEq Ω] (P : FiniteLaw Ω) (s : Fin
 Conclusion "补事件概率等于 1 减去原事件概率。证明利用的是两部分恰好覆盖全体，而不是额外假设成功与失败独立。"
 
 /-- 补集与原事件的和等于全体上的和。 -/
-TheoremDoc Finset.sum_compl_add_sum as "Finset.sum_compl_add_sum" in "有限概率"
+TheoremDoc Finset.sum_compl_add_sum as "Finset.sum_compl_add_sum" in "有限概率与耦合"
 
 /-- 把加法等式改写成一个差。 -/
-TheoremDoc eq_sub_of_add_eq as "eq_sub_of_add_eq" in "有限概率"
+TheoremDoc eq_sub_of_add_eq as "eq_sub_of_add_eq" in "有限概率与耦合"
 NewTheorem Finset.sum_compl_add_sum eq_sub_of_add_eq

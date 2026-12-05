@@ -15,5 +15,5 @@ Statement {G : Type*} [Group G] (H : Subgroup G) (g a b : G) : ((g*a : G) : G �
 Conclusion "左乘操作能够在陪集类型上良好定义，因为它不依赖代表元的具体选取。这为群作用于陪集提供了基础。"
 
 /-- 同时左乘一个固定元素不会改变两个陪集是否相等。 -/
-TheoremDoc QuotientGroup.mk_mul_left_cancel_iff as "QuotientGroup.mk_mul_left_cancel_iff" in "陪集与指数"
+TheoremDoc QuotientGroup.mk_mul_left_cancel_iff as "QuotientGroup.mk_mul_left_cancel_iff" in "群作用与指数"
 NewTheorem QuotientGroup.mk_mul_left_cancel_iff

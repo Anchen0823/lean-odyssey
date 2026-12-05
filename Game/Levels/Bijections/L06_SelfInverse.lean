@@ -14,5 +14,5 @@ Statement {α : Type*} (f : α → α) (h : Function.Involutive f) : ∃ e : α 
 Conclusion "自逆变换是一种置换。例如交换两件物品的位置，再交换一次，就回到原来的状态。"
 
 /-- 一个函数连续应用两次等于原输入。 -/
-DefinitionDoc Function.Involutive as "Function.Involutive" in "双射"
+DefinitionDoc Function.Involutive as "Function.Involutive" in "函数与等价"
 NewDefinition Function.Involutive

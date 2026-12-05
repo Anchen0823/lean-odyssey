@@ -20,5 +20,5 @@ Statement (a b u v : ℝ) : (∃ x, (a≤x ∧ b≤x) ∧ x≤u ∧ x≤v) ↔ (
 Conclusion "消元不只是删除变量，而是建立等价规格：所有交叉比较成立，当且仅当原约束有解。反向构造的见证能够用于恢复原变量。"
 
 /-- 两项共享的上界也是最大值的上界。 -/
-TheoremDoc max_le as "max_le" in "区间约束与可行解"
+TheoremDoc max_le as "max_le" in "序与不等式"
 NewTheorem max_le

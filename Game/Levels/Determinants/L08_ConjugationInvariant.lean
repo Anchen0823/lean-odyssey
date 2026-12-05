@@ -23,5 +23,5 @@ Statement {n : Type*} [Fintype n] [DecidableEq n] (A P Q : Matrix n n ℝ) (inv 
 Conclusion "对 P*Q=1 取行列式，可知两个坐标变换的倍率乘积为 1。将矩阵乘积改写为标量乘积后，就能消去这两个倍率，得到换基不变性。"
 
 /-- 单位矩阵的行列式为一。 -/
-TheoremDoc Matrix.det_one as "Matrix.det_one" in "行列式"
+TheoremDoc Matrix.det_one as "Matrix.det_one" in "矩阵与行列式"
 NewTheorem Matrix.det_one

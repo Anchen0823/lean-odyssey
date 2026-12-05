@@ -19,5 +19,5 @@ Statement {α β γ : Type*} (f : α → β) (g : β → γ) (back : β → α) 
 Conclusion "复合编码的恢复程序由各级恢复函数按逆序组成。这与此前函数复合及群中乘积取逆的次序一致。"
 
 /-- 可恢复函数可以按逆序组合恢复器。 -/
-TheoremDoc Function.LeftInverse.comp as "Function.LeftInverse.comp" in "恢复函数"
+TheoremDoc Function.LeftInverse.comp as "Function.LeftInverse.comp" in "函数与等价"
 NewTheorem Function.LeftInverse.comp

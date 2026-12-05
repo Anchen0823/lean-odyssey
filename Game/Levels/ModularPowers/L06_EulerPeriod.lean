@@ -15,9 +15,9 @@ Statement (a n q r : ℕ) (ha : Nat.Coprime a n) : a^(Nat.totient n*q+r) ≡ a^r
 Conclusion "欧拉函数给出的周期足以进行降指数，即使它不是最小正周期。互素条件是调用欧拉定理的关键。"
 
 /-- 当底数与模数互素时，欧拉函数给出幂的一个周期。 -/
-TheoremDoc Nat.ModEq.pow_totient as "Nat.ModEq.pow_totient" in "模幂"
+TheoremDoc Nat.ModEq.pow_totient as "Nat.ModEq.pow_totient" in "同余与模幂"
 
 /-- 计数从零到模数以下与它互素的整数。 -/
-DefinitionDoc Nat.totient as "Nat.totient" in "模幂"
+DefinitionDoc Nat.totient as "Nat.totient" in "自然数与整除"
 NewTheorem Nat.ModEq.pow_totient
 NewDefinition Nat.totient

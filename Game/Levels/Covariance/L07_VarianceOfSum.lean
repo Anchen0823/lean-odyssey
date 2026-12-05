@@ -21,5 +21,5 @@ Statement {Ω : Type*} [Fintype Ω] (P : FiniteLaw Ω) (X Y : Ω → ℝ) : P.va
 Conclusion "总方差等于两个方差之和再加两倍协方差。只有当协方差为零时，才可直接把两个方差相加；期望相加则没有这一限制。"
 
 /-- 一个与样本点无关的右乘因子可移出期望。 -/
-TheoremDoc Odyssey.FiniteLaw.mean_mul_const as "Odyssey.FiniteLaw.mean_mul_const" in "协方差"
+TheoremDoc Odyssey.FiniteLaw.mean_mul_const as "Odyssey.FiniteLaw.mean_mul_const" in "期望与协方差"
 NewTheorem Odyssey.FiniteLaw.mean_mul_const

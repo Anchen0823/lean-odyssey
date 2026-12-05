@@ -17,5 +17,5 @@ Statement {K V W : Type*} [Field K] [AddCommGroup V] [Module K V] [AddCommGroup 
 Conclusion "在等维的有限向量空间之间，线性单射必然满射。因此唯一辨识输入也意味着可以覆盖全部输出。"
 
 /-- 有限等维空间之间的线性映射单射当且仅当满射。 -/
-TheoremDoc LinearMap.injective_iff_surjective_of_finrank_eq_finrank as "LinearMap.injective_iff_surjective_of_finrank_eq_finrank" in "秩与零化度"
+TheoremDoc LinearMap.injective_iff_surjective_of_finrank_eq_finrank as "LinearMap.injective_iff_surjective_of_finrank_eq_finrank" in "维数与投影"
 NewTheorem LinearMap.injective_iff_surjective_of_finrank_eq_finrank

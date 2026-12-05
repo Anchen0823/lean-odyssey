@@ -65,6 +65,10 @@ def main():
         entry = data["worlds"]["nodes"][world]["levels"][level - 1]
         check(f'Title "{entry["title"]}"' in src.splitlines(), row)
         inventory = json.loads((ROOT / f".lake/gamedata/level__{world}__{level}.json").read_text(encoding="utf-8"))
+        for field in ("theorems", "definitions"):
+            groups = Counter(item["category"] for item in inventory[field] if not item["hidden"])
+            small = {name: count for name, count in groups.items() if count < 6}
+            check(not small, f"{row['id']}: {field} categories have fewer than six entries: {small}")
         for command, field in [("NewTactic", "tactics"), ("NewDefinition", "definitions"), ("NewTheorem", "theorems")]:
             declared = {name.strip("«»") for line in src.splitlines() if line.startswith(command + " ")
                         for name in line.split()[1:]}

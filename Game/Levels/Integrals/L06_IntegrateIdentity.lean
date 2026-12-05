@@ -18,5 +18,5 @@ Statement (a b : ℝ) : (∫ x in a..b, x) = (b^2-a^2)/2 := by
 Conclusion "一次幂的原函数是 x²/2，积分值由原函数在两个端点的差给出。下一关将研究这个规律在一般函数上的形式。"
 
 /-- 积分一次函数得到平方端点差的一半。 -/
-TheoremDoc integral_id as "integral_id" in "区间积分"
+TheoremDoc integral_id as "integral_id" in "微分与积分"
 NewTheorem integral_id

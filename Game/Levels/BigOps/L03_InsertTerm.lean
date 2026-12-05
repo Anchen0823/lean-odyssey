@@ -15,5 +15,5 @@ Statement (s : Finset Nat) (a : Nat) (ha : a ∉ s) (f : Nat → Nat) : (∑ i �
 Conclusion "账目更新只需加上新船的货量。如果去掉 `a ∉ s`，插入已有元素不会改变集合，却可能让右侧重复计算，这就是引理需要该条件的原因。"
 
 /-- 插入未出现的指标后，将它的函数值加到旧和上。 -/
-TheoremDoc Finset.sum_insert as "Finset.sum_insert" in "有限运算"
+TheoremDoc Finset.sum_insert as "Finset.sum_insert" in "有限和与计数"
 NewTheorem Finset.sum_insert

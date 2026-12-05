@@ -21,5 +21,5 @@ Statement {n : Type*} [Fintype n] [DecidableEq n] (A B C : Matrix n n ℝ) : ((A
 Conclusion "原矩阵不同不代表其行列式一定不同。行列式作为标量不变量，只保留了变换的一部分信息。"
 
 /-- 两因子相乘可在取行列式后换序。 -/
-TheoremDoc Matrix.det_mul_comm as "Matrix.det_mul_comm" in "行列式"
+TheoremDoc Matrix.det_mul_comm as "Matrix.det_mul_comm" in "矩阵与行列式"
 NewTheorem Matrix.det_mul_comm

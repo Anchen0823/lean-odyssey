@@ -18,5 +18,5 @@ Statement (n : ℕ) (size : Fin n → ℕ) : Fintype.card (Σ i : Fin n, Fin (si
 Conclusion "当第二步的选择数随第一步变化时，应对各个纤维的基数求和。乘法原理是所有纤维大小相同的特殊情况。"
 
 /-- 每个首字段的后续选择数可以不同，所有分支相加。 -/
-TheoremDoc Fintype.card_sigma as "Fintype.card_sigma" in "有限计数"
+TheoremDoc Fintype.card_sigma as "Fintype.card_sigma" in "有限集合"
 NewTheorem Fintype.card_sigma

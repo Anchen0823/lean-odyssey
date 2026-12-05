@@ -14,8 +14,8 @@ Statement {α : Type*} (r : Setoid α) (x : α) {s t : Set α} (hs : s ∈ r.cla
 Conclusion "一个公共点足以识别整个等价类。即使两份清单使用了不同的代表元，它们也不能是两个不同却部分重叠的块。"
 
 /-- 用同一性质的唯一存在证明比较两个见证。 -/
-TheoremDoc ExistsUnique.unique as "ExistsUnique.unique" in "集合划分"
+TheoremDoc ExistsUnique.unique as "ExistsUnique.unique" in "集合与划分"
 
 /-- 划分中共享一点的两块相等。 -/
-TheoremDoc Setoid.eq_of_mem_eqv_class as "Setoid.eq_of_mem_eqv_class" in "集合划分"
+TheoremDoc Setoid.eq_of_mem_eqv_class as "Setoid.eq_of_mem_eqv_class" in "集合与划分"
 NewTheorem ExistsUnique.unique Setoid.eq_of_mem_eqv_class

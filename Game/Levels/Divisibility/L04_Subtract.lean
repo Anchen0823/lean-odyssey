@@ -17,5 +17,5 @@ Statement (d a b : Int) (hs : d ∣ a + b) (ha : d ∣ a) : d ∣ b := by
 Conclusion "你从总量中剥离了一个已知倍数。相同思路在最大公约数的辗转相除以及整数线性组合中都很常见。"
 
 /-- 若 d 同时整除两个整数，则 d 也整除它们的差。 -/
-TheoremDoc Int.dvd_sub as "Int.dvd_sub" in "整除"
+TheoremDoc Int.dvd_sub as "Int.dvd_sub" in "素因数与整除"
 NewTheorem Int.dvd_sub

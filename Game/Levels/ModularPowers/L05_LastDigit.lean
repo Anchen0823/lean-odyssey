@@ -16,5 +16,5 @@ Statement (q : ℕ) : 3^(4*q+2) ≡ 9 [MOD 10] := by
 Conclusion "3⁴ 模 10 为 1，而 3² 的末位为 9。因此不论 q 有多大，所有指定指数的末位都相同。"
 
 /-- 同余式两边可以同乘一个右因子。 -/
-TheoremDoc Nat.ModEq.mul_right as "Nat.ModEq.mul_right" in "模幂"
+TheoremDoc Nat.ModEq.mul_right as "Nat.ModEq.mul_right" in "同余与模幂"
 NewTheorem Nat.ModEq.mul_right

@@ -22,8 +22,8 @@ Statement (f : ℕ → ℝ) (a : ℝ) (ha : a ≠ 0) (h : Tendsto f atTop (𝓝 
 Conclusion "通项不趋零足以否定级数收敛；但通项趋零只是必要条件，并不能单凭这一点证明可求和。"
 
 /-- 可求和序列的通项趋于零。 -/
-TheoremDoc Summable.tendsto_atTop_zero as "Summable.tendsto_atTop_zero" in "无穷级数"
+TheoremDoc Summable.tendsto_atTop_zero as "Summable.tendsto_atTop_zero" in "极限与级数"
 
 /-- 同一序列在实数中不可能趋向两个不同的点。 -/
-TheoremDoc tendsto_nhds_unique as "tendsto_nhds_unique" in "无穷级数"
+TheoremDoc tendsto_nhds_unique as "tendsto_nhds_unique" in "极限与级数"
 NewTheorem Summable.tendsto_atTop_zero tendsto_nhds_unique

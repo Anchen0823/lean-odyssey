@@ -25,5 +25,5 @@ theorem OdysseyCoupling.absolute {Ω α : Type*} [Fintype Ω] [DecidableEq α] (
   MyGame.Couplings.level7 P X Y s
 
 /-- 事件概率之差的绝对值不超过失配率。 -/
-TheoremDoc OdysseyCoupling.absolute as "OdysseyCoupling.absolute" in "耦合"
+TheoremDoc OdysseyCoupling.absolute as "OdysseyCoupling.absolute" in "有限概率与耦合"
 NewTheorem OdysseyCoupling.absolute

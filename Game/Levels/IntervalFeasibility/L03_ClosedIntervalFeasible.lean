@@ -20,5 +20,5 @@ Statement (a b : ℝ) : (∃ x : ℝ, a≤x ∧ x≤b) ↔ a≤b := by
 Conclusion "闭区间非空恰好意味着左端点不超过右端点。即使两端相等，唯一的端点仍是合法见证。"
 
 /-- 每个数都小于或等于自身。 -/
-TheoremDoc le_rfl as "le_rfl" in "区间约束"
+TheoremDoc le_rfl as "le_rfl" in "序与不等式"
 NewTheorem le_rfl

@@ -23,8 +23,8 @@ Statement (d : ℕ) (hd : 0<d) (n : ℕ) : divide d hd n=(n/d,n%d) := by
 Conclusion "下降度量证明了递归终止，余数界与重建方程建立了输出规格，规范商余的唯一性又将规格连接到标准运算。通信站得到了一份不依赖测试样本的全输入正确性保证。"
 
 /-- 自然数可以写成除数乘商加余数。 -/
-TheoremDoc Nat.div_add_mod as "Nat.div_add_mod" in "强归纳与商余算法"
+TheoremDoc Nat.div_add_mod as "Nat.div_add_mod" in "商余与归纳"
 
 /-- 等式两侧可以消去相同的左加数。 -/
-TheoremDoc Nat.add_left_cancel as "Nat.add_left_cancel" in "强归纳与商余算法"
+TheoremDoc Nat.add_left_cancel as "Nat.add_left_cancel" in "商余与归纳"
 NewTheorem Nat.div_add_mod Nat.add_left_cancel

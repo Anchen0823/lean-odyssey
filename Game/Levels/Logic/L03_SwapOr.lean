@@ -20,7 +20,7 @@ Conclusion "两种情况都检查过了。`rcases` 用来处理输入的不同�
 
 NewTactic rcases left right
 /-- 从 Q 的证明构造 P ∨ Q。证明 insert 后仍保留原成员时可以使用这个方向。 -/
-TheoremDoc Or.inr as "Or.inr" in "逻辑"
+TheoremDoc Or.inr as "Or.inr" in "逻辑与等式"
 /-- 从 P 的证明构造 P ∨ Q。 -/
-TheoremDoc Or.inl as "Or.inl" in "逻辑"
+TheoremDoc Or.inl as "Or.inl" in "逻辑与等式"
 NewTheorem Or.inl Or.inr

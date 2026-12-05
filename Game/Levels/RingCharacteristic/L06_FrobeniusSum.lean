@@ -18,5 +18,5 @@ Statement {R : Type*} [CommRing R] (p : ℕ) [Fact p.Prime] [CharP R p] (x y z :
 Conclusion "Frobenius 幂映射保持加法，这是素特征带来的特殊结构。在实数等零特征环上，一般不能使用这样的幂分配公式。"
 
 /-- 在素特征交换环中取特征次幂与加法交换。 -/
-TheoremDoc add_pow_char as "add_pow_char" in "环的特征与幂映射"
+TheoremDoc add_pow_char as "add_pow_char" in "环与商环"
 NewTheorem add_pow_char

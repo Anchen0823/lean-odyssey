@@ -15,5 +15,5 @@ Statement (a n k r : ℕ) (h : a^k ≡ 1 [MOD n]) : a^(r+k) ≡ a^r [MOD n] := b
 Conclusion "给任意指数加上一轮周期，不会改变幂的余数。这就是利用周期缩短计算的依据。"
 
 /-- 把两个指数的和展开为幂的乘积。 -/
-TheoremDoc pow_add as "pow_add" in "模幂"
+TheoremDoc pow_add as "pow_add" in "同余与模幂"
 NewTheorem pow_add

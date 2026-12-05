@@ -28,5 +28,5 @@ Statement (p : Formula) (sign : Bool) : (p.normalize sign).nodes+p.negations=p.n
 Conclusion "每个否定节点被极性标记吸收，二元节点的两个子树则各自处理一次。因此精确的节点账目能够通过结构归纳建立。"
 
 /-- 输入树中否定节点的总数。 -/
-DefinitionDoc OdysseyLogic.Formula.negations as "OdysseyLogic.Formula.negations" in "程序正确性"
+DefinitionDoc OdysseyLogic.Formula.negations as "OdysseyLogic.Formula.negations" in "算法与编码"
 NewDefinition OdysseyLogic.Formula.negations

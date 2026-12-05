@@ -16,5 +16,5 @@ Statement {α β : Type*} [Fintype β] (a : α) : degree (fun (_ : α) (_ : β) 
 Conclusion "过滤条件永不成立时，邻居集合为空，度数为零。度数统计不同的相关对象，而不是记录出现次数。"
 
 /-- 一个顶点所关联的另一侧顶点数。 -/
-DefinitionDoc Odyssey.degree as "Odyssey.degree" in "双计数"
+DefinitionDoc Odyssey.degree as "Odyssey.degree" in "有限集合与计数"
 NewDefinition Odyssey.degree

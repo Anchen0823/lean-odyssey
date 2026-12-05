@@ -18,5 +18,5 @@ Statement (R : Type*) [Ring R] (p a b : ℕ) [CharP R p] : (a:R)=(b:R) ↔ a%p=b
 Conclusion "自然数嵌入环的碰撞由特征决定。当 p 为零时，Lean 的自然数取模约定也使这项刻画成立。"
 
 /-- 环中自然数系数相等当且仅当它们模特征相等。 -/
-TheoremDoc CharP.cast_eq_iff_mod_eq as "CharP.cast_eq_iff_mod_eq" in "环的特征与幂映射"
+TheoremDoc CharP.cast_eq_iff_mod_eq as "CharP.cast_eq_iff_mod_eq" in "环与商环"
 NewTheorem CharP.cast_eq_iff_mod_eq

@@ -19,8 +19,8 @@ Statement (d : ℕ) (hd : 0<d) : divide d hd (d-1)=(0,d-1) ∧ divide d hd d=(1,
 Conclusion "在倍数边界跨过去的一步中，余数从 d−1 变为 0，商从 0 变为 1。这个例子能检查分支边界有没有差一错误，但不能代替全输入正确性证明。"
 
 /-- 依赖条件为假时选用右分支。 -/
-TheoremDoc dite_eq_right as "dite_eq_right" in "强归纳与商余算法"
+TheoremDoc dite_eq_right as "dite_eq_right" in "商余与归纳"
 
 /-- 自然数减去自身所得为零。 -/
-TheoremDoc Nat.sub_self as "Nat.sub_self" in "强归纳与商余算法"
+TheoremDoc Nat.sub_self as "Nat.sub_self" in "商余与归纳"
 NewTheorem dite_eq_right Nat.sub_self

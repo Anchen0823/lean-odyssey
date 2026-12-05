@@ -18,8 +18,8 @@ Statement (f : ℝ → ℝ) (a b c : ℝ) (hf : Continuous f) : (∫ x in a..b, 
 Conclusion "只要两段积分具有所需的可积性，便可在中转点拼接。这为分段处理复杂积分提供了数学保证。"
 
 /-- 沿相邻区间的积分相加得到全段积分。 -/
-TheoremDoc intervalIntegral.integral_add_adjacent_intervals as "intervalIntegral.integral_add_adjacent_intervals" in "区间积分"
+TheoremDoc intervalIntegral.integral_add_adjacent_intervals as "intervalIntegral.integral_add_adjacent_intervals" in "微分与积分"
 
 /-- 实连续函数在有向区间上可积。 -/
-TheoremDoc Continuous.intervalIntegrable as "Continuous.intervalIntegrable" in "区间积分"
+TheoremDoc Continuous.intervalIntegrable as "Continuous.intervalIntegrable" in "微分与积分"
 NewTheorem intervalIntegral.integral_add_adjacent_intervals Continuous.intervalIntegrable

@@ -12,5 +12,5 @@ Statement {α : Type*} (r s : Setoid α) (h : r.classes = s.classes) (x y : α) 
 Conclusion "利用同块刻画，两个关系都能改写为关于共同类族的命题；类族相等保证两种判断一致。"
 
 /-- 两个等价关系相等当且仅当它们的块族相同。 -/
-TheoremDoc Setoid.classes_inj as "Setoid.classes_inj" in "集合划分"
+TheoremDoc Setoid.classes_inj as "Setoid.classes_inj" in "集合与划分"
 NewTheorem Setoid.classes_inj

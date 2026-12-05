@@ -17,5 +17,5 @@ Statement (x c : ℝ) (h : x ≤ c) : |x - c| = c - x := by
 Conclusion "两点距离始终非负。带符号的差需要根据方向选择写法，绝对值则把这两种情形统一起来。"
 
 /-- 当 t 非正时，把 |t| 改写成 -t。 -/
-TheoremDoc abs_of_nonpos as "abs_of_nonpos" in "绝对值与距离"
+TheoremDoc abs_of_nonpos as "abs_of_nonpos" in "序与不等式"
 NewTheorem abs_of_nonpos
