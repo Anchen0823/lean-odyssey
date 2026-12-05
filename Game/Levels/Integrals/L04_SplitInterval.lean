@@ -8,14 +8,14 @@ open MeasureTheory
 World "Integrals"
 Level 4
 Title "拆成两个相邻区间"
-Introduction "从连续性给出两段各自的可积性，再用相邻区间可加性合并。"
+Introduction "航线从 a 经中转点 b 到达 c，调度员分别保存了两段积分，希望证明可以将它们合并为整个航程的积分。\n\n题面假设 f 连续，因此能为两段区间分别构造 `IntervalIntegrable` 证书。相邻区间的积分可加性需要这些证书，不要忽略它们。"
 
 Statement (f : ℝ → ℝ) (a b c : ℝ) (hf : Continuous f) : (∫ x in a..b, f x) + (∫ x in b..c, f x) = ∫ x in a..c, f x := by
-  Hint "对 [a,b] 和 [b,c] 需要分别提供 IntervalIntegrable 证书。"
-  Hint (hidden := true) "hf.intervalIntegrable _ _ 可以在给定端点之间构造所需证书。"
+  Hint "`hf.intervalIntegrable` 能对任意两个端点给出区间可积性。分别为 a 到 b、b 到 c 提供证书。"
+  Hint (hidden := true) "使用 `intervalIntegral.integral_add_adjacent_intervals (hf.intervalIntegrable _ _) (hf.intervalIntegrable _ _)`，让 Lean 推断端点。"
   exact intervalIntegral.integral_add_adjacent_intervals (hf.intervalIntegrable _ _) (hf.intervalIntegrable _ _)
 
-Conclusion "中间端点可以用来分段处理被积函数。"
+Conclusion "只要两段积分具有所需的可积性，便可在中转点拼接。这为分段处理复杂积分提供了数学保证。"
 
 /-- 沿相邻区间的积分相加得到全段积分。 -/
 TheoremDoc intervalIntegral.integral_add_adjacent_intervals as "intervalIntegral.integral_add_adjacent_intervals" in "区间积分"

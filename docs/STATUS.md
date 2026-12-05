@@ -1,5 +1,33 @@
 # 开发记录与交接
 
+## 2026-12-05 · 逐关精修第五批（520 关源码精修完成）
+
+逐题阅读并改写 FormulaSemantics、Normalization、BinaryCoding、Interpolation、Retractions、FiberClosure、Couplings、PathOptimization、IntervalFeasibility、RingCharacteristic、StrategyGames、PartialMaps、CertifiedDivision、LinearProjections，共 14 个世界、126 关。重点解释程序语义与规格、结构归纳、有限编码、可恢复性、耦合误差、可行性与最优性、部分计算、终止性与功能正确性。挑战关保留无策略提示，最后的投影挑战回扣入门逻辑故事。
+
+第四批 `2719196` 的 [Course verification](https://github.com/Anchen0823/lean-odyssey/actions/runs/47513031339) 在编译 `Game/Levels/Partitions/L02_PartitionCover.lean` 时因 Hint 内集合构造式花括号被解释成动态插值，报 `expected '}'`，后续课程审计和浏览器检查未执行。第五批将这条提示改为自然语言，保留原有数学证明；所有新增 Hint 文本均检查无未经转义花括号。第五批逐关比较仅替换 Introduction、Hint、Conclusion 字符串后的源码完全一致，提示命令及其可见性、触发位置均保留。与初始主分支 `969b08e` 对比 Git 树，全部 520 个关卡文件和 61 个世界文件均有改写，无关卡删除，课程清单及独立证明文件未变。累计 520/520 关完成文本精修。最新 PR CI 尚待完整运行，本地未执行 Lean/Lake 或浏览器测试，真人试学亦未进行。合入前仍须检查最新构建、证明审计和真实浏览器回归结果。
+
+## 2026-12-05 · 逐关精修第四批（累计 394 关）
+
+沿课程清单继续逐题阅读并重写 Decisions、LeastSquares、Fibonacci、ModularPowers、Partitions、Bijections、Conditioning、Covariance、ModelCounts、Incidence、MetricGeometry、Series、Determinants、RankNullity、GroupActions、CosetIndex 共 16 个世界、144 关。加强逻辑前提、极值证书、递推状态、可逆编码、概率条件、抽象度量、有限容量、秩零化度、轨道与陪集的概念解释。各关使用相互衔接的叙事场景，教学关提示由思路推进到操作，独立挑战仍不显示策略提示。
+
+逐文件静态比较去除 Introduction、Hint、Conclusion 后的源码，全部保持一致；关卡文件树核对恰有 144 项变更、无删除，题面、作者证明、独立证明、提示触发位置与可见性、世界和关卡编号、先修关系、工具及模式限制均保留。已复查浏览器测试的固定文案断言，本批不涉及其匹配的课程提示。第三批 `1292f58` 的 [完整 Course verification](https://github.com/Anchen0823/lean-odyssey/actions/runs/47500544687) 已成功，确认第二批旧提示断言问题得到修复。第四批尚未本地运行 Lean/Lake 和浏览器，需由最新 PR CI 复验；真人学习效果仍待试学。累计 47 个世界、394 关逐关精修，剩余 14 个世界、126 关。
+
+## 2026-12-05 · 逐关精修第三批（累计 250 关）
+
+沿课程清单顺序逐题阅读并重写 Limits、GroupMaps、Congruences、Matrices、Binomial、Continuity、PrimeFactors、PolynomialRoots、Bases、QuotientRings、Derivatives、Integrals、FiniteEvents 和 Expectation，共 14 个世界、126 关。强化新符号与类型解释、数学前提、量词顺序、误差预算、代表元、求导与可积证书以及有限概率权重。每关静态比较去除 Introduction、Hint、Conclusion 文本后的源码一致，保留原始题面、作者证明、提示位置与可见性、关号、工具及挑战模式，核对第三批关卡树无删除。累计 31 个世界、250 关完成逐关精修；剩余 270 关。
+
+第一批 `30c2e08` 的 [Course verification](https://github.com/Anchen0823/lean-odyssey/actions/runs/47495855452) 全部通过。第二批 `4948e11` 的 [CI](https://github.com/Anchen0823/lean-odyssey/actions/runs/47498237494) 中 Lean 构建、lake test、课程审计均通过，但 modes-smoke 浏览器用例仍查找旧提示 `自动化需要知道`，等待超时。已检查各浏览器脚本中的固定文本，将该断言更新为实际的新工程提示，保留手工模式限制、工程模式通关、挑战无提示及 sorry 不通关等原始检查；连续性复合关的动态半径提示保留原断言所需文本。新提交需由 PR CI 完整复验，本地未运行 Lean 与浏览器。真人学习成效仍待试学采样。
+
+## 2026-12-05 · 逐关精修第二批（累计 124 关）
+
+在第一批 26 道入门关基础上，逐题读取 13 个世界的 98 关题面、作者证明、提示与结语，围绕集合、函数、有限运算、量词、像与原像、绝对值、归纳不变量、整除、等价关系、线性映射、最大公约数及计数重写教学文本。保留底层与工程模式的限制、挑战关无策略提示的设计、提示触发位置以及原有数学证明。逐文件静态比较去除 Introduction、Hint 和 Conclusion 后的源码一致，最终树差异核对 98 个关卡文件且无删除；其余仅改动教学进度文档。未运行本地 Lean 构建与浏览器测试，当前环境缺少 Lean/Lake 且无法直接连接 GitHub；通过功能分支 PR 的 CI 复验。累计 17 个世界、124 关完成逐关精修，396 关待完成。
+
+## 2026-12-05 · 叙事化课程与新手引导（第一批）
+
+采用「失落的航图」作为主线，将数学问题与各地的实际任务联系起来。首页增加首次使用 Lean 的说明、建议路线以及原有复习入口。重写 61 个世界的引言和结语，并完整润色逻辑、自然数、有限集合、代数四个入门世界共 26 关的开场、提示和结语。保留世界标识、关号、题面、原证明及模式限制；未改变先修 DAG。其余 494 关的逐关文本尚未全部改写。
+
+基线为 `969b08e`，其 Course verification 已通过。修改在 GitHub 功能分支提交；当前工作环境无法访问 GitHub 主机或运行 Lean/Lake，尚未执行新提交的构建、独立证明和真实浏览器验收。更新了浏览器回归中的新文案匹配并增加入门故事显示断言；应由 PR 的现有工作流执行验证，合入前检查结果。`.i18n/zh/Game.pot` 是生成文件，未手工改写；以实际构建结果为准。真人教学成效仍需试学采样。
+
 ## 2026-12-03 · 世界地图鼠标导航
 
 固定客户端的世界地图沿用原来的 SVG 和关卡链接。按住左键可平移，滚轮在鼠标处缩放，点百分比可恢复原始比例并定位可继续的世界。安装脚本供开发容器、浏览器 CI 和自建客户端共用。锁定客户端的 TypeScript 编译及真实 Chrome 的五项交互断言通过。浏览器脚本第一次使用了测试运行器未提供的全局 URL，改用 Playwright 给出的路径后通过。课程证明沿用本次基线。

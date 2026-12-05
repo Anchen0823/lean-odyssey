@@ -10,5 +10,5 @@ import Game.Levels.RingCharacteristic.L09_ClassifyFiniteField
 
 World "RingCharacteristic"
 Title "环的特征与幂映射"
-Introduction "从哪些整数在环中变成零出发，借助素特征的幂映射研究加法和相等性。"
-Conclusion "你已能由两个消失系数确定域的特征，并说明何时可以消去 Frobenius 幂。"
+Introduction "神殿中的计算器遵循不同的环运算规则。有些整数倍会消失，有些则永远不会，这取决于所使用的环的特征。\n\n先识别消失系数和特征，再研究合数特征的零因子与素特征中的幂映射，最后刻画有限域相关的性质。"
+Conclusion "你能判断哪些熟悉的代数恒等式依赖于环的特征，以及在什么条件下幂映射可以保持或消去运算。"

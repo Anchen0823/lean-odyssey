@@ -8,14 +8,14 @@ open MeasureTheory
 World "Integrals"
 Level 3
 Title "常数函数的有向面积"
-Introduction "把区间长度与常数值组合起来，保留长度的符号。"
+Introduction "航程中某种读数恒为 c。调度员希望从区间长度直接计算累积量，而不必把航程分成很多小段。\n\n常数函数的有向积分是 (b-a)*c。库中的公式使用标量作用来描述这一关系；在实数上，标量乘法就是普通乘法。"
 
 Statement (a b c : ℝ) : (∫ _x in a..b, c) = (b-a)*c := by
-  Hint "实数上的标量乘法可以读成普通乘法。"
-  Hint (hidden := true) "intervalIntegral.integral_const 的结果是标量作用，smul_eq_mul 可继续化简。"
+  Hint "检查 `intervalIntegral.integral_const` 的结论，注意它使用的是标量乘法。"
+  Hint (hidden := true) "用 `simpa only [smul_eq_mul] using (intervalIntegral.integral_const (a := a) (b := b) c)`。"
   simpa only [smul_eq_mul] using (intervalIntegral.integral_const (a := a) (b := b) c)
 
-Conclusion "当 b 小于 a 时，代数公式仍然记录反向的积分。"
+Conclusion "常数积分将固定读数乘以有向长度。当 b < a 时，长度 b-a 的负号自然表示反向积分。"
 
 /-- 常数函数的区间积分由有向长度与该常数给出。 -/
 TheoremDoc intervalIntegral.integral_const as "intervalIntegral.integral_const" in "区间积分"

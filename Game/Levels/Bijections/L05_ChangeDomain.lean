@@ -4,17 +4,17 @@ import Mathlib.Logic.Equiv.Set
 World "Bijections"
 Level 5
 Title "沿等价替换函数的定义域"
-Introduction "把每个 α 上的函数变成 β 上的函数，要求在 e x 处仍给出原来在 x 处的值。"
+Introduction "档案员将所有位置的编号从 α 改为 β，编号转换 e 可以逆转。他要同步搬运每一份以位置为输入的函数记录，而不能改变原来的读数。\n\n`Equiv.arrowCongr` 可以沿等价转换函数的定义域和值域。本关仅改变定义域，γ 中的函数值保持原样。"
 
 Statement {α β γ : Type*} (e : α ≃ β) : ∃ h : (α → γ) ≃ (β → γ), ∀ (f : α → γ) (x : α), h f (e x)=f x := by
-  Hint "要在 β 上取函数值，先用 e.symm 返回 α。"
-  Hint (hidden := true) "Equiv.arrowCongr 同时运输定义域和值域。"
+  Hint "用 `Equiv.arrowCongr e (Equiv.refl γ)` 构造函数类型之间的等价，再留下计算性质。"
+  Hint (hidden := true) "`change f (e.symm (e x))=f x` 后，用 `rw [e.symm_apply_apply]`。"
   refine ⟨Equiv.arrowCongr e (Equiv.refl γ),?_⟩
   intro f x
   change f (e.symm (e x))=f x
   rw [e.symm_apply_apply]
 
-Conclusion "重标输入索引不会丢失任何函数。"
+Conclusion "换用可逆的输入编号不会丢失函数信息。新函数在 β 中读取编号时，需要先通过 e.symm 回到原来的 α。"
 
 /-- 同时运输函数的定义域与值域。 -/
 DefinitionDoc Equiv.arrowCongr as "Equiv.arrowCongr" in "双射"

@@ -10,5 +10,5 @@ import Game.Levels.GroupMaps.L09_ProjectionKernel
 
 World "GroupMaps"
 Title "群同态与核"
-Introduction "从一般群中的乘法顺序出发，追踪像、核和共轭，再从平凡核判别单射。"
-Conclusion "你已用核说明等像关系，计算复合的核，并把核的大小与单射性联系起来。"
+Introduction "抽象代数神殿保存着一套可以组合、撤销的操作。守门人问：如果换一种表示方式，这些操作的组合规律还会保留吗？\n\n研究群同态对乘法、逆元与共轭的保持，再通过核分析单射性和直积投影。"
+Conclusion "你能追踪群操作在同态下的变化。之后将用群作用、轨道和陪集研究更细致的对称性。"

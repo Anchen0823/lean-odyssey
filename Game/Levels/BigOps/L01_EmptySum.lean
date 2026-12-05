@@ -5,11 +5,11 @@ import Mathlib.Tactic.Ring
 World "BigOps"
 Level 1
 Title "没有项时的和"
-Introduction "从零个加数的情形认识有限求和符号。"
+Introduction "补给站准备统计各艘船的货物数量。第一份清单里还没有船，账目应该从多少开始？\n\n符号 `∑ i ∈ s, f i` 表示把 s 中每个指标 i 对应的 f i 加起来。空集合没有加数，按定义空和是加法单位元 0。"
 
 Statement (f : Nat → Nat) : (∑ i ∈ (∅ : Finset Nat), f i) = 0 := by
-  Hint "空和等于加法单位元。"
-  Hint (hidden := true) "尝试 simp，检查有限集合为空的情形如何消去。"
+  Hint "这里没有任何 i 能取值，目标不需要使用 f 的具体信息。"
+  Hint (hidden := true) "输入 `simp`，让 Lean 使用空集合求和的化简规则。"
   simp
 
-Conclusion "0 是加入第一项之前的初值。"
+Conclusion "空和的初始值是 0，不会改变后来加入的任何一项。这是有限求和递推的基例。"

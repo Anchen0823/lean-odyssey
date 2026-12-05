@@ -10,14 +10,14 @@ open scoped Matrix
 World "Determinants"
 Level 3
 Title "分轴缩放的总倍率"
-Introduction "一个对角变换重复 k 次，求其有向体积倍率。"
+Introduction "导航塔有一台沿每个坐标轴独立缩放的装置，倍率由函数 d 给出。工程师重复使用它 k 次，希望计算整体的有向体积倍率。\n\n`Matrix.diagonal d` 只在对角线上存放各轴的倍率。行列式将一次变换的各个倍率相乘，而矩阵乘方的行列式等于行列式的相应次幂。"
 
 Statement {n : Type*} [Fintype n] [DecidableEq n] (d : n → ℝ) (k : ℕ) : ((Matrix.diagonal d)^k).det = (∏ i, d i)^k := by
-  Hint "先计算单次变换的行列式。"
-  Hint (hidden := true) "矩阵乘方变为标量乘方。"
+  Hint "先使用矩阵乘方的行列式公式，再计算对角矩阵的行列式。"
+  Hint (hidden := true) "`rw [Matrix.det_pow,Matrix.det_diagonal]`。"
   rw [Matrix.det_pow,Matrix.det_diagonal]
 
-Conclusion "每一坐标的缩放共同决定总体积的变化。"
+Conclusion "独立的分轴缩放可以通过各轴倍率的乘积描述总体积变化。重复变换则使这一总倍率按次数累乘。"
 
 /-- 对角矩阵的行列式是对角元素之积。 -/
 TheoremDoc Matrix.det_diagonal as "Matrix.det_diagonal" in "行列式"

@@ -8,7 +8,7 @@ open Odyssey
 World "Covariance"
 Level 9
 Title "挑战：协方差的平方上界"
-Introduction "对任意有限分布证明协方差的平方不超过两个方差的乘积，包括方差为零的情形。"
+Introduction "调度员希望为任意两种有限随机收益的共同波动建立一个只依赖各自方差的上界。\n\n这是独立综合挑战。请证明协方差的平方不超过两个方差的乘积，题面没有假设方差严格为正。"
 
 Statement {Ω : Type*} [Fintype Ω] (P : FiniteLaw Ω) (X Y : Ω → ℝ) : (P.cov X Y)^2 ≤ P.variance X * P.variance Y := by
   apply Finset.sum_sq_le_sum_mul_sum_of_sq_le_mul
@@ -20,7 +20,7 @@ Statement {Ω : Type*} [Fintype Ω] (P : FiniteLaw Ω) (X Y : Ω → ℝ) : (P.c
     apply le_of_eq
     ring
 
-Conclusion "加权有限和的柯西不等式直接给出边界，方差为零时也无需相除。"
+Conclusion "加权有限和上的柯西不等式给出了这个界。使用平方形式避免了除以标准差，因此即使其中一个方差为零，结论依然有效。"
 
 /-- 从逐点平方界与非负界得到两个有限和乘积的柯西上界。 -/
 TheoremDoc Finset.sum_sq_le_sum_mul_sum_of_sq_le_mul as "Finset.sum_sq_le_sum_mul_sum_of_sq_le_mul" in "协方差"

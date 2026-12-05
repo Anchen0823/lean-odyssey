@@ -8,7 +8,7 @@ open scoped Topology
 World "Continuity"
 Level 8
 Title "挑战：平方函数在零点连续"
-Introduction "通过同时控制 |x| 小于 1 和小于 ε，直接从定义证明零点处的连续性。"
+Introduction "导航仪改用平方读数。它不再是固定倍率的线性变换，但工程师仍然希望证明它在零点连续。\n\n这是独立挑战。请从题面出发构造适当的输入半径，并严格验证输出误差条件。"
 
 Statement : ContinuousAt (fun x : ℝ => x^2) 0 := by
   apply Metric.continuousAt_iff.mpr
@@ -24,7 +24,7 @@ Statement : ContinuousAt (fun x : ℝ => x^2) 0 := by
   rw [← sq, sq_abs, mul_one] at hsq
   exact lt_of_le_of_lt hsq close
 
-Conclusion "用 min 合并局部大小约束和精度约束，可以处理非线性函数。"
+Conclusion "选择 min 1 ε 可以同时控制输入的局部大小与所需精度。先把非线性表达式约束在一个易处理的区域，再估计误差，是处理非线性连续性的常用方法。"
 
 /-- 取两个半径中较小的一个，同时满足两个上界。 -/
 DefinitionDoc Min.min as "Min.min" in "连续性"

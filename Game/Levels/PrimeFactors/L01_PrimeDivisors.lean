@@ -5,14 +5,14 @@ import Mathlib.Data.Nat.Prime.Infinite
 World "PrimeFactors"
 Level 1
 Title "枚举一个素数的正因数"
-Introduction "从 d 整除素数 p 的条件中分出两种可能，并留意 1 的特殊地位。"
+Introduction "矿洞的档案员开始整理不能再分解成两个大于 1 的自然数的矿石编号，也就是素数。\n\n`Nat.Prime p` 表示 p 是素数。给定 d ∣ p，要证明 d 只有 1 和 p 两种可能。注意整除证明本身并不指定是哪一种。"
 
 Statement (p d : ℕ) (hp : Nat.Prime p) (hd : d ∣ p) : d = 1 ∨ d = p := by
-  Hint "Nat.dvd_prime 将整除关系化为两个可能的等式。"
-  Hint (hidden := true) "用 (Nat.dvd_prime hp).mp hd。"
+  Hint "`Nat.dvd_prime hp` 给出素数的因数刻画。当前已知的是等价式的哪一边？"
+  Hint (hidden := true) "用 `(Nat.dvd_prime hp).mp hd` 从整除证明取得析取。"
   exact (Nat.dvd_prime hp).mp hd
 
-Conclusion "要证明某个因数等于 p，只需再排除它等于 1。"
+Conclusion "素数的正因数只有 1 与自身。以后若已知一个因数不是 1，就能将这个析取进一步缩小为确定的等式。"
 
 /-- 素数的自然数因数只有 1 和自身。 -/
 TheoremDoc Nat.dvd_prime as "Nat.dvd_prime" in "素因数"

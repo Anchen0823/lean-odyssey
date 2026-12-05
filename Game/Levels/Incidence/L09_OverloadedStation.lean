@@ -6,7 +6,7 @@ open Odyssey
 World "Incidence"
 Level 9
 Title "挑战：寻找至少五项任务的工位"
-Introduction "十个小组各至少使用九个工位中的四个。证明某个工位至少被五个小组使用。"
+Introduction "十个小组各自至少需要使用九个工位中的四个。调度员希望证明，至少有一个工位会被五个或更多的小组使用。\n\n这是独立挑战。请在不假设具体安排的情况下，构造题面所要求的存在性证明。"
 
 Statement (R : Fin 10 → Fin 9 → Prop) [∀ a b, Decidable (R a b)] (h : ∀ a, 4 ≤ degree R a) : ∃ b, 5 ≤ degree (fun b a => R a b) b := by
   by_contra none
@@ -16,4 +16,4 @@ Statement (R : Fin 10 → Fin 9 → Prop) [∀ a b, Decidable (R a b)] (h : ∀ 
   have count := OdysseyIncidence.capacity R 4 4 h cap
   simp at count
 
-Conclusion "所需至少四十条关联，九个工位若都至多四项就只能容纳三十六条。"
+Conclusion "总需求至少为 40 条关联。若所有工位最多服务四组，则总容量只有 36 条，产生矛盾。因此必有一个工位至少服务五组。"

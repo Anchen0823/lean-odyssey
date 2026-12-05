@@ -10,5 +10,5 @@ import Game.Levels.FiniteEvents.L09_IntersectionBound
 
 World "FiniteEvents"
 Title "有限概率与事件"
-Introduction "给每个样本点分配非负权重，用有限和推导事件的概率。偏币模型用同一零号事件比较不同分布。"
-Conclusion "你已由可加性和归一化证明两个事件交集的概率下界。"
+Introduction "远航不能总靠确定的消息。概率之境的气象站给出有限个可能结果和相应权重，希望你核验事件发生的概率。\n\n从空事件、全集和单点概率开始，研究事件扩大、互斥、补集和容斥，最后给出交集概率的界。"
+Conclusion "你已经能用事件和权重组织不确定的信息。下一步是计算随机量的平均表现和波动。"

@@ -3,14 +3,14 @@ import Game.Metadata
 World "Natural"
 Level 1
 Title "后继就是再走一步"
-Introduction "比较后继和加一的定义。"
+Introduction "自然数王国的城门旁竖着一排里程碑。每往前走一步，编号就变为 `Nat.succ n`，也就是 n 加一。\n\n这关不需要调用任何定理。先观察自然数加法对右边参数的递归定义：右边是 0 时返回原数，右边是后继时给结果再取一次后继。"
 
 Statement (n : Nat) : Nat.succ n = n + 1 := by
-  Hint "自然数加法在第二个参数上递归。"
-  Hint (hidden := true) "比较 Nat.succ n 与 n + 1，尝试只做定义化简。"
+  Hint "右侧的 n + 1 会按自然数加法的定义计算。它与 `Nat.succ n` 有什么关系？"
+  Hint (hidden := true) "试试直接输入 `rfl`。"
   rfl
 
-Conclusion "Lean 只展开定义就能看出两边相等。"
+Conclusion "你走到了下一块里程碑。`rfl` 不仅能证明一模一样的式子，也能证明按定义计算后相同的式子。"
 
 NewTactic rfl
 

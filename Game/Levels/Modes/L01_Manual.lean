@@ -6,18 +6,18 @@ import Mathlib.Tactic.Linarith
 World "Modes"
 Level 1
 Title "底层练习 · 两边之差"
-Introduction "用代数大陆 A03 的原命题练习手动拆解。先把序关系化为差非负，再证差是平方。可以用 ring 验证多项式恒等式。标准游戏规则会检查本关直接使用的策略。"
+Introduction "工坊师傅请你把代数大陆第 3 关的证明写成一份可逐步检查的维修记录，而不是把整个问题交给自动化。\n\n这关限制可用策略和定理。先用 `sub_nonneg.mp` 把不等式目标变成差非负，再用 `have` 记录一个等式，借助 `ring` 验证它，最后将平方非负用于改写后的目标。"
 
 Statement (a b : ℝ) : 2 * a * b ≤ a ^ 2 + b ^ 2 := by
-  Hint "先用 sub_nonneg 的一个方向，把不等式换成一个非负目标。"
-  Hint (hidden := true) "apply sub_nonneg.mp 后，给目标中的差另写一个平方形式的等式。"
+  Hint "目标是 x ≤ y 形状的不等式。`sub_nonneg.mp` 能从 y - x ≥ 0 推出它；用 `apply` 将这个前提变成新目标。"
+  Hint (hidden := true) "输入 `apply sub_nonneg.mp` 后，写出目标里的差等于 (a - b)² 的中间等式，用 `ring` 证明。"
   apply sub_nonneg.mp
   have hid : a ^ 2 + b ^ 2 - 2 * a * b = (a - b) ^ 2 := by ring
-  Hint "用 {hid} 改写，然后选择能够证明平方非负的引理。"
+  Hint "用 `rw [{hid}]` 将差换成平方。还记得哪条定理能证明任意实数的平方非负吗？"
   rw [hid]
   exact sq_nonneg (a - b)
 
-Conclusion "手动路线的两个数学选择是减去较小的一侧，以及识别平方。"
+Conclusion "这份记录显式说明了两个数学选择：取哪两项的差，以及为何该差是一个平方。即使后面用自动化缩短代码，也不应忽略这两个理由。"
 
 /-- 用结论匹配目标的蕴含或引理，把它的前提变成子目标。 -/
 TacticDoc apply

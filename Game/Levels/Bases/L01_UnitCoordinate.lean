@@ -5,14 +5,14 @@ import Mathlib.LinearAlgebra.Dimension.StrongRankCondition
 World "Bases"
 Level 1
 Title "读取第 i 个基向量的第 j 个坐标"
-Introduction "从 repr 读出基向量的坐标函数，区分坐标位置相同与不同的情形。"
+Introduction "高塔的不同楼层使用不同的坐标系。工程师给出一组有限基 b，并要求你读出其中第 i 个基向量在第 j 个方向上的坐标。\n\n`Module.Basis (Fin n) K V` 表示向量空间 V 上由 n 个下标索引的基，K 是标量域。`b i` 是基向量，`b.repr x j` 则是向量 x 在第 j 个方向上的系数。"
 
 Statement {K V : Type*} [Field K] [AddCommGroup V] [Module K V] {n : ℕ} (b : Module.Basis (Fin n) K V) (i j : Fin n) : b.repr (b i) j = if i = j then 1 else 0 := by
-  Hint "基向量只有自己的位置为一。"
-  Hint (hidden := true) "使用 b.repr_self_apply i j。"
+  Hint "比较 i 和 j 相等与不相等两种情况。寻找直接描述基向量坐标的定理。"
+  Hint (hidden := true) "`exact b.repr_self_apply i j`。"
   exact b.repr_self_apply i j
 
-Conclusion "这个坐标规律把抽象基向量与标准单位向量联系起来。"
+Conclusion "每个基向量在自身位置的坐标为 1，在其他位置为 0。这条规则将抽象的基与熟悉的标准单位向量联系起来。"
 
 /-- 一个基向量在自身编号的坐标为一，在其他位置为零。 -/
 TheoremDoc Module.Basis.repr_self_apply as "Module.Basis.repr_self_apply" in "基与维数"

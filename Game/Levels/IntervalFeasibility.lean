@@ -10,5 +10,5 @@ import Game.Levels.IntervalFeasibility.L09_UniqueCenter
 
 World "IntervalFeasibility"
 Title "区间约束与可行解"
-Introduction "把几组上下界压缩成一个区间，再求出满足预算与平移要求的实数见证。"
-Conclusion "你已能消去中间变量，并求出区间内最大的对称安全余量。"
+Introduction "船只穿过狭窄水道时，需要同时满足多条位置约束。绘图师必须确定是否存在可行位置，并尽量留出安全余量。\n\n用实数不等式消去变量，判断上下界是否相容，再重建满足约束的点并计算最优的对称余量。"
+Conclusion "你能从约束推导出可行性的条件，也能在条件满足时构造实际的解。只给出上界或下界还不等于证明方案存在。"

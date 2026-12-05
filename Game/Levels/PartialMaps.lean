@@ -10,5 +10,5 @@ import Game.Levels.PartialMaps.L09_PartialRoundTrip
 
 World "PartialMaps"
 Title "部分函数与成功轨迹"
-Introduction "用 Option 表示可能失败的计算，跟踪成功所必需的中间值。"
-Conclusion "你已证明部分编码在成功域上的双向恢复和原像的唯一性。"
+Introduction "函数之城的转运程序并非每次都成功。某个环节可能返回失败，只有所有步骤成功，货物才会抵达目的地。\n\n从部分函数的成功与失败入手，追踪中间见证和复合顺序，最后验证成功轨迹以及部分编码的双向恢复。"
+Conclusion "你现在能解释程序为何成功、成功时经过哪些中间状态，以及何时可以恢复输入。失败与成功都应在规格中得到体现。"

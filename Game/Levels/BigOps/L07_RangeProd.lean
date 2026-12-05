@@ -5,14 +5,14 @@ import Mathlib.Tactic.Ring
 World "BigOps"
 Level 7
 Title "再乘上一个因子"
-Introduction "寻找求和递推式的乘法版本。"
+Introduction "校准仪器已经使用 n 个缩放因子。再执行一次缩放时，新记录只需乘上编号为 n 的因子。\n\n对照第 4 关的求和递推式，找出与之对应的乘积定理。"
 
 Statement (f : Nat → Nat) (n : Nat) : (∏ i ∈ Finset.range (n + 1), f i) = (∏ i ∈ Finset.range n, f i) * f n := by
-  Hint "将 sum_range_succ 的 sum 换为 prod，检查运算也是否相应改变。"
-  Hint (hidden := true) "检查 Finset.prod_range_succ f n 与目标的对应关系。"
+  Hint "范围新增的指标仍是 n，区别在于这次使用乘法。"
+  Hint (hidden := true) "输入 `exact Finset.prod_range_succ f n`。"
   exact Finset.prod_range_succ f n
 
-Conclusion "从库定理的命名可以迁移到乘法版本，但初始值与运算都发生了变化。"
+Conclusion "求和与乘积具有相似的递推结构。`sum_range_succ` 和 `prod_range_succ` 的名称体现了这层联系，但运算和单位元并不相同。"
 
 /-- 把范围末尾的最后一个因子拆出来。 -/
 TheoremDoc Finset.prod_range_succ as "Finset.prod_range_succ" in "有限运算"

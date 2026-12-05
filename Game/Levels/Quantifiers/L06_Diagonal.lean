@@ -4,17 +4,17 @@ import Lean
 World "Quantifiers"
 Level 6
 Title "与所有自然数相等的数"
-Introduction "假设存在一个与所有自然数都相等的 n。选择一个由 n 决定的反例。"
+Introduction "档案员看到一个荒唐的编号声明：存在一个自然数 n，它与任何自然数都相等。林舟让你找出一个必然能驳倒它的编号。\n\n不用提前选一个固定反例。先取出假设中的候选 n，再选择一个依赖它的自然数。`specialize` 可以把全称假设应用于你选出的对象。"
 
 Statement : ¬ ∃ n : Nat, ∀ m : Nat, n = m := by
-  Hint "与 n 紧邻的数不等于 n。把它代入全称假设。"
-  Hint (hidden := true) "将 hn 应用于 n + 1，比较 n 与其后继。"
+  Hint "引入否定中的存在假设，用 `rcases` 取出 n 和关于任意 m 的等式。"
+  Hint (hidden := true) "若全称假设名为 hn，`specialize hn (n + 1)` 会得到 n = n + 1，再用自然数算术排除它。"
   intro h
   rcases h with ⟨n, hn⟩
   specialize hn (n + 1)
   omega
 
-Conclusion "反例可以依赖假设给出的候选见证。"
+Conclusion "选择 n + 1 总能产生矛盾。反例不一定要在证明开始前固定；它可以依赖从存在假设中取出的对象。"
 
 /-- 将全称假设应用到指定参数，用得到的特例替换原假设。 -/
 TacticDoc specialize

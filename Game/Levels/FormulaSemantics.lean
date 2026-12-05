@@ -10,5 +10,5 @@ import Game.Levels.FormulaSemantics.L09_ExplicitCountermodel
 
 World "FormulaSemantics"
 Title "命题公式与反模型"
-Introduction "把命题写成语法树，用布尔赋值解释原子与联结词。全称蕴涵和一个具体反模型在此获得可计算的含义。"
-Conclusion "你已能区分公式的语法和含义，从树中读出所需变量，并用赋值反驳无效推理。"
+Introduction "航海条例越来越复杂，档案员开始用公式树记录规则。要检查一条蕴含是否可靠，必须先理解公式在不同真假赋值下的含义。\n\n从原子命题的赋值入手，逐步解释否定、合取和析取，再研究语义依赖与反模型。"
+Conclusion "当蕴含不成立时，你可以提供一个具体反模型，而不只是说没有找到证明。这为验证公式变换程序打下基础。"

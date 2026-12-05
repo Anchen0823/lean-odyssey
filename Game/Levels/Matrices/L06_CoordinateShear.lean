@@ -8,15 +8,15 @@ open scoped Matrix
 World "Matrices"
 Level 6
 Title "剪切变换保持第二坐标"
-Introduction "追踪具体剪切矩阵对两个任意整数坐标的作用。"
+Introduction "高塔安装了剪切装置，矩阵第一行为 (1, 1)，第二行为 (0, 1)。输入向量的两个坐标是 x、y，需要核验输出是 (x + y, y)。\n\n两个向量本质上是函数。使用 `funext` 将函数相等变成逐坐标相等，再用 `fin_cases` 枚举两个可能的下标。"
 
 Statement (x y : ℤ) : (!![1, 1; 0, 1] *ᵥ ![x, y] : Fin 2 → ℤ) = ![x + y, y] := by
-  Hint "证明两个向量相等时，可分别检查下标 0 与 1。"
-  Hint (hidden := true) "用 funext 引入下标，再用 fin_cases 检查两个可能。"
+  Hint "先 `funext i`，然后 `fin_cases i`，将目标拆为第 0 与第 1 个坐标。"
+  Hint (hidden := true) "每一支可用 `simp [Matrix.mulVec, dotProduct, Fin.sum_univ_two]` 展开点积并化简。"
   funext i
   fin_cases i <;> simp [Matrix.mulVec, dotProduct, Fin.sum_univ_two]
 
-Conclusion "第一分量吸收了第二分量，第二分量原样保留。"
+Conclusion "剪切使第一坐标加上第二坐标，而第二坐标保持不变。`funext` 与 `fin_cases` 适合在有限维具体坐标上验证变换公式。"
 
 /-- fin_cases 逐一处理有限类型中的所有可能值。 -/
 TacticDoc fin_cases

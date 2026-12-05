@@ -6,11 +6,11 @@ open Odyssey
 World "Incidence"
 Level 6
 Title "把度数之和写成零一矩阵的和"
-Introduction "把每条关联记成一个一，无关联记成零，用两个有限和计算左侧的总度数。"
+Introduction "档案员将所有小组与工位的关系排成一张零一矩阵：第 a 行、第 b 列在有关系时记 1，否则记 0。\n\n固定左侧对象 a 后，它的度数就是该行的所有元素之和。再将各行加起来，就得到全部关联的数量。"
 
 Statement {α β : Type*} [Fintype α] [Fintype β] (R : α → β → Prop) [∀ a b, Decidable (R a b)] : (∑ a, degree R a) = ∑ a, ∑ b, if R a b then 1 else 0 := by
-  Hint "对固定的一行，过滤后的基数就是指示函数的和。"
-  Hint (hidden := true) "使用 Finset.card_filter。"
+  Hint "将每个度数改写为过滤集合基数，再把基数写成指示函数的和。"
+  Hint (hidden := true) "`simp only [degree,Finset.card_filter]`。"
   simp only [degree,Finset.card_filter]
 
-Conclusion "同一矩阵也可以按列求和。"
+Conclusion "关联关系可以用一张矩阵表示。行和记录左侧度数，列和则记录右侧度数；两者统计的是同一批关系。"

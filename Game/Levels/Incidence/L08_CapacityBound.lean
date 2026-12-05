@@ -6,7 +6,7 @@ open Odyssey
 World "Incidence"
 Level 8
 Title "挑战：有限容量的关联上界"
-Introduction "每个左侧对象至少有 d 项关联，每个右侧对象至多接收 k 项。给出两边对象数必须满足的容量不等式。"
+Introduction "每个小组至少需要 d 个工位，每个工位却至多可以服务 k 个小组。调度员想根据这些局部要求，判断整体安排是否可能。\n\n这是独立综合挑战。请证明左侧对象数乘 d 不超过右侧对象数乘 k，允许两侧类型是任意有限类型。"
 
 Statement {α β : Type*} [Fintype α] [Fintype β] (R : α → β → Prop) [∀ a b, Decidable (R a b)] (d k : ℕ) (low : ∀ a, d ≤ degree R a) (high : ∀ b, degree (fun b a => R a b) b ≤ k) : Fintype.card α*d ≤ Fintype.card β*k := by
   calc
@@ -16,7 +16,7 @@ Statement {α β : Type*} [Fintype α] [Fintype β] (R : α → β → Prop) [�
     _ ≤ ∑ _ : β, k := Finset.sum_le_sum (fun j _ => high j)
     _ = Fintype.card β*k := by simp
 
-Conclusion "只知道每个度数的界，也足以排除某些安排。"
+Conclusion "所有小组的度数之和至少为左侧总需求，而同一批关联按工位统计又不超过右侧总容量。双计数连接了两项不等式。"
 
 /-- 每行的下界和每列的上界给出关联表的总容量限制。 -/
 theorem OdysseyIncidence.capacity {α β : Type*} [Fintype α] [Fintype β] (R : α → β → Prop) [∀ a b, Decidable (R a b)] (d k : ℕ) (low : ∀ a, d ≤ degree R a) (high : ∀ b, degree (fun b a => R a b) b ≤ k) : Fintype.card α*d ≤ Fintype.card β*k :=

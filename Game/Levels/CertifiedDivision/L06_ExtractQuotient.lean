@@ -7,14 +7,14 @@ open OdysseyDivision
 World "CertifiedDivision"
 Level 6
 Title "从规范分解读出商"
-Introduction "若余数满足严格上界，证明用标准自然数除法读回的商就是证书中的商。"
+Introduction "档案员手中已有一个任意商余证书，而不是程序的实际输出。他想确认，这份证书中的 q 是否与标准自然数除法 n/d 的结果一致。\n\n重建等式给出 n=d*q+r，余数界 r<d 保证 r/d=0。整理表达式，让完整的 d 的倍数位于加法右侧，便能使用库中的加倍数除法公式。"
 
 Statement (n d q r : ℕ) (hd : 0<d) (h : n=d*q+r) (hr : r<d) : n/d=q := by
-  Hint "把完整倍数放在余数后面。"
-  Hint (hidden := true) "余数除以正除数的商为零。"
+  Hint "先用 h 将 n 替换为 d*q+r，再调整加法、乘法顺序，使其匹配 `Nat.add_mul_div_right`。"
+  Hint (hidden := true) "使用 `Nat.div_eq_of_lt hr` 将余数的商化为零，并用 `Nat.zero_add` 完成。"
   rw [h, Nat.add_comm, Nat.mul_comm, Nat.add_mul_div_right _ _ hd, Nat.div_eq_of_lt hr, Nat.zero_add]
 
-Conclusion "只要余数在指定区间，商就唯一。"
+Conclusion "规范范围内的余数不会再贡献一个完整的除数，因此标准除法只能返回 q。没有余数界，重建等式本身并不足以唯一确定商。"
 
 /-- 由重建等式和余数上界可唯一读出标准商。 -/
 theorem OdysseyDiv.read (n d q r : ℕ) (hd : 0<d) (h : n=d*q+r) (hr : r<d) : n/d=q :=

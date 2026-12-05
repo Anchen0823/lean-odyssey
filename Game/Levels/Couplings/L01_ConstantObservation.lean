@@ -6,14 +6,14 @@ open Odyssey
 World "Couplings"
 Level 1
 Title "常值观测的事件概率"
-Introduction "若每个样本都输出同一个 a，计算事件 s 的观测概率，区分 a 是否属于 s。"
+Introduction "气象站准备比较两台模拟器的输出。它们共用一个有限随机输入 Ω。课程中的 `P.observe X s` 表示观测 X 的输出落入事件 s 的概率。\n\n先检查最简单的模拟器：无论随机输入是什么，都报告同一个值 a。"
 
 Statement {Ω α : Type*} [Fintype Ω] [DecidableEq α] (P : FiniteLaw Ω) (a : α) (s : Finset α) : P.observe (fun _ => a) s = (if a ∈ s then 1 else 0) := by
-  Hint "按 a 是否属于 s 分情况。"
-  Hint (hidden := true) "所有样本权重加起来等于一。"
+  Hint "按 `a ∈ s` 是否成立分类，展开观测概率的定义。"
+  Hint (hidden := true) "`by_cases h : a ∈ s <;> simp [FiniteLaw.observe,h,P.total]`。"
   by_cases h : a ∈ s <;> simp [FiniteLaw.observe,h,P.total]
 
-Conclusion "下游只看到一个固定输出时，每个事件的概率都只能是零或一。"
+Conclusion "常值观测的输出分布集中在 a 上，因此任意事件的概率只能是 0 或 1。这里不要求原来的样本空间只有一个元素。"
 
 /-- 同一次有限抽样落入观测事件的权重总和。 -/
 DefinitionDoc Odyssey.FiniteLaw.observe as "Odyssey.FiniteLaw.observe" in "共享抽样与耦合误差"

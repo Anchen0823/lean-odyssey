@@ -7,11 +7,11 @@ open Polynomial
 World "PolynomialRoots"
 Level 6
 Title "验算两个给定的根"
-Introduction "先从乘积找候选因子，再把每个线性因子译回坐标相等。"
+Introduction "测量站找到两个一次因子的乘积。工程师不想试遍所有整数，只希望从公式本身读出全部可能的根。\n\n先将乘积为零拆为两个分支，再将每个一次因子的根条件换成关于 x 的等式。题面没有要求 a 与 b 不同。"
 
 Statement (a b x : ℤ) : ((X - C a)*(X - C b)).IsRoot x ↔ x = a ∨ x = b := by
-  Hint "对两个线性因子分别使用它们的根判据。"
-  Hint (hidden := true) "将 IsRoot 展开后，使用整数的 mul_eq_zero。"
+  Hint "展开根的定义与求值规则，得到两个整数差的乘积为零。"
+  Hint (hidden := true) "尝试 `simp [Polynomial.IsRoot, mul_eq_zero, sub_eq_zero]`，将零积和差为零分别化简。"
   simp [Polynomial.IsRoot, mul_eq_zero, sub_eq_zero]
 
-Conclusion "即使 a = b，所有候选根仍被同一个析取式覆盖。"
+Conclusion "根的候选集合只有 a 与 b。如果 a = b，两个分支描述同一个根；根的位置和它的重数需要分别理解。"

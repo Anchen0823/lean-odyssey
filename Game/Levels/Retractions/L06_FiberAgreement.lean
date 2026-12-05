@@ -7,12 +7,12 @@ open Function
 World "Retractions"
 Level 6
 Title "恢复规则在像上唯一"
-Introduction "若两个函数都能撤销同一编码，证明它们在任何合法编码上给出同一输入。"
+Introduction "两位工程师各自实现了解码器 g、h，并且都通过了对原编码 f 的左逆验证。档案员想判断两者是否会对合法编码给出不同结果。\n\n题面中的 y 已经属于 f 的实际值域，因此可以从它的成员证明中取得一个原输入 x。两份解码器都必须将 f x 恢复为 x。"
 
 Statement {α β : Type*} (f : α → β) (g h : β → α) (lg : LeftInverse g f) (lh : LeftInverse h f) (y : β) (hy : y ∈ Set.range f) : g y=h y := by
-  Hint "从像成员条件中选取一个原像 x。"
-  Hint (hidden := true) "两个解码器都必须返回同一个 x。"
+  Hint "用 `obtain ⟨x,rfl⟩ := hy`，将 y 替换为 f x。"
+  Hint (hidden := true) "`rw [lg,lh]`。"
   obtain ⟨x,rfl⟩ := hy
   rw [lg,lh]
 
-Conclusion "合法编码上的唯一性不依赖编码是否覆盖全部目标。"
+Conclusion "在实际编码的像上，任何左逆都具有相同的取值。这个结论不要求 f 满射到整个编码空间。"

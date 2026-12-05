@@ -10,13 +10,13 @@ open Odyssey
 World "LeastSquares"
 Level 5
 Title "三次观测的平方损失"
-Introduction "已知三个观测值的平均值。精确计算改用另一个位置以后增加的平方损失。"
+Introduction "工程师记录了三次观测 x、y、z，平均值为 μ。他想比较用任意 t 预测所有观测与用 μ 预测时的平方误差总和。\n\n假设 h 表达了均值关系。借助它消去一个变量，将目标变为多项式恒等式。"
 
 Statement (x y z μ t : ℝ) (h : x+y+z=3*μ) : (x-t)^2+(y-t)^2+(z-t)^2 = (x-μ)^2+(y-μ)^2+(z-μ)^2+3*(t-μ)^2 := by
-  Hint "用总和条件消去一个观测值。"
-  Hint (hidden := true) "先由 linarith 表达 z，再归一化多项式。"
+  Hint "从 x+y+z=3*μ 解出 z，以便在等式两侧消除同一个变量。"
+  Hint (hidden := true) "用 `have hz : z = 3*μ-x-y := by linarith`，接着 `rw [hz]` 和 `ring`。"
   have hz : z = 3*μ-x-y := by linarith
   rw [hz]
   ring
 
-Conclusion "三倍的中心位移平方正是新增损失。"
+Conclusion "偏离均值 t-μ 会额外增加三倍的位移平方。因此在这三个观测上，均值使平方损失最小。"

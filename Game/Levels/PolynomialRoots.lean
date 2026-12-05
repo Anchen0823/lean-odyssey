@@ -10,5 +10,5 @@ import Game.Levels.PolynomialRoots.L09_TwoDistinctFactors
 
 World "PolynomialRoots"
 Title "多项式求值与一次因子"
-Introduction "从整数系数的代入运算开始，把具体根、乘积、整除见证和带重数的根表联系起来。"
-Conclusion "你已用无零因子性质追踪乘积的根，并将两个不同根转换成一个二次因子的整除结论。"
+Introduction "测量站找到一批多项式公式，修理师希望通过零点识别它们的因子，并判断给定根能提供多少信息。\n\n先练习求值如何与加乘运算相容，再研究一次因子、根的重数和两个不同的根所对应的乘积因子。"
+Conclusion "你现在能从根提取多项式因子。接下来的采样与重建将用次数上界判断有限数据是否足够。"

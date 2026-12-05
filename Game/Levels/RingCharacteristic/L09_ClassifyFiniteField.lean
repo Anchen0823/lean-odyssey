@@ -8,7 +8,7 @@ import Mathlib.Tactic.Ring
 World "RingCharacteristic"
 Level 9
 Title "挑战：由两个整数观测确定域特征"
-Introduction "域中十四和二十一都映射为零。从这两条观测证明域的特征必为七。"
+Introduction "神殿最后一台域计算器的特征未知。维修师只知道自然数 14 与 21 在这个域中的像都为零。\n\n这是独立综合挑战。根据两份观测以及域的性质，证明特征必为 7。"
 
 Statement (K : Type*) [Field K] (p : ℕ) [CharP K p] (a : ((14:ℕ):K)=0) (b : ((21:ℕ):K)=0) : p=7 := by
   have da := (CharP.cast_eq_zero_iff K p 14).mp a
@@ -19,7 +19,7 @@ Statement (K : Type*) [Field K] (p : ℕ) [CharP K p] (a : ((14:ℕ):K)=0) (b : 
   · exact False.elim ((CharP.char_ne_one K p) one)
   · exact seven
 
-Conclusion "多个消失系数给出公共整除条件，非平凡域的特征不能是一。"
+Conclusion "特征必须同时整除 14 与 21，因此整除它们的最大公约数 7。域的特征不能是 1，剩下的唯一候选就是 7。"
 
 /-- 非平凡环的特征不能等于一。 -/
 TheoremDoc CharP.char_ne_one as "CharP.char_ne_one" in "环的特征与幂映射"

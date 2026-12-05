@@ -10,5 +10,5 @@ import Game.Levels.CertifiedDivision.L09_AgreeWithDivision
 
 World "CertifiedDivision"
 Title "强归纳与商余算法"
-Introduction "用正除数重复扣减自然数，验证程序一定停机，重建输入，输出唯一的规范商和余数。"
-Conclusion "你已把递归程序、严格下降量和标准自然数除法连接成全输入的正确性定理。"
+Introduction "王国的通信站需要一台只靠重复扣减计算商和余数的装置。工程师必须说明它会停下来，而且返回的结果符合标准除法。\n\n先处理小于除数的停止条件，证明每次递归让度量严格减小，再用强归纳建立重建等式与余数界，最后核验商余结果的唯一性。"
+Conclusion "除法程序的正确性有了完整证据：终止、重建和余数界共同保证它返回标准商余结果。"

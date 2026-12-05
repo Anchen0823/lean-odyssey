@@ -11,7 +11,7 @@ open scoped Topology BigOperators
 World "Series"
 Level 8
 Title "挑战：给出任意截断位置的精确误差"
-Introduction "对任意非负且严格小于一的公比，给出前 k 项几何和的精确余项。"
+Introduction "船上的计算器只允许保留前 k 项几何级数。绘图师希望得到剩余误差的精确公式，而不是只能说它最终会趋于零。\n\n这是独立挑战。题面给出 0≤r<1，请证明任意截断位置的尾部和具有指定形式。"
 
 Statement (r : ℝ) (hr : 0 ≤ r) (h1 : r < 1) (k : ℕ) : (1-r)⁻¹ - (∑ i ∈ Finset.range k, r^i) = r^k*(1-r)⁻¹ := by
   have split := (summable_geometric_of_lt_one hr h1).sum_add_tsum_nat_add k
@@ -20,7 +20,7 @@ Statement (r : ℝ) (hr : 0 ≤ r) (h1 : r < 1) (k : ℕ) : (1-r)⁻¹ - (∑ i 
   rw [tail,tsum_geometric_of_lt_one hr h1] at split
   linarith
 
-Conclusion "保留了公比和截断位置的精确依赖，因此可以计算误差预算。"
+Conclusion "几何级数尾部仍是相同公比的级数，首项变为 r^k。将总和拆成前缀与尾部后，便得到精确余项 r^k/(1−r)。"
 
 /-- 非负公比严格小于一时，截断 k 项后的精确余项。 -/
 theorem OdysseySeries.tail (r : ℝ) (hr : 0 ≤ r) (h1 : r < 1) (k : ℕ) : (1-r)⁻¹ - (∑ i ∈ Finset.range k, r^i) = r^k*(1-r)⁻¹ :=

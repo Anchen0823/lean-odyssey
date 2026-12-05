@@ -7,15 +7,15 @@ open Module LinearMap
 World "RankNullity"
 Level 4
 Title "核维数为零保证可辨识"
-Introduction "给出核维数为零的证据，证明不同输入不会产生同一输出。"
+Introduction "工程师已经测得某台装置的核维数为零，希望不用逐个比较输入就确认装置具有单射性。\n\n在有限维空间中，零维子空间恰好是只含零向量的底子空间 `⊥`。回想此前线性映射章节：核为底等价于映射单射。"
 
 Statement {K V W : Type*} [Field K] [AddCommGroup V] [Module K V] [AddCommGroup W] [Module K W] [FiniteDimensional K V] (f : V →ₗ[K] W) (h : finrank K (ker f)=0) : Function.Injective f := by
-  Hint "有限维子空间维数为零当且仅当它是底子空间。"
-  Hint (hidden := true) "线性映射单射当且仅当核为底。"
+  Hint "用 `apply LinearMap.ker_eq_bot.mp` 将单射目标改为核等于底子空间。"
+  Hint (hidden := true) "`exact Submodule.finrank_eq_zero.mp h`。"
   apply LinearMap.ker_eq_bot.mp
   exact Submodule.finrank_eq_zero.mp h
 
-Conclusion "有限维的零化度可以代替逐点可辨识性测试。"
+Conclusion "零化度为零意味着不存在任何非零不可见方向。有限维条件允许从维数证据恢复平凡核，进而证明单射。"
 
 /-- 在有限维条件下，子空间维数为零当且仅当子空间为底。 -/
 TheoremDoc Submodule.finrank_eq_zero as "Submodule.finrank_eq_zero" in "秩与零化度"
