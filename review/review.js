@@ -7,6 +7,7 @@ const game = await fetch("course.json", { cache: "no-cache" })
     return response.json();
   })
   .catch(() => null);
+const levelsById = new Map(game?.levels.map(level => [level.id, level]));
 
 function readGame() {
   const raw = localStorage.getItem("game_progress");
@@ -120,7 +121,8 @@ function showSkills(levels) {
 function searchTheorems() {
   const terms = $("theorem-query").value.trim().toLowerCase().split(/\s+/).filter(Boolean);
   const matches = terms.length ? game.theorems.filter(theorem => {
-    const text = [theorem.name, theorem.description, theorem.category, theorem.statement].join(" ").toLowerCase();
+    const worlds = theorem.lessons.map(id => levelsById.get(id)?.worldTitle);
+    const text = [theorem.name, theorem.description, theorem.category, theorem.statement, ...worlds].join(" ").toLowerCase();
     return terms.every(term => text.includes(term));
   }) : [];
   $("theorem-count").textContent = terms.length
@@ -136,7 +138,7 @@ function searchTheorems() {
     description.textContent = theorem.description;
     item.append(name, signature, description);
     for (const id of theorem.lessons) {
-      const lesson = game.levels.find(level => level.id === id);
+      const lesson = levelsById.get(id);
       const button = document.createElement("button");
       button.type = "button";
       button.dataset.level = id;

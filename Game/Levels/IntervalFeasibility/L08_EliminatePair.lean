@@ -6,7 +6,7 @@ import Mathlib.Tactic.Ring
 World "IntervalFeasibility"
 Level 8
 Title "挑战：在平面预算中逐步消元"
-Introduction "寻找同时满足成本和误差边界的实数坐标。将存在解的条件精确写成仅含参数的不等式。"
+Introduction "寻找同时满足成本和误差边界的实数坐标。将存在解的条件精确写成仅含参数的不等式。\n\n原条件里要寻找坐标，最终条件只含参数。等价式两个方向分别吃进哪种证据？ 需要回看相关练习时，可打开[同时容忍的最大误差](../intervalfeasibility/7)。"
 
 Statement (a b c d : ℝ) : (∃ x y : ℝ, a≤x ∧ b≤y ∧ x+y≤c ∧ x-y≤d) ↔ a+b≤c ∧ 2*a≤c+d := by
   constructor

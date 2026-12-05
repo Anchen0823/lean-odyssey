@@ -7,6 +7,9 @@ header { border-bottom: 1px solid var(--line); }
 .bar strong { font: 1.5rem Georgia, "Times New Roman", serif; }
 a { color: var(--accent); text-underline-offset: .2em; }
 main { padding-block: 2rem 4rem; }
+.syntax-guide { max-width: 52rem; }
+.syntax-guide code { overflow-wrap: anywhere; }
+.syntax-guide li { display: list-item; margin-left: 1.5rem; padding: .25rem 0; border: 0; }
 .summary { display: flex; gap: 2rem; flex-wrap: wrap; align-items: end; justify-content: space-between; border-bottom: 2px solid var(--ink); padding-bottom: 1.6rem; }
 h1 { font: 600 clamp(2rem, 5vw, 4rem)/1.15 "STIX Two Text", "Songti SC", SimSun, serif; margin: .7rem 0; }
 p { margin: .4rem 0; }

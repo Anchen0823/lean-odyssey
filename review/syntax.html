@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>证明写法速查 · Lean Odyssey</title>
+  <link rel="stylesheet" href="review.css">
+</head>
+<body>
+  <header><div class="bar"><strong lang="en">Lean Odyssey</strong><a href="index.html">课程复习</a></div></header>
+  <main class="syntax-guide">
+    <h1>证明写法速查</h1>
+    <p>先读右侧目标，再读左侧假设。下面的 h、u、v 都是示例名字，输入时换成你自己屏幕上的名字。</p>
+    <nav aria-label="按写法查找"><a href="#application">空格和括号</a> · <a href="#pairs">且、或与存在</a> · <a href="#iff">.mp 和 .mpr</a> · <a href="#negation">否定与 rfl</a> · <a href="#steps">中间步骤</a> · <a href="#induction">计算与归纳</a> · <a href="#branches">分支写法</a></nav>
+    <section id="application">
+      <h2>空格和括号</h2>
+      <p><code>h : A</code> 读作“h 是 A 的证明”。目标为 A 时可直接输入 <code>exact h</code>。若 <code>f : A → B</code>，则 <code>f h</code> 表示把 h 交给 f，结果是一份 B 的证明。</p>
+      <p>如果还有 <code>g : B → C</code>，目标是 C，就写 <code>exact g (f h)</code>。括号里的结果整体充当 g 的参数。读一长行时，先给每一层括号里的结果说出类型。</p>
+      <p><code>fun x => 表达式</code> 用来写一个函数：等有人给出 x，就返回箭头右边的结果。例如 <code>fun h => h</code> 可以证明 A → A。</p>
+    </section>
+    <section id="pairs">
+      <h2>且、或与存在</h2>
+      <p><strong>且。</strong>手里有 <code>u : A ∧ B</code>，<code>u.1</code> 给出 A，<code>u.2</code> 给出 B。反过来，若手里分别有 <code>ha : A</code> 和 <code>hb : B</code>，可以用 <code>⟨ha, hb⟩</code> 建立 A ∧ B。也可先输入 <code>constructor</code>，逐项证明。</p>
+      <p><strong>或。</strong>要证明 A ∨ B，若已有 B 的证明 hb，输入 <code>right</code> 后用 <code>exact hb</code>。写成一行是 <code>exact Or.inr hb</code>。若给你的是 <code>u : A ∨ B</code>，用 <code>rcases u with ha | hb</code> 分情况讨论。</p>
+      <p><strong>存在。</strong><code>⟨x, hx⟩</code> 也能用来证明 ∃ x, P x。这里第一项是选出的对象 x，第二项证明这个 x 满足 P。可直接复制尖括号 <code>⟨ ⟩</code>。</p>
+    </section>
+    <section id="iff">
+      <h2>.mp 和 .mpr 往哪边走？</h2>
+      <p>设定理卡上写着 <code>rule : A ↔ B</code>。先看手里的证据在哪边，再选方向。</p>
+      <ul>
+        <li>手里有 <code>ha : A</code>，目标是 B。输入 <code>exact rule.mp ha</code>，从左走到右。</li>
+        <li>手里有 <code>hb : B</code>，目标是 A。输入 <code>exact rule.mpr hb</code>，从右走到左。</li>
+      </ul>
+      <p>例如 <code>Finset.mem_insert</code> 的左边是插入后的成员关系，右边是一个“或”。如果已经构造了右边的证明，就把它放进 <code>Finset.mem_insert.mpr (…)</code> 的括号里。</p>
+    </section>
+    <section id="negation">
+      <h2>从 ≠ 到 False 为什么还差一个 rfl？</h2>
+      <p><code>u ≠ v</code> 展开是 <code>(u = v) → False</code>。若 <code>hne : u ≠ v</code> 且 <code>he : u = v</code>，那么 <code>hne he</code> 的类型才是 False。</p>
+      <p>当两个对象都是 a 时，<code>rfl</code> 就能证明 a = a。若手里有 <code>hne : a ≠ a</code>，目标是 False，输入 <code>exact hne rfl</code>。若目标还写着其他命题，而你已经找到了矛盾，可先用 <code>exfalso</code> 把它换成 False。</p>
+    </section>
+    <section id="steps">
+      <h2>给中间结果起名字</h2>
+      <p><code>have mid := f h</code> 把结果命名为 mid，目标仍在原处。若 <code>g : B → C</code> 且 mid 的类型是 B，下一步就能写 <code>exact g mid</code>。也可写成 <code>exact g (f h)</code>。</p>
+      <p><code>by</code> 开始一小段策略证明。例如 <code>have same : a = a := by rfl</code> 先写下要得到的类型，再给出证明。若另有等式 <code>hy : y = 2</code>，输入 <code>rw [hy]</code> 会把目标里的 y 换成 2。方括号里放的是改写规则。</p>
+      <p>右侧策略栏显示当前关可用的策略。<code>have</code> 解锁前也可以用已学的 <code>rcases</code> 拆出证据，或把括号里算出的结果直接交给 <code>exact</code>。</p>
+    </section>
+    <section id="induction">
+      <h2>什么时候输入 rfl，什么时候用归纳假设？</h2>
+      <p>自然数加法看第二个参数。<code>n + 0</code> 直接算成 <code>n</code>。目标是 <code>n + 0 = n</code> 时，输入 <code>rfl</code>。同样，<code>a + (b + 2)</code> 会算成从 <code>a + b</code> 开始再加两次一；Lean 会完成这两步计算。</p>
+      <p>若目标是 <code>0 + n = n</code>，变量 n 可以是零也可以是后继。输入 <code>induction n</code> 分情况；第一支可以输入 <code>rfl</code>。在第二支，从假设栏找到形如 <code>ih : 0 + k = k</code> 的等式。<code>exact congrArg Nat.succ ih</code> 把这条等式的两边各加一。如果它在你的屏幕上叫 a，就把最后的 ih 换成 a。</p>
+    </section>
+    <section id="branches">
+      <h2>一条命令里有多个步骤时怎么读？</h2>
+      <p><code>refine ⟨x, ?_⟩</code> 先交出见证 x，问号是留给下一步的证明。比如目标是“存在一个自然数等于三”，输入 <code>refine ⟨3, ?_⟩</code> 后，只剩 <code>3 = 3</code>。</p>
+      <p><code>cases b &lt;;&gt; rfl</code> 的意思是先按布尔值 b 分支，把右边的 <code>rfl</code> 在每一支各执行一次。若想逐个看目标，也可以先单独输入 <code>cases b</code>。</p>
+    </section>
+  </main>
+</body>
+</html>

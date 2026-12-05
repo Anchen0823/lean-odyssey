@@ -52,7 +52,7 @@ const theorems = await Promise.all([...introduced].map(async ([name, lessons]) =
 }));
 theorems.sort((a, b) => a.name.localeCompare(b.name, "en"));
 await mkdir(dest, { recursive: true });
-for (const filename of ["index.html", "review.js", "review.css", "practice.mjs"]) {
+for (const filename of ["index.html", "syntax.html", "review.js", "review.css", "practice.mjs"]) {
   await copyFile(path.join(root, "review", filename), path.join(dest, filename));
 }
 const gameId = "g/local/" + folder.toLowerCase();

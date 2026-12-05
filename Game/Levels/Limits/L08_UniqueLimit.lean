@@ -8,7 +8,7 @@ open scoped Topology
 World "Limits"
 Level 8
 Title "挑战：一个数列的两个极限"
-Introduction "用同一项同时靠近两个候选极限的事实，独立证明极限唯一。"
+Introduction "用同一项同时靠近两个候选极限的事实，独立证明极限唯一。\n\n`by_contra h` 开始反证：把“当前结论不成立”记作 h，此后目标是 False。接下来需要从 h 和已有假设推出矛盾。\n\n两个候选值对应同一条数列。最后交出的是候选值相等的证明。 需要回看相关练习时，可打开[为递减倒数列选阈值](../limits/7)。"
 
 Statement (u : ℕ → ℝ) (a b : ℝ) (ha : Filter.Tendsto u Filter.atTop (𝓝 a)) (hb : Filter.Tendsto u Filter.atTop (𝓝 b)) : a = b := by
   by_contra h
@@ -28,8 +28,8 @@ TacticDoc by_contra
 NewTactic by_contra
 
 /-- 交换两点的顺序不改变距离。 -/
-TheoremDoc dist_comm as "dist_comm" in "数列极限"
+TheoremDoc dist_comm as "dist_comm" in "极限与级数"
 
 /-- 经过第三点的两段距离之和控制直达距离。 -/
-TheoremDoc dist_triangle as "dist_triangle" in "数列极限"
+TheoremDoc dist_triangle as "dist_triangle" in "极限与级数"
 NewTheorem dist_comm dist_triangle

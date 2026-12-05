@@ -6,7 +6,6 @@ async (page) => {
   const student = await context.newPage();
   const input = student.getByRole("textbox", { name: /Enter a tactic|输入策略/ });
   const completed = student.getByText(/Level completed!|关卡完成！/);
-  const next = student.getByRole("link", { name: /Next level|下一关/ });
   const results = [];
 
   async function open(world, level) {
@@ -50,9 +49,18 @@ async (page) => {
     await completed.waitFor({ timeout: 120000 });
     await student.reload();
     await completed.waitFor({ timeout: 120000 });
-    await next.click();
-    await student.waitForURL("**/logic/2");
+    await student.locator('main a[href$="/logic/2"]').click();
+    await student.waitForURL(url => url.pathname.endsWith("/logic/2"));
     results.push("L01 completed, persisted after refresh and navigated to L02");
+
+    await open("logic", 2);
+    await submit("intro pair");
+    await submit("constructor");
+    await student.getByText("pair.2", { exact: true }).first().waitFor();
+    await submit("exact pair.2");
+    await submit("exact pair.1");
+    await completed.waitFor();
+    results.push("L02 taught projections at the first subgoal using the student's pair name");
 
     await open("logic", 4);
     await submit("constructor");
@@ -76,19 +84,73 @@ async (page) => {
     await completed.waitFor({ timeout: 120000 });
     results.push("A01 alternate square proof completed");
 
+    await open("algebra", 3);
+    await submit("have bound := sq_nonneg (a - b)");
+    await student.getByText("nlinarith [bound]", { exact: true }).first().waitFor();
+    await submit("nlinarith [bound]");
+    await completed.waitFor();
+    results.push("A03 connected the named intermediate inequality to its next command");
+
+    await open("finset", 2);
+    const syntaxLink = student.getByRole("link", { name: "写法速查" }).first();
+    const guide = await context.newPage();
+    try {
+      await guide.goto(await syntaxLink.evaluate(link => link.href));
+      await guide.locator(":target").getByRole("heading", { name: ".mp 和 .mpr 往哪边走？" }).waitFor();
+    } finally {
+      await guide.close();
+    }
+    await submit("exact Or.inr hb", { expectError: true });
+    await submit("apply Finset.mem_insert.mpr");
+    await student.getByText(/假设 hb 证明的是右边那项/).first().waitFor();
+    await submit("right");
+    await submit("exact hb");
+    await completed.waitFor();
+    results.push("S02 linked to the iff example and accepted evidence in the taught direction");
+
     await open("finset", 4);
     await submit("intro hx");
     await student.getByRole("button", { name: "hx", exact: true }).last().waitFor();
-    await submit("exact (Finset.mem_erase.mp hx).1 rfl");
+    await submit("exact (Finset.mem_erase.mp hx).1", { expectError: true });
+    await submit("rcases Finset.mem_erase.mp hx with ⟨different, member⟩");
+    await student.getByText(/different 的类型是 a ≠ a/).first().waitFor();
+    if (await completed.isVisible()) throw new Error("Naming the contradiction finished the proof");
+    await submit("exact different rfl");
     await completed.waitFor({ timeout: 120000 });
-    results.push("S04 erase proof completed with renamed hypothesis");
+    results.push("S04 distinguished self-inequality from False and applied it to reflexivity");
+
+    await open("natural", 3);
+    const review = student.getByRole("link", { name: "零次迭代" }).first();
+    if (!(await review.evaluate(link => link.pathname)).endsWith("/natural/2")) throw new Error("Incorrect prerequisite URL");
+    await submit("induction n");
+    await submit("rfl");
+    await submit("rfl", { expectError: true });
+    const nextInduction = student.getByText(/^exact congrArg Nat\.succ \S+$/).first();
+    const command = await nextInduction.innerText();
+    await submit(command.trim());
+    await completed.waitFor();
+    results.push("N03 showed and accepted the successor command with Lean's actual induction hypothesis");
+
+    await open("natural", 4);
+    await student.getByText(/让 Lean 做这次计算并核对两边/).first().waitFor();
+    for (const [tabName, group, entry] of [
+      [/^Definitions$|^定义$/, "有限集合与计数", "Disjoint"],
+      [/^Theorems$|^定理$/, "逻辑与等式", "congrArg"],
+    ]) {
+      await student.getByRole("button", { name: tabName }).click();
+      await student.getByRole("button", { name: group, exact: true }).click();
+      await student.getByRole("button", { name: entry, exact: true }).click();
+      const heading = student.getByRole("heading", { name: new RegExp(entry + "$") });
+      await heading.waitFor();
+      await heading.locator("..").getByRole("button", { name: /Close|关闭/i }).click();
+    }
+    results.push("Grouped definition and theorem cards retain their documentation");
+    await submit("simp [Nat.succ]", { expectError: true });
+    await submit("rfl");
+    await completed.waitFor();
+    results.push("N04 explained automatic reduction and recovered from the learner's failed simplification");
 
     const examples = [
-      {
-        world: "natural", level: 3,
-        tactics: ["induction n with | zero => rfl | succ k ih => exact congrArg Nat.succ ih"],
-        result: "N03 induction on zero and successor completed",
-      },
       {
         world: "sets", level: 2,
         tactics: ["exact ⟨hs, ht⟩"],
