@@ -10,5 +10,5 @@ import Game.Levels.Derivatives.L09_CriticalPoint
 
 World "Derivatives"
 Title "一元导数与链式法则"
-Introduction "把函数在一点的斜率作为 Lean 能检验的证书，推导仿射、乘积、平方和复合函数的导数。"
-Conclusion "你已从求导证书得到明确的导函数值，并通过代数方程确定临界点。"
+Introduction "海上的风向记录不只需要知道当前读数，还需要知道它变化得有多快。测量师请你核验不同公式的变化率。\n\n先理解导数在指定点的证书，再组合求和、乘积与链式法则，最后求二次函数的临界点。"
+Conclusion "变化率的计算得到了证明。下一站有向区间积分将研究怎样把连续变化积累成整体的量。"

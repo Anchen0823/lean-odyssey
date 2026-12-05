@@ -10,5 +10,5 @@ import Game.Levels.Interpolation.L09_InsufficientSamples
 
 World "Interpolation"
 Title "多项式采样与重建"
-Introduction "在有限个不同的节点上测量数值，用拉格朗日基构造满足采样且次数受限的多项式。"
-Conclusion "你已证明有限采样重建的唯一性，并用反例解释次数限制为何重要。"
+Introduction "测量师留下的多项式航图只剩下一些采样值。你能否据此重建原公式？关键不仅是采样数量，还在于节点是否不同，以及多项式的次数有没有上界。\n\n用插值基构造候选多项式，验证指定采样值和唯一性，最后看看信息不足时会出现怎样的反例。"
+Conclusion "你已经能分辨「有一个符合数据的公式」与「只有一个这样的公式」。次数约束和采样条件正是唯一性的来源。"

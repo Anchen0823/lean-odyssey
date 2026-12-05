@@ -4,13 +4,13 @@ import Mathlib.Data.Finset.Basic
 World "Finset"
 Level 1
 Title "集合里的一个数"
-Introduction "读懂成员关系：a 是自然数，s 是由自然数组成的有限集合。"
+Introduction "群岛的物资管理员给你一份货单 `s : Finset ℕ`，每件货物都用自然数编号。`ha : a ∈ s` 表示编号 a 已登记。\n\n要核实这件货物是否在清单上，看看现有记录是否足够。"
 
 Statement (s : Finset ℕ) (a : ℕ) (ha : a ∈ s) : a ∈ s := by
-  Hint "比较目标与上下文中 ha 的完整类型。"
-  Hint (hidden := true) "`exact` 后可以写与目标同类型的局部假设名称。"
+  Hint "比较目标和 ha 的完整类型。还需要额外计算吗？"
+  Hint (hidden := true) "用 `exact ha` 提交已有的成员证明。"
   exact ha
 
-Conclusion "成员关系本身是可以传递的证明。"
+Conclusion "货物核验完毕。成员关系本身也是命题，已经拥有的成员证明可以直接使用。"
 
 NewDefinition Finset

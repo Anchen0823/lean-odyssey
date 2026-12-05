@@ -4,15 +4,15 @@ import Mathlib.Data.Finset.Basic
 World "Finset"
 Level 4
 Title "被删除的元素"
-Introduction "证明从 s 删除 a 后，a 已经不在其中。"
+Introduction "一条记录声称，被撤回的货物 a 仍在清单中。管理员怀疑它自相矛盾。\n\n`a ∉ s.erase a` 的证明可以从假设 a 仍在删除后的集合中开始，最后推出 False。"
 
 Statement (s : Finset ℕ) (a : ℕ) : a ∉ s.erase a := by
-  Hint "否定是通向 False 的函数，先引入成员假设。"
-  Hint (hidden := true) "从合取的第一项得到 a ≠ a，它不能接受 rfl。"
+  Hint "先引入成员假设。否定命题此时会变成 False。"
+  Hint (hidden := true) "用 `Finset.mem_erase.mp` 取出第一项 a ≠ a，再用 `rfl` 证明 a = a。"
   intro h
-  Hint "对 {h} 使用 mem_erase.mp。第一项会排除哪个等式？"
+  Hint "从 {h} 中取出 `(Finset.mem_erase.mp {h}).1`。它接收什么样的证明才会返回 False？"
   exact (Finset.mem_erase.mp h).1 rfl
 
-Conclusion "任何数都等于自己，因而不可能满足删除条件中的自不等。"
+Conclusion "错误记录被拒绝。`rfl` 能证明 a = a，而删除后的成员条件要求 a ≠ a；结合起来就是矛盾。"
 
 NewTactic rfl

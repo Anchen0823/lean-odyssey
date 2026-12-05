@@ -10,5 +10,5 @@ import Game.Levels.QuotientRings.L09_MapBetweenQuotients
 
 World "QuotientRings"
 Title "理想与商环"
-Introduction "让理想中的元素成为零。沿着零类、代表元、整数模数和环同态，验证商环的构造及其泛性质。"
-Conclusion "你已从理想的吸收性走到代表元上的计算，并在包含的两个理想之间构造商环映射。"
+Introduction "神殿中的一些记录虽然形式不同，却被视为同一类。比如整数模 n 的余数，可以代表一整个同余类。\n\n从理想的吸收性质和整数主理想出发，研究商类判等，以及什么样的映射能良好地定义在商环上。"
+Conclusion "你能判断哪些信息在取商后仍然有意义。后续的环特征会继续探索商结构怎样影响运算。"

@@ -10,5 +10,5 @@ import Game.Levels.Fibonacci.L09_CoprimeIndices
 
 World "Fibonacci"
 Title "斐波那契递推与整除"
-Introduction "把相邻的两项视为状态，先推进或逆推一步，再追踪前缀和、倍增和最大公约数。"
-Conclusion "你已证明平方和公式，并用具体指标检验互素性传递的方向。"
+Introduction "王国的一台旧计数器每次把相邻两个读数相加，生成下一个读数。档案员要确认这台装置的长程规律。\n\n从初始值和两项更新入手，研究正性、前缀和、倍增公式及相邻项互素，最后检验整除性质中的方向。"
+Conclusion "你已经能利用递推结构证明斐波那契数列的性质。相邻两项携带的信息有时比单个数值更有用。"

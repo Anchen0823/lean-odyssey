@@ -10,5 +10,5 @@ import Game.Levels.Determinants.L09_IntegerInverseObstruction
 
 World "Determinants"
 Title "行列式与体积"
-Introduction "用坐标计算有向面积，再寻找在复合、换序、缩放和换基中保留的信息。"
-Conclusion "你已用行列式判别变换的取向与退化，并排除了整数矩阵中的不可能逆。"
+Introduction "高塔的变换可能改变方向、面积和体积，也可能把一个区域压成更低维的形状。修理师用行列式检查这些变化。\n\n从有向面积和行变换出发，研究缩放、Gram 行列式与换基不变性，最后判断何时不可能存在整数逆矩阵。"
+Conclusion "行列式不仅是一个计算结果，也携带了变换是否可逆、体积如何改变的信息。"

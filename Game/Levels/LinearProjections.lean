@@ -10,5 +10,5 @@ import Game.Levels.LinearProjections.L09_DetermineProjector
 
 World "LinearProjections"
 Title "线性投影与唯一分解"
-Introduction "把空间分成被投影保留和被投影抹掉的两个部分，分析像、核和互补投影。"
-Conclusion "你已证明每个向量具有唯一分解，且这两个子空间足以确定观测算子。"
+Introduction "高塔顶层保存着航图的最后一批观测记录。工程师希望把每个向量分成可观测部分和不可观测部分，并确认这种分法是否唯一。\n\n利用像、核与直和关系构造分解，验证投影算子的固定点与唯一性，最后研究两个子空间怎样确定一个投影。"
+Conclusion "最后一批观测记录已核验。你从最初的一份逻辑证据走到了抽象空间的唯一分解：即使问题越来越复杂，证明仍然从明确的目标与足够的依据开始。"

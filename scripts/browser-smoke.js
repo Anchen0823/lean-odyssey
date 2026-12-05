@@ -36,6 +36,8 @@ async (page) => {
   try {
     await open("logic", 1);
     await student.getByText("把假设交还给目标", { exact: false }).first().waitFor();
+    await student.getByText(/港口的引路人林舟把一张通行证递给你/).first().waitFor();
+    results.push("L01 narrative opening is rendered");
     await submit("exact odysseyUnknown", { expectError: true });
     await student.getByText(/Unknown identifier/i).first().waitFor({ timeout: 120000 });
     if (await completed.isVisible()) throw new Error("Invalid proof awarded completion");
@@ -58,7 +60,7 @@ async (page) => {
     await submit("constructor");
     await submit("intro either");
     await submit("rcases either with evidence | answer");
-    await student.getByText(/这一支同时假设 P 成立和 P 不成立/).first().waitFor();
+    await student.getByText(/这一支既假设 P 成立，又知道 P 不成立/).first().waitFor();
     await submit("exfalso");
     await student.getByText("hn evidence", { exact: true }).first().waitFor();
     if (await completed.isVisible()) throw new Error("Switching to False completed the proof");
