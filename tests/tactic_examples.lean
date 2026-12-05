@@ -146,7 +146,7 @@ example (p : Nat → Prop) (a b : Nat) (h : a = b) (hp : p a) : p b := by subst 
 example (a b : Nat) (h : a = b) : b = a := by symm; exact h
 
 -- unfold
-example (n : Nat) : id n = n := by unfold id; rfl
+example (n : Nat) : _root_.id n = n := by unfold _root_.id; rfl
 
 -- use
 example (p : Nat → Prop) (x : Nat) (hx : ¬ p x) : ∃ y, ¬ p y := by use x
