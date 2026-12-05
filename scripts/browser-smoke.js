@@ -107,9 +107,15 @@ async (page) => {
         result: "Sum of odd numbers completed by induction",
       },
       {
+        world: "finset", level: 6,
+        tactics: ["ext b", "by_cases h : b = a", "subst b", "simp [ha]", "simp [Finset.mem_insert, Finset.mem_erase, h]"],
+        result: "Unlocked simp in Finset before using it in another world",
+      },
+      {
         world: "quantifiers", level: 3,
-        tactics: ["intro he hall; rcases he with ⟨x, hn⟩; exact hn (hall x)"],
-        result: "A concrete counterexample refuted a universal claim",
+        tactics: ["intro h", "rcases h with ⟨x, hx⟩", "simp", "use x"],
+        partialAfter: 3,
+        result: "Cross-world simp and use completed the counterexample with the player's witness",
       },
       {
         world: "setmaps", level: 4,
