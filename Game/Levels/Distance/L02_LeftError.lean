@@ -6,15 +6,15 @@ import Mathlib.Tactic.Ring
 World "Distance"
 Level 2
 Title "从中心向左量距离"
-Introduction "点移到中心左侧，写出距离的非负表达式。"
+Introduction "船移到了参考点左侧，已知 `x ≤ c`。此时 x - c 可能是负数，但距离不能为负。\n\n`abs_of_nonpos` 可以把非正数的绝对值改写成它的相反数。先从 h 推出 x - c ≤ 0，再处理改写后的等式。"
 
 Statement (x c : ℝ) (h : x ≤ c) : |x - c| = c - x := by
-  Hint "此处 x - c 非正；绝对值会取其相反数。"
-  Hint (hidden := true) "用 abs_of_nonpos，再验证 -(x-c) 与 c-x 相等。"
+  Hint "差 x - c 非正。`sub_nonpos.mpr h` 恰好提供这个符号条件。"
+  Hint (hidden := true) "输入 `rw [abs_of_nonpos (sub_nonpos.mpr h)]`，再用 `ring` 验证 -(x - c) = c - x。"
   rw [abs_of_nonpos (sub_nonpos.mpr h)]
   ring
 
-Conclusion "左右两侧的距离都非负，减法顺序随位置改变。"
+Conclusion "两点距离始终非负。带符号的差需要根据方向选择写法，绝对值则把这两种情形统一起来。"
 
 /-- 当 t 非正时，把 |t| 改写成 -t。 -/
 TheoremDoc abs_of_nonpos as "abs_of_nonpos" in "绝对值与距离"

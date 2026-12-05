@@ -6,14 +6,14 @@ import Mathlib.Algebra.Module.LinearMap.Prod
 World "LinearMaps"
 Level 2
 Title "标量怎样移出映射"
-Introduction "识别输入向量的数乘与输出实数的乘法。"
+Introduction "测量师把向量 v 按实数 c 缩放，想比较先缩放再测量与先测量再缩放的结果。\n\n`c • v` 表示标量 c 对向量 v 的数乘。输出空间是实数，因此输出端的数乘就是普通乘法。无需展开二维向量的坐标。"
 
 Statement (f : (ℝ × ℝ) →ₗ[ℝ] ℝ) (c : ℝ) (v : ℝ × ℝ) : f (c • v) = c * f v := by
-  Hint "f.map_smul 接受标量 c 和向量 v；在实数上数乘就是乘法。"
-  Hint (hidden := true) "不要先拆向量坐标；映射类型已提供数乘相容性。"
+  Hint "`f.map_smul` 需要给出一个标量和一个向量。当前目标里对应的参数是什么？"
+  Hint (hidden := true) "输入 `exact f.map_smul c v`；输出端的实数数乘与乘法按定义相同。"
   exact f.map_smul c v
 
-Conclusion "输入与输出可以属于不同空间，同一个标量作用在两侧。"
+Conclusion "输入和输出不必属于同一个空间，但标量的作用必须与线性映射相容。这是线性映射的另一条基本性质。"
 
 /-- 将输入中的标量移到映射外面。 -/
 TheoremDoc LinearMap.map_smul as "LinearMap.map_smul" in "线性代数"
