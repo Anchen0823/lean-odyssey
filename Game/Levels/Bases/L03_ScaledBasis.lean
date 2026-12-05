@@ -15,5 +15,5 @@ Statement {K V : Type*} [Field K] [AddCommGroup V] [Module K V] {n : ℕ} (b : M
 Conclusion "在指定基方向上的缩放系数可以直接从相应坐标恢复。这解释了基坐标为什么能够记录向量的线性组合。"
 
 /-- 线性映射将数乘送到像的同一标量倍。 -/
-TheoremDoc map_smul as "map_smul" in "基与维数"
+TheoremDoc map_smul as "map_smul" in "维数与投影"
 NewTheorem map_smul

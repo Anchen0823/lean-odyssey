@@ -17,5 +17,5 @@ Statement {α β : Type*} (embed : α → β) (project : β → α) (recover : L
 Conclusion "能够完全恢复输入的编码必然单射。左逆的存在本身就是无碰撞证据，不必枚举任何编码值。"
 
 /-- 先编码再解码能恢复每个原输入。 -/
-DefinitionDoc Function.LeftInverse as "Function.LeftInverse" in "恢复函数"
+DefinitionDoc Function.LeftInverse as "Function.LeftInverse" in "函数与等价"
 NewDefinition Function.LeftInverse

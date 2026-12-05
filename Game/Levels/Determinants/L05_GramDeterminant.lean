@@ -21,8 +21,8 @@ Statement {n : Type*} [Fintype n] [DecidableEq n] (A : Matrix n n ℝ) : 0 ≤ (
 Conclusion "对于实方阵，AᵀA 的行列式等于 det(A) 的平方。因此即使 det(A) 为负，Gram 矩阵的行列式仍然非负。"
 
 /-- 转置保持行列式。 -/
-TheoremDoc Matrix.det_transpose as "Matrix.det_transpose" in "行列式"
+TheoremDoc Matrix.det_transpose as "Matrix.det_transpose" in "矩阵与行列式"
 
 /-- 实数与自身的乘积非负。 -/
-TheoremDoc mul_self_nonneg as "mul_self_nonneg" in "行列式"
+TheoremDoc mul_self_nonneg as "mul_self_nonneg" in "矩阵与行列式"
 NewTheorem Matrix.det_transpose mul_self_nonneg

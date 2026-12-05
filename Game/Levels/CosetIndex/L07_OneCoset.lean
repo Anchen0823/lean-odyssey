@@ -18,5 +18,5 @@ Statement {G : Type*} [Group G] (H : Subgroup G) (collapse : ∀ x : G, ((1:G) :
 Conclusion "单位元的左陪集就是 H 自身。如果所有陪集都与它相同，H 就已经包含全部群元素，因此等于顶子群。"
 
 /-- 若顶元素也小于等于给定元素，则后者等于顶元素。 -/
-TheoremDoc top_unique as "top_unique" in "子群指数"
+TheoremDoc top_unique as "top_unique" in "群作用与指数"
 NewTheorem top_unique

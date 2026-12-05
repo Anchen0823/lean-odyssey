@@ -20,5 +20,5 @@ Statement {α β : Type*} (f : α → β) : (∀ x : α, fiberHull f {x}={x}) �
 Conclusion "如果两个输入观测相等，它们会进入同一个单点的补全；单点不扩大就迫使输入相等。反过来，单射保证先取像再取原像恢复任意集合。"
 
 /-- 单射使集合的像再取原像后恢复原集合。 -/
-TheoremDoc Set.preimage_image_eq as "Set.preimage_image_eq" in "集合补全"
+TheoremDoc Set.preimage_image_eq as "Set.preimage_image_eq" in "集合与划分"
 NewTheorem Set.preimage_image_eq

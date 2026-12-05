@@ -16,5 +16,5 @@ Statement {α : Type*} (r : Setoid α) {s t : Set α} (hs : s ∈ r.classes) (ht
 Conclusion "不同等价类互不相交。结合覆盖性，就得到真正的划分：每个元素恰好落在一个块中。"
 
 /-- 用公共点会导出矛盾来刻画集合不交。 -/
-TheoremDoc Set.disjoint_left as "Set.disjoint_left" in "集合划分"
+TheoremDoc Set.disjoint_left as "Set.disjoint_left" in "集合与划分"
 NewTheorem Set.disjoint_left

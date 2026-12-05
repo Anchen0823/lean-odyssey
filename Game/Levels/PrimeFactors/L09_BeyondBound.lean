@@ -18,8 +18,8 @@ Statement (n : ℕ) : ∃ p, n < p ∧ Nat.Prime p := by
 Conclusion "任意上界都能被新的素数超过。利用 n! + 1 的素因子和上一关的障碍，就能证明素数没有最大元；不需要假设 n! + 1 本身是素数。"
 
 /-- 不等于 1 的自然数具有素因数。 -/
-TheoremDoc Nat.exists_prime_and_dvd as "Nat.exists_prime_and_dvd" in "素因数"
+TheoremDoc Nat.exists_prime_and_dvd as "Nat.exists_prime_and_dvd" in "素因数与整除"
 
 /-- 每个自然数的阶乘都是正数。 -/
-TheoremDoc Nat.factorial_pos as "Nat.factorial_pos" in "素因数"
+TheoremDoc Nat.factorial_pos as "Nat.factorial_pos" in "素因数与整除"
 NewTheorem Nat.exists_prime_and_dvd Nat.factorial_pos

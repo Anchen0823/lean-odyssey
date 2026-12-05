@@ -14,12 +14,12 @@ Statement {α : Type*} (r : Setoid α) (y : α) : {x | r x y} ∈ r.classes := b
 Conclusion "代表元只是等价类的一种描述方式。同一个类可以由不同的成员代表，而不会因此产生额外的类。"
 
 /-- 给类型附加具有自反、对称、传递性质的关系。 -/
-DefinitionDoc Setoid as "Setoid" in "集合划分"
+DefinitionDoc Setoid as "Setoid" in "集合与划分"
 
 /-- 将所有等价类作为块组成的集合。 -/
-DefinitionDoc Setoid.classes as "Setoid.classes" in "集合划分"
+DefinitionDoc Setoid.classes as "Setoid.classes" in "集合与划分"
 
 /-- 由任意代表元定义的块属于类族。 -/
-TheoremDoc Setoid.mem_classes as "Setoid.mem_classes" in "集合划分"
+TheoremDoc Setoid.mem_classes as "Setoid.mem_classes" in "集合与划分"
 NewDefinition Setoid Setoid.classes
 NewTheorem Setoid.mem_classes

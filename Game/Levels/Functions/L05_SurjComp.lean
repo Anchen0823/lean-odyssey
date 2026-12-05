@@ -17,5 +17,5 @@ Statement (f g : Nat → Nat) (hf : Function.Surjective f) (hg : Function.Surjec
 Conclusion "你找到了复合函数的一个原像。满射复合的关键是先构造中间见证，再用 `congrArg` 和等式传递将两段路线连接起来。"
 
 /-- 将 x = y 与 y = z 串成 x = z。 -/
-TheoremDoc Eq.trans as "Eq.trans" in "等式"
+TheoremDoc Eq.trans as "Eq.trans" in "逻辑与等式"
 NewTheorem Eq.trans

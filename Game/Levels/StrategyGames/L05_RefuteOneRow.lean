@@ -24,5 +24,5 @@ theorem OdysseyGame.escape (row : Bool → Bool) (h : ¬ ∀ b, row b=true) : �
   MyGame.StrategyGames.level5 row h
 
 /-- 若布尔行并非恒真，可以找到一个假项。 -/
-TheoremDoc OdysseyGame.escape as "OdysseyGame.escape" in "对局策略"
+TheoremDoc OdysseyGame.escape as "OdysseyGame.escape" in "路径与策略"
 NewTheorem OdysseyGame.escape

@@ -16,11 +16,11 @@ Statement (i : ℕ) (v : ℕ → Bool) : ((Formula.atom i).normalize true).eval 
 Conclusion "范式的类型本身就不允许任意嵌套否定。通过限定输出语法，编译器的结构要求直接反映在类型中。"
 
 /-- 否定仅在文字中通过标记表示的公式树。 -/
-DefinitionDoc OdysseyLogic.Normal as "OdysseyLogic.Normal" in "程序正确性"
+DefinitionDoc OdysseyLogic.Normal as "OdysseyLogic.Normal" in "算法与编码"
 
 /-- 在给定赋值下读取范式真值。 -/
-DefinitionDoc OdysseyLogic.Normal.eval as "OdysseyLogic.Normal.eval" in "程序正确性"
+DefinitionDoc OdysseyLogic.Normal.eval as "OdysseyLogic.Normal.eval" in "算法与编码"
 
 /-- 通过极性标记把公式递归转换为否定范式。 -/
-DefinitionDoc OdysseyLogic.Formula.normalize as "OdysseyLogic.Formula.normalize" in "程序正确性"
+DefinitionDoc OdysseyLogic.Formula.normalize as "OdysseyLogic.Formula.normalize" in "算法与编码"
 NewDefinition OdysseyLogic.Normal OdysseyLogic.Normal.eval OdysseyLogic.Formula.normalize

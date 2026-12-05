@@ -21,8 +21,8 @@ Statement {Ω : Type*} [Fintype Ω] (P : FiniteLaw Ω) (X : Ω → ℝ) (c : ℝ
 Conclusion "统一缩放随机变量会按同样的倍率缩放期望。证明等式时可以先展开常数乘有限和，再逐个比较对应求和项。"
 
 /-- 把左侧的同一因子移入有限和。 -/
-TheoremDoc Finset.mul_sum as "Finset.mul_sum" in "期望与方差"
+TheoremDoc Finset.mul_sum as "Finset.mul_sum" in "期望与协方差"
 
 /-- 在相同的下标集上用逐项相等证明求和相等。 -/
-TheoremDoc Finset.sum_congr as "Finset.sum_congr" in "期望与方差"
+TheoremDoc Finset.sum_congr as "Finset.sum_congr" in "期望与协方差"
 NewTheorem Finset.mul_sum Finset.sum_congr

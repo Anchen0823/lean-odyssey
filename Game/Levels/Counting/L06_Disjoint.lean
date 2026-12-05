@@ -18,5 +18,5 @@ TheoremDoc Finset.card_union_of_disjoint as "Finset.card_union_of_disjoint" in "
 NewTheorem Finset.card_union_of_disjoint
 
 /-- 两部分在相应格中的交为底元，在有限集合上表示没有公共点。 -/
-DefinitionDoc Disjoint as "Disjoint" in "有限计数"
+DefinitionDoc Disjoint as "Disjoint" in "有限集合与计数"
 NewDefinition Disjoint

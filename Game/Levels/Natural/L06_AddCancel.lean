@@ -13,5 +13,5 @@ Statement (a b k : Nat) (h : a + k = b + k) : a = b := by
 Conclusion "公共路程被消去了。`Nat.add_right_cancel` 能从 a + k = b + k 得出 a = b，不需要手动使用减法。"
 
 /-- 从 a + k = b + k 推得 a = b。 -/
-TheoremDoc Nat.add_right_cancel as "Nat.add_right_cancel" in "自然数"
+TheoremDoc Nat.add_right_cancel as "Nat.add_right_cancel" in "自然数与整除"
 NewTheorem Nat.add_right_cancel

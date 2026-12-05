@@ -15,5 +15,5 @@ Statement (s : Finset ℕ) : (s.powersetCard 2).card = s.card * (s.card - 1) / 2
 Conclusion "无序二元组数等于 n(n-1)/2。先建立与实际有限集合的联系，再使用组合公式，比直接在集合上做整数除法更清晰。"
 
 /-- 二元子集数等于有序互异对数的一半。 -/
-TheoremDoc Nat.choose_two_right as "Nat.choose_two_right" in "二项式计数"
+TheoremDoc Nat.choose_two_right as "Nat.choose_two_right" in "组合计数"
 NewTheorem Nat.choose_two_right

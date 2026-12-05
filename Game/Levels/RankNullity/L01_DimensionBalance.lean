@@ -18,9 +18,9 @@ Statement {K V W : Type*} [Field K] [AddCommGroup V] [Module K V] [AddCommGroup 
 Conclusion "输入的七个自由度中，有两个属于不可见的核，因此像有五维。秩–零化度定理将保留的信息与丢失的信息联系起来。"
 
 /-- 像与核的维数和为定义域的维数。 -/
-TheoremDoc LinearMap.finrank_range_add_finrank_ker as "LinearMap.finrank_range_add_finrank_ker" in "秩与零化度"
+TheoremDoc LinearMap.finrank_range_add_finrank_ker as "LinearMap.finrank_range_add_finrank_ker" in "维数与投影"
 NewTheorem LinearMap.finrank_range_add_finrank_ker
 
 /-- 线性映射实际到达的向量所组成的子空间。 -/
-DefinitionDoc LinearMap.range as "LinearMap.range" in "秩与零化度"
+DefinitionDoc LinearMap.range as "LinearMap.range" in "线性代数与矩阵"
 NewDefinition LinearMap.range

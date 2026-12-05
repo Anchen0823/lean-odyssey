@@ -24,8 +24,8 @@ Statement {G X : Type*} [Group G] [MulAction G X] (x : X) : Function.Injective (
 Conclusion "如果稳定子包含非单位元，就会有不同操作产生相同的观测；若稳定子只有单位元，两个观测相同的操作之间的相对操作必为单位元，于是它们相等。"
 
 /-- 相对元素的乘积为一当且仅当原元素相等。 -/
-TheoremDoc inv_mul_eq_one as "inv_mul_eq_one" in "群作用"
+TheoremDoc inv_mul_eq_one as "inv_mul_eq_one" in "群作用与指数"
 
 /-- 单位操作保持任意状态。 -/
-TheoremDoc one_smul as "one_smul" in "群作用"
+TheoremDoc one_smul as "one_smul" in "群作用与指数"
 NewTheorem inv_mul_eq_one one_smul

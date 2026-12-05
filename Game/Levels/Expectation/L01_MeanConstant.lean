@@ -18,9 +18,9 @@ Statement {Ω : Type*} [Fintype Ω] (P : FiniteLaw Ω) (c : ℝ) : P.mean (fun _
 Conclusion "常数随机变量的期望就是它本身。归一化确保加权平均不会改变一个处处相同的数值。"
 
 /-- 按样本概率对实数值收益求加权和。 -/
-DefinitionDoc Odyssey.FiniteLaw.mean as "Odyssey.FiniteLaw.mean" in "期望与方差"
+DefinitionDoc Odyssey.FiniteLaw.mean as "Odyssey.FiniteLaw.mean" in "概率与统计"
 
 /-- 把右侧的同一因子移入或移出有限和。 -/
-TheoremDoc Finset.sum_mul as "Finset.sum_mul" in "期望与方差"
+TheoremDoc Finset.sum_mul as "Finset.sum_mul" in "期望与协方差"
 NewDefinition Odyssey.FiniteLaw.mean
 NewTheorem Finset.sum_mul

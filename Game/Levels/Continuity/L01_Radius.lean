@@ -19,5 +19,5 @@ Statement (f : ℝ → ℝ) (a : ℝ) (hf : ContinuousAt f a) (ε : ℝ) (he : 0
 Conclusion "δ 可以依赖参考点 a 和要求的精度 ε，但不能等到具体输入 x 确定后才选择。这个量词顺序与数列极限的阈值选择相似。"
 
 /-- 把度量空间中的点连续写成正半径之间的误差控制。 -/
-TheoremDoc Metric.continuousAt_iff as "Metric.continuousAt_iff" in "连续性"
+TheoremDoc Metric.continuousAt_iff as "Metric.continuousAt_iff" in "度量与连续性"
 NewTheorem Metric.continuousAt_iff

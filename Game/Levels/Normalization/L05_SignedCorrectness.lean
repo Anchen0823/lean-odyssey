@@ -24,11 +24,11 @@ theorem OdysseyNorm.correct (p : Formula) (v : ℕ → Bool) (sign : Bool) : (p.
   MyGame.Normalization.level5 p v sign
 
 /-- 两种极性下的范式求值都符合原公式的语义。 -/
-TheoremDoc OdysseyNorm.correct as "OdysseyNorm.correct" in "程序正确性"
+TheoremDoc OdysseyNorm.correct as "OdysseyNorm.correct" in "程序与部分函数"
 
 /-- 取反一个布尔合取等于对两个否定作析取。 -/
-TheoremDoc Bool.not_and as "Bool.not_and" in "程序正确性"
+TheoremDoc Bool.not_and as "Bool.not_and" in "程序与部分函数"
 
 /-- 取反一个布尔析取等于对两个否定作合取。 -/
-TheoremDoc Bool.not_or as "Bool.not_or" in "程序正确性"
+TheoremDoc Bool.not_or as "Bool.not_or" in "程序与部分函数"
 NewTheorem OdysseyNorm.correct Bool.not_and Bool.not_or

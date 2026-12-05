@@ -18,5 +18,5 @@ Statement (f g : ℝ → ℝ) (a b : ℝ) (hf : IntervalIntegrable f volume a b)
 Conclusion "积分对可积函数的加法具有线性性。因此可以将复杂的被积函数拆为几个容易计算的部分，同时保留必要的可积性条件。"
 
 /-- 将两项可积函数的和的积分拆开。 -/
-TheoremDoc intervalIntegral.integral_add as "intervalIntegral.integral_add" in "区间积分"
+TheoremDoc intervalIntegral.integral_add as "intervalIntegral.integral_add" in "微分与积分"
 NewTheorem intervalIntegral.integral_add

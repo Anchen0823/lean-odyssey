@@ -19,5 +19,5 @@ Statement (p q : ℕ) (hp : p.Prime) (hq : q.Prime) (hne : p ≠ q) : p.Coprime 
 Conclusion "不同素数必互素：p 不可能为 1，也不可能等于 q。这为按不同素数分别追踪因数提供了依据。"
 
 /-- 对一个素数，互素等价于它不整除另一个数。 -/
-TheoremDoc Nat.Prime.coprime_iff_not_dvd as "Nat.Prime.coprime_iff_not_dvd" in "素因数"
+TheoremDoc Nat.Prime.coprime_iff_not_dvd as "Nat.Prime.coprime_iff_not_dvd" in "素因数与整除"
 NewTheorem Nat.Prime.coprime_iff_not_dvd

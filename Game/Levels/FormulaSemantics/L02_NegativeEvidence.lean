@@ -16,5 +16,5 @@ Statement (v : ℕ → Bool) (p : Formula) : (Formula.neg p).eval v=true ↔ p.e
 Conclusion "语法上的否定通过布尔取反解释。枚举两个布尔值即可验证这条语义规则。"
 
 /-- 将真和假互换的布尔操作。 -/
-DefinitionDoc Bool.not as "Bool.not" in "命题语义"
+DefinitionDoc Bool.not as "Bool.not" in "逻辑与等式"
 NewDefinition Bool.not

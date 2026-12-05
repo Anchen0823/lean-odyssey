@@ -18,5 +18,5 @@ Statement {K V W : Type*} [Field K] [AddCommGroup V] [Module K V] [AddCommGroup 
 Conclusion "零化度为零意味着不存在任何非零不可见方向。有限维条件允许从维数证据恢复平凡核，进而证明单射。"
 
 /-- 在有限维条件下，子空间维数为零当且仅当子空间为底。 -/
-TheoremDoc Submodule.finrank_eq_zero as "Submodule.finrank_eq_zero" in "秩与零化度"
+TheoremDoc Submodule.finrank_eq_zero as "Submodule.finrank_eq_zero" in "维数与投影"
 NewTheorem Submodule.finrank_eq_zero

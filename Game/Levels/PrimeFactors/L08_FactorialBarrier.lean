@@ -16,8 +16,8 @@ Statement (n p : ℕ) (hp : p.Prime) (hd : p ∣ n.factorial + 1) : n < p := by
 Conclusion "如果 p ≤ n，它也整除 n!，便会同时整除两个相邻整数，从而整除 1。这与素性矛盾；阶乘加一将所有旧素数排除在外。"
 
 /-- 不超过 n 的正整数都整除 n!。 -/
-TheoremDoc Nat.dvd_factorial as "Nat.dvd_factorial" in "素因数"
+TheoremDoc Nat.dvd_factorial as "Nat.dvd_factorial" in "素因数与整除"
 
 /-- 已知整除一个加数，可以在整除总和与整除另一加数之间转换。 -/
-TheoremDoc Nat.dvd_add_iff_right as "Nat.dvd_add_iff_right" in "素因数"
+TheoremDoc Nat.dvd_add_iff_right as "Nat.dvd_add_iff_right" in "素因数与整除"
 NewTheorem Nat.dvd_factorial Nat.dvd_add_iff_right

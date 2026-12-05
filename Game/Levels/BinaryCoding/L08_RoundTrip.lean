@@ -16,10 +16,10 @@ Statement (n : ℕ) : readBits n.bits=n := by
 Conclusion "二进制归纳将自然数分成零和追加一位的情形，并维护标准位表示的条件。往返证明说明解码器符合编码规格，而不仅是几个测试用例正确。"
 
 /-- 自然数的低位优先规范二进制表示。 -/
-DefinitionDoc Nat.bits as "Nat.bits" in "二进制编码"
+DefinitionDoc Nat.bits as "Nat.bits" in "算法与编码"
 
 /-- 使用零和规范的二进制位分支进行递归证明。 -/
-DefinitionDoc Nat.binaryRec' as "Nat.binaryRec'" in "二进制编码"
+DefinitionDoc Nat.binaryRec' as "Nat.binaryRec'" in "算法与编码"
 
 /-- 在规范前提下读取附位数的二进制列表。 -/
 TheoremDoc Nat.bits_append_bit as "Nat.bits_append_bit" in "二进制编码"

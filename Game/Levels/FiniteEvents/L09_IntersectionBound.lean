@@ -18,5 +18,5 @@ Statement {Ω : Type*} [Fintype Ω] [DecidableEq Ω] (P : FiniteLaw Ω) (s t : F
 Conclusion "并集概率不超过 1，再结合容斥公式，就能得到交集概率至少为 a+b-1。若这个下界为负，它仍然成立，但可能不如概率非负提供的下界有用。"
 
 /-- 每个有限事件都包含在整个样本空间内。 -/
-TheoremDoc Finset.subset_univ as "Finset.subset_univ" in "有限概率"
+TheoremDoc Finset.subset_univ as "Finset.subset_univ" in "有限概率与耦合"
 NewTheorem Finset.subset_univ

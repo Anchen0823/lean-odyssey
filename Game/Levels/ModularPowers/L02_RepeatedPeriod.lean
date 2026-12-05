@@ -15,8 +15,8 @@ Statement (a n k q : ℕ) (h : a^k ≡ 1 [MOD n]) : a^(k*q) ≡ 1 [MOD n] := by
 Conclusion "一个返回余数 1 的指数，其任意自然数倍也具有相同性质。这里不要求 k 是最小的正周期。"
 
 /-- 将指数的乘积分解为迭代求幂。 -/
-TheoremDoc pow_mul as "pow_mul" in "模幂"
+TheoremDoc pow_mul as "pow_mul" in "同余与模幂"
 
 /-- 一的自然数次幂等于一。 -/
-TheoremDoc one_pow as "one_pow" in "模幂"
+TheoremDoc one_pow as "one_pow" in "同余与模幂"
 NewTheorem pow_mul one_pow

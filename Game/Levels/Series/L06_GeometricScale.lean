@@ -21,8 +21,8 @@ Statement (a r : ℝ) (hr : 0 ≤ r) (h1 : r < 1) : (∑' n : ℕ, a*r^n) = a*(1
 Conclusion "几何级数的和为 a/(1−r)。首项 a 可以是任意实数；限制公比是为了保证收敛，而不是限制首项的符号。"
 
 /-- 给公比非负且严格小于一的几何级数求和。 -/
-TheoremDoc hasSum_geometric_of_lt_one as "hasSum_geometric_of_lt_one" in "无穷级数"
+TheoremDoc hasSum_geometric_of_lt_one as "hasSum_geometric_of_lt_one" in "极限与级数"
 
 /-- 计算公比非负且严格小于一的几何总和。 -/
-TheoremDoc tsum_geometric_of_lt_one as "tsum_geometric_of_lt_one" in "无穷级数"
+TheoremDoc tsum_geometric_of_lt_one as "tsum_geometric_of_lt_one" in "极限与级数"
 NewTheorem hasSum_geometric_of_lt_one tsum_geometric_of_lt_one

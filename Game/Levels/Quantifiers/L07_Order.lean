@@ -20,5 +20,5 @@ Statement : (∀ x : Nat, ∃ y : Nat, y = x + 1) ∧ ¬ (∃ y : Nat, ∀ x : N
 Conclusion "全称量词在前，见证可以随输入变化；存在量词在前，见证必须统一选择。这个区别将直接影响后面的对局策略和算法规格。"
 
 /-- 每个对象等于其自身。Eq.refl x 的类型是 x = x。 -/
-DefinitionDoc Eq.refl as "Eq.refl" in "等式"
+DefinitionDoc Eq.refl as "Eq.refl" in "逻辑与等式"
 NewDefinition Eq.refl

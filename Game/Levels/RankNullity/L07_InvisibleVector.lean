@@ -23,11 +23,11 @@ theorem OdysseyRank.invisible {K V W : Type*} [Field K] [AddCommGroup V] [Module
   MyGame.RankNullity.level7 f h
 
 /-- 目标维数较小的线性映射把某个非零向量送到零。 -/
-TheoremDoc OdysseyRank.invisible as "OdysseyRank.invisible" in "秩与零化度"
+TheoremDoc OdysseyRank.invisible as "OdysseyRank.invisible" in "维数与投影"
 
 /-- 维数减少的线性映射，其核不是底子空间。 -/
-TheoremDoc LinearMap.ker_ne_bot_of_finrank_lt as "LinearMap.ker_ne_bot_of_finrank_lt" in "秩与零化度"
+TheoremDoc LinearMap.ker_ne_bot_of_finrank_lt as "LinearMap.ker_ne_bot_of_finrank_lt" in "维数与投影"
 
 /-- 非平凡子空间中存在非零向量。 -/
-TheoremDoc Submodule.exists_mem_ne_zero_of_ne_bot as "Submodule.exists_mem_ne_zero_of_ne_bot" in "秩与零化度"
+TheoremDoc Submodule.exists_mem_ne_zero_of_ne_bot as "Submodule.exists_mem_ne_zero_of_ne_bot" in "维数与投影"
 NewTheorem OdysseyRank.invisible LinearMap.ker_ne_bot_of_finrank_lt Submodule.exists_mem_ne_zero_of_ne_bot

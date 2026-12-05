@@ -14,5 +14,5 @@ Statement {α β : Type*} (f : α → β) (h : Function.Injective f) : ∃ e : �
 Conclusion "单射不一定覆盖原值域，但必然与自己的实际像集建立等价。缩小目标范围可以补上原先缺少的满射性。"
 
 /-- 单射的定义域等价于它实际达到的值域。 -/
-DefinitionDoc Equiv.ofInjective as "Equiv.ofInjective" in "双射"
+DefinitionDoc Equiv.ofInjective as "Equiv.ofInjective" in "函数与等价"
 NewDefinition Equiv.ofInjective

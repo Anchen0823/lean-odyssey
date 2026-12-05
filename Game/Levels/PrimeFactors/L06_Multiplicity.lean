@@ -20,14 +20,14 @@ Statement : List.Perm [2, 2, 3, 7] (84 : ℕ).primeFactorsList ∧ ([2, 3, 7] : 
 Conclusion "84 包含两个因子 2。删去重复项后乘积变为 42，信息就丢失了。集合与列表的区别在这里不是表示细节，而是数学内容。"
 
 /-- 同一数的任意素数分解与规范表互为重排。 -/
-TheoremDoc Nat.primeFactorsList_unique as "Nat.primeFactorsList_unique" in "素因数"
+TheoremDoc Nat.primeFactorsList_unique as "Nat.primeFactorsList_unique" in "素因数与整除"
 
 /-- 在有表头的列表中，一个成员等于表头或出现在表尾。 -/
-TheoremDoc List.mem_cons as "List.mem_cons" in "素因数"
+TheoremDoc List.mem_cons as "List.mem_cons" in "素因数与整除"
 
 /-- 空列表不含任何元素。 -/
-TheoremDoc List.not_mem_nil as "List.not_mem_nil" in "素因数"
+TheoremDoc List.not_mem_nil as "List.not_mem_nil" in "素因数与整除"
 
 /-- 删去析取右侧不可能成立的分支。 -/
-TheoremDoc or_false as "or_false" in "素因数"
+TheoremDoc or_false as "or_false" in "素因数与整除"
 NewTheorem Nat.primeFactorsList_unique List.mem_cons List.not_mem_nil or_false

@@ -21,8 +21,8 @@ Statement (f g : ℕ → ℝ) (a b u v : ℝ) (hf : HasSum f u) (hg : HasSum g v
 Conclusion "有限个已收敛级数可以作固定系数的线性组合。这里不只是计算两个数的和，而是构造新序列确实具有相应和值的证明。"
 
 /-- 用固定系数缩放无穷和证书。 -/
-TheoremDoc HasSum.mul_left as "HasSum.mul_left" in "无穷级数"
+TheoremDoc HasSum.mul_left as "HasSum.mul_left" in "极限与级数"
 
 /-- 把两个级数逐项相加。 -/
-TheoremDoc HasSum.add as "HasSum.add" in "无穷级数"
+TheoremDoc HasSum.add as "HasSum.add" in "极限与级数"
 NewTheorem HasSum.mul_left HasSum.add

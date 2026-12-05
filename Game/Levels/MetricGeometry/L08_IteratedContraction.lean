@@ -24,8 +24,8 @@ Statement {α : Type*} [MetricSpace α] {K : ℝ≥0} (f : α → α) (hf : Cont
 Conclusion "每多执行一轮，距离上界就再乘一个压缩系数 K。通过对迭代次数归纳，便可得到 K^n 形式的误差估计。"
 
 /-- 将后继次数的迭代展开为在末尾再作用一次。 -/
-TheoremDoc Function.iterate_succ_apply' as "Function.iterate_succ_apply'" in "度量空间"
+TheoremDoc Function.iterate_succ_apply' as "Function.iterate_succ_apply'" in "度量与连续性"
 
 /-- 迭代 n 次的倍率可以取原倍率的 n 次幂。 -/
-TheoremDoc LipschitzWith.iterate as "LipschitzWith.iterate" in "度量空间"
+TheoremDoc LipschitzWith.iterate as "LipschitzWith.iterate" in "度量与连续性"
 NewTheorem Function.iterate_succ_apply' LipschitzWith.iterate

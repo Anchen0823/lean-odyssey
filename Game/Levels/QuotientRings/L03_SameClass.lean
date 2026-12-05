@@ -16,5 +16,5 @@ Statement {R : Type*} [CommRing R] (I : Ideal R) (a b : R) : Ideal.Quotient.mk I
 Conclusion "你可以通过原环中的差检查商类相等。更换代表元时，只要差属于理想，就不会改变商环中的信息。"
 
 /-- 代表元的差属于理想当且仅当两者的商类相同。 -/
-TheoremDoc Ideal.Quotient.mk_eq_mk_iff_sub_mem as "Ideal.Quotient.mk_eq_mk_iff_sub_mem" in "商环"
+TheoremDoc Ideal.Quotient.mk_eq_mk_iff_sub_mem as "Ideal.Quotient.mk_eq_mk_iff_sub_mem" in "环与商环"
 NewTheorem Ideal.Quotient.mk_eq_mk_iff_sub_mem

@@ -28,8 +28,8 @@ TacticDoc by_contra
 NewTactic by_contra
 
 /-- 交换两点的顺序不改变距离。 -/
-TheoremDoc dist_comm as "dist_comm" in "数列极限"
+TheoremDoc dist_comm as "dist_comm" in "极限与级数"
 
 /-- 经过第三点的两段距离之和控制直达距离。 -/
-TheoremDoc dist_triangle as "dist_triangle" in "数列极限"
+TheoremDoc dist_triangle as "dist_triangle" in "极限与级数"
 NewTheorem dist_comm dist_triangle

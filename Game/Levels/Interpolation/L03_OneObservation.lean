@@ -17,7 +17,7 @@ Statement {F ι : Type*} [Field F] [DecidableEq ι] (v r : ι → F) (i : ι) (x
 Conclusion "一个样本足以确定常数模型，但未必能确定次数更高的模型。后面将用次数约束精确刻画唯一性。"
 
 /-- 从有限采样表构造多项式的线性映射。 -/
-DefinitionDoc Lagrange.interpolate as "Lagrange.interpolate" in "插值"
+DefinitionDoc Lagrange.interpolate as "Lagrange.interpolate" in "多项式与插值"
 
 /-- 单节点插值产生常值多项式。 -/
 TheoremDoc Lagrange.interpolate_singleton as "Lagrange.interpolate_singleton" in "插值"

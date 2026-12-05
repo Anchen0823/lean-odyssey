@@ -22,5 +22,5 @@ theorem OdysseyPartial.trace {α β γ : Type*} (f : α → Option β) (g : β �
   MyGame.PartialMaps.level3 f g x z
 
 /-- 两段计算最终成功等价于存在成功的中间见证。 -/
-TheoremDoc OdysseyPartial.trace as "OdysseyPartial.trace" in "部分函数"
+TheoremDoc OdysseyPartial.trace as "OdysseyPartial.trace" in "程序与部分函数"
 NewTheorem OdysseyPartial.trace

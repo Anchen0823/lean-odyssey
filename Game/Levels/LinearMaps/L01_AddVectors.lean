@@ -16,8 +16,8 @@ Statement (f : (ℝ × ℝ) →ₗ[ℝ] ℝ) (u v : ℝ × ℝ) : f (u + v) = f 
 Conclusion "线性映射不只是函数，还附带了它的线性性质。`map_add` 直接读取保持加法的证据，无需知道 f 的坐标公式。"
 
 /-- 对可加映射，map_add f u v 将 f (u+v) 拆成两项。 -/
-TheoremDoc map_add as "map_add" in "线性代数"
+TheoremDoc map_add as "map_add" in "线性代数与矩阵"
 NewTheorem map_add
 /-- V →ₗ[R] W 表示带加法律和数乘相容性的线性映射。 -/
-DefinitionDoc LinearMap as "LinearMap（线性映射）" in "线性代数"
+DefinitionDoc LinearMap as "LinearMap（线性映射）" in "线性代数与矩阵"
 NewDefinition LinearMap

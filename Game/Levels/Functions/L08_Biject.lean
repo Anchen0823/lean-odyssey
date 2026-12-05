@@ -14,5 +14,5 @@ Statement (f : Nat → Nat) (hinj : Function.Injective f) (hsurj : Function.Surj
 Conclusion "转运网络通过双射验收。证明双射可以分别证明单射和满射；接下来研究集合的像、原像与逆映射时，这种拆解方法会反复使用。"
 
 /-- 双射同时具有单射性与满射性。 -/
-DefinitionDoc Function.Bijective as "Bijective" in "函数"
+DefinitionDoc Function.Bijective as "Bijective" in "函数与等价"
 NewDefinition Function.Bijective

@@ -21,14 +21,14 @@ Statement (f : ℝ → ℝ) (a p : ℝ) (hf : HasDerivAt f p a) : HasDerivAt (fu
 Conclusion "平方求导的系数 2 来自乘积法则的两份相同贡献。利用已有导数证书，比直接展开差商更容易组合复杂函数。"
 
 /-- 对一个可导函数的自然数幂应用求导规则。 -/
-TheoremDoc HasDerivAt.pow as "HasDerivAt.pow" in "一元微分"
+TheoremDoc HasDerivAt.pow as "HasDerivAt.pow" in "微分与积分"
 
 /-- 把两倍写成同一项的和。 -/
-TheoremDoc two_mul as "two_mul" in "一元微分"
+TheoremDoc two_mul as "two_mul" in "微分与积分"
 
 /-- 将平方写成自身与自身的乘积。 -/
-TheoremDoc pow_two as "pow_two" in "一元微分"
+TheoremDoc pow_two as "pow_two" in "微分与积分"
 
 /-- 把两个数之和乘以第三个数展开。 -/
-TheoremDoc add_mul as "add_mul" in "一元微分"
+TheoremDoc add_mul as "add_mul" in "微分与积分"
 NewTheorem HasDerivAt.pow two_mul pow_two add_mul

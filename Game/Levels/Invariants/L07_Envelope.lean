@@ -16,5 +16,5 @@ Statement (u : Nat → Nat) (c : Nat) (start : u 0 ≤ c) (step : ∀ k, u (k + 
 Conclusion "即使不知道每一步的确切变化，也能证明统一的增长上界。算法复杂度与误差估计经常使用这种逐步累积的预算。"
 
 /-- 给自然数不等式两侧加上相同的右项。 -/
-TheoremDoc Nat.add_le_add_right as "Nat.add_le_add_right" in "自然数"
+TheoremDoc Nat.add_le_add_right as "Nat.add_le_add_right" in "自然数与整除"
 NewTheorem Nat.add_le_add_right

@@ -18,5 +18,5 @@ Statement {Ω : Type*} [Fintype Ω] (P : FiniteLaw Ω) (X Y : Ω → ℝ) (h : �
 Conclusion "逐点优势能够传递到平均优势。这里非负权重是关键；它与证明期望的加法、数乘等式时所依赖的条件并不相同。"
 
 /-- 逐项不等式可以在同一有限集上求和。 -/
-TheoremDoc Finset.sum_le_sum as "Finset.sum_le_sum" in "期望与方差"
+TheoremDoc Finset.sum_le_sum as "Finset.sum_le_sum" in "期望与协方差"
 NewTheorem Finset.sum_le_sum

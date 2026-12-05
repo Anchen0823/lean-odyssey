@@ -19,5 +19,5 @@ Statement (n : ℕ) (a : Fin (n+1)) : Fintype.card {i : Fin (n+1) // i ≠ a} = 
 Conclusion "不必知道被禁止的编号具体是多少。只要它属于原编号类型且仅排除这一项，剩余选择数就是 n。"
 
 /-- 从全集的基数减去被删子类型的基数。 -/
-TheoremDoc Fintype.card_subtype_compl as "Fintype.card_subtype_compl" in "有限计数"
+TheoremDoc Fintype.card_subtype_compl as "Fintype.card_subtype_compl" in "有限集合"
 NewTheorem Fintype.card_subtype_compl

@@ -21,5 +21,5 @@ Statement (K : Type*) [Field K] (p : ℕ) [Fact p.Prime] [CharP K p] (x y : K) :
 Conclusion "在域中 Frobenius 映射单射，所以相等的输出能够恢复相等的输入。单射并不自动意味着任意域上的 Frobenius 都满射。"
 
 /-- 在约化环上 Frobenius 映射是单射。 -/
-TheoremDoc frobenius_inj as "frobenius_inj" in "环的特征与幂映射"
+TheoremDoc frobenius_inj as "frobenius_inj" in "环与商环"
 NewTheorem frobenius_inj

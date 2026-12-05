@@ -18,5 +18,5 @@ Statement {Ω : Type*} [Fintype Ω] [DecidableEq Ω] (P : FiniteLaw Ω) {s t : F
 Conclusion "互斥事件的概率可以直接相加。互斥是关于事件有没有共同结果的条件，与统计上的独立性并不是同一个概念。"
 
 /-- 互斥的两部分可分别求和后相加。 -/
-TheoremDoc Finset.sum_union as "Finset.sum_union" in "有限概率"
+TheoremDoc Finset.sum_union as "Finset.sum_union" in "有限概率与耦合"
 NewTheorem Finset.sum_union

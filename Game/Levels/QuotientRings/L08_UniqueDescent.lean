@@ -17,8 +17,8 @@ Statement {R S : Type*} [CommRing R] [CommRing S] (I : Ideal R) (f g : R ⧸ I �
 Conclusion "商映射是满射，每个商类至少有一个代表元。因而在所有代表元上取值一致足以证明两个环同态相等。"
 
 /-- 每个商环元素都有一个原环中的代表元。 -/
-TheoremDoc Ideal.Quotient.mk_surjective as "Ideal.Quotient.mk_surjective" in "商环"
+TheoremDoc Ideal.Quotient.mk_surjective as "Ideal.Quotient.mk_surjective" in "环与商环"
 
 /-- 两个环同态在所有输入处产生相同的像，就能推出同态相等。 -/
-TheoremDoc RingHom.ext as "RingHom.ext" in "商环"
+TheoremDoc RingHom.ext as "RingHom.ext" in "环与商环"
 NewTheorem Ideal.Quotient.mk_surjective RingHom.ext

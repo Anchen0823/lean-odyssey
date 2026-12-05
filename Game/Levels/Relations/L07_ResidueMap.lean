@@ -14,5 +14,5 @@ Statement (x y : Nat) (h : x % 2 = y % 2) : (x + 1) % 2 = (y + 1) % 2 := by
 Conclusion "后继操作尊重奇偶分类，因此可以在这两个余数类上定义。以后研究商结构时，都要检查运算是否尊重代表元之间的等价关系。"
 
 /-- 把和的余数改写为两个余数相加后再取余。 -/
-TheoremDoc Nat.add_mod as "Nat.add_mod" in "等价关系"
+TheoremDoc Nat.add_mod as "Nat.add_mod" in "函数与等价"
 NewTheorem Nat.add_mod

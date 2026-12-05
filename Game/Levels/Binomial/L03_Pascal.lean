@@ -15,5 +15,5 @@ Statement (n k : ℕ) : (n + 1).choose (k + 1) = n.choose k + n.choose (k + 1) :
 Conclusion "两类方案不重叠，而且覆盖所有选择，因此基数相加。这就是杨辉三角的帕斯卡递推式，也解释了后续很多组合递推的来源。"
 
 /-- 分别计数选与不选最后一个元素的方案。 -/
-TheoremDoc Nat.choose_succ_succ' as "Nat.choose_succ_succ'" in "二项式计数"
+TheoremDoc Nat.choose_succ_succ' as "Nat.choose_succ_succ'" in "组合计数"
 NewTheorem Nat.choose_succ_succ'

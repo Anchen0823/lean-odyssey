@@ -14,5 +14,5 @@ Statement (m k r : ℕ) : m * k + r ≡ r [MOD m] := by
 Conclusion "模数的整倍数可以从同余式中去掉。只有额外满足范围限制时，剩下的代表元才一定是标准余数。"
 
 /-- 去掉模数的整倍数保持同余。 -/
-TheoremDoc Nat.ModEq.modulus_mul_add as "Nat.ModEq.modulus_mul_add" in "同余算术"
+TheoremDoc Nat.ModEq.modulus_mul_add as "Nat.ModEq.modulus_mul_add" in "同余与模幂"
 NewTheorem Nat.ModEq.modulus_mul_add

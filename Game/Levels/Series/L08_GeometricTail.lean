@@ -27,8 +27,8 @@ theorem OdysseySeries.tail (r : ℝ) (hr : 0 ≤ r) (h1 : r < 1) (k : ℕ) : (1-
   MyGame.Series.level8 r hr h1 k
 
 /-- 非负公比严格小于一时，截断 k 项后的精确余项。 -/
-TheoremDoc OdysseySeries.tail as "OdysseySeries.tail" in "无穷级数"
+TheoremDoc OdysseySeries.tail as "OdysseySeries.tail" in "极限与级数"
 
 /-- 非负公比严格小于一时几何级数可求和。 -/
-TheoremDoc summable_geometric_of_lt_one as "summable_geometric_of_lt_one" in "无穷级数"
+TheoremDoc summable_geometric_of_lt_one as "summable_geometric_of_lt_one" in "极限与级数"
 NewTheorem OdysseySeries.tail summable_geometric_of_lt_one

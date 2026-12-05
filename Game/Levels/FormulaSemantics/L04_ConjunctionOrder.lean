@@ -16,5 +16,5 @@ Statement (p q : Formula) (v : ℕ → Bool) : (Formula.both p q).eval v=(Formul
 Conclusion "不同语法可以具有相同语义。区分语法相等与语义等价，是后续公式编译正确性的基础。"
 
 /-- 交换布尔合取的两边保持结果。 -/
-TheoremDoc Bool.and_comm as "Bool.and_comm" in "命题语义"
+TheoremDoc Bool.and_comm as "Bool.and_comm" in "逻辑与等式"
 NewTheorem Bool.and_comm

@@ -16,8 +16,8 @@ Statement (v : ℕ → Bool) (p q r : Formula) (hq : q.eval v=false) (h : (Formu
 Conclusion "局部赋值可以让复杂公式化简为更简单的真值约束。这是布尔推理中利用已知信息的基本方式。"
 
 /-- 两项至少一项取真时为真。 -/
-DefinitionDoc Bool.or as "Bool.or" in "命题语义"
+DefinitionDoc Bool.or as "Bool.or" in "逻辑与等式"
 
 /-- 两项同时取真时为真。 -/
-DefinitionDoc Bool.and as "Bool.and" in "命题语义"
+DefinitionDoc Bool.and as "Bool.and" in "逻辑与等式"
 NewDefinition Bool.or Bool.and

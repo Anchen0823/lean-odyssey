@@ -15,5 +15,5 @@ Statement (p a : ℕ) (hp : Nat.Prime p) (ha : ¬p ∣ a) : a^(p-1) ≡ 1 [MOD p
 Conclusion "素数 p 的欧拉函数为 p-1，所以不被 p 整除的底数，其 p-1 次幂模 p 等于 1。"
 
 /-- 素数的欧拉函数值为该数减一。 -/
-TheoremDoc Nat.totient_prime as "Nat.totient_prime" in "模幂"
+TheoremDoc Nat.totient_prime as "Nat.totient_prime" in "同余与模幂"
 NewTheorem Nat.totient_prime

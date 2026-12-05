@@ -18,5 +18,5 @@ Statement (k q : ℕ) : Fintype.card (Fin k → Fin q) = q^k := by
 Conclusion "各位置可以独立选择，因而消息数为 q^k。长度为零时恰有一个空字串；这也符合自然数零次幂的定义。"
 
 /-- 有限函数的数目来自各输入位置的独立选择。 -/
-TheoremDoc Fintype.card_fun as "Fintype.card_fun" in "有限计数"
+TheoremDoc Fintype.card_fun as "Fintype.card_fun" in "有限集合"
 NewTheorem Fintype.card_fun

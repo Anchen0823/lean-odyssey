@@ -25,8 +25,8 @@ theorem OdysseyMoments.add {Ω : Type*} [Fintype Ω] (P : FiniteLaw Ω) (X Y Z :
   MyGame.Covariance.level6 P X Y Z
 
 /-- 协方差可沿第一个变量的加法分配。 -/
-TheoremDoc OdysseyMoments.add as "OdysseyMoments.add" in "协方差"
+TheoremDoc OdysseyMoments.add as "OdysseyMoments.add" in "期望与协方差"
 
 /-- 两个收益的期望可沿加法拆开。 -/
-TheoremDoc Odyssey.FiniteLaw.mean_add as "Odyssey.FiniteLaw.mean_add" in "协方差"
+TheoremDoc Odyssey.FiniteLaw.mean_add as "Odyssey.FiniteLaw.mean_add" in "期望与协方差"
 NewTheorem OdysseyMoments.add Odyssey.FiniteLaw.mean_add

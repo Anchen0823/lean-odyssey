@@ -17,5 +17,5 @@ Statement (x y z r s : ℝ) (hxy : |x - y| ≤ r) (hyz : |y - z| ≤ s) : |x - z
 Conclusion "借助中转点即可控制总距离。这种先引入中间点、再分配误差预算的方法，将成为极限和连续性证明的重要技巧。"
 
 /-- 三点距离的三角不等式，第二个参数是中间点。 -/
-TheoremDoc abs_sub_le as "abs_sub_le" in "绝对值与距离"
+TheoremDoc abs_sub_le as "abs_sub_le" in "序与不等式"
 NewTheorem abs_sub_le

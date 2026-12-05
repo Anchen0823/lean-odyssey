@@ -18,5 +18,5 @@ Statement {Ω : Type*} [Fintype Ω] [DecidableEq Ω] (P : FiniteLaw Ω) (a b : F
 Conclusion "两个方向共用同一个交事件概率，但分母分别是各自的条件事件概率。贝叶斯公式通过交集将这两种不同的归一化连接起来。"
 
 /-- 交换有限交的两个事件。 -/
-TheoremDoc Finset.inter_comm as "Finset.inter_comm" in "条件概率"
+TheoremDoc Finset.inter_comm as "Finset.inter_comm" in "有限概率与耦合"
 NewTheorem Finset.inter_comm

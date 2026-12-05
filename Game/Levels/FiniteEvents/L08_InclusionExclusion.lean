@@ -17,5 +17,5 @@ Statement {Ω : Type*} [Fintype Ω] [DecidableEq Ω] (P : FiniteLaw Ω) (s t : F
 Conclusion "交集中的每个样本点在两项概率之和里被计算两次，因此需要减去一次交集概率。这就是有限概率的容斥公式。"
 
 /-- 并集与交集的和恰好修正重复计数。 -/
-TheoremDoc Finset.sum_union_inter as "Finset.sum_union_inter" in "有限概率"
+TheoremDoc Finset.sum_union_inter as "Finset.sum_union_inter" in "有限概率与耦合"
 NewTheorem Finset.sum_union_inter

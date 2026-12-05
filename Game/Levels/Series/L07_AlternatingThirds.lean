@@ -22,12 +22,12 @@ Statement : HasSum (fun n : ℕ => (-(1/3:ℝ))^n) (3/4:ℝ) := by
 Conclusion "负公比 −1/3 的几何级数绝对收敛，和值为 3/4。收敛由公比的大小控制，不要求所有项都具有相同符号。"
 
 /-- 当公比的范数小于一时获得几何和证书。 -/
-TheoremDoc hasSum_geometric_of_norm_lt_one as "hasSum_geometric_of_norm_lt_one" in "无穷级数"
+TheoremDoc hasSum_geometric_of_norm_lt_one as "hasSum_geometric_of_norm_lt_one" in "极限与级数"
 
 /-- 把现有证书转为目标题面，并分别处理留下的等式。 -/
 TacticDoc convert
 
 /-- 实数的范数就是其绝对值。 -/
-TheoremDoc Real.norm_eq_abs as "Real.norm_eq_abs" in "无穷级数"
+TheoremDoc Real.norm_eq_abs as "Real.norm_eq_abs" in "极限与级数"
 NewTactic convert
 NewTheorem hasSum_geometric_of_norm_lt_one Real.norm_eq_abs

@@ -16,5 +16,5 @@ Statement : readBits [true,false,true,true]=13 := by
 Conclusion "四个位置的贡献分别为 1、0、4、8，总和为 13。位序必须由编码协议明确规定，否则相同列表可能被解释成不同数值。"
 
 /-- 按低位优先的顺序把布尔列表解释为自然数。 -/
-DefinitionDoc OdysseyBits.readBits as "OdysseyBits.readBits" in "二进制编码"
+DefinitionDoc OdysseyBits.readBits as "OdysseyBits.readBits" in "算法与编码"
 NewDefinition OdysseyBits.readBits

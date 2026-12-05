@@ -30,8 +30,8 @@ theorem OdysseyAction.collision {G X : Type*} [Group G] [MulAction G X] (a b : G
   MyGame.GroupActions.level5 a b x
 
 /-- 两个群元素在一点上作用相同，当且仅当相对位移属于该点稳定子。 -/
-TheoremDoc OdysseyAction.collision as "OdysseyAction.collision" in "群作用"
+TheoremDoc OdysseyAction.collision as "OdysseyAction.collision" in "群作用与指数"
 
 /-- 先施加逆操作再施加原操作会回到原点。 -/
-TheoremDoc smul_inv_smul as "smul_inv_smul" in "群作用"
+TheoremDoc smul_inv_smul as "smul_inv_smul" in "群作用与指数"
 NewTheorem OdysseyAction.collision smul_inv_smul

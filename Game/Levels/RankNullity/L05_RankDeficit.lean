@@ -19,5 +19,5 @@ Statement {K V W : Type*} [Field K] [AddCommGroup V] [Module K V] [AddCommGroup 
 Conclusion "输出空间越小，核的维数至少越大。这个下界适用于任意满足题面条件的线性映射，不依赖具体矩阵。"
 
 /-- 子空间维数不超过整个空间的维数。 -/
-TheoremDoc Submodule.finrank_le as "Submodule.finrank_le" in "秩与零化度"
+TheoremDoc Submodule.finrank_le as "Submodule.finrank_le" in "维数与投影"
 NewTheorem Submodule.finrank_le

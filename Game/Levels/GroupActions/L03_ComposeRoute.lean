@@ -20,5 +20,5 @@ Statement {G X : Type*} [Group G] [MulAction G X] (x y z : X) (h : y ∈ orbit G
 Conclusion "群作用的可达路径可以拼接，所以可达关系具有传递性。非交换群中尤其需要注意：后执行的操作出现在乘积的左侧。"
 
 /-- 乘积元素的作用等于依次施加两个操作。 -/
-TheoremDoc SemigroupAction.mul_smul as "mul_smul" in "群作用"
+TheoremDoc SemigroupAction.mul_smul as "mul_smul" in "群作用与指数"
 NewTheorem SemigroupAction.mul_smul

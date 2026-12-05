@@ -19,5 +19,5 @@ Statement {Ω : Type*} [Fintype Ω] [DecidableEq Ω] (P : FiniteLaw Ω) (a b : F
 Conclusion "交事件的概率不超过任意一个边缘事件的概率。下一关将用这一上界说明条件概率为什么不超过 1。"
 
 /-- 交集中的元素必属于右侧事件。 -/
-TheoremDoc Finset.inter_subset_right as "Finset.inter_subset_right" in "条件概率"
+TheoremDoc Finset.inter_subset_right as "Finset.inter_subset_right" in "有限概率与耦合"
 NewTheorem Finset.inter_subset_right

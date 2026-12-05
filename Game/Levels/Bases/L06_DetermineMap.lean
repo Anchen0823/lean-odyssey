@@ -15,5 +15,5 @@ Statement {K V : Type*} [Field K] [AddCommGroup V] [Module K V] {n : ℕ} (b : M
 Conclusion "线性映射的全部信息可由其在一组基上的取值确定。这也是矩阵只需要保存有限列向量就能表示线性变换的原因。"
 
 /-- 在线性映射上，通过一组基的像判等。 -/
-TheoremDoc Module.Basis.ext as "Module.Basis.ext" in "基与维数"
+TheoremDoc Module.Basis.ext as "Module.Basis.ext" in "维数与投影"
 NewTheorem Module.Basis.ext

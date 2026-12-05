@@ -21,5 +21,5 @@ Statement (F f : ℝ → ℝ) (a b : ℝ) (hF : ∀ x, HasDerivAt F (f x) x) (hf
 Conclusion "积分将变化率累积成原函数的净变化 F b-F a。证明中只使用区间内的导数信息，题面给出的全局导数证书比实际需要更强。"
 
 /-- 在导数条件与可积性成立时，定积分等于原函数端点差。 -/
-TheoremDoc intervalIntegral.integral_eq_sub_of_hasDerivAt as "intervalIntegral.integral_eq_sub_of_hasDerivAt" in "区间积分"
+TheoremDoc intervalIntegral.integral_eq_sub_of_hasDerivAt as "intervalIntegral.integral_eq_sub_of_hasDerivAt" in "微分与积分"
 NewTheorem intervalIntegral.integral_eq_sub_of_hasDerivAt

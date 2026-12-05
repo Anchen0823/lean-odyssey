@@ -1,5 +1,19 @@
 # 开发记录与交接
 
+## 2026-12-05 · 叙事版课程合并词条分类
+
+从教学分支移植词条分类和复习页的检索改动。逐条保留词条的 Lean 名称、说明与引入关卡，沿用「失落的航图」的开场、提示和结语。520 个坐标的完整清单均按非隐藏卡片统计。定理最小分类有 6 项，定义最小分类有 7 项。复习页可用引入世界「数列极限」或合并后的分类「极限与级数」检索同一定理。
+
+## 2026-12-05 · 跨世界策略导入
+
+量词第 3 关的清单允许 `use`，学生文档却缺少对应的 Mathlib 导入，提交 `use x` 得到 `unknown tactic`。关卡通过 `Game.Metadata` 加载所需的策略实现。GameServer 继续按关卡禁用项和玩家存档判断可用性。
+
+构建后运行 `python scripts/check_tactics.py`。它读取 520 个坐标的编译清单，在各关独立的导入及命名空间中验证未禁用策略，具有相同文件头的关卡共享一次 Lean 检查。每种策略有一道实际调用它的微型证明。加入新策略时，在 [Lean 示例](../tests/tactic_examples.lean) 增加对应例子。课程 CI 另外运行作者证明、独立证明、题面审计与真实 Chrome 回归。
+
+本机游戏服务在严格难度复验量词第 3 关。拆出反例并执行 `simp` 后保留存在目标，`use P` 报见证类型错误，`use x` 完成。浏览器脚本先在集合群岛第 6 关解锁 `simp`，再到量词第 3 关复现玩家的输入顺序。底层模式对禁用策略的拒绝沿用已有浏览器回归。
+
+首轮 Linux 构建与独立证明通过，世界图审计发现一条额外的「连续性 → 不变量」先修边。GameServer 扫描证明中的名字时，将不变量第 4 关的局部假设 `sq` 认成了 Mathlib 的平方定理。该关现在区分这两个名字，保留原假设名和公开声明名。秩与零化度世界打开了 `LinearMap` 命名空间，策略验收用的 `unfold` 示例显式引用 `_root_.id`。本机开发服务更新共享导入后须重建依赖；重建后，可判定性第 1 关在原会话中重新返回初始目标并通过完整证明。
+
 ## 2026-12-05 · 逐关精修第五批（520 关源码精修完成）
 
 逐题阅读并改写 FormulaSemantics、Normalization、BinaryCoding、Interpolation、Retractions、FiberClosure、Couplings、PathOptimization、IntervalFeasibility、RingCharacteristic、StrategyGames、PartialMaps、CertifiedDivision、LinearProjections，共 14 个世界、126 关。重点解释程序语义与规格、结构归纳、有限编码、可恢复性、耦合误差、可行性与最优性、部分计算、终止性与功能正确性。挑战关保留无策略提示，最后的投影挑战回扣入门逻辑故事。

@@ -14,5 +14,5 @@ Statement {α β γ δ : Type*} (e : α ≃ β) (d : γ ≃ δ) : Function.Bijec
 Conclusion "独立的可逆坐标变换可以组成可逆的整体变换。证明整体双射时，构造具体等价往往比重新分别证明单射、满射更直接。"
 
 /-- 逐坐标运输两个等价，得到乘积类型之间的等价。 -/
-DefinitionDoc Equiv.prodCongr as "Equiv.prodCongr" in "双射"
+DefinitionDoc Equiv.prodCongr as "Equiv.prodCongr" in "函数与等价"
 NewDefinition Equiv.prodCongr

@@ -16,9 +16,9 @@ Statement : optimum [8,9,8]=16 ∧ Feasible [8,9,8] [8,8] := by
 Conclusion "选择两个端点获得 16，比只选择中间的 9 更好。这既验证了一个可行方案，也揭示了仅按局部最大收益选择的局限。"
 
 /-- 按选取或跳过首项的两个分支定义最高得分。 -/
-DefinitionDoc OdysseyPath.optimum as "OdysseyPath.optimum" in "路径选择与动态规划"
+DefinitionDoc OdysseyPath.optimum as "OdysseyPath.optimum" in "算法与编码"
 
 /-- 单点路径允许选择该点。 -/
-TheoremDoc OdysseyPath.Feasible.last as "OdysseyPath.Feasible.last" in "路径选择与动态规划"
+TheoremDoc OdysseyPath.Feasible.last as "OdysseyPath.Feasible.last" in "路径与策略"
 NewDefinition OdysseyPath.optimum
 NewTheorem OdysseyPath.Feasible.last

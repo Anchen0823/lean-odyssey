@@ -22,9 +22,9 @@ Statement (f : ℕ → ℝ) (h : Summable f) (k : ℕ) : (∑' n, f n) - (∑ i 
 Conclusion "截断误差恰好等于剩余级数的和。注意前缀包含 0 到 k−1 项，因此第 k 项属于尾部，而不是已经计算的部分。"
 
 /-- 存在可由部分和逼近的无穷和。 -/
-DefinitionDoc Summable as "Summable" in "无穷级数"
+DefinitionDoc Summable as "Summable" in "极限与微积分"
 
 /-- 总和等于前 k 项加上从第 k 项开始的尾和。 -/
-TheoremDoc Summable.sum_add_tsum_nat_add as "Summable.sum_add_tsum_nat_add" in "无穷级数"
+TheoremDoc Summable.sum_add_tsum_nat_add as "Summable.sum_add_tsum_nat_add" in "极限与级数"
 NewDefinition Summable
 NewTheorem Summable.sum_add_tsum_nat_add

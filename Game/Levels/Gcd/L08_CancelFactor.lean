@@ -12,5 +12,5 @@ Statement (a b c : Nat) (hab : Nat.Coprime a b) (h : a ∣ b * c) : a ∣ c := b
 Conclusion "互素条件排除了因子 b 对 a 的整除贡献，因此 a 必须整除 c。这个结论是许多模运算与素因数论证的基础。"
 
 /-- 若 a 与 b 互素且 a 整除 b*c，则 a 整除 c。 -/
-TheoremDoc Nat.Coprime.dvd_of_dvd_mul_left as "Nat.Coprime.dvd_of_dvd_mul_left" in "数论"
+TheoremDoc Nat.Coprime.dvd_of_dvd_mul_left as "Nat.Coprime.dvd_of_dvd_mul_left" in "自然数与整除"
 NewTheorem Nat.Coprime.dvd_of_dvd_mul_left

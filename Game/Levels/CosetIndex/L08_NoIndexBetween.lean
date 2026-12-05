@@ -16,5 +16,5 @@ Statement {G : Type*} [Group G] (H : Subgroup G) (outer : H.index=12) : ¬ ∃ K
 Conclusion "若 H≤K，K 的指数必须整除 H 的指数。但 5 不能整除 12，所以这种两级分类结构无法实现。"
 
 /-- 上层子群的环境指数整除下层子群的指数。 -/
-TheoremDoc Subgroup.index_dvd_of_le as "Subgroup.index_dvd_of_le" in "陪集与指数"
+TheoremDoc Subgroup.index_dvd_of_le as "Subgroup.index_dvd_of_le" in "群作用与指数"
 NewTheorem Subgroup.index_dvd_of_le
