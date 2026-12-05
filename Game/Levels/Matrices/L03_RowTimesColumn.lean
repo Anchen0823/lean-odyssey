@@ -17,5 +17,5 @@ Statement (A : Matrix (Fin 2) (Fin 3) ℤ) (B : Matrix (Fin 3) (Fin 4) ℤ) (i :
 Conclusion "乘积保留左矩阵的行下标与右矩阵的列下标，中间的公共维数通过求和被消去。这也是检查矩阵能否相乘的关键。"
 
 /-- 矩阵乘积的一个坐标是一行与一列逐项乘积之和。 -/
-TheoremDoc Matrix.mul_apply as "Matrix.mul_apply" in "矩阵"
+TheoremDoc Matrix.mul_apply as "Matrix.mul_apply" in "矩阵与行列式"
 NewTheorem Matrix.mul_apply

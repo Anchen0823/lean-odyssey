@@ -15,5 +15,5 @@ Statement (p : ℝ × ℝ) : p ∈ LinearMap.ker (LinearMap.fst ℝ ℝ ℝ + Li
 Conclusion "坐标和映射的核是直线 y = -x。抽象的核可以通过具体方程求出；之后学习矩阵、维数与投影时，将继续研究这种信息损失。"
 
 /-- 在加法群中，x+y=0 当且仅当 x=-y。 -/
-TheoremDoc add_eq_zero_iff_eq_neg as "add_eq_zero_iff_eq_neg" in "线性代数"
+TheoremDoc add_eq_zero_iff_eq_neg as "add_eq_zero_iff_eq_neg" in "线性代数与矩阵"
 NewTheorem add_eq_zero_iff_eq_neg

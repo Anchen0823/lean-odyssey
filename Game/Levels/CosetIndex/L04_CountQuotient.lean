@@ -18,15 +18,15 @@ Statement {G : Type*} [Group G] (H : Subgroup G) (order : Nat.card G=36) (subord
 Conclusion "36 个群元素被划分成大小为 9 的等大块，所以共有 4 个陪集。这是拉格朗日定理在陪集计数中的直接应用。"
 
 /-- 左陪集的个数。 -/
-DefinitionDoc Subgroup.index as "Subgroup.index" in "陪集与指数"
+DefinitionDoc Subgroup.index as "Subgroup.index" in "群与环"
 
 /-- 子群阶乘以指数得到环境群的阶。 -/
-TheoremDoc Subgroup.card_mul_index as "Subgroup.card_mul_index" in "陪集与指数"
+TheoremDoc Subgroup.card_mul_index as "Subgroup.card_mul_index" in "群作用与指数"
 
 /-- 将指数解释为陪集类型的基数。 -/
-TheoremDoc Subgroup.index_eq_card as "Subgroup.index_eq_card" in "陪集与指数"
+TheoremDoc Subgroup.index_eq_card as "Subgroup.index_eq_card" in "群作用与指数"
 
 /-- 交换两个因子的子群阶公式。 -/
-TheoremDoc Subgroup.index_mul_card as "Subgroup.index_mul_card" in "陪集与指数"
+TheoremDoc Subgroup.index_mul_card as "Subgroup.index_mul_card" in "群作用与指数"
 NewDefinition Subgroup.index
 NewTheorem Subgroup.card_mul_index Subgroup.index_eq_card Subgroup.index_mul_card

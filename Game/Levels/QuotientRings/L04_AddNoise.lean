@@ -16,5 +16,5 @@ Statement {R : Type*} [CommRing R] (I : Ideal R) (x t : R) (ht : t ∈ I) : Idea
 Conclusion "理想中的变化对商类没有影响。不同代表元之所以能够表示同一商类，正是因为这些差异在商映射下变成零。"
 
 /-- 一个环元素加零得到自身。 -/
-TheoremDoc add_zero as "add_zero" in "商环"
+TheoremDoc add_zero as "add_zero" in "环与商环"
 NewTheorem add_zero

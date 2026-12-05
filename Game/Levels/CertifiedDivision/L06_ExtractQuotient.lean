@@ -21,17 +21,17 @@ theorem OdysseyDiv.read (n d q r : ℕ) (hd : 0<d) (h : n=d*q+r) (hr : r<d) : n/
   MyGame.CertifiedDivision.level6 n d q r hd h hr
 
 /-- 由重建等式和余数上界可唯一读出标准商。 -/
-TheoremDoc OdysseyDiv.read as "OdysseyDiv.read" in "商余算法"
+TheoremDoc OdysseyDiv.read as "OdysseyDiv.read" in "商余与归纳"
 
 /-- 先加上除数的整数倍再除以该数，可读出所增加的商。 -/
-TheoremDoc Nat.add_mul_div_right as "Nat.add_mul_div_right" in "强归纳与商余算法"
+TheoremDoc Nat.add_mul_div_right as "Nat.add_mul_div_right" in "商余与归纳"
 
 /-- 小于除数的自然数除以该数所得商为零。 -/
-TheoremDoc Nat.div_eq_of_lt as "Nat.div_eq_of_lt" in "强归纳与商余算法"
+TheoremDoc Nat.div_eq_of_lt as "Nat.div_eq_of_lt" in "商余与归纳"
 
 /-- 交换两个自然数加数的次序。 -/
-TheoremDoc Nat.add_comm as "Nat.add_comm" in "商余算法"
+TheoremDoc Nat.add_comm as "Nat.add_comm" in "商余与归纳"
 
 /-- 零加一个自然数等于该自然数。 -/
-TheoremDoc Nat.zero_add as "Nat.zero_add" in "商余算法"
+TheoremDoc Nat.zero_add as "Nat.zero_add" in "商余与归纳"
 NewTheorem OdysseyDiv.read Nat.add_mul_div_right Nat.div_eq_of_lt Nat.add_comm Nat.zero_add

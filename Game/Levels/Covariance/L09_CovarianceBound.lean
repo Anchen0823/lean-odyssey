@@ -23,8 +23,8 @@ Statement {Ω : Type*} [Fintype Ω] (P : FiniteLaw Ω) (X Y : Ω → ℝ) : (P.c
 Conclusion "加权有限和上的柯西不等式给出了这个界。使用平方形式避免了除以标准差，因此即使其中一个方差为零，结论依然有效。"
 
 /-- 从逐点平方界与非负界得到两个有限和乘积的柯西上界。 -/
-TheoremDoc Finset.sum_sq_le_sum_mul_sum_of_sq_le_mul as "Finset.sum_sq_le_sum_mul_sum_of_sq_le_mul" in "协方差"
+TheoremDoc Finset.sum_sq_le_sum_mul_sum_of_sq_le_mul as "Finset.sum_sq_le_sum_mul_sum_of_sq_le_mul" in "期望与协方差"
 
 /-- 由相等导出非严格不等式。 -/
-TheoremDoc le_of_eq as "le_of_eq" in "协方差"
+TheoremDoc le_of_eq as "le_of_eq" in "期望与协方差"
 NewTheorem Finset.sum_sq_le_sum_mul_sum_of_sq_le_mul le_of_eq

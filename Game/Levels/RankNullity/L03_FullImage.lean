@@ -18,8 +18,8 @@ Statement {K V W : Type*} [Field K] [AddCommGroup V] [Module K V] [AddCommGroup 
 Conclusion "满射意味着没有遗漏任何输出方向，因此像的维数等于整个目标空间的维数。"
 
 /-- 满射当且仅当像空间等于整个目标空间。 -/
-TheoremDoc LinearMap.range_eq_top as "LinearMap.range_eq_top" in "秩与零化度"
+TheoremDoc LinearMap.range_eq_top as "LinearMap.range_eq_top" in "维数与投影"
 
 /-- 顶子空间与环境空间具有相同有限维数。 -/
-TheoremDoc finrank_top as "finrank_top" in "秩与零化度"
+TheoremDoc finrank_top as "finrank_top" in "维数与投影"
 NewTheorem LinearMap.range_eq_top finrank_top

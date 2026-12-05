@@ -17,9 +17,9 @@ Statement (p q : Formula) : Entails (.both p q) p := by
 Conclusion "语义蕴涵是对所有赋值的保证，不是一次真值表检查。合取的投影在任何赋值下都有效。"
 
 /-- 在所有使前提为真的赋值上结论也为真。 -/
-DefinitionDoc OdysseyLogic.Entails as "OdysseyLogic.Entails" in "命题语义"
+DefinitionDoc OdysseyLogic.Entails as "OdysseyLogic.Entails" in "逻辑与等式"
 
 /-- 布尔合取为真当且仅当两项都为真。 -/
-TheoremDoc Bool.and_eq_true_iff as "Bool.and_eq_true_iff" in "命题语义"
+TheoremDoc Bool.and_eq_true_iff as "Bool.and_eq_true_iff" in "逻辑与等式"
 NewDefinition OdysseyLogic.Entails
 NewTheorem Bool.and_eq_true_iff

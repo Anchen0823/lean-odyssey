@@ -20,5 +20,5 @@ theorem OdysseyProj.visible {K V : Type*} [Field K] [AddCommGroup V] [Module K V
   MyGame.LinearProjections.level5 p idem v a b ha hb eqn
 
 /-- 在任意像与核的分解中可见部分唯一。 -/
-TheoremDoc OdysseyProj.visible as "OdysseyProj.visible" in "线性投影"
+TheoremDoc OdysseyProj.visible as "OdysseyProj.visible" in "维数与投影"
 NewTheorem OdysseyProj.visible

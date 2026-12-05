@@ -20,8 +20,8 @@ Statement (f g : ℝ → ℝ) (a p q : ℝ) (hf : HasDerivAt f p a) (hg : HasDer
 Conclusion "乘积的导数有两项：一个来自 f 的变化，另一个来自 g 的变化。两个函数的导数证书必须对应同一个参考点。"
 
 /-- 将两个导数证书组合为乘积法则。 -/
-TheoremDoc HasDerivAt.mul as "HasDerivAt.mul" in "一元微分"
+TheoremDoc HasDerivAt.mul as "HasDerivAt.mul" in "微分与积分"
 
 /-- 对写成逐点乘积的函数使用乘法求导法则。 -/
-TheoremDoc HasDerivAt.fun_mul as "HasDerivAt.fun_mul" in "一元微分"
+TheoremDoc HasDerivAt.fun_mul as "HasDerivAt.fun_mul" in "微分与积分"
 NewTheorem HasDerivAt.mul HasDerivAt.fun_mul

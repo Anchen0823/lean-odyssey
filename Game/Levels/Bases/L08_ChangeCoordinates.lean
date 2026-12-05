@@ -13,5 +13,5 @@ Statement {K V : Type*} [Field K] [AddCommGroup V] [Module K V] {n : ℕ} (b : M
 Conclusion "先用 c 的基展开重建 x，再逐项读取 b 坐标，便得到换基公式。每一项的两个因子分别是 c 基向量在 b 中的坐标和 x 的 c 坐标。"
 
 /-- 把另一组基的坐标代入线性组合以计算换基。 -/
-TheoremDoc Module.Basis.sum_repr_mul_repr as "Module.Basis.sum_repr_mul_repr" in "基与维数"
+TheoremDoc Module.Basis.sum_repr_mul_repr as "Module.Basis.sum_repr_mul_repr" in "维数与投影"
 NewTheorem Module.Basis.sum_repr_mul_repr

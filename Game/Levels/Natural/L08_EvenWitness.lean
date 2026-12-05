@@ -13,5 +13,5 @@ Statement (n : Nat) : ∃ k : Nat, n + n + 2 = k + k := by
 Conclusion "你交出了 k = n + 1 这份见证，完成了王国的通行记录。归纳、算术和构造见证会在数论矿洞、递推和商余算法中再次出现。"
 
 /-- 整数 Int 也写作 ℤ。在整数中探索倍数时，商也可以取负值。 -/
-DefinitionDoc Int as "Int（整数）" in "数系"
+DefinitionDoc Int as "Int（整数）" in "自然数与整除"
 NewDefinition Int

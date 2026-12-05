@@ -21,5 +21,5 @@ TheoremDoc Polynomial.root_X_sub_C as "Polynomial.root_X_sub_C" in "多项式"
 NewTheorem Polynomial.root_X_sub_C
 
 /-- a 是多项式 p 的根，即 p 在 a 处求值为零。 -/
-DefinitionDoc Polynomial.IsRoot as "Polynomial.IsRoot" in "多项式"
+DefinitionDoc Polynomial.IsRoot as "Polynomial.IsRoot" in "多项式与插值"
 NewDefinition Polynomial.IsRoot

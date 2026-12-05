@@ -22,8 +22,8 @@ theorem OdysseyDiv.lift (n d q r : ℕ) (step : d≤n) (h : n-d=d*q+r) : n=d*(q+
   MyGame.CertifiedDivision.level3 n d q r step h
 
 /-- 把递归子问题中的重建等式提升到原输入。 -/
-TheoremDoc OdysseyDiv.lift as "OdysseyDiv.lift" in "商余算法"
+TheoremDoc OdysseyDiv.lift as "OdysseyDiv.lift" in "商余与归纳"
 
 /-- 自然数的乘法对右侧加法可分配。 -/
-TheoremDoc Nat.mul_add as "Nat.mul_add" in "强归纳与商余算法"
+TheoremDoc Nat.mul_add as "Nat.mul_add" in "商余与归纳"
 NewTheorem OdysseyDiv.lift Nat.mul_add

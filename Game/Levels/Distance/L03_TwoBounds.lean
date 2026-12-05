@@ -16,5 +16,5 @@ Statement (e r : ℝ) (h : |e| ≤ r) : -r ≤ e ∧ e ≤ r := by
 Conclusion "一个绝对值上界对应两条方向相反的线性约束。使用 `.mp` 拆出约束，使用 `.mpr` 则可以从约束重新建立绝对值上界。"
 
 /-- 绝对值上界等价于正反两个不等式。 -/
-TheoremDoc abs_le as "abs_le" in "绝对值与距离"
+TheoremDoc abs_le as "abs_le" in "序与不等式"
 NewTheorem abs_le

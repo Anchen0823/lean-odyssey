@@ -14,5 +14,5 @@ Statement (m c a b : ℕ) (hc : m.Coprime c) (h : c * a ≡ c * b [MOD m]) : a �
 Conclusion "与模数互素的因子可以从同余式两边消去。对于一般因子，不能直接套用普通等式的约分直觉。"
 
 /-- 与模数互素的因子可以从同余式两侧约去。 -/
-TheoremDoc Nat.ModEq.cancel_left_of_coprime as "Nat.ModEq.cancel_left_of_coprime" in "同余算术"
+TheoremDoc Nat.ModEq.cancel_left_of_coprime as "Nat.ModEq.cancel_left_of_coprime" in "同余与模幂"
 NewTheorem Nat.ModEq.cancel_left_of_coprime

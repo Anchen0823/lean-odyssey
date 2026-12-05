@@ -18,5 +18,5 @@ Statement {Ω : Type*} [Fintype Ω] (P : FiniteLaw Ω) : P.mass Finset.univ = 1 
 Conclusion "所有可能结果的概率总和为 1。归一化保证了概率的尺度；后面估计任意事件的概率上界时，会使用这一总量限制。"
 
 /-- 全样本空间的权重和为一。 -/
-TheoremDoc Odyssey.FiniteLaw.total as "Odyssey.FiniteLaw.total" in "有限概率"
+TheoremDoc Odyssey.FiniteLaw.total as "Odyssey.FiniteLaw.total" in "有限概率与耦合"
 NewTheorem Odyssey.FiniteLaw.total

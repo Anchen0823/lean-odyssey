@@ -14,5 +14,5 @@ Statement (f : Nat → Nat) (hf : Function.Surjective f) (y : Nat) : ∃ x, f x 
 Conclusion "满射提供的是原像见证，而不是输入的唯一性。它和单射解决的是两种不同的问题。"
 
 /-- 满射：每个输出值都有原像。 -/
-DefinitionDoc Function.Surjective as "Surjective" in "函数"
+DefinitionDoc Function.Surjective as "Surjective" in "函数与等价"
 NewDefinition Function.Surjective

@@ -16,5 +16,5 @@ Statement (x u v : ℝ) : (x<u ∧ x<v) ↔ x<min u v := by
 Conclusion "最小上界保留了两个严格条件。与上一关结合，就能将同一实变量的多条上下界压缩成区间。"
 
 /-- 小于最小值等价于分别严格小于两个输入。 -/
-TheoremDoc lt_min_iff as "lt_min_iff" in "区间约束与可行解"
+TheoremDoc lt_min_iff as "lt_min_iff" in "序与不等式"
 NewTheorem lt_min_iff

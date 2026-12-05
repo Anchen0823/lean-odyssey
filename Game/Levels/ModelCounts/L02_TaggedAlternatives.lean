@@ -18,5 +18,5 @@ Statement (m n : ℕ) : Fintype.card (Fin m ⊕ Fin n)=m+n := by
 Conclusion "乘积表示同时作两个选择，和类型表示在两个互斥类别中选择一个。类别标签保证加法计数不会重复。"
 
 /-- 互斥的带标签分支按加法计数。 -/
-TheoremDoc Fintype.card_sum as "Fintype.card_sum" in "有限计数"
+TheoremDoc Fintype.card_sum as "Fintype.card_sum" in "有限集合"
 NewTheorem Fintype.card_sum

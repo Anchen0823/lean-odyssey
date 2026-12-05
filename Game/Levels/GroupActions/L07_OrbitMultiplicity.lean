@@ -23,19 +23,19 @@ theorem OdysseyAction.multiplicity {G X : Type*} [Group G] [MulAction G X] [Fini
   MyGame.GroupActions.level7 (G:=G) x
 
 /-- 轨道与稳定子的大小相乘得到有限群的阶。 -/
-TheoremDoc OdysseyAction.multiplicity as "OdysseyAction.multiplicity" in "群作用"
+TheoremDoc OdysseyAction.multiplicity as "OdysseyAction.multiplicity" in "群作用与指数"
 
 /-- 轨道与稳定子的积同群元素之间的等价。 -/
-DefinitionDoc MulAction.orbitProdStabilizerEquivGroup as "MulAction.orbitProdStabilizerEquivGroup" in "群作用"
+DefinitionDoc MulAction.orbitProdStabilizerEquivGroup as "MulAction.orbitProdStabilizerEquivGroup" in "群与环"
 
 /-- 积类型的自然数基数按乘法计算。 -/
-TheoremDoc Nat.card_prod as "Nat.card_prod" in "群作用"
+TheoremDoc Nat.card_prod as "Nat.card_prod" in "群作用与指数"
 
 /-- 类型等价保持自然数基数。 -/
-TheoremDoc Nat.card_congr as "Nat.card_congr" in "群作用"
+TheoremDoc Nat.card_congr as "Nat.card_congr" in "群作用与指数"
 
 NewTheorem OdysseyAction.multiplicity Nat.card_prod Nat.card_congr
 
 /-- 以自然数表示类型的大小，在有限群中用于数元素和状态。 -/
-DefinitionDoc Nat.card as "Nat.card" in "群作用"
+DefinitionDoc Nat.card as "Nat.card" in "群与环"
 NewDefinition MulAction.orbitProdStabilizerEquivGroup Nat.card

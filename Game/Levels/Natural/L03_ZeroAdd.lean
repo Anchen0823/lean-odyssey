@@ -18,6 +18,6 @@ Conclusion "你完成了第一份归纳证明。归纳假设只保证较小的 k
 /-- 对自然数使用 induction n with；分别证明 zero 与 succ 分支。 -/
 TacticDoc induction
 /-- 将同一函数作用于等式的两侧。 -/
-TheoremDoc congrArg as "congrArg" in "等式"
+TheoremDoc congrArg as "congrArg" in "逻辑与等式"
 NewTheorem congrArg
 NewTactic induction

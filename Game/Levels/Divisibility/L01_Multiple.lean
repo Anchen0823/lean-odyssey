@@ -15,5 +15,5 @@ Statement (d k : Int) : d ∣ d * k := by
 Conclusion "整除证明需要商与乘法等式，而不是计算一个浮点商。这一定义也涵盖零和负整数。"
 
 /-- 对整数，d ∣ a 表示存在整数 k 使 a = d * k。 -/
-DefinitionDoc Dvd.dvd as "∣（整除）" in "整除"
+DefinitionDoc Dvd.dvd as "∣（整除）" in "自然数与整除"
 NewDefinition Dvd.dvd

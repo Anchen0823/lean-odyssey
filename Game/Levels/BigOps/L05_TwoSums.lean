@@ -15,5 +15,5 @@ Statement (s : Finset Nat) (f g : Nat → Nat) : (∑ i ∈ s, (f i + g i)) = (�
 Conclusion "有限求和对逐点加法满足分配律。以后处理期望、矩阵乘积等包含求和的表达式时，可以用这一性质分离不同部分。"
 
 /-- 有限和在逐点加法上可分配。 -/
-TheoremDoc Finset.sum_add_distrib as "Finset.sum_add_distrib" in "有限运算"
+TheoremDoc Finset.sum_add_distrib as "Finset.sum_add_distrib" in "有限和与计数"
 NewTheorem Finset.sum_add_distrib

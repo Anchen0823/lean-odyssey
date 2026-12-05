@@ -17,7 +17,7 @@ Statement {F : Type*} [Field F] (x y : F) (h : x ≠ y) : (basisDivisor x y).eva
 Conclusion "这种因子能保留一个节点的样本，同时消除另一个节点的贡献。不同节点的条件保证归一化分母不为零。"
 
 /-- 用于区分两个节点的一次插值因子。 -/
-DefinitionDoc Lagrange.basisDivisor as "Lagrange.basisDivisor" in "插值"
+DefinitionDoc Lagrange.basisDivisor as "Lagrange.basisDivisor" in "多项式与插值"
 
 /-- 基本因子在右节点取零。 -/
 TheoremDoc Lagrange.eval_basisDivisor_right as "Lagrange.eval_basisDivisor_right" in "插值"

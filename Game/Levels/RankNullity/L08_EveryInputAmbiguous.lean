@@ -24,8 +24,8 @@ theorem OdysseyRank.ambiguous {K V W : Type*} [Field K] [AddCommGroup V] [Module
   MyGame.RankNullity.level8 f h x
 
 /-- 降维的线性映射在每个输入处都有不可区分的另一输入。 -/
-TheoremDoc OdysseyRank.ambiguous as "OdysseyRank.ambiguous" in "秩与零化度"
+TheoremDoc OdysseyRank.ambiguous as "OdysseyRank.ambiguous" in "维数与投影"
 
 /-- 加法等式两边相同的左加数可同时消去。 -/
-TheoremDoc add_left_cancel as "add_left_cancel" in "秩与零化度"
+TheoremDoc add_left_cancel as "add_left_cancel" in "维数与投影"
 NewTheorem OdysseyRank.ambiguous add_left_cancel

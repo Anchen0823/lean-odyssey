@@ -20,5 +20,5 @@ Statement (f : ℝ → ℝ) (a m n : ℝ) (hm : HasDerivAt f m a) (hn : HasDeriv
 Conclusion "导数在给定点处唯一。多个不同的证明过程可以得到同一个导数值；关键是它们证明的是同一函数在同一点的导数。"
 
 /-- 同一点的点导数唯一。 -/
-TheoremDoc HasDerivAt.unique as "HasDerivAt.unique" in "一元微分"
+TheoremDoc HasDerivAt.unique as "HasDerivAt.unique" in "微分与积分"
 NewTheorem HasDerivAt.unique

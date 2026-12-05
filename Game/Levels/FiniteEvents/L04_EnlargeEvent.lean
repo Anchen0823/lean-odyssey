@@ -18,8 +18,8 @@ Statement {Ω : Type*} [Fintype Ω] (P : FiniteLaw Ω) {s t : Finset Ω} (h : s 
 Conclusion "概率对事件包含关系保持单调。用非负权重求和时可以直接比较两个集合的大小关系；若允许负权重，这个推理就不再可靠。"
 
 /-- 增加非负项的有限和不会减少。 -/
-TheoremDoc Finset.sum_le_sum_of_subset_of_nonneg as "Finset.sum_le_sum_of_subset_of_nonneg" in "有限概率"
+TheoremDoc Finset.sum_le_sum_of_subset_of_nonneg as "Finset.sum_le_sum_of_subset_of_nonneg" in "有限概率与耦合"
 
 /-- 每个样本点的权重非负。 -/
-TheoremDoc Odyssey.FiniteLaw.nonneg as "Odyssey.FiniteLaw.nonneg" in "有限概率"
+TheoremDoc Odyssey.FiniteLaw.nonneg as "Odyssey.FiniteLaw.nonneg" in "有限概率与耦合"
 NewTheorem Finset.sum_le_sum_of_subset_of_nonneg Odyssey.FiniteLaw.nonneg

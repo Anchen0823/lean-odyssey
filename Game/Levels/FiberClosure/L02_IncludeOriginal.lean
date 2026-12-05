@@ -17,5 +17,5 @@ Statement {α β : Type*} (f : α → β) (s : Set α) : s ⊆ fiberHull f s := 
 Conclusion "补全具有扩张性：原集合总是包含在补全结果中。这一点不依赖 f 是单射还是满射。"
 
 /-- 集合包含在自身像的原像中。 -/
-TheoremDoc Set.subset_preimage_image as "Set.subset_preimage_image" in "集合补全"
+TheoremDoc Set.subset_preimage_image as "Set.subset_preimage_image" in "集合与划分"
 NewTheorem Set.subset_preimage_image

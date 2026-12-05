@@ -23,5 +23,5 @@ Statement (u : ℕ → ℝ) (a : ℝ) (ha : 0 < a) (hu : Filter.Tendsto u Filter
 Conclusion "正极限保证数列最终为正，但不保证前面每项都为正。这里用 a / 2 作为半径，将极限与零之间的间隔转化为严格下界。"
 
 /-- 将严格的绝对值上界拆成严格的下界和上界。 -/
-TheoremDoc abs_lt as "abs_lt" in "数列极限"
+TheoremDoc abs_lt as "abs_lt" in "极限与级数"
 NewTheorem abs_lt

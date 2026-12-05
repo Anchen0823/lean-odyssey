@@ -18,9 +18,9 @@ Statement (m n : ℕ) : Fintype.card (Fin m × Fin n) = m*n := by
 Conclusion "乘积类型的基数遵循乘法原理。即使其中一个编号表为空，公式仍然成立，此时不存在完整的通行证。"
 
 /-- 有序对的总数是两坐标选择数的乘积。 -/
-TheoremDoc Fintype.card_prod as "Fintype.card_prod" in "有限计数"
+TheoremDoc Fintype.card_prod as "Fintype.card_prod" in "有限集合"
 NewTheorem Fintype.card_prod
 
 /-- 有限类型中所有元素的数目。 -/
-DefinitionDoc Fintype.card as "Fintype.card" in "有限计数"
+DefinitionDoc Fintype.card as "Fintype.card" in "有限集合与计数"
 NewDefinition Fintype.card

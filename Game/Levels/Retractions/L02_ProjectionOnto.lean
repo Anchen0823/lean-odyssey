@@ -17,5 +17,5 @@ Statement {α β : Type*} (embed : α → β) (project : β → α) (recover : L
 Conclusion "左逆关系同时保证 embed 单射和 project 满射。两种结论关注的函数不同，不能交换它们。"
 
 /-- 具有右逆的解码器满射。 -/
-TheoremDoc Function.LeftInverse.surjective as "Function.LeftInverse.surjective" in "恢复函数"
+TheoremDoc Function.LeftInverse.surjective as "Function.LeftInverse.surjective" in "函数与等价"
 NewTheorem Function.LeftInverse.surjective

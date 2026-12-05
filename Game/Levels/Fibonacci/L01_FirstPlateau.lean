@@ -16,5 +16,5 @@ Statement : Nat.fib 1 = Nat.fib 2 ∧ Nat.fib 2 < Nat.fib 3 := by
 Conclusion "斐波那契数列从 1、1、2 开始。严格增长的结论需要注意下标范围；有限个边界情形有时决定了定理应当怎样陈述。"
 
 /-- 从零与一开始，后两项按相邻和递推的自然数列。 -/
-DefinitionDoc Nat.fib as "Nat.fib" in "斐波那契"
+DefinitionDoc Nat.fib as "Nat.fib" in "自然数与整除"
 NewDefinition Nat.fib

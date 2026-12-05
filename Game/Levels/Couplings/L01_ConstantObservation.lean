@@ -16,5 +16,5 @@ Statement {Ω α : Type*} [Fintype Ω] [DecidableEq α] (P : FiniteLaw Ω) (a : 
 Conclusion "常值观测的输出分布集中在 a 上，因此任意事件的概率只能是 0 或 1。这里不要求原来的样本空间只有一个元素。"
 
 /-- 同一次有限抽样落入观测事件的权重总和。 -/
-DefinitionDoc Odyssey.FiniteLaw.observe as "Odyssey.FiniteLaw.observe" in "共享抽样与耦合误差"
+DefinitionDoc Odyssey.FiniteLaw.observe as "Odyssey.FiniteLaw.observe" in "概率与统计"
 NewDefinition Odyssey.FiniteLaw.observe

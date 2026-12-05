@@ -20,8 +20,8 @@ Statement {K V W : Type*} [Field K] [AddCommGroup V] [Module K V] [AddCommGroup 
 Conclusion "任何左逆都会迫使原映射是单射；严格降维的线性映射却具有非零核向量。因此即使解码器是任意函数，也无法从相同的输出恢复两个不同输入。"
 
 /-- 若可以从输出恢复每个输入，原映射一定单射。 -/
-TheoremDoc Function.LeftInverse.injective as "Function.LeftInverse.injective" in "秩与零化度"
+TheoremDoc Function.LeftInverse.injective as "Function.LeftInverse.injective" in "维数与投影"
 
 /-- 加法同态或线性映射把零向量送到零。 -/
-TheoremDoc map_zero as "map_zero" in "秩与零化度"
+TheoremDoc map_zero as "map_zero" in "维数与投影"
 NewTheorem Function.LeftInverse.injective map_zero

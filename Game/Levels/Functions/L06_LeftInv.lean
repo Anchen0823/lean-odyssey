@@ -15,5 +15,5 @@ Statement (f g : Nat → Nat) (h : ∀ x, g (f x) = x) : Function.Injective f :=
 Conclusion "左逆保证每个输入都能从自己的输出恢复，因此 f 不可能将两个不同输入送到同一个结果。"
 
 /-- 将等式方向翻转。 -/
-TheoremDoc Eq.symm as "Eq.symm" in "等式"
+TheoremDoc Eq.symm as "Eq.symm" in "逻辑与等式"
 NewTheorem Eq.symm

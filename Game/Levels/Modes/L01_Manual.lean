@@ -23,7 +23,7 @@ Conclusion "这份记录显式说明了两个数学选择：取哪两项的差�
 TacticDoc apply
 NewTactic apply
 /-- 差 y - x 非负当且仅当 x ≤ y。 -/
-TheoremDoc sub_nonneg as "sub_nonneg" in "实数"
+TheoremDoc sub_nonneg as "sub_nonneg" in "序与不等式"
 NewTheorem sub_nonneg
 OnlyTactic apply «have» ring rw exact
 OnlyTheorem sub_nonneg sq_nonneg

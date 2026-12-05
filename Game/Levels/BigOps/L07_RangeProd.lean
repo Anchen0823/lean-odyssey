@@ -15,8 +15,8 @@ Statement (f : Nat → Nat) (n : Nat) : (∏ i ∈ Finset.range (n + 1), f i) = 
 Conclusion "求和与乘积具有相似的递推结构。`sum_range_succ` 和 `prod_range_succ` 的名称体现了这层联系，但运算和单位元并不相同。"
 
 /-- 把范围末尾的最后一个因子拆出来。 -/
-TheoremDoc Finset.prod_range_succ as "Finset.prod_range_succ" in "有限运算"
+TheoremDoc Finset.prod_range_succ as "Finset.prod_range_succ" in "有限和与计数"
 
 /-- 把后继次幂拆成原来的幂乘一个因子。 -/
-TheoremDoc pow_succ as "pow_succ" in "有限乘积"
+TheoremDoc pow_succ as "pow_succ" in "有限和与计数"
 NewTheorem Finset.prod_range_succ pow_succ

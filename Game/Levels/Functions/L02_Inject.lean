@@ -14,5 +14,5 @@ Statement (f : Nat → Nat) (hf : Function.Injective f) (x y : Nat) (h : f x = f
 Conclusion "单射不保证每个编号都能出现，但保证已经出现的编号不会来自两个不同输入。区分这两件事，对理解满射很重要。"
 
 /-- 单射：像相同的两个输入必相同。 -/
-DefinitionDoc Function.Injective as "Injective" in "函数"
+DefinitionDoc Function.Injective as "Injective" in "函数与等价"
 NewDefinition Function.Injective

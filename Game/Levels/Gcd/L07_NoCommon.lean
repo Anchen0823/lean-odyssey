@@ -16,14 +16,14 @@ Statement (a b d : Nat) (hab : Nat.Coprime a b) (ha : d ∣ a) (hb : d ∣ b) : 
 Conclusion "互素的两个自然数没有大于 1 的公因数。通过最大公约数的刻画，你可以将互素性用于任意公共整除条件，而不仅仅是计算 gcd。"
 
 /-- 互素表示最大公约数等于一。 -/
-TheoremDoc Nat.coprime_iff_gcd_eq_one as "Nat.coprime_iff_gcd_eq_one" in "数论"
+TheoremDoc Nat.coprime_iff_gcd_eq_one as "Nat.coprime_iff_gcd_eq_one" in "自然数与整除"
 /-- 自然数整除一当且仅当该数等于一。 -/
-TheoremDoc Nat.dvd_one as "Nat.dvd_one" in "数论"
+TheoremDoc Nat.dvd_one as "Nat.dvd_one" in "自然数与整除"
 
 /-- Nat.Coprime a b 表示 a 与 b 的最大公约数为一。 -/
-DefinitionDoc Nat.Coprime as "Nat.Coprime" in "数论"
+DefinitionDoc Nat.Coprime as "Nat.Coprime" in "自然数与整除"
 NewDefinition Nat.Coprime
 
 /-- 交换两个数的位置保留互素条件。 -/
-TheoremDoc Nat.Coprime.symm as "Nat.Coprime.symm" in "最大公约数"
+TheoremDoc Nat.Coprime.symm as "Nat.Coprime.symm" in "自然数与整除"
 NewTheorem Nat.coprime_iff_gcd_eq_one Nat.dvd_one Nat.Coprime.symm

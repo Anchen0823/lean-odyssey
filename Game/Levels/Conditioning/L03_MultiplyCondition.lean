@@ -23,11 +23,11 @@ theorem OdysseyCondition.product {Ω : Type*} [Fintype Ω] [DecidableEq Ω] (P :
   MyGame.Conditioning.level3 P a b hb
 
 /-- 将条件概率乘回条件事件的概率，得到原空间里交事件的概率。 -/
-TheoremDoc OdysseyCondition.product as "OdysseyCondition.product" in "条件概率"
+TheoremDoc OdysseyCondition.product as "OdysseyCondition.product" in "有限概率与耦合"
 
 /-- 非零分母除后再乘可消去。 -/
-TheoremDoc div_mul_cancel₀ as "div_mul_cancel₀" in "条件概率"
+TheoremDoc div_mul_cancel₀ as "div_mul_cancel₀" in "有限概率与耦合"
 
 /-- 由一个明确的正数条件取得非零条件。 -/
-TheoremDoc ne_of_gt as "ne_of_gt" in "条件概率"
+TheoremDoc ne_of_gt as "ne_of_gt" in "有限概率与耦合"
 NewTheorem OdysseyCondition.product div_mul_cancel₀ ne_of_gt

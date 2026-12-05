@@ -14,5 +14,5 @@ Statement (a b k : Nat) : Nat.gcd a (b + k * a) = Nat.gcd a b := by
 Conclusion "在一个输入上加上另一个输入的整数倍，保持最大公约数。类似的保持结构思想也会出现在矩阵的行变换中。"
 
 /-- 在第二个参数中加上第一个参数的整数倍保留 gcd。 -/
-TheoremDoc Nat.gcd_add_mul_right_right as "Nat.gcd_add_mul_right_right" in "数论"
+TheoremDoc Nat.gcd_add_mul_right_right as "Nat.gcd_add_mul_right_right" in "自然数与整除"
 NewTheorem Nat.gcd_add_mul_right_right

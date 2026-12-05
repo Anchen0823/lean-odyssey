@@ -21,8 +21,8 @@ Statement (f : ℕ → ℝ) (s t : ℝ) (hs : HasSum f s) (ht : HasSum f t) : s=
 Conclusion "同一个实数级数若具有两个求和证书，它们的和值必然相等。证明唯一性与实际计算和值是两个不同的任务。"
 
 /-- 一个实数序列的无穷和唯一。 -/
-TheoremDoc HasSum.unique as "HasSum.unique" in "无穷级数"
+TheoremDoc HasSum.unique as "HasSum.unique" in "极限与级数"
 
 /-- 用收敛证书识别 tsum 的值。 -/
-TheoremDoc HasSum.tsum_eq as "HasSum.tsum_eq" in "无穷级数"
+TheoremDoc HasSum.tsum_eq as "HasSum.tsum_eq" in "极限与级数"
 NewTheorem HasSum.unique HasSum.tsum_eq

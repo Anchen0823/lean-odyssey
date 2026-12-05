@@ -16,14 +16,14 @@ Statement (v : ℕ → Bool) (i : ℕ) (on : v i=true) : (Formula.atom i).eval v
 Conclusion "原子公式的语法只记录编号，真假则由赋值决定。接下来将逐层解释逻辑联结词。"
 
 /-- 由编号原子、否定、合取、析取递归构成的语法树。 -/
-DefinitionDoc OdysseyLogic.Formula as "OdysseyLogic.Formula" in "命题语义"
+DefinitionDoc OdysseyLogic.Formula as "OdysseyLogic.Formula" in "逻辑与等式"
 
 /-- 用一份布尔赋值解释命题公式。 -/
-DefinitionDoc OdysseyLogic.Formula.eval as "OdysseyLogic.Formula.eval" in "命题语义"
+DefinitionDoc OdysseyLogic.Formula.eval as "OdysseyLogic.Formula.eval" in "逻辑与等式"
 
 /-- 布尔值真，对应开关打开。 -/
-DefinitionDoc Bool.true as "Bool.true" in "命题语义"
+DefinitionDoc Bool.true as "Bool.true" in "逻辑与等式"
 
 /-- 布尔值假，对应开关关闭。 -/
-DefinitionDoc Bool.false as "Bool.false" in "命题语义"
+DefinitionDoc Bool.false as "Bool.false" in "逻辑与等式"
 NewDefinition OdysseyLogic.Formula OdysseyLogic.Formula.eval Bool.true Bool.false

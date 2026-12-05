@@ -16,7 +16,7 @@ Statement (m n a b x : ℕ) (hx : x ≡ a [MOD m]) (hy : x ≡ b [MOD n]) : a �
 Conclusion "公共解存在时，两个余数必须在最大公约数模下同余。这是一般中国剩余定理中的相容条件。"
 
 /-- 交换同余式的两个代表元。 -/
-TheoremDoc Nat.ModEq.symm as "Nat.ModEq.symm" in "同余算术"
+TheoremDoc Nat.ModEq.symm as "Nat.ModEq.symm" in "同余与模幂"
 /-- 通过一个公共代表元连接两条同模数的同余式。 -/
-TheoremDoc Nat.ModEq.trans as "Nat.ModEq.trans" in "同余算术"
+TheoremDoc Nat.ModEq.trans as "Nat.ModEq.trans" in "同余与模幂"
 NewTheorem Nat.ModEq.symm Nat.ModEq.trans

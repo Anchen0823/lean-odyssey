@@ -17,5 +17,5 @@ Statement (n d : ℕ) (hd : 0<d) (step : d≤n) : n-d<n := by
 Conclusion "严格下降的自然数度量保证递归不能无限调用。正除数条件是关键：若 d=0，扣减就不会改变输入。"
 
 /-- 从正数中减去一个正数会严格减小。 -/
-TheoremDoc Nat.sub_lt as "Nat.sub_lt" in "强归纳与商余算法"
+TheoremDoc Nat.sub_lt as "Nat.sub_lt" in "商余与归纳"
 NewTheorem Nat.sub_lt

@@ -16,9 +16,9 @@ Statement {R S : Type*} [CommRing R] [CommRing S] (I : Ideal R) (f : R →+* S) 
 Conclusion "降到商环的同态在商类上的取值由任一代表元的 f 值决定。`kills` 是构造良好定义映射的前提，不是额外的数值参数。"
 
 /-- 降到商环的映射在代表元上与原映射一致。 -/
-TheoremDoc Ideal.Quotient.lift_mk as "Ideal.Quotient.lift_mk" in "商环"
+TheoremDoc Ideal.Quotient.lift_mk as "Ideal.Quotient.lift_mk" in "环与商环"
 NewTheorem Ideal.Quotient.lift_mk
 
 /-- 原环同态在理想上为零时，沿商映射得到一个新同态。 -/
-DefinitionDoc Ideal.Quotient.lift as "Ideal.Quotient.lift" in "商环"
+DefinitionDoc Ideal.Quotient.lift as "Ideal.Quotient.lift" in "群与环"
 NewDefinition Ideal.Quotient.lift

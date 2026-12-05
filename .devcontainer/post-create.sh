@@ -54,6 +54,8 @@ modules=(
   Mathlib.LinearAlgebra.Matrix.Notation
   Mathlib.LinearAlgebra.Matrix.ToLin
   Mathlib.Tactic.FinCases
+  Mathlib.Tactic.Convert
+  Mathlib.Tactic.IntervalCases
   Mathlib.Topology.Instances.Real.Lemmas
   Mathlib.Analysis.Calculus.Deriv.Pow
   Mathlib.Analysis.Calculus.Deriv.Comp

@@ -18,9 +18,9 @@ Statement (R : Type*) [Ring R] (p n : ℕ) [CharP R p] (h : p ∣ n) : (n:R)=0 :
 Conclusion "环的特征决定哪些自然数系数会消失。利用 CharP 的刻画，可以将环中的等式转为自然数整除问题。"
 
 /-- 记录哪些自然数系数在环中等于零。 -/
-DefinitionDoc CharP as "CharP" in "环的特征与幂映射"
+DefinitionDoc CharP as "CharP" in "群与环"
 
 /-- 自然数系数消失当且仅当它是特征的倍数。 -/
-TheoremDoc CharP.cast_eq_zero_iff as "CharP.cast_eq_zero_iff" in "环的特征与幂映射"
+TheoremDoc CharP.cast_eq_zero_iff as "CharP.cast_eq_zero_iff" in "环与商环"
 NewDefinition CharP
 NewTheorem CharP.cast_eq_zero_iff

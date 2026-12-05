@@ -15,7 +15,7 @@ Statement (u : Nat → Nat) (step : ∀ k, u k ≤ u (k + 1)) (n : Nat) : u 0 �
 Conclusion "相邻项不减可以推出初项是所有项的下界。每一步只需将已有的全程下界与新的一步不等式连接起来。"
 
 /-- 自然数不大于自身。 -/
-TheoremDoc Nat.le_refl as "Nat.le_refl" in "自然数"
+TheoremDoc Nat.le_refl as "Nat.le_refl" in "自然数与整除"
 /-- 将两段自然数的上界连起来。 -/
-TheoremDoc Nat.le_trans as "Nat.le_trans" in "自然数"
+TheoremDoc Nat.le_trans as "Nat.le_trans" in "自然数与整除"
 NewTheorem Nat.le_refl Nat.le_trans

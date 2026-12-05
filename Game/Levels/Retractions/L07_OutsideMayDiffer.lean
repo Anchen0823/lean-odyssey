@@ -17,5 +17,5 @@ Statement : ∃ g h : Option ℕ → ℕ, LeftInverse g some ∧ LeftInverse h s
 Conclusion "左逆定律只约束实际编码上的取值。像外的默认行为需要额外规格来确定，不能从左逆性质直接推出。"
 
 /-- 在 some 情形返回所存值，在 none 情形使用指定默认值。 -/
-DefinitionDoc Option.getD as "Option.getD" in "恢复函数"
+DefinitionDoc Option.getD as "Option.getD" in "函数与等价"
 NewDefinition Option.getD

@@ -15,5 +15,5 @@ Statement {G : Type*} [Group G] (H : Subgroup G) (x y : G) : (x : G ⧸ H)=(y : 
 Conclusion "左陪集把群元素按子群划分成等价类。仅有子群就足以定义陪集类型；如果要进一步使它成为商群，还需要正规性条件。"
 
 /-- 两个左陪集相等当且仅当相对位移落在子群中。 -/
-TheoremDoc QuotientGroup.eq as "QuotientGroup.eq" in "陪集与指数"
+TheoremDoc QuotientGroup.eq as "QuotientGroup.eq" in "群作用与指数"
 NewTheorem QuotientGroup.eq

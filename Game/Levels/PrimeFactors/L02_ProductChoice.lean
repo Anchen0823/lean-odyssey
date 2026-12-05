@@ -15,5 +15,5 @@ Statement (p a b : ℕ) (hp : Nat.Prime p) (h : p ∣ a*b) (ha : ¬p ∣ a) : p 
 Conclusion "素数的这个性质使因子能够沿乘积追踪。对于一般合数，整除乘积并不保证整除其中某个因子，例如 6 整除 2*3。"
 
 /-- 素数整除乘积当且仅当它整除至少一个因子。 -/
-TheoremDoc Nat.Prime.dvd_mul as "Nat.Prime.dvd_mul" in "素因数"
+TheoremDoc Nat.Prime.dvd_mul as "Nat.Prime.dvd_mul" in "素因数与整除"
 NewTheorem Nat.Prime.dvd_mul

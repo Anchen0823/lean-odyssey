@@ -15,12 +15,12 @@ Statement {K V : Type*} [Field K] [AddCommGroup V] [Module K V] {n : ℕ} (b : M
 Conclusion "每个基向量在自身位置的坐标为 1，在其他位置为 0。这条规则将抽象的基与熟悉的标准单位向量联系起来。"
 
 /-- 一个基向量在自身编号的坐标为一，在其他位置为零。 -/
-TheoremDoc Module.Basis.repr_self_apply as "Module.Basis.repr_self_apply" in "基与维数"
+TheoremDoc Module.Basis.repr_self_apply as "Module.Basis.repr_self_apply" in "维数与投影"
 NewTheorem Module.Basis.repr_self_apply
 
 /-- 一组基将向量与有限支撑的坐标函数对应起来。 -/
-DefinitionDoc Module.Basis as "Module.Basis" in "基与维数"
+DefinitionDoc Module.Basis as "Module.Basis" in "线性代数与矩阵"
 
 /-- 取向量在给定基中的坐标表示。 -/
-DefinitionDoc Module.Basis.repr as "Module.Basis.repr" in "基与维数"
+DefinitionDoc Module.Basis.repr as "Module.Basis.repr" in "线性代数与矩阵"
 NewDefinition Module.Basis Module.Basis.repr

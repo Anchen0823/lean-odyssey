@@ -18,9 +18,9 @@ Statement {G X : Type*} [Group G] [MulAction G X] (g : G) (x y : X) (h : g • x
 Conclusion "轨道成员关系是一项存在性声明，需要提供能够将起点变成目标的操作。"
 
 /-- 指定状态在所有群元素作用下可到达的点。 -/
-DefinitionDoc MulAction.orbit as "MulAction.orbit" in "群作用"
+DefinitionDoc MulAction.orbit as "MulAction.orbit" in "群与环"
 
 /-- 可以用一个群元素作为可达性的证据。 -/
-TheoremDoc MulAction.mem_orbit_iff as "MulAction.mem_orbit_iff" in "群作用"
+TheoremDoc MulAction.mem_orbit_iff as "MulAction.mem_orbit_iff" in "群作用与指数"
 NewDefinition MulAction.orbit
 NewTheorem MulAction.mem_orbit_iff

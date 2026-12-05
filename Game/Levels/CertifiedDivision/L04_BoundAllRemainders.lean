@@ -26,10 +26,10 @@ theorem OdysseyDiv.bound (d : ℕ) (hd : 0<d) (n : ℕ) : (divide d hd n).2<d :=
   MyGame.CertifiedDivision.level4 d hd n
 
 /-- 递归算法的余数始终严格小于正除数。 -/
-TheoremDoc OdysseyDiv.bound as "OdysseyDiv.bound" in "商余算法"
+TheoremDoc OdysseyDiv.bound as "OdysseyDiv.bound" in "商余与归纳"
 
 /-- 证明一个自然数的性质时，可使用对所有更小自然数的归纳结论。 -/
-TheoremDoc Nat.strong_induction_on as "Nat.strong_induction_on" in "强归纳与商余算法"
+TheoremDoc Nat.strong_induction_on as "Nat.strong_induction_on" in "商余与归纳"
 NewTheorem OdysseyDiv.bound Nat.strong_induction_on
 
 /-- 依照当前匹配或条件表达式的不同分支拆开目标。 -/

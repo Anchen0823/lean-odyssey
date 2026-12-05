@@ -17,5 +17,5 @@ Statement (A B : Matrix (Fin 2) (Fin 2) ℤ) (v : Fin 2 → ℤ) : (A * B).mulVe
 Conclusion "AB 对应先执行 B，再执行 A。这与函数复合一样，运算的书写顺序和实际作用顺序相反。"
 
 /-- 连续作用两个矩阵等价于先计算它们的乘积。 -/
-TheoremDoc Matrix.mulVec_mulVec as "Matrix.mulVec_mulVec" in "矩阵"
+TheoremDoc Matrix.mulVec_mulVec as "Matrix.mulVec_mulVec" in "矩阵与行列式"
 NewTheorem Matrix.mulVec_mulVec

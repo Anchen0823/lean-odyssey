@@ -15,5 +15,5 @@ Statement (n k : ℕ) : n.choose (k+1) * (k+1) = n.choose k * (n-k) := by
 Conclusion "双计数通过改变选择顺序得到恒等式。使用乘法形式还能避免先除以 k + 1 再处理自然数整除的额外问题。"
 
 /-- 两种顺序计算有标记成员的子集。 -/
-TheoremDoc Nat.choose_succ_right_eq as "Nat.choose_succ_right_eq" in "二项式计数"
+TheoremDoc Nat.choose_succ_right_eq as "Nat.choose_succ_right_eq" in "组合计数"
 NewTheorem Nat.choose_succ_right_eq

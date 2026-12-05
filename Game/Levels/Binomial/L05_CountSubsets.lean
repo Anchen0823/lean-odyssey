@@ -15,9 +15,9 @@ Statement (s : Finset ℕ) (k : ℕ) : (s.powersetCard k).card = s.card.choose k
 Conclusion "你把抽象的组合数与实际可枚举的对象联系起来。以后遇到固定大小的子集计数，可以先将它改写为组合数，再使用数值定理。"
 
 /-- 固定大小的一层子集，其基数是一个二项式系数。 -/
-TheoremDoc Finset.card_powersetCard as "Finset.card_powersetCard" in "二项式计数"
+TheoremDoc Finset.card_powersetCard as "Finset.card_powersetCard" in "组合计数"
 NewTheorem Finset.card_powersetCard
 
 /-- 按给定大小枚举一个有限集合的子集。 -/
-DefinitionDoc Finset.powersetCard as "Finset.powersetCard" in "二项式计数"
+DefinitionDoc Finset.powersetCard as "Finset.powersetCard" in "有限集合与计数"
 NewDefinition Finset.powersetCard

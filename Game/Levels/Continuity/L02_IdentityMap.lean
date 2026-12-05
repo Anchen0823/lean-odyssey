@@ -20,5 +20,5 @@ Statement (a : ℝ) : ContinuousAt (fun x : ℝ => x) a := by
 Conclusion "恒等函数不会放大误差，因此 δ = ε 就能满足定义。构造连续性证明通常从寻找这样的输入半径开始。"
 
 /-- ContinuousAt f a 要求 f 在 a 附近的像可以任意接近 f a。 -/
-DefinitionDoc ContinuousAt as "ContinuousAt" in "连续性"
+DefinitionDoc ContinuousAt as "ContinuousAt" in "极限与微积分"
 NewDefinition ContinuousAt

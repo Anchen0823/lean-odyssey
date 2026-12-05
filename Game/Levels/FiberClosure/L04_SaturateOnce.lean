@@ -20,5 +20,5 @@ Statement {α β : Type*} (f : α → β) (s : Set α) : fiberHull f (fiberHull 
 Conclusion "纤维补全具有幂等性。扩张性、单调性和幂等性共同说明它是一个闭包运算；第一次补全已经包含全部相关纤维。"
 
 /-- 两个集合相互包含时相等。 -/
-TheoremDoc Set.Subset.antisymm as "Set.Subset.antisymm" in "集合补全"
+TheoremDoc Set.Subset.antisymm as "Set.Subset.antisymm" in "集合与划分"
 NewTheorem Set.Subset.antisymm

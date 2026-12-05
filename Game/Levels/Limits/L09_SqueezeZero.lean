@@ -22,8 +22,8 @@ Statement (u v : ℕ → ℝ) (hu : Filter.Tendsto u Filter.atTop (𝓝 0)) (low
 Conclusion "非负的 v 被夹在 0 与趋零的 u 之间，因此可以继承 u 的尾部误差界。夹逼定理说明，有时不需要知道数列的具体公式也能证明收敛。"
 
 /-- 连接一个非严格上界和一个严格上界。 -/
-TheoremDoc lt_of_le_of_lt as "lt_of_le_of_lt" in "数列极限"
+TheoremDoc lt_of_le_of_lt as "lt_of_le_of_lt" in "极限与级数"
 
 /-- 任意实数不超过自身的绝对值。 -/
-TheoremDoc le_abs_self as "le_abs_self" in "数列极限"
+TheoremDoc le_abs_self as "le_abs_self" in "极限与级数"
 NewTheorem lt_of_le_of_lt le_abs_self

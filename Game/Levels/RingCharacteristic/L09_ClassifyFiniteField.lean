@@ -22,5 +22,5 @@ Statement (K : Type*) [Field K] (p : ℕ) [CharP K p] (a : ((14:ℕ):K)=0) (b : 
 Conclusion "特征必须同时整除 14 与 21，因此整除它们的最大公约数 7。域的特征不能是 1，剩下的唯一候选就是 7。"
 
 /-- 非平凡环的特征不能等于一。 -/
-TheoremDoc CharP.char_ne_one as "CharP.char_ne_one" in "环的特征与幂映射"
+TheoremDoc CharP.char_ne_one as "CharP.char_ne_one" in "环与商环"
 NewTheorem CharP.char_ne_one

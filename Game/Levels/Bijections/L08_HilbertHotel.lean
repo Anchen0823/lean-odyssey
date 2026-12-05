@@ -18,13 +18,13 @@ Statement : ∃ e : Option ℕ ≃ ℕ, e none=0 ∧ ∀ n, e (some n)=n+1 := by
 Conclusion "新客住零号房，旧住客全部后移一格。反向根据房号为零或后继恢复住客身份，证明两种往返都不丢失信息。这说明无限集合可以与加入新元素后的集合等势。"
 
 /-- 在原类型上加入一个额外的无值选项。 -/
-DefinitionDoc Option as "Option" in "双射"
+DefinitionDoc Option as "Option" in "函数与等价"
 
 /-- 可选类型中额外加入的单独元素。 -/
-DefinitionDoc Option.none as "Option.none" in "双射"
+DefinitionDoc Option.none as "Option.none" in "函数与等价"
 
 /-- 将原类型的元素标记为一个可选值。 -/
-DefinitionDoc Option.some as "Option.some" in "双射"
+DefinitionDoc Option.some as "Option.some" in "函数与等价"
 
 /-- 对自然数或可选类型的构造子逐个分情况。 -/
 TacticDoc cases
