@@ -20,5 +20,7 @@ Statement (P Q : Nat → Prop) (hp : P 0) (hq : Q 0) (sp : ∀ k, Q k → P (k +
     exact ⟨sp k ih.2, sq k ih.1⟩
 
 end CoupledInduction
+-- Statement creates its theorem relative to the enclosing namespace.
+alias MyGame.Invariants.level4 := CoupledInduction.MyGame.Invariants.level4
 
 Conclusion "加强归纳命题并不是额外增加假设，而是主动保留下一步需要的信息。这个技巧尤其适合相互依赖的递推和程序状态。"
